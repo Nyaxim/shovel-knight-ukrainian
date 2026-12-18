@@ -1,0 +1,394 @@
+[
+  {
+    "row": 1,
+    "format": "title",
+    "version": "sk",
+    "localize": "y",
+    "eng": "<f cn=sk>Shovel of Hope</f>",
+    "ukr": ""
+  },
+  {
+    "row": 3,
+    "format": "title",
+    "version": "pk",
+    "localize": "y",
+    "eng": "<f cn=plk>Plague of Shadows</f>",
+    "ukr": ""
+  },
+  {
+    "row": 5,
+    "format": "title",
+    "version": "spk",
+    "localize": "y",
+    "eng": "<f cn=spk>Specter of Torment</f>",
+    "ukr": ""
+  },
+  {
+    "row": 7,
+    "format": "title",
+    "version": "kk",
+    "localize": "y",
+    "eng": "<f cn=kk>King of Cards</f>",
+    "ukr": ""
+  },
+  {
+    "row": 10,
+    "format": "title",
+    "version": "sd",
+    "localize": "y",
+    "eng": "Shovel Knight Showdown",
+    "ukr": ""
+  },
+  {
+    "row": 30,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Additional Development",
+    "ukr": ""
+  },
+  {
+    "row": 57,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Contributors",
+    "ukr": ""
+  },
+  {
+    "row": 85,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Directors For A Day",
+    "ukr": ""
+  },
+  {
+    "row": 93,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "French",
+    "ukr": ""
+  },
+  {
+    "row": 95,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Italian",
+    "ukr": ""
+  },
+  {
+    "row": 97,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "German",
+    "ukr": ""
+  },
+  {
+    "row": 99,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Spanish",
+    "ukr": ""
+  },
+  {
+    "row": 101,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Russian",
+    "ukr": ""
+  },
+  {
+    "row": 103,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Brazilian Portuguese",
+    "ukr": ""
+  },
+  {
+    "row": 105,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Korean",
+    "ukr": ""
+  },
+  {
+    "row": 106,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "Cindy Kim",
+    "ukr": ""
+  },
+  {
+    "row": 107,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Chinese",
+    "ukr": ""
+  },
+  {
+    "row": 108,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "Shih-wei Pai",
+    "ukr": ""
+  },
+  {
+    "row": 140,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "President & CEO",
+    "ukr": ""
+  },
+  {
+    "row": 142,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "QA Director",
+    "ukr": ""
+  },
+  {
+    "row": 145,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "QA Coordinator",
+    "ukr": ""
+  },
+  {
+    "row": 149,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "QA Project Lead",
+    "ukr": ""
+  },
+  {
+    "row": 151,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "QA Testers",
+    "ukr": ""
+  },
+  {
+    "row": 156,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "Administration",
+    "ukr": ""
+  },
+  {
+    "row": 159,
+    "format": "h1",
+    "version": "pk",
+    "localize": "",
+    "eng": "National Sales Manager",
+    "ukr": ""
+  },
+  {
+    "row": 162,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Production Babies",
+    "ukr": ""
+  },
+  {
+    "row": 171,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Special Thanks",
+    "ukr": ""
+  },
+  {
+    "row": 254,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "NF Magazine",
+    "ukr": ""
+  },
+  {
+    "row": 295,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "All Nintendo Staff",
+    "ukr": ""
+  },
+  {
+    "row": 302,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "...and all <f cn=plk>Kickstarter</f> Backers",
+    "ukr": ""
+  },
+  {
+    "row": 303,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "you made this happen!",
+    "ukr": ""
+  },
+  {
+    "row": 310,
+    "format": "h1",
+    "version": "sk,pk,spk",
+    "localize": "y",
+    "eng": "Current Any% Speedrun Record",
+    "ukr": ""
+  },
+  {
+    "row": 311,
+    "format": "n",
+    "version": "sk",
+    "localize": "y",
+    "eng": "<f cn=sk>Shovel Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 314,
+    "format": "n",
+    "version": "pk",
+    "localize": "y",
+    "eng": "<f cn=plk>Plague Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 317,
+    "format": "n",
+    "version": "spk",
+    "localize": "y",
+    "eng": "<f cn=sp>Specter Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 325,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Physics",
+    "ukr": ""
+  },
+  {
+    "row": 329,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Level Editor",
+    "ukr": ""
+  },
+  {
+    "row": 333,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Pixel Editor",
+    "ukr": ""
+  },
+  {
+    "row": 337,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Audio Engine",
+    "ukr": ""
+  },
+  {
+    "row": 341,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Rendering",
+    "ukr": ""
+  },
+  {
+    "row": 343,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "Copyright © 2002-2013 The ANGLE Project Authors",
+    "ukr": ""
+  },
+  {
+    "row": 345,
+    "format": "h1",
+    "version": "",
+    "localize": "y",
+    "eng": "Rendering and Input",
+    "ukr": ""
+  },
+  {
+    "row": 347,
+    "format": "n",
+    "version": "",
+    "localize": "",
+    "eng": "Copyright © 1997-2013 Sam Lantinga",
+    "ukr": ""
+  },
+  {
+    "row": 349,
+    "format": "n",
+    "version": "sk",
+    "localize": "y",
+    "eng": "The Battletoads characters appear courtesy of",
+    "ukr": ""
+  },
+  {
+    "row": 350,
+    "format": "n",
+    "version": "sk",
+    "localize": "y",
+    "eng": "Microsoft Corporation and Rare Ltd.",
+    "ukr": ""
+  },
+  {
+    "row": 351,
+    "format": "n",
+    "version": "sk",
+    "localize": "",
+    "eng": "All rights reserved.",
+    "ukr": ""
+  },
+  {
+    "row": 353,
+    "format": "n",
+    "version": "sk",
+    "localize": "y",
+    "eng": "God of War and Kratos provided courtesy of",
+    "ukr": ""
+  },
+  {
+    "row": 358,
+    "format": "th",
+    "version": "",
+    "localize": "y",
+    "eng": "Thank you for Playing!",
+    "ukr": ""
+  },
+  {
+    "row": 361,
+    "format": "n",
+    "version": "",
+    "localize": "y",
+    "eng": "Produced By <f cn=ycg>Yacht Club Games</f>",
+    "ukr": ""
+  }
+]

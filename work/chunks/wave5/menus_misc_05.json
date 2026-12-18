@@ -1,0 +1,2517 @@
+[
+  {
+    "index": 134,
+    "id": "message_unlocknewgameplus_spk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "A new quest awaits!\n\nSelect a completed\n<f cn=spk>Specter Knight</f> profile to begin!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 135,
+    "id": "message_unlocknewgameplus_kk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "A new trial awaits!\n\nSelect a completed\n<f cn=kk>King Knight</f> profile to begin!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 136,
+    "id": "message_new_BodySwap_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Body Swap Mode Available!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 137,
+    "id": "message_new_BodySwap_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Change characters' body types and pronouns! access this feature from the pause menu.\n\nAvailable in <f cn=sk>Shovel of Hope</f> only.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 138,
+    "id": "message_new_coop_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Cooperative Mode Available!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 139,
+    "id": "message_new_coop_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Grab a friend and shovel together! Access this feature from the profile select or world map.\n\nAvailable in <f cn=sk>Shovel of Hope</f> only.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 140,
+    "id": "message_new_specterOfTorment_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Specter of Torment Now Available!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 141,
+    "id": "message_new_specterOfTorment_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Play a prequel adventure starring the shadowy scythe-spinner, <f cn=spk>Specter Knight</f>.\n\nCreate a new profile to begin!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 142,
+    "id": "message_new_soundTest_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Sound Test Available!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 143,
+    "id": "message_new_kingOfCards_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "King of Cards Now Available!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 144,
+    "id": "message_new_kingOfCards_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Embark on a grand adventure starring the gilded goon himself, <f cn=kk>King Knight</f>!\n\nCreate a new profile to begin!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 145,
+    "id": "message_new_battleMode_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Showdown Now Available!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 146,
+    "id": "message_new_battleMode_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Duel with up to 4 players and scramble after gems as your favorite heroic or villainous knight.\n\nSelect Showdown to begin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 147,
+    "id": "message_allCampaignsClear_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "All Games Cleared!!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 148,
+    "id": "message_allCampaignsClear_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Incredible! You've cleared every game in Shovel Knight: Treasure Trove!\n\nWe have a special message for you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 149,
+    "id": "message_allCampaignsClear_1",
+    "category": "message",
+    "width_budget": null,
+    "eng": "All Games Cleared!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 150,
+    "id": "message_allCampaignsClear_2",
+    "category": "message",
+    "width_budget": null,
+    "eng": "We, Yacht Club Games, extend to you our heartfelt congratulations!\n\nYou have completed every Shovel Knight campaign, and that is no easy task. you're an amazing player!\n\nThank You for sticking with it to the end. we appreciate your time and dedication.\n\nwe'll see you on the next adventure. until then, please continue to explore, play, and find every secret!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 151,
+    "id": "message_allCampaignsClear_3",
+    "category": "message",
+    "width_budget": null,
+    "eng": " Shovel Knight Project\n2013-2019",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2531,
+    "id": "message_saveerror_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Save Error",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2532,
+    "id": "message_saveerror_open",
+    "category": "message",
+    "width_budget": null,
+    "eng": "An error occurred trying to open your save data file. Select 'Yes' to retry or 'No' to continue without saving.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2533,
+    "id": "message_saveerror_write",
+    "category": "message",
+    "width_budget": null,
+    "eng": "An error occurred trying to write your save data file. Select 'Yes' to retry or 'No' to continue without saving.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2534,
+    "id": "message_saveerror_retrying",
+    "category": "message",
+    "width_budget": null,
+    "eng": "<w>Retrying save...</w>\nThe game will continue if save is successful.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2535,
+    "id": "message_loaderror_fail",
+    "category": "message",
+    "width_budget": null,
+    "eng": "An error occured while reading save data. Select 'Yes' to retry or 'No' to continue without loading save data.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2536,
+    "id": "message_loaderror_retrying",
+    "category": "message",
+    "width_budget": null,
+    "eng": "<w>Retrying load...</w>\nThe game will continue if successful.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2715,
+    "id": "message_airship",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Airship",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1101,
+    "id": "mirror_play",
+    "category": "mirror",
+    "width_budget": null,
+    "eng": "Warp <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2497,
+    "id": "mmap_blackknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=bk>Black Knight</f>",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2498,
+    "id": "mmap_unknown",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "?????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2499,
+    "id": "mmap_none",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "NONE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2500,
+    "id": "mmap_kingknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=kk>King Knight</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2501,
+    "id": "mmap_propellerknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=prk>Propeller Knight</f>",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2502,
+    "id": "mmap_moleknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=mk>Mole Knight</f>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2503,
+    "id": "mmap_treasureknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=trk>Treasure Knight</f>",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2504,
+    "id": "mmap_plagueknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=plk>Plague Knight</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2505,
+    "id": "mmap_tinkerknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=tik>Tinker Knight</f>",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2506,
+    "id": "mmap_specterknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2507,
+    "id": "mmap_polarknight",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=pok>Polar Knight</f>",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2508,
+    "id": "mmap_bolt",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "<f cn=blue>Phantom Striker</f>",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2509,
+    "id": "mmap_plains",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Plains",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2510,
+    "id": "mmap_pridemoor",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Pridemoor Keep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2511,
+    "id": "mmap_flying",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Flying Machine",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2512,
+    "id": "mmap_lost",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Lost City",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2513,
+    "id": "mmap_whale",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Iron Whale",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2514,
+    "id": "mmap_lab",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Explodatorium",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2515,
+    "id": "mmap_clockwork",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Clockwork Tower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2516,
+    "id": "mmap_village",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "The Lich Yard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2517,
+    "id": "mmap_ship",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Stranded Ship",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2518,
+    "id": "mmap_tower1",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Tower of Fate: Entrance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2519,
+    "id": "mmap_tower2",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Tower of Fate II",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2520,
+    "id": "mmap_tower3",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Tower of Fate: Ascent",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2521,
+    "id": "mmap_tower4",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Tower of Fate: ????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2522,
+    "id": "mmap_event_troupple_king",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Troupple Pond",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2523,
+    "id": "mmap_event_village",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Village",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2524,
+    "id": "mmap_event_armorer",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Armor Outpost",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2525,
+    "id": "mmap_desc_troupple_king",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Mysterious village",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2526,
+    "id": "mmap_desc_village",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Peaceful town",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2527,
+    "id": "mmap_desc_armorer",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Fortified town",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2528,
+    "id": "mmap_birder",
+    "category": "mmap",
+    "width_budget": null,
+    "eng": "Birder Bluffs",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1506,
+    "id": "network_psn_required",
+    "category": "network",
+    "width_budget": null,
+    "eng": "You must be connected to PlayStation™Network to access network features.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1507,
+    "id": "network_psn_agerestricted",
+    "category": "network",
+    "width_budget": null,
+    "eng": "Online service is disabled on your PlayStation™Network account due to parental control restrictions.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1508,
+    "id": "network_psn_updaterequired",
+    "category": "network",
+    "width_budget": null,
+    "eng": "You must update the application to use network features.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1522,
+    "id": "no_controllers_xb1",
+    "category": "no",
+    "width_budget": null,
+    "eng": "No gamepads present, please connect a controller to proceed.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1523,
+    "id": "no_controllers_ps3",
+    "category": "no",
+    "width_budget": null,
+    "eng": "No controllers detected, please connect a controller to proceed.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3017,
+    "id": "phantomstriker_prompt_trunc",
+    "category": "phantomstriker",
+    "width_budget": null,
+    "eng": "<f cn=blue>Phantom Striker</f>",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2368,
+    "id": "playerCustom_Palette_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Change your colors.\nA new palette is unlocked at every level!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2369,
+    "id": "playerCustom_Costume_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Try out a whole new look!\nChanges will take effect when beginning a new stage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2370,
+    "id": "playerCustom_SpecialFX_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Add some flair, or a new friend!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2371,
+    "id": "playerCustom_SpecialAction_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Perform a special action by holding <b menuaction=down></b>.",
+    "tags_signature": [
+      "<b menuaction=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2389,
+    "id": "playerCustom_Item_none_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "None",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2390,
+    "id": "playerCustom_Item_none_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2391,
+    "id": "playerCustom_Item_BurrowBomber_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Burrow Bomber",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2392,
+    "id": "playerCustom_Item_BurrowBomber_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Hold attack and release to unleash a diving forward attack.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2393,
+    "id": "playerCustom_Item_EarthRazer_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Flare Razer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2394,
+    "id": "playerCustom_Item_EarthRazer_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Hold attack and release to crash to the ground with flames.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2395,
+    "id": "playerCustom_Item_BombBurst_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Bomb Burst",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2396,
+    "id": "playerCustom_Item_BombBurst_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Hold attack and release to explode through the air.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2397,
+    "id": "playerCustom_Item_BlinkDash_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Blink Dash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2398,
+    "id": "playerCustom_Item_BlinkDash_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Hold attack and release to dash through danger without taking damage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2399,
+    "id": "playerCustom_Item_CashBurst_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Coin Capture",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2400,
+    "id": "playerCustom_Item_CashBurst_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Hold attack and release to absorb nearby treasure.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2401,
+    "id": "playerCustom_Item_RunningBoots_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Dash Boots",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2402,
+    "id": "playerCustom_Item_RunningBoots_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Double tap in a direction to sprint.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2403,
+    "id": "playerCustom_Item_ShovelBladeMax_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Shovel Blade Max",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2404,
+    "id": "playerCustom_Item_ShovelBladeMax_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Fully upgrade your Shovel blade with Charge Handle, Trench Blade, and Drop spark.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2405,
+    "id": "playerCustom_Item_FeatherHat_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Glide Cloud",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2406,
+    "id": "playerCustom_Item_FeatherHat_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Float slowly to the ground by holding jump.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2407,
+    "id": "playerCustom_Item_DoubleJump_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Double Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2408,
+    "id": "playerCustom_Item_DoubleJump_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Gain extra height by jumping again in the air.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2409,
+    "id": "playerCustom_Item_DiagonalDrop_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Diagonal Drop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2410,
+    "id": "playerCustom_Item_DiagonalDrop_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Your Shovel drop now descends at an angle.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2411,
+    "id": "playerCustom_Item_PlagueBomb_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Bounce Bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2412,
+    "id": "playerCustom_Item_PlagueBomb_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Throw small explosives, just like <f cn=plk>Plague Knight</f>!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2413,
+    "id": "playerCustom_Item_CogProjectile_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Buzzsaw Boomerang",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2414,
+    "id": "playerCustom_Item_CogProjectile_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Throw this projectile to cut through enemies around you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2415,
+    "id": "playerCustom_Item_FlareoRod_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Flareo Rod",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2416,
+    "id": "playerCustom_Item_FlareoRod_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Conjure a close-range cluster blast!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2417,
+    "id": "playerCustom_Item_InvisishadeGlove_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Ghost Glove",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2418,
+    "id": "playerCustom_Item_InvisishadeGlove_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Launch a flurry of far-reaching phantasmic fists!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2419,
+    "id": "playerCustom_Item_LaunchAnchor_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Tow Anchor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2420,
+    "id": "playerCustom_Item_LaunchAnchor_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Swing a massive anchor into the air and hold on tight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2421,
+    "id": "playerCustom_Item_RisingDagger_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Rising Dagger",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2422,
+    "id": "playerCustom_Item_RisingDagger_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Rise high into the air, skewering enemies in your way!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2423,
+    "id": "playerCustom_Item_InfiniteDagger_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Infinidagger",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2424,
+    "id": "playerCustom_Item_InfiniteDagger_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Soar through the air until something blocks your path!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2425,
+    "id": "playerCustom_Item_ShadowKnight_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Shadow Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2426,
+    "id": "playerCustom_Item_ShadowKnight_desc",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Creates a Shadow that fights and follows your every move!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2427,
+    "id": "playerCustom_Item_FXRainbowSpit_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Rainbow Spit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2428,
+    "id": "playerCustom_Item_FXWhistle_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Wolf Whistle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2429,
+    "id": "playerCustom_Item_FXAnnoyingLaugh_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Annoying Laugh",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2430,
+    "id": "playerCustom_Item_FXPlayDead_name",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Feign Death",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2431,
+    "id": "playerCustom_Item_SuperArmor",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Baron Set",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2432,
+    "id": "playerCustom_Item_FishArmor",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Fish Head",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2433,
+    "id": "playerCustom_Item_Bee",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Cute Bee",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2434,
+    "id": "playerCustom_Item_Ghost",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Ghost Friend",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2435,
+    "id": "playerCustom_Item_Fairy",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Fairy Follower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2436,
+    "id": "playerCustom_Item_FX_ShadowTrail",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Shadow Trail",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2437,
+    "id": "playerCustom_Item_FX_FireTrail",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Fire Wake",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2438,
+    "id": "playerCustom_Item_FX_SparkTrail",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Spark Step",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2439,
+    "id": "playerCustom_Item_FX_SparkleTrail",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Shimmer Step",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2440,
+    "id": "playerCustom_Category_Relic",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Relic",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2441,
+    "id": "playerCustom_Category_Charge",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Charge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2442,
+    "id": "playerCustom_Category_Special",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Special",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2443,
+    "id": "playerCustom_Category_Choose_Relic",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "-Choose Relic-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2444,
+    "id": "playerCustom_Category_Choose_Charge",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "-Choose Charge-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2445,
+    "id": "playerCustom_Category_Choose_Special",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "-Choose Special-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2447,
+    "id": "playerCustom_Custome_Change",
+    "category": "playerCustom",
+    "width_budget": null,
+    "eng": "Costume changes will take effect when beginning a new stage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 780,
+    "id": "plk_map_plagueknight_lockbeat",
+    "category": "plk",
+    "width_budget": null,
+    "eng": "Clear Explodatorium",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1366,
+    "id": "potionbag_small_name",
+    "category": "potionbag",
+    "width_budget": null,
+    "eng": "Tonic Bag",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1367,
+    "id": "potionbag_small_desc",
+    "category": "potionbag",
+    "width_budget": null,
+    "eng": "Holds up to 5 Health Tonics",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1368,
+    "id": "potionbag_big_name",
+    "category": "potionbag",
+    "width_budget": null,
+    "eng": "Big tonic Bag",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1369,
+    "id": "potionbag_big_desc",
+    "category": "potionbag",
+    "width_budget": null,
+    "eng": "Holds up to 10 Health Tonics",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1343,
+    "id": "prompt_update",
+    "category": "prompt",
+    "width_budget": null,
+    "eng": "It's possible to download the most current update data from the server by connecting to the Internet.\n\nWould you like to download the update data?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1344,
+    "id": "prompt_updated",
+    "category": "prompt",
+    "width_budget": null,
+    "eng": "Your data is up-to-date!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1345,
+    "id": "prompt_check_updating",
+    "category": "prompt",
+    "width_budget": null,
+    "eng": "Checking Update Data...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1346,
+    "id": "prompt_update_done",
+    "category": "prompt",
+    "width_budget": null,
+    "eng": "Shovel Knight has been updated!\n\nIt will now restart.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 233,
+    "id": "resolution_current",
+    "category": "resolution",
+    "width_budget": null,
+    "eng": "Current Setting",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1515,
+    "id": "save_write_failure_ps3",
+    "category": "save",
+    "width_budget": null,
+    "eng": "An error occurred while writing save data.  Select 'Ok' to retry or 'Back' to continue without saving.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1517,
+    "id": "save_read_failure_ps3_owner",
+    "category": "save",
+    "width_budget": null,
+    "eng": "Save data does not belong to the current account.  Obtaining trophies will be disabled.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1518,
+    "id": "save_read_failure_ps3_corrupt",
+    "category": "save",
+    "width_budget": null,
+    "eng": "Save data appears to be corrupt. Select 'Ok' to overwrite the corrupt data. Select 'Back' to retry.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1519,
+    "id": "save_init_failure_guest_xb1",
+    "category": "save",
+    "width_budget": null,
+    "eng": "Saving and achievements will be disabled.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1524,
+    "id": "save_write_failure_vita",
+    "category": "save",
+    "width_budget": null,
+    "eng": "An error occurred while writing save data.  Select 'Yes' to retry or 'No' to continue without saving.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1525,
+    "id": "save_read_failure_vita",
+    "category": "save",
+    "width_budget": null,
+    "eng": "An error occured while reading save data.  Select 'Yes' to retry or 'No' to continue without loading save data.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1526,
+    "id": "save_read_failure_vita_corrupt",
+    "category": "save",
+    "width_budget": null,
+    "eng": "Save data appears to be corrupt. Select 'Ok' to overwrite the corrupt data.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1527,
+    "id": "save_read_failure_ps4_corrupt",
+    "category": "save",
+    "width_budget": null,
+    "eng": "Save data appears to be corrupt. Select 'Ok' to overwrite the corrupt data.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1529,
+    "id": "save_read_failure_ps4",
+    "category": "save",
+    "width_budget": null,
+    "eng": "An error occured while reading save data.  Select 'Yes' to retry or 'No' to continue without loading save data.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1530,
+    "id": "save_write_failure_ps4",
+    "category": "save",
+    "width_budget": null,
+    "eng": "An error occurred while writing save data.  Select 'Yes' to retry or 'No' to continue without saving.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 253,
+    "id": "settings_default",
+    "category": "settings",
+    "width_budget": null,
+    "eng": "Set to default",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 305,
+    "id": "shop_nofunds",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You're a little short on gold...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 306,
+    "id": "shop_inventoryfull",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You can't carry any more...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 307,
+    "id": "shop_equipped",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You're already wearing that one!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 308,
+    "id": "shop_purchase",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "A splendid purchase. You won't regret it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 309,
+    "id": "shop_purchase_armor",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Great choice! Let's get you outfitted.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 310,
+    "id": "shop_purchase_troupple",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Very well, mortal! What of your second <f cn=gray>chalice</f>?",
+    "tags_signature": [
+      "<f cn=gray>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 311,
+    "id": "shop_nofunds_curio",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Neeeed... gold...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 312,
+    "id": "shop_nofunds_skulls",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You'll need to bring me more <f cn=red>red skulls</f> for that one.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 313,
+    "id": "shop_exit_desc_done",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "All finished?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 314,
+    "id": "shop_exit_name",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "DONE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 315,
+    "id": "shop_exit_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Done shopping?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 316,
+    "id": "shop_exit_troupple_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Thou hast reconsidered?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 317,
+    "id": "shop_soldout_name",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "O",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 318,
+    "id": "shop_soldout_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 319,
+    "id": "shop_exit_icon",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "DONE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 320,
+    "id": "shop_trade_label",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "TRADE:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 347,
+    "id": "shop_apple_name",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Apple",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 348,
+    "id": "shop_apple_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "//",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 349,
+    "id": "shop_chicken_name",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Chicken",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 350,
+    "id": "shop_chicken_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "//",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1370,
+    "id": "shop_label_new",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "NEW!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1371,
+    "id": "shop_label_case",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "CASE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1372,
+    "id": "shop_label_powder",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1373,
+    "id": "shop_label_fuse",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1374,
+    "id": "shop_label_burst",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1375,
+    "id": "shop_category_case",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "CASE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1376,
+    "id": "shop_category_powder",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1377,
+    "id": "shop_category_fuse",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1378,
+    "id": "shop_category_burst",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1449,
+    "id": "shop_exit_recipe_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Oh...is that all we're doing today...?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1450,
+    "id": "shop_norelic",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You'll need to find me that relic first!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2714,
+    "id": "shop_nofunds_crown",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You do not have enough <f cn=kk>merit medals</f>.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2767,
+    "id": "shop_purchase_decree",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Okay! Would you like a second <f cn=gray>decree</f>?",
+    "tags_signature": [
+      "<f cn=gray>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2768,
+    "id": "shop_inventoryfull_decree",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "You're full of decrees! Start making declarations!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2769,
+    "id": "shop_exit_decree_desc",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "Done shopping?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3025,
+    "id": "shop_label_buy",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "BUY",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3026,
+    "id": "shop_label_cheat",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "CHEAT",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3027,
+    "id": "shop_label_reclaim",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "RECLAIM",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3028,
+    "id": "shop_reclaim_owner",
+    "category": "shop",
+    "width_budget": {
+      "eng_p95_px": 400,
+      "eng_max_px": 424
+    },
+    "eng": "OWNER:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 345,
+    "id": "shovel_blue_name",
+    "category": "shovel",
+    "width_budget": null,
+    "eng": "Shovel Blade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 346,
+    "id": "shovel_blue_desc",
+    "category": "shovel",
+    "width_budget": null,
+    "eng": "This unusual weapon requires great skill to master.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 903,
+    "id": "songscroll_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Main Theme",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 904,
+    "id": "songscroll_1_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Untold glory and riches await you on this grand adventure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 905,
+    "id": "songscroll_2_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Steel Thy Shovel!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 906,
+    "id": "songscroll_2_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "\"<f cn=sk>Shovel Knight</f>\" sounds so formal...  you should choose a nickname!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 907,
+    "id": "songscroll_3_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "One Fateful Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 908,
+    "id": "songscroll_3_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "As your adventure begins, we are regaled with tales of bravery and despair.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 909,
+    "id": "songscroll_4_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Decisive Blow",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 910,
+    "id": "songscroll_4_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Enter the Arena, and feel like a champion! The audience is watching from off-site.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 911,
+    "id": "songscroll_5_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "No Weapons Here",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 912,
+    "id": "songscroll_5_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Every town should have its own anthem. Tough times call for spirited song!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 913,
+    "id": "songscroll_6_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Pastorale",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 914,
+    "id": "songscroll_6_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A calmer take on our village's anthem, great for relaxing indoors.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 915,
+    "id": "songscroll_7_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Local Happenstance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 916,
+    "id": "songscroll_7_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Sound doesn't travel so well down in the Juice Bar, so we have to keep it simple.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 917,
+    "id": "songscroll_8_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Courage Under Fire",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 918,
+    "id": "songscroll_8_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Your trials are far from over, but for now, you can rest your shovel.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 919,
+    "id": "songscroll_9_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Bucklers and Bonnets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 920,
+    "id": "songscroll_9_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "This song just makes you want to try out new types of armor, right?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 921,
+    "id": "songscroll_10_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Waltz of the <f cn=red>Troupple King</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 922,
+    "id": "songscroll_10_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Word to the wise: Do not offer choreography feedback to the <f cn=red>Troupple King</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 923,
+    "id": "songscroll_11_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Watch Me Dance!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 924,
+    "id": "songscroll_11_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Whatever dangers you face, there's never a bad time to do a little dancing.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 925,
+    "id": "songscroll_12_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Spin ye Bottle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 926,
+    "id": "songscroll_12_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "You know, it's really tough to flip those bottles with only a lute!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 927,
+    "id": "songscroll_13_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Fighting with All of Our Might",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 928,
+    "id": "songscroll_13_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Ride into danger, evil beware; our powerful horses carry us there!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 929,
+    "id": "songscroll_14_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Donor's Despair",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 930,
+    "id": "songscroll_14_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A bit foreboding for a peaceful, non-threatening portrait gallery, don't you think?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 931,
+    "id": "songscroll_15_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Backed into a Corner",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 932,
+    "id": "songscroll_15_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Rumors of the Hall of Champions being haunted are mere nonsense!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 933,
+    "id": "songscroll_16_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Starlit Wilds",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 934,
+    "id": "songscroll_16_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Rest your greaves, toast a marshmallow, and enjoy the starry night.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 935,
+    "id": "songscroll_17_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Requiem of <f cn=shk>Shield Knight</f>",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 936,
+    "id": "songscroll_17_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Your memories still haunt you, even when you dream.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 937,
+    "id": "songscroll_18_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Adventure Awaits",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 938,
+    "id": "songscroll_18_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Travel across the land with determination, in high spirits!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 939,
+    "id": "songscroll_19_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "End of Days",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 940,
+    "id": "songscroll_19_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The <f cn=onq>Order of No Quarter</f> has been cornered, but danger looms large on the horizon.",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 941,
+    "id": "songscroll_20_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Strike the Earth!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 942,
+    "id": "songscroll_20_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Travel the Plains of Passage as your adventure begins!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 943,
+    "id": "songscroll_21_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Rival",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 944,
+    "id": "songscroll_21_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "An unexpected encounter in the Plains of Passage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 945,
+    "id": "songscroll_22_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Defender",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 946,
+    "id": "songscroll_22_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "It's shovel versus shovel! Can your old rival be reasoned with?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 947,
+    "id": "songscroll_23_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "In the Halls of the Usurper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 948,
+    "id": "songscroll_23_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The regal fanfare of Pridemoor, twisted by [!KK]'s decadence!",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 949,
+    "id": "songscroll_24_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Decadent Dandy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 950,
+    "id": "songscroll_24_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The pretender must be dethroned, even if it's unfashionable.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 951,
+    "id": "songscroll_25_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "La Danse Macabre",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 952,
+    "id": "songscroll_25_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Even the dead can dance in this desolate land.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 953,
+    "id": "songscroll_26_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Apparition",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 954,
+    "id": "songscroll_26_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Reaper cometh; are you prepared?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 955,
+    "id": "songscroll_27_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Thousand Leagues Below",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 956,
+    "id": "songscroll_27_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Deep beneath the waves, riches await the brave ... and the crazed.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 957,
+    "id": "songscroll_28_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Bounty Hunter",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 958,
+    "id": "songscroll_28_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "<f cn=trk>Treasure Knight</f> is certainly crazed, and [TrK]he's not the type to share...",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>",
+      "[TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 959,
+    "id": "songscroll_29_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Flowers of Antimony",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 960,
+    "id": "songscroll_29_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Flasks, beakers, retorts, crucibles, and alembics; what an intriguing hideout!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 961,
+    "id": "songscroll_30_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Vital Vitriol",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 962,
+    "id": "songscroll_30_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "An explosive encounter with an ether-addled alchemical adversary.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 963,
+    "id": "songscroll_31_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "An Underlying Problem",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 964,
+    "id": "songscroll_31_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "An excavation project of this scope would be respectable, in happier times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 965,
+    "id": "songscroll_32_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Claws of Fate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 966,
+    "id": "songscroll_32_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "It's a shame that <f cn=mk>Mole Knight</f> has used [MK]his digging prowess for evil.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "[MK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 967,
+    "id": "songscroll_33_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Of Devious Machinations",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 968,
+    "id": "songscroll_33_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A riveting tale of a mechanical marauder, gearing up for domination.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 969,
+    "id": "songscroll_34_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Schemer",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

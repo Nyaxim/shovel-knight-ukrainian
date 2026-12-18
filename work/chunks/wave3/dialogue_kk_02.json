@@ -1,0 +1,3916 @@
+[
+  {
+    "index": 1906,
+    "id": "KK_NPC_missy_win_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_Missy",
+    "trigger": "TriggerMissyRummage",
+    "branch": "",
+    "next_ids": [],
+    "eng": "alright, a deal's a deal. i'll open up the <f cn=will>wisp chest</f>.. have a closer look!",
+    "tags_signature": [
+      "<f cn=will>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1907,
+    "id": "KK_NPC_missy_win_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_NPC_missy_win_03"
+    ],
+    "eng": "<w><s>Get it out of me!</s> ugh, what in blue blazes was that thing?!</w>",
+    "tags_signature": [
+      "<w>",
+      "<s>",
+      "</s>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1908,
+    "id": "KK_NPC_missy_win_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Weird, <f cn=spk>Specty</f> said it sustained him. i wonder what it did to you...",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1909,
+    "id": "KK_NPC_horace_refuse_01",
+    "campaign": "King of Cards",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_NPC_horace_refuse_02"
+    ],
+    "eng": "Few ever find this place, but you are among those few. this is our champion's perch.. and i am the champion.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1910,
+    "id": "KK_NPC_horace_refuse_02",
+    "campaign": "King of Cards",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_NPC_horace_refuse_03"
+    ],
+    "eng": "unfortunately for you, i cannot be challenged yet. you must defeat the others first.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1911,
+    "id": "KK_NPC_horace_refuse_03",
+    "campaign": "King of Cards",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "oh, and I think i can see your rat rope from here. feel free to jump down- you'll surely be safe.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1912,
+    "id": "KK_NPC_horace_01",
+    "campaign": "King of Cards",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_NPC_horace_02"
+    ],
+    "eng": "You've defeated your rivals, I see. No small feat.. you've persisted longer than most up here.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1913,
+    "id": "KK_NPC_horace_02",
+    "campaign": "King of Cards",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerTableHorace"
+    ],
+    "eng": "Now we may finally have a proper match. Are you prepared?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1914,
+    "id": "KK_NPC_horace_03",
+    "campaign": "King of Cards",
+    "speaker": "Horace",
+    "trigger": "TriggerCard_horace",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It's time for you to accept your fate.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1918,
+    "id": "KK_cardW4_01",
+    "campaign": "King of Cards",
+    "speaker": "RailRider",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i love all those weird board types they play with here. it's fun to shred on those weird boards!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1919,
+    "id": "KK_cardW4_02",
+    "campaign": "King of Cards",
+    "speaker": "GulperMage",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Why is our army printing cards? Why can't we just take over the easy way... by fighting!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1920,
+    "id": "KK_cardW4_03",
+    "campaign": "King of Cards",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=grv>graveyard cards</f> allow for versatile movement! for some reason, i have felt at home in graveyards lately.",
+    "tags_signature": [
+      "<f cn=grv>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1921,
+    "id": "KK_cardW4_04",
+    "campaign": "King of Cards",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hey... you look kinda suspicious. do you belong here? who's your commanding officer?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1922,
+    "id": "KK_cardW4_05",
+    "campaign": "King of Cards",
+    "speaker": "NPC_strongMan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=orange>Horace</f> loves pointless diversions. no wonder he's the champion here!",
+    "tags_signature": [
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1923,
+    "id": "KK_cardW4_06",
+    "campaign": "King of Cards",
+    "speaker": "WizzemAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=ctd>countdown arrows</f> are strong, but they disappear after a few turns. like, I dunno, magic. y'know?",
+    "tags_signature": [
+      "<f cn=ctd>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1924,
+    "id": "KK_cardW4_07",
+    "campaign": "King of Cards",
+    "speaker": "NPC_liquidSamuraiSwordsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=jst>Joustus</f> spreads across the land readily, like a fast-acting toxin. our queen is making her move.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1925,
+    "id": "KK_cardW4_08",
+    "campaign": "King of Cards",
+    "speaker": "NPC_liquidSamuraiClaw",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "the number of <f cn=jst>Joustus</f> card types grows daily. we mustn't upset the game's delicate balance!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1926,
+    "id": "KK_cardW4_09",
+    "campaign": "King of Cards",
+    "speaker": "NPC_plagueMinion",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=plk>the boss</f> has brilliant schemes, but nothing this diabolical, heh! bringing down kingdoms with a simple game!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1927,
+    "id": "KK_cardW4_10",
+    "campaign": "King of Cards",
+    "speaker": "NPC_ghost",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i wish i could hold <f cn=jst>Joustus</f> cards. i wonder if i could get some kind of corporeal prosthetic.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1928,
+    "id": "KK_relicGuyIntro1_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro1_02"
+    ],
+    "eng": "Psst... Over here. Sire! It's me! Thanks for dropping by for the test. I finished up our... <w>secret device.</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1929,
+    "id": "KK_relicGuyIntro1_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro1_NoBuy"
+    ],
+    "eng": "But the materials aren't free, remember. I need <f cn=yellow>merit medals</f> to pay our suppliers.",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1932,
+    "id": "KK_relicGuyIntro1_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=kk>King Knight</f>, we have to pay our delivery bill. I already did all the design work, so you need to contribute!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1930,
+    "id": "KK_relicGuyIntro1_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro1_Buy_01"
+    ],
+    "eng": "The design of my safety bomb shields the rats from harm! Can you reach the far end of the course?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1931,
+    "id": "KK_relicGuyIntro1_Buy_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "And by the way... don't <f cn=red>shoulder bash</f> in this cave. ...There are still a few kinks in the motion sensors. Could end badly.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1933,
+    "id": "KK_relicGuyIntro1_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro1_MadeIt_01"
+    ],
+    "eng": "the <f cn=red>rat bombardier</f> worked! thanks to your field tests, <f cn=kk>King Knight</f>, we'll be ready for production in no time!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1934,
+    "id": "KK_relicGuyIntro1_MadeIt_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro1_MadeIt_02"
+    ],
+    "eng": "Yes, splendid! Why not come aboard my royal airship, then, and enjoy a well-deserved glimpse of my domain?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1935,
+    "id": "KK_relicGuyIntro1_MadeIt_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_hedge",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "After all this research, I could sure use some fresh air. Lead the way, sire!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1936,
+    "id": "KK_relicGuyIntro2_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_duelist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro2_02"
+    ],
+    "eng": "Halt! There's danger ahead. A magic most foul has bewitched my trusty <f cn=mk>dueling glove</f>. i cannot wear it.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1937,
+    "id": "KK_relicGuyIntro2_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_duelist",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro2_NoBuy"
+    ],
+    "eng": "the glove simply falls through my hand. perhaps you'd equip it instead?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1940,
+    "id": "KK_relicGuyIntro2_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_duelist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Please, return before long. I've a grand calling, and a quest to complete!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1938,
+    "id": "KK_relicGuyIntro2_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_duelist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro2_Buy_01"
+    ],
+    "eng": "let's make haste! And <f cn=red>shoulder bash</f> not, lest we meet our untimely demise.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1939,
+    "id": "KK_relicGuyIntro2_Buy_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I get the feeling you've already met your.... mmm, never mind. see you shortly!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1941,
+    "id": "KK_relicGuyIntro2_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_duelist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro2_MadeIt_01"
+    ],
+    "eng": "We've survived! the <f cn=yellow>glidewing</f> awaits, and I'll be able to pursue the <f cn=jst>joustus crown</f> in fine spirits.",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1942,
+    "id": "KK_relicGuyIntro2_MadeIt_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro2_MadeIt_02"
+    ],
+    "eng": "That sounds like my own..... wait, <s>what?</s> how do you know about the <f cn=yellow>glidewing</f>?",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1943,
+    "id": "KK_relicGuyIntro2_MadeIt_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_duelist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro2_MadeIt_03"
+    ],
+    "eng": "well, i'm the <f cn=jst>joustus</f> champion they've chosen, and i aim to become <f cn=kk>king of cards</f> with the help of her crew!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1944,
+    "id": "KK_relicGuyIntro2_MadeIt_03",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...how curiously bizarre... Come with me, would you?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1945,
+    "id": "KK_relicGuyIntro3_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "TriggerIdle",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro3_02"
+    ],
+    "eng": "<w>hssss...</w> hello, sire. a moment of your time, if i may? i'm <f cn=mk>King Pridemoor's</f> former advisor, <f cn=purple>Traitorus</f>..",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1946,
+    "id": "KK_relicGuyIntro3_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "TriggerHunch",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro3_03"
+    ],
+    "eng": "I've lost faith in the doddering old fool, and i seek a new king. and you look... hm-hm-hmm! <w>every bit</w> the part.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1947,
+    "id": "KK_relicGuyIntro3_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro3_04"
+    ],
+    "eng": "to prove my devotion, i'll give you this pilfered <f cn=vgr>heirloom</f>. i'm sure <f cn=mk>King Pridemoor</f> won't notice i stole it!",
+    "tags_signature": [
+      "<f cn=vgr>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1948,
+    "id": "KK_relicGuyIntro3_04",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro3_NoBuy"
+    ],
+    "eng": "here, my liege. have a glimpse. isn't it a beauty?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1949,
+    "id": "KK_relicGuyIntro3_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "TriggerIdle",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i'll await you across the ramparts. note that this area's magic disables your <f cn=red>shoulder bash</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1950,
+    "id": "KK_relicGuyIntro3_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "TriggerHunch",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>hssssss....</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1951,
+    "id": "KK_relicGuyIntro3_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_wormTongue",
+    "trigger": "TriggerIdle",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro3_MadeIt_01"
+    ],
+    "eng": "well done, your majesty. my faith seems <w>well-placed</w> in your wisdom. <f cn=mk>King Pridemoor</f> is naught to me now!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1952,
+    "id": "KK_relicGuyIntro3_MadeIt_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i enjoy your way of thinking, <f cn=purple>Traitorus</f>! why don't you join my retinue? your loyalty will be well-rewarded!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1953,
+    "id": "KK_relicGuyIntro4_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro4_02"
+    ],
+    "eng": "ahoy there, <f cn=kk>goldfish</f>! All hail the <f cn=red>Troupple King</f>!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1954,
+    "id": "KK_relicGuyIntro4_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro4_03"
+    ],
+    "eng": "that's a strange getup you exhibit, local. what a sheltered life you must lead, <w>ha ha!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1955,
+    "id": "KK_relicGuyIntro4_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro4_04"
+    ],
+    "eng": "oh.. but not for long. I've been selected as a missionary for the <f cn=red>Troupple King</f>! I'll see the world!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1956,
+    "id": "KK_relicGuyIntro4_04",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro4_NoBuy"
+    ],
+    "eng": "i'm selling <f cn=vgr>heirlooms</f> as a fundraiser! They're not too expensive, really!",
+    "tags_signature": [
+      "<f cn=vgr>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1958,
+    "id": "KK_relicGuyIntro4_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I understand. Raising funds can be a challenge. I won't lose sight of my goal! Good luck out there.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1957,
+    "id": "KK_relicGuyIntro4_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "the <f cn=red>Troupple King</f> said i was trapped in my personal bubble. But now i no longer have <w>that</w> problem!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1959,
+    "id": "KK_relicGuyIntro4_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro4_MadeIt_01"
+    ],
+    "eng": "Extraordinary! you've made it! and here i am, lost, only scant moments into my mission.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1960,
+    "id": "KK_relicGuyIntro4_MadeIt_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro4_MadeIt_02"
+    ],
+    "eng": "yet, when i needed help in the field, you strode gallantly up to help! it can't be mere chance, <f cn=kk>goldfish</f>!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1961,
+    "id": "KK_relicGuyIntro4_MadeIt_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "doubtless, this is yet another sign from the <f cn=red>Troupple King</f>! please, take me along, so that i may spread his leafy truths!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1962,
+    "id": "KK_relicGuyIntro5_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro5_02"
+    ],
+    "eng": "the lost city is a scrounger's paradise, all right. but I'm so saddled with loot that I can't climb out!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1963,
+    "id": "KK_relicGuyIntro5_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_A",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro5_NoBuy"
+    ],
+    "eng": "tell you what. if i share my best plunder, maybe we can both gallop out of here?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1965,
+    "id": "KK_relicGuyIntro5_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "afraid of a little rockslide, eh? well, come around when you stirrup some confidence, partner!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1964,
+    "id": "KK_relicGuyIntro5_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "meet me at the other side. <s>oh!</s> and you can't <f cn=red>shoulder bash</f> in here. use the <f cn=mk>scorching saber</f> I just gave ya!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=red>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1966,
+    "id": "KK_relicGuyIntro5_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "ah, topside air! horses and caves never mixed well.... that yer airship? mind if I... hitch a ride?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1967,
+    "id": "KK_relicGuyIntro6_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro6_02"
+    ],
+    "eng": "<f cn=trk>Treasure Knight</f> 'n his iron whale infest these waters. Ain't seen a decent catch in months.",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1968,
+    "id": "KK_relicGuyIntro6_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_shoresman",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro6_NoBuy"
+    ],
+    "eng": "this <f cn=vgr>heirloom</f> is the last trinket i've got to my name. please, would ya' bail me out?",
+    "tags_signature": [
+      "<f cn=vgr>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1970,
+    "id": "KK_relicGuyIntro6_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "oh, that's quite alright. i'll just wait 'round for a tug on me line. it'll come.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1969,
+    "id": "KK_relicGuyIntro6_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "oh, <s>thank ye!</s> i'll see ya' on the other side of the shoals. oh, and <f cn=red>shoulder bashes</f> will roil the seas, so hold off.",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1971,
+    "id": "KK_relicGuyIntro6_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "well, Ye've dredged the trench, but nothin's left here for me. Need an able-bodied crewman?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1972,
+    "id": "KK_relicGuyIntro8_Off_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "TURN MY KEY! TURN MY KEY!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1973,
+    "id": "KK_relicGuyIntro8_Off_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "key turn detected. more, please. <s>Turn my key!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1974,
+    "id": "KK_relicGuyIntro8_On_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro8_01"
+    ],
+    "eng": "<s>beep beepin beep beeper beep!</s> thank you for reactivating me. <w>weeeesh!</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1975,
+    "id": "KK_relicGuyIntro8_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro8_02"
+    ],
+    "eng": "a... talking automaton? If you can talk, then you can repay your debts! do something, you brass boob!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1976,
+    "id": "KK_relicGuyIntro8_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "KK_relicGuyIntro8_NoBuy"
+    ],
+    "eng": "access granted. <f cn=vgr>heirloom</f> is now available for purchase. shop now?",
+    "tags_signature": [
+      "<f cn=vgr>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1978,
+    "id": "KK_relicGuyIntro8_NoBuy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro8_NoBuy_01"
+    ],
+    "eng": "Insufficient funds. purchase cancelled. please return with <f cn=yellow>merit medals</f>. insert <f cn=yellow>merit medals</f> now.",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1979,
+    "id": "KK_relicGuyIntro8_NoBuy_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Curses! This thing must be broken! <s>Argh!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1977,
+    "id": "KK_relicGuyIntro8_Buy",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "purchase complete. thank you! please proceed to the goal. <s>*bzzt*</s> warning! <f cn=red>shoulder bash</f> disabled!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1980,
+    "id": "KK_relicGuyIntro8_MadeIt",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro8_MadeIt_01"
+    ],
+    "eng": "Congratulations! You've reached the goal. thank you, <f cn=kk>master</f>. awaiting further input.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1981,
+    "id": "KK_relicGuyIntro8_MadeIt_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_relicGuyIntro8_MadeIt_02"
+    ],
+    "eng": "Oh, I'll put you in.... steerage! The chicken will surely extract some value from your clanking chassis!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1982,
+    "id": "KK_relicGuyIntro8_MadeIt_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_robot_gold",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "input accepted, <f cn=kk>master</f>. i love you, <f cn=kk>master</f>. <w>weeeesh!</w>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1983,
+    "id": "KK_MK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_MK_BossIntro_02"
+    ],
+    "eng": "<s>somebody</s> didn't read the <w>no diving sign,</w> and you broke the <f cn=mk>lost hot tub</f> during my only break!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1984,
+    "id": "KK_MK_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_MK_BossIntro_03"
+    ],
+    "eng": "Pah! It's beneath my royal rank to read rules, commoner. I prefer to <w>speak and be obeyed.</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1985,
+    "id": "KK_MK_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_MK_BossIntro_04"
+    ],
+    "eng": "Down here <s>I</s> am the foreman and <s>I</s> make the rules, and the rules are posted for a <s>reason!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1986,
+    "id": "KK_MK_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "In my caves, when you act high and mighty, you get <s>brought down to earth!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1987,
+    "id": "KK_TrK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrK_BossIntro_02"
+    ],
+    "eng": "<s>Curses!</s> That fish had drawn near! I waited for hours! You scared it away, with that gilded getup!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1988,
+    "id": "KK_TrK_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Gilded indeed, workman! Have you no respect for your betters? You've found royalty!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1989,
+    "id": "KK_TrK_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrK_BossIntro_04"
+    ],
+    "eng": "I respect only one thing, and that's wealth... but you appear to be <w>wearing</w> most of yours!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1990,
+    "id": "KK_TrK_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrK_BossIntro_05"
+    ],
+    "eng": "<w>Thank You!</w> the trick with gold polish, you see, is small clockwise circles, with a soft brush.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1991,
+    "id": "KK_TrK_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'll bear that in mind as I toss it in the vault. And you overboard, with the other worthless trash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1992,
+    "id": "KK_TIK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TIK_BossIntro_02"
+    ],
+    "eng": "<s>ahh!</s> who are you? are you friend or foe?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1993,
+    "id": "KK_TIK_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TIK_BossIntro_03"
+    ],
+    "eng": "<s>ahh!</s> i'm just passing through this abandoned house! are you a ghost? i've seen so many ghosts lately!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1994,
+    "id": "KK_TIK_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TIK_BossIntro_04"
+    ],
+    "eng": "i'm no ghost, but i am a fool. i tried to make men from brass and tin. this time i went too far.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1995,
+    "id": "KK_TIK_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TIK_BossIntro_05"
+    ],
+    "eng": "now they have a mind of their own! i thought they would fight for me, but in the end, i hide here.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1996,
+    "id": "KK_TIK_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "are you here to take them? no, i can't let you use them. <s>leave, now!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1997,
+    "id": "KK_PLK_PercyIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PLK_PercyIntro_02"
+    ],
+    "eng": "<f cn=blue>Percy</f>, I'm telling you, this location is too exposed! Your calculations cannot be correct!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1998,
+    "id": "KK_PLK_PercyIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PLK_PercyIntro_03"
+    ],
+    "eng": "Fear not, friend. Our <w>secret laboratory</w> lies beyond even the most eager eyes. i've made doubly sure.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1999,
+    "id": "KK_PLK_PercyIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>OH NO!</s> like I said, hee hee, we're not alone! I can't be seen! Handle this, <f cn=blue>Percy</f>! and don't <s>blow it!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=blue>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2000,
+    "id": "KK_PLK_PercyIntro2_01",
+    "campaign": "King of Cards",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PLK_PercyIntro2_02"
+    ],
+    "eng": "<s>prancing parabolas!</s> how'd you get in here?!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2001,
+    "id": "KK_PLK_PercyIntro2_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PLK_PercyIntro2_03"
+    ],
+    "eng": "One would use the open door, would one not? <w>hey..</w> speaking of ajar..  is that a decanter behind you?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2002,
+    "id": "KK_PLK_PercyIntro2_03",
+    "campaign": "King of Cards",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PLK_PercyIntro2_04"
+    ],
+    "eng": "<s>don't look at that!</s> this place is secret. you can't be here! but now <f cn=blue>Percy's</f> on deck. it's my big moment!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2003,
+    "id": "KK_PLK_PercyIntro2_04",
+    "campaign": "King of Cards",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hoof at you, eavesdropper!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2004,
+    "id": "KK_PLK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>ugh!</s> you've made such a mess this time, <f cn=blue>Percy</f>! but as usual, I'll clean up after you, <s>hee hee hee!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=blue>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2005,
+    "id": "KK_Bolt_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Bolt_BossIntro_02"
+    ],
+    "eng": "Hark! My trap has ensnared another wraith. your kind grows bolder by the day.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2006,
+    "id": "KK_Bolt_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Bolt_BossIntro_03"
+    ],
+    "eng": "No! Wait! I'm alive. and I'm no wraith!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2007,
+    "id": "KK_Bolt_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Bolt_BossIntro_04"
+    ],
+    "eng": "The scent of dark magic swirls about you like an aura of death. I've made no mistake.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2008,
+    "id": "KK_Bolt_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Bolt_BossIntro_05"
+    ],
+    "eng": "perhaps it's my lucky <f cn=jst>Joustus</f> deck? its previous owner <w>did</w> bear a striking resemblance to the grim reaper...",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2009,
+    "id": "KK_Bolt_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Bolt_BossIntro_06"
+    ],
+    "eng": "but truly, how could you smell it over your own pestilent pong? you're the one who seems to reek of ghosts!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2010,
+    "id": "KK_Bolt_BossIntro_06",
+    "campaign": "King of Cards",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "lies. <s>insolence!</s> my patience ends here, ghost! prepare to be banished!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2011,
+    "id": "KK_PoK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PoK_BossIntro_02"
+    ],
+    "eng": "we're close, friends. Fresh meat soon. Then it's time to see if this journey's been worth it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2012,
+    "id": "KK_PoK_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PoK_BossIntro_03"
+    ],
+    "eng": "You there! Are those your dogs?! <s>I love dogs!</s> <w>but shouldn't they be on a leash?</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2013,
+    "id": "KK_PoK_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "PoK",
+    "trigger": "FaceP",
+    "branch": "",
+    "next_ids": [
+      "KK_PoK_BossIntro_04"
+    ],
+    "eng": "These are <f cn=pok>spinwulves</f>, friend, and only a raving fool would disrespect them.",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2014,
+    "id": "KK_PoK_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_PoK_BossIntro_05"
+    ],
+    "eng": "Ooooh! Cute, and yet fearsome! They are trained for combat, I presume?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2015,
+    "id": "KK_PoK_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hmph. We train each other. You seem sturdy. How about I give you a little demonstration? ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2016,
+    "id": "KK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BossIntro_02"
+    ],
+    "eng": "i knew it! you scoundrel! you lout! you... <s>socialite!</s> The sky isn't yours to own!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2017,
+    "id": "KK_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "PrK",
+    "trigger": "steer",
+    "branch": "",
+    "next_ids": [
+      "KK_BossIntro_03"
+    ],
+    "eng": "<w>Ahh,</w> my red-combed compatriot. How time passes. tell me now, <s>why</s> did you steal my rose?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2018,
+    "id": "KK_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BossIntro_04"
+    ],
+    "eng": "<w>ohh...</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2019,
+    "id": "KK_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "And rather than take it yourself, you sent this well-manicured goon in your place? \nI hate to ruin such fine foes, but I've seen enough! <s>En Garde!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2020,
+    "id": "KK_Zubaz_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_02"
+    ],
+    "eng": "hey, nice armor, bud! but beware, this is a <s>private</s> training spot. you're interrupting some <s>private training.</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2021,
+    "id": "KK_Zubaz_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_03"
+    ],
+    "eng": "<f cn=kk>King Knight</f> needs no training! i'm already well on my way to defeating The <f cn=jst>Joustus judges</f>. ",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2022,
+    "id": "KK_Zubaz_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_04"
+    ],
+    "eng": "when i do, I'll take the <f cn=jst>Joustus crown</f>, and the title of <f cn=kk>king of cards</f>!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2023,
+    "id": "KK_Zubaz_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_05"
+    ],
+    "eng": "Whoa, a fight with judges in it? And if you beat 'em, you get to take their... <s>title?</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2024,
+    "id": "KK_Zubaz_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_06"
+    ],
+    "eng": "Now, wait just a moment. A title isn't--",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2025,
+    "id": "KK_Zubaz_BossIntro_06",
+    "campaign": "King of Cards",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_07"
+    ],
+    "eng": "..and if you're <f cn=kk>King Knight</f>, that means beating you would make me... a king <s>and</s> a knight?",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2026,
+    "id": "KK_Zubaz_BossIntro_07",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Zubaz_BossIntro_08"
+    ],
+    "eng": "That's not exactly how it--",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2027,
+    "id": "KK_Zubaz_BossIntro_08",
+    "campaign": "King of Cards",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=kk>King Knight</f>! <s>This bout... is for the title!</s> I mean, <s>Titles!</s> Are you prepared to get <s>wrecked?!</s>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2028,
+    "id": "KK_SpK_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossIntro_02"
+    ],
+    "eng": "Your quest to become <f cn=kk>king of cards</f> has not... gone unnoticed.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2029,
+    "id": "KK_SpK_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossIntro_03"
+    ],
+    "eng": "Ah, word has reached the slums, has it? Am I to travel with an entourage of mangy beggars, now?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2030,
+    "id": "KK_SpK_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossIntro_04"
+    ],
+    "eng": "Hssss... you shall remain silent, and heed my words well. You stand no chance unless you--",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2031,
+    "id": "KK_SpK_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossIntro_05"
+    ],
+    "eng": "Out of my way, you reeking husk! I won't humor panhandlers on my path to the <f cn=jst>Joustus crown</f>!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2032,
+    "id": "KK_SpK_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "... A child, in the guise of a monarch. I will teach you respect, and the <s>true meaning of fear!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2033,
+    "id": "KK_SpK_BossOutro_01",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossOutro_02"
+    ],
+    "eng": "<s>*pant*</s> You are impudent, but quick on your feet... interesting.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2034,
+    "id": "KK_SpK_BossOutro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossOutro_03"
+    ],
+    "eng": "<s>horrors!</s> you touched my cape! now i must launder away your disgusting filth!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2035,
+    "id": "KK_SpK_BossOutro_03",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "givecards",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>*pant*</s> ..Take these, and waste no more of my time.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2036,
+    "id": "KK_SpK_BossOutro_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_BossOutro_05"
+    ],
+    "eng": "A <f cn=jst>Joustus</f> deck? did you soil it with your witchery?",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2037,
+    "id": "KK_SpK_BossOutro_05",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "attackWall",
+    "branch": "",
+    "next_ids": [],
+    "eng": "They're ordinary <f cn=jst>Joustus</f> cards, you simpleton! Seek the nearest House of <f cn=jst>Joustus</f>, and play your role!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2038,
+    "id": "KK_KP_BossIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossIntro_02"
+    ],
+    "eng": "Ah, a visitor. wonderful! I trust you know me as <f cn=mk>King Pridemoor</f>, and now I'm a <f cn=jst>Joustus judge</f> as well!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2039,
+    "id": "KK_KP_BossIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossIntro_03"
+    ],
+    "eng": "I'm <f cn=kk>King Knight</f>! After I've won the <f cn=jst>Joustus Crown</f>, you'll be visiting <s>my</s> castle instead.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2040,
+    "id": "KK_KP_BossIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossIntro_04"
+    ],
+    "eng": "It's good to see passion these days! But ruling requires patience, wisdom, and strategy, just like <f cn=jst>Joustus</f>.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2041,
+    "id": "KK_KP_BossIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossIntro_05"
+    ],
+    "eng": "<w>*yawn*</w> that sounds plodding, boring, and feeble. Forget cards! i need only to defeat you- so ready yourself.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2042,
+    "id": "KK_KP_BossIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossIntro_06"
+    ],
+    "eng": "But.. <w>oh,</w> I see! The rules only say \"defeat the <f cn=jst>Joustus judges</f>\". Not actually having to play cards...",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2043,
+    "id": "KK_KP_BossIntro_06",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossIntro_07"
+    ],
+    "eng": "<w>clever.</w> The letter of the law, if not the spirit. Well, then. I'll have you know, I was quite the warrior in my youth!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2044,
+    "id": "KK_KP_BossIntro_07",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If you're such a king, <f cn=kk>King Knight</f>, then let's see your tactics! <s>Ready yourself, boy!</s>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2045,
+    "id": "KK_KP_BossOutro_01",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossOutro_02"
+    ],
+    "eng": "Gracious! What fun! I've not seen a strategy that brash in ages.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2046,
+    "id": "KK_KP_BossOutro_02",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_BossOutro_03"
+    ],
+    "eng": "i've been defeated, yet two <f cn=jst>Joustus judges</f> remain!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2047,
+    "id": "KK_KP_BossOutro_03",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "perhaps i can aid you on your quest, for I know your <f cn=red>next opponent</f> quite well. Come, Plume and Beaky!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2048,
+    "id": "KK_KP_ShipIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_ShipIntro_02"
+    ],
+    "eng": "my days, <f cn=mk>King Pridemoor</f> stands among us! all of you, kneel in the presence of our king!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2049,
+    "id": "KK_KP_ShipIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "friends",
+    "branch": "",
+    "next_ids": [
+      "KK_KP_ShipIntro_03"
+    ],
+    "eng": "no formalities are needed among friends! i've just met <f cn=kk>King Knight</f> and glimpsed his strategic brilliance!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2050,
+    "id": "KK_KP_ShipIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_bard",
+    "trigger": "TriggerRevealWin",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=kk>King Knight</f>, champion of a monarch. huzzah! unfurl the banner!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2195,
+    "id": "KK_TG_ShipIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TG_ShipIntro_02"
+    ],
+    "eng": "A <f cn=red>Troupple Acolyte</f> has come aboard.. but there's no sign of the <f cn=red>Troupple King</f>?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2196,
+    "id": "KK_TG_ShipIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TG_ShipIntro_03"
+    ],
+    "eng": "I'm here in lieu of his majesty. He bows his stem to <f cn=kk>King Knight</f>, heir apparent to the <f cn=jst>Joustus Crown</f>!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2197,
+    "id": "KK_TG_ShipIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "TriggerRevealWin",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Gulpin' Gizzards, he's done it! He's beaten the <f cn=red>Troupple King</f>! <s>B'KAWW!!</s>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2206,
+    "id": "KK_WarRoomReveal_Enchantress_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_bard",
+    "trigger": "TriggerRevealWin",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_02"
+    ],
+    "eng": "you're back! our cohorts just told us the awful news!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2207,
+    "id": "KK_WarRoomReveal_Enchantress_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_03"
+    ],
+    "eng": "it's all true! the <f cn=jst>Joustus crown</f> was a sham! <f cn=en>The Enchantress</f> distracted us all! <s>we're doomed!</s>",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=en>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2208,
+    "id": "KK_WarRoomReveal_Enchantress_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "wave",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_04"
+    ],
+    "eng": "everyone, settle down! your attention, please!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2209,
+    "id": "KK_WarRoomReveal_Enchantress_04",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_05"
+    ],
+    "eng": "hope is not yet lost. <f cn=en>The Enchantress</f> fooled us all... but unfortunately for her, she also brought us together.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2210,
+    "id": "KK_WarRoomReveal_Enchantress_05",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "cross",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_06"
+    ],
+    "eng": "our captain is right. we must unify, and fight for what we cherish! my kingdom, my griffoths..",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2211,
+    "id": "KK_WarRoomReveal_Enchantress_06",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_07"
+    ],
+    "eng": "my friends at the troupple pond, and our <f cn=red>majestic king</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2212,
+    "id": "KK_WarRoomReveal_Enchantress_07",
+    "campaign": "King of Cards",
+    "speaker": "Birder",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Enchantress_08"
+    ],
+    "eng": "for <f cn=blue>birders</f>, and all those without a voice. i may have just joined, but your angle is true!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2213,
+    "id": "KK_WarRoomReveal_Enchantress_08",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "TriggerCheer",
+    "branch": "",
+    "next_ids": [],
+    "eng": "it's been quite a journey, but our goal is now clear. we can't let <f cn=en>The Enchantress</f> win. now, <s>who's with me!?</s>",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2051,
+    "id": "KK_WarRoomReveal_Troupple_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Troupple_02"
+    ],
+    "eng": "<f cn=kk>King Knight</f>, I'm impressed. you've bested the undefeated <f cn=mk>King Pridemoor</f> at <f cn=jst>Joustus</f>?! Well done.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2052,
+    "id": "KK_WarRoomReveal_Troupple_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Troupple_03"
+    ],
+    "eng": "oh, uh.. yes! <f cn=mk>Pridemoor</f> succumbed easily to my <f cn=jst>Joustus</f> genius. now, shall we send him on his way?",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2053,
+    "id": "KK_WarRoomReveal_Troupple_03",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "facePridemoor",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Troupple_04"
+    ],
+    "eng": "Don't fret over me, i'm quite invigorated! in fact, now that i'm here, <w>i could just stay!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2054,
+    "id": "KK_WarRoomReveal_Troupple_04",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "roosterKing",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Troupple_05"
+    ],
+    "eng": "<f cn=mk>King Pridemoor</f>, it would be our <s>distinct honor</s> to have you as our guest!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2055,
+    "id": "KK_WarRoomReveal_Troupple_05",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Troupple_06"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2056,
+    "id": "KK_WarRoomReveal_Troupple_06",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "TriggerReveal",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Troupple_07"
+    ],
+    "eng": "Well, then, it's a royal flight! full steam ahead to the troupple grotto.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2057,
+    "id": "KK_WarRoomReveal_Troupple_07",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i still remember the secret path to the reclusive <f cn=red>Troupple King</f>, after all these <w>years!</w>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2087,
+    "id": "KK_BirderBoss_Intro_01",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder_Q",
+    "trigger": "TriggerRise",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Intro_02"
+    ],
+    "eng": "What took you so long, <f cn=kk>King Knight</f>?! I've been expecting you. You're every bit as flashy as I've heard!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2088,
+    "id": "KK_BirderBoss_Intro_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Intro_03"
+    ],
+    "eng": "<s>!!</s> How did you know my..... My name precedes me, I see! excellent! And you, you must be...",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2089,
+    "id": "KK_BirderBoss_Intro_03",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder_Q",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Intro_04"
+    ],
+    "eng": "that's right, it is I, the final <f cn=jst>Joustus judge</f>, lord and high ruler of the <f cn=blue>Birder Bluffs</f>...",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2090,
+    "id": "KK_BirderBoss_Intro_04",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder",
+    "trigger": "TriggerReveal",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Intro_05"
+    ],
+    "eng": "<f cn=blue>King Birder</f>!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2091,
+    "id": "KK_BirderBoss_Intro_05",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Intro_06"
+    ],
+    "eng": "oh! well, hello there! greetings, fellow king! let the final match begin! hmm, where shall we all sit?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2092,
+    "id": "KK_BirderBoss_Intro_06",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder",
+    "trigger": "TriggerTravel",
+    "branch": "",
+    "next_ids": [],
+    "eng": "sit?! you need only kneel before your new master, <f cn=blue>King Birder</f>, and prepare for an <s>eternity of servitude</s>.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2193,
+    "id": "KK_WarRoomReveal_Pridemoor_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "TriggerReveal",
+    "branch": "",
+    "next_ids": [
+      "KK_WarRoomReveal_Pridemoor_02"
+    ],
+    "eng": "First up is <f cn=mk>King Pridemoor</f>, a bearded noble with a razor wit! We're nearing his domain- pridemoor keep.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2194,
+    "id": "KK_WarRoomReveal_Pridemoor_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_cooper",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "but, it will be a moment yet. have a stroll around the <f cn=yellow>glidewing</f>, and rest up. Welcome aboard!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2058,
+    "id": "KK_TrouppleBoss_Intro01_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "the second <f cn=jst>Joustus judge</f> is nowhere to be found in this reeking bog. my cape is sodden with muck!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2059,
+    "id": "KK_TrouppleBoss_Intro02_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Intro02_02"
+    ],
+    "eng": "my sacred apples! soaked! my acolytes toiled long hours to gather these! <s>who dareth sully my waters?</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2060,
+    "id": "KK_TrouppleBoss_Intro02_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Intro02_03"
+    ],
+    "eng": "i dareth. stand aside, foul thing! I've arrived to defeat the <f cn=red>Troupple King</f>, yet he cowers in hiding.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2061,
+    "id": "KK_TrouppleBoss_Intro02_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Intro02_04"
+    ],
+    "eng": "Dost thou realize not <s>to whom</s> thou speaketh!? it was gravely foolish to come here unprepared, mortal!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2062,
+    "id": "KK_TrouppleBoss_Intro02_04",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Intro02_05"
+    ],
+    "eng": "lecture me not, blubbermouth! instead, lead me to the <f cn=red>Troupple King</f> at once!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2063,
+    "id": "KK_TrouppleBoss_Intro02_05",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "impudent buffoon! <s>that's me! i'm angered to my very core!</s> i shall teach you some manners myself!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2064,
+    "id": "KK_TrouppleBoss_OutroSave_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Blazes! What of this charlatan, then? He churneth a murk into my waters! troupples, bubble him to me!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2065,
+    "id": "KK_TrouppleBoss_Outro_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "acolyteAppear",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Outro_02"
+    ],
+    "eng": "<w>halt! i beseech thee! please, no more!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2066,
+    "id": "KK_TrouppleBoss_Outro_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Outro_03"
+    ],
+    "eng": "Acolyte! What troubleth thee, my child? ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2067,
+    "id": "KK_TrouppleBoss_Outro_03",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Outro_04"
+    ],
+    "eng": "<s>have mercy!</s> <f cn=kk>King Knight</f> is here with the blessings of <f cn=mk>King Pridemoor</f>. he seeks the <f cn=jst>Joustus crown</f>! ",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2068,
+    "id": "KK_TrouppleBoss_Outro_04",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Outro_05"
+    ],
+    "eng": "<f cn=mk>King Pridemoor</f>... <s>bah!</s> have our allies all lost their wits since the <f cn=jst>Joustus crown</f> began?",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<s>",
+      "</s>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2069,
+    "id": "KK_TrouppleBoss_Outro_05",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Outro_06"
+    ],
+    "eng": "but.. you did volunteer, my liege! and.. the contest <w>has</w> brought us all together, hasn't it?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2070,
+    "id": "KK_TrouppleBoss_Outro_06",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_TrouppleBoss_Outro_07"
+    ],
+    "eng": "oh, <w>ho ho,</w> thou art wise, young acolyte. perhaps i have misjudged you, <f cn=kk>King Knight</f>.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2071,
+    "id": "KK_TrouppleBoss_Outro_07",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i shall see thee off at the pond's edge, child. go with <f cn=kk>King Knight</f>, and accompany him in my stead.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2072,
+    "id": "KK_SPK_Map_EncIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "E_Q",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_02"
+    ],
+    "eng": "time flows ever on, <f cn=spk>Specter Knight</f>. is our grand game proceeding as planned?",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2073,
+    "id": "KK_SPK_Map_EncIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_03"
+    ],
+    "eng": "a contender has defeated two <f cn=jst>Joustus judges</f>. they now travel as one, headed to the <f cn=blue>Birder Bluffs</f>.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2074,
+    "id": "KK_SPK_Map_EncIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder_Q",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_04"
+    ],
+    "eng": "ha ha ha... splendid. soon, everyone will be brought together.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2075,
+    "id": "KK_SPK_Map_EncIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder_Q",
+    "trigger": "reveal",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_05"
+    ],
+    "eng": "i'd feared ours would be a protracted struggle, but the <f cn=jst>Joustus crown</f> turned out to be the right angle! what fools, <w>ha ha!</w>",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2076,
+    "id": "KK_SPK_Map_EncIntro_05",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_06"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2077,
+    "id": "KK_SPK_Map_EncIntro_06",
+    "campaign": "King of Cards",
+    "speaker": "E_Q",
+    "trigger": "laugh",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_07"
+    ],
+    "eng": "<w>hmmm,</w> is something wrong, <f cn=spk>Specter Knight</f>? is our cohort making you uncomfortable?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2078,
+    "id": "KK_SPK_Map_EncIntro_07",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_08"
+    ],
+    "eng": "...toy with me no longer.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2079,
+    "id": "KK_SPK_Map_EncIntro_08",
+    "campaign": "King of Cards",
+    "speaker": "King_Birder_Q",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_EncIntro_09"
+    ],
+    "eng": "<s>enough of this tangent.</s> don't be obtuse, <f cn=spk>ghost</f>! stray not from your path. come, now! it's time we up and left.",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2080,
+    "id": "KK_SPK_Map_EncIntro_09",
+    "campaign": "King of Cards",
+    "speaker": "E_Q",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "yes, i tire of this foolishness. leave the <f cn=spk>reaper</f> to his task. soon enough, we shall reveal our hand.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2081,
+    "id": "KK_SPK_Map_FightIntro_01",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_FightIntro_02"
+    ],
+    "eng": "Ah, it's that deathly-pale card courier from the plains. fetch me a drink, or clear my path!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2082,
+    "id": "KK_SPK_Map_FightIntro_02",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_FightIntro_03"
+    ],
+    "eng": "my leader's power is growing unfathomably strong. If i were you, i'd show us both more reverence.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2083,
+    "id": "KK_SPK_Map_FightIntro_03",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SPK_Map_FightIntro_04"
+    ],
+    "eng": "my power has grown as well. and unlike you and your fetid frame, i kneel for no one.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2084,
+    "id": "KK_SPK_Map_FightIntro_04",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>arrogant fool!</s> you will soon learn your place!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2085,
+    "id": "KK_SpK_Map_BossOutro_01",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_SpK_Map_BossOutro_02"
+    ],
+    "eng": "<s>enough!</s> the final king lies just ahead. do not wander from your path. ",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2086,
+    "id": "KK_SpK_Map_BossOutro_02",
+    "campaign": "King of Cards",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "but know this. soon the house of cards will collapse. Choose your allies wisely, and you can still find what you seek.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2093,
+    "id": "KK_BirderBoss_Outro_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro_02"
+    ],
+    "eng": "By frond and fin! <s>it's A FAKE! a decoy!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2094,
+    "id": "KK_BirderBoss_Outro_02",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=blue>King Birder</f> was merely an enchanted <f cn=blue>birder</f>? But then.. who is the final <f cn=jst>Joustus judge</f>?",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2095,
+    "id": "KK_BirderBoss_Outro3_01",
+    "campaign": "King of Cards",
+    "speaker": "E_Q",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_02"
+    ],
+    "eng": "<w>o ho ho ho.</w> my poor, feathered puppet. ah well, the ruse was great fun while it lasted. ",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2096,
+    "id": "KK_BirderBoss_Outro3_02",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_03_01"
+    ],
+    "eng": "<f cn=blue>King Birder</f> was a deception! what's the meaning of this!? <s>Who are you, witch!?</s>",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2097,
+    "id": "KK_BirderBoss_Outro3_03_01",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "transform",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you may all pledge your loyalty now, For it is none other than I, <f cn=en>the Enchantress</f>!!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2098,
+    "id": "KK_BirderBoss_Outro3_04",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_05"
+    ],
+    "eng": "the <f cn=jst>Joustus crown</f> was a contest of my own devising.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2099,
+    "id": "KK_BirderBoss_Outro3_05",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_06"
+    ],
+    "eng": "i wanted the kings, the \"<f cn=jst>Joustus judges</f>\", lured into one place... ready to be controlled!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2100,
+    "id": "KK_BirderBoss_Outro3_06",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_07"
+    ],
+    "eng": "<s>no! treachery!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2101,
+    "id": "KK_BirderBoss_Outro3_07",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_08"
+    ],
+    "eng": "while the world obsesses over a silly card game, i've been amassing an <f cn=onq>invincible order of knights</f>.",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2102,
+    "id": "KK_BirderBoss_Outro3_08",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_09"
+    ],
+    "eng": "a rogue, recruiting evil knights in our kingdoms!? <s>disastrous!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2103,
+    "id": "KK_BirderBoss_Outro3_09",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_10"
+    ],
+    "eng": "i was going to control your minds, but the <f cn=jst>Joustus crown</f> has already afforded my plans ample time.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2104,
+    "id": "KK_BirderBoss_Outro3_10",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro3_11"
+    ],
+    "eng": "can't you see? I've already won. soon, you'll feel the might of a true tyrant.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2105,
+    "id": "KK_BirderBoss_Outro3_11",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>toodle-oo,</w> imbeciles!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2106,
+    "id": "KK_BirderBoss_Outro4_01",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>We must return and warn the others!</s> What will become of our kingdoms?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2107,
+    "id": "KK_BirderBoss_Outro4_02",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2108,
+    "id": "KK_BirderBoss_Outro5_01",
+    "campaign": "King of Cards",
+    "speaker": "Birder",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro5_02"
+    ],
+    "eng": "What a strange dream.. oh, and new friends are here! are they the ones that rescued me?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2109,
+    "id": "KK_BirderBoss_Outro5_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro5_03"
+    ],
+    "eng": "<s>Pomaceous pufferfish!</s> the <f cn=blue>birder</f> can still talk?!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2110,
+    "id": "KK_BirderBoss_Outro5_03",
+    "campaign": "King of Cards",
+    "speaker": "Birder",
+    "trigger": "flyDown",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro5_04"
+    ],
+    "eng": "wait. Are they talking about me? can they hear <s>me?!</s> ..<f cn=en>the Enchantress</f> gave me a voice!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2111,
+    "id": "KK_BirderBoss_Outro5_04",
+    "campaign": "King of Cards",
+    "speaker": "Birder",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro5_05"
+    ],
+    "eng": "it was <s>her</s> voice before... but now I have my own voice! and I've overheard her plans. maybe i can help?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2112,
+    "id": "KK_BirderBoss_Outro5_05",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_BirderBoss_Outro5_06"
+    ],
+    "eng": "<f cn=kk>King Knight</f>, this <f cn=blue>birder</f> has endured great hardship for his knowledge. Please, listen to him.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2113,
+    "id": "KK_BirderBoss_Outro5_06",
+    "campaign": "King of Cards",
+    "speaker": "Birder",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hop on my back, friend. i'll tell you all I know about <f cn=en>the Enchantress</f>. perhaps, with luck, we'll prevail.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2114,
+    "id": "KK_Enc_BossIntro1_01",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_02"
+    ],
+    "eng": "<f cn=kk>King Knight</f>? it's impressive you've come this far. i apologize, i've underestimated you.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2115,
+    "id": "KK_Enc_BossIntro1_02",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2116,
+    "id": "KK_Enc_BossIntro1_03",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "crowdEnter",
+    "branch": "",
+    "next_ids": [],
+    "eng": "There she is! Follow me! This way!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2117,
+    "id": "KK_Enc_BossIntro1_04",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_05"
+    ],
+    "eng": "and you've brought your jesters as well? you know, you don't need them. you are the most important one here.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2118,
+    "id": "KK_Enc_BossIntro1_05",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_06"
+    ],
+    "eng": "<s>Preposterous!!</s> we stand together as kingdoms and people.. as it should be!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2119,
+    "id": "KK_Enc_BossIntro1_06",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_06_01"
+    ],
+    "eng": "our roots run deep in the waters, and our friendship has hatched and blossomed through respect!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2120,
+    "id": "KK_Enc_BossIntro1_06_01",
+    "campaign": "King of Cards",
+    "speaker": "Birder",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_07"
+    ],
+    "eng": "now that i have my own voice, hear me clearly! I'm no king, but our flock <s>flies in formation!</s> ",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2121,
+    "id": "KK_Enc_BossIntro1_07",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "toIdle",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_BossIntro1_08"
+    ],
+    "eng": "Under that bravery and conviction lies fear and uncertainty. Who among you is ready to meet their demise?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2122,
+    "id": "KK_Enc_BossIntro1_08",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "threaten",
+    "branch": "",
+    "next_ids": [],
+    "eng": "strike true, <f cn=kk>King Knight</f>! all of our hopes lie with you!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2123,
+    "id": "KK_Enc_Defeat1_01",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_Defeat1_02"
+    ],
+    "eng": "You're doing it, son! She's hanging by a thread!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2124,
+    "id": "KK_Enc_Defeat1_02",
+    "campaign": "King of Cards",
+    "speaker": "NPC_kk_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_Defeat1_03"
+    ],
+    "eng": "Our champion prevails! We're rooting for you, <f cn=kk>King Knight</f>!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2125,
+    "id": "KK_Enc_Defeat1_03",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "recover",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_Defeat1_04"
+    ],
+    "eng": "these are the so-called leaders of the kingdom? <s>ha!</s> A king acts, not huddles behind a champion.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2126,
+    "id": "KK_Enc_Defeat1_04",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "recoverDone",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_Defeat1_05"
+    ],
+    "eng": "Shun these cowards, <f cn=kk>King Knight</f>, cast them off... you are the true king.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2127,
+    "id": "KK_Enc_Defeat1_05",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_Defeat1_06"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2128,
+    "id": "KK_Enc_Defeat1_06",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "let's twist these false monarchs into something more useful, hm? <w>long live the kings! ho ho!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2129,
+    "id": "KK_Enc_GigaOutro_01",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_02"
+    ],
+    "eng": "we did it, <f cn=kk>King Knight</f>! her spell is broken! but help! <s>I'm losing my grip!</s>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2130,
+    "id": "KK_Enc_GigaOutro_02",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_03"
+    ],
+    "eng": "Yes, <f cn=kk>King Knight</f>...\n<w>you</w> have proven yourself.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2131,
+    "id": "KK_Enc_GigaOutro_03",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_04"
+    ],
+    "eng": "Come with me. Forget these weaklings. join my <f cn=onq>Order of No Quarter</f>, and rule Pridemoor Keep as its one true king.",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2132,
+    "id": "KK_Enc_GigaOutro_04",
+    "campaign": "King of Cards",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_05"
+    ],
+    "eng": "it's all yours. Just abandon your friends.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2133,
+    "id": "KK_Enc_GigaOutro_05",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_06"
+    ],
+    "eng": "ha! He would never...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2134,
+    "id": "KK_Enc_GigaOutro_06",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "face",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_07"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2135,
+    "id": "KK_Enc_GigaOutro_07",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_08"
+    ],
+    "eng": "My boy, don't listen to her! You wouldn’t leave us to hang here, <s>Would you!?</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2136,
+    "id": "KK_Enc_GigaOutro_08",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "think",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_09"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2137,
+    "id": "KK_Enc_GigaOutro_09",
+    "campaign": "King of Cards",
+    "speaker": "KingPridemoor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "KK_Enc_GigaOutro_10"
+    ],
+    "eng": "have you learned nothing about being a king? <s>Please</s>... What would your mother think!?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2138,
+    "id": "KK_Enc_GigaOutro_10",
+    "campaign": "King of Cards",
+    "speaker": "Player",
+    "trigger": "proclaim",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Silence!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  }
+]

@@ -1,0 +1,3016 @@
+[
+  {
+    "index": 736,
+    "id": "PLK_map_event_relic_1",
+    "category": "PLK",
+    "width_budget": null,
+    "eng": "Forest of Fishing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 737,
+    "id": "PLK_map_event_relic_2",
+    "category": "PLK",
+    "width_budget": null,
+    "eng": "Bottomless Quarry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 738,
+    "id": "PLK_map_event_relic_3",
+    "category": "PLK",
+    "width_budget": null,
+    "eng": "Shivering Sprint",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1952,
+    "id": "Trophy_Showdown_AllFeats",
+    "category": "Trophy",
+    "width_budget": null,
+    "eng": "Achieve all Showdown Feats.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1953,
+    "id": "Trophy_King_AllFeats_Title",
+    "category": "Trophy",
+    "width_budget": null,
+    "eng": "King Regnant",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1954,
+    "id": "Trophy_King_AllFeats",
+    "category": "Trophy",
+    "width_budget": null,
+    "eng": "Achieve all King Knight Feats.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1128,
+    "id": "achievement_all_title",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Feat Accomplished: ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1129,
+    "id": "achievement_name_1",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1130,
+    "id": "achievement_description_1",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1131,
+    "id": "achievement_name_2",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Music Lover",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1132,
+    "id": "achievement_description_2",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Obtain and return all song scrolls.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1133,
+    "id": "achievement_name_3",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Master Angler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1134,
+    "id": "achievement_description_3",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Successfully fish 5 sparkling fishing spots.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1135,
+    "id": "achievement_name_4",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Decked Out",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1136,
+    "id": "achievement_description_4",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Purchase or unlock all relics, equipment, and upgrades.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1137,
+    "id": "achievement_name_5",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Relic Roundtable",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1138,
+    "id": "achievement_description_5",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat an enemy by using each relic.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1139,
+    "id": "achievement_name_6",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "I scream for Ichor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1140,
+    "id": "achievement_description_6",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Sample each of the Troupple King's ichors.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1141,
+    "id": "achievement_name_7",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Nice Hat...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1142,
+    "id": "achievement_description_7",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Help out all the moochers in the fancy shop.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1143,
+    "id": "achievement_name_8",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Reflect Lord",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1144,
+    "id": "achievement_description_8",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hit enemies with a reflected projectile 30 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1145,
+    "id": "achievement_name_9",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1146,
+    "id": "achievement_description_9",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish New Game Plus.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1147,
+    "id": "achievement_name_10",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hall Champion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1148,
+    "id": "achievement_description_10",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Solve the woes of the Hall of Champions.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1149,
+    "id": "achievement_name_11",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Well Met",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1150,
+    "id": "achievement_description_11",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat all of the wandering travelers.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1151,
+    "id": "achievement_name_12",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Halfway",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1152,
+    "id": "achievement_description_12",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat 4 of the Order of No Quarter.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1153,
+    "id": "achievement_name_13",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hey Big Spender",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1154,
+    "id": "achievement_description_13",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Spend a combined 25000 gold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1155,
+    "id": "achievement_name_14",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "No Damage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1156,
+    "id": "achievement_description_14",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish any stage without taking damage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1157,
+    "id": "achievement_name_15",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Impossible!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1158,
+    "id": "achievement_description_15",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without dying.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1159,
+    "id": "achievement_name_16",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Penny Pincher",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1160,
+    "id": "achievement_description_16",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without spending any money.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1161,
+    "id": "achievement_name_17",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Perfect Platformer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1162,
+    "id": "achievement_description_17",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without falling into a bottomless pit.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1163,
+    "id": "achievement_name_18",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Checkpointless",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1164,
+    "id": "achievement_description_18",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Destroy every possible checkpoint in the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1165,
+    "id": "achievement_name_19",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "First Purchase",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1166,
+    "id": "achievement_description_19",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Buy your first item.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1167,
+    "id": "achievement_name_20",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Master Shoveler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1168,
+    "id": "achievement_description_20",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Purchase all available Shovel Blade upgrades.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1169,
+    "id": "achievement_name_21",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Flare Wander",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1170,
+    "id": "achievement_description_21",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat an enemy with the Flare Wand from more than 25 blocks away.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1171,
+    "id": "achievement_name_22",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Another Dimension",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1172,
+    "id": "achievement_description_22",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Collect 2000 worth of gold lying on spikes, while using the Phase Locket.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1173,
+    "id": "achievement_name_23",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Super Sphere",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1174,
+    "id": "achievement_description_23",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Destroy 5 enemies within 5 seconds using Chaos Spheres.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1175,
+    "id": "achievement_name_24",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Knuckle Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1176,
+    "id": "achievement_description_24",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hang in the air for more than 4 seconds using the Dust Knuckles.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1177,
+    "id": "achievement_name_25",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Reflected Riches",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1178,
+    "id": "achievement_description_25",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Bounce the same Alchemy Coin 5 times in a row.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1179,
+    "id": "achievement_name_26",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Arc of Iron",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1180,
+    "id": "achievement_description_26",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat 3 enemies with one Throwing Anchor.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1181,
+    "id": "achievement_name_27",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Flying Feat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1182,
+    "id": "achievement_description_27",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat 3 enemies using the Propeller Dagger without touching the ground.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1183,
+    "id": "achievement_name_28",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Boom!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1184,
+    "id": "achievement_description_28",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat 5 foes at once using the War Horn.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1185,
+    "id": "achievement_name_29",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Clearing a Path",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1186,
+    "id": "achievement_description_29",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Run over 5 enemies using the same Mobile Gear.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1187,
+    "id": "achievement_name_30",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "I'm Alive!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1188,
+    "id": "achievement_description_30",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish any stage without dying.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1189,
+    "id": "achievement_name_31",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "True Shovelry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1190,
+    "id": "achievement_description_31",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Beat the game without collecting any relics.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1191,
+    "id": "achievement_name_32",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hurry Up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1192,
+    "id": "achievement_description_32",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game within 1 hour and 30 minutes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1193,
+    "id": "achievement_name_33",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Order of Hoarders",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1194,
+    "id": "achievement_description_33",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Have 50000 gold on hand.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1195,
+    "id": "achievement_name_34",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Get the Point",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1196,
+    "id": "achievement_description_34",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Destroy all checkpoints and finish a single stage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1197,
+    "id": "achievement_name_35",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Untouched",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1198,
+    "id": "achievement_description_35",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Emerge unscathed from a battle with any Knight of the Order of No Quarter.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1199,
+    "id": "achievement_name_36",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Shovel Economy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1200,
+    "id": "achievement_description_36",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish a level and swing the Shovel Blade fewer than 20 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1201,
+    "id": "achievement_name_37",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "On a Diet",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1202,
+    "id": "achievement_description_37",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish a level without eating any food.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1203,
+    "id": "achievement_name_38",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Sparker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1204,
+    "id": "achievement_description_38",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish off any boss using the Ground Spark technique.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1205,
+    "id": "achievement_name_39",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "You're Fired",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1206,
+    "id": "achievement_description_39",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish off the Black Knight with a reflected shot.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1207,
+    "id": "achievement_name_40",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Pungent",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1208,
+    "id": "achievement_description_40",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Listen to all of Croaker's puns.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1209,
+    "id": "achievement_name_41",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Juggler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1210,
+    "id": "achievement_description_41",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Impress Mona with your skills.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1211,
+    "id": "achievement_name_42",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Dirt Poor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1212,
+    "id": "achievement_description_42",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Don't collect any gold for an entire Order of No Quarter stage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1213,
+    "id": "achievement_name_43",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hooper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1214,
+    "id": "achievement_description_43",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Bounce on the Hoop Kid's hoop for 5 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1215,
+    "id": "achievement_name_44",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Troupple Acolyte",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1216,
+    "id": "achievement_description_44",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Discover the secrets of the Troupple King.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1217,
+    "id": "achievement_name_45",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Only You",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1218,
+    "id": "achievement_description_45",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Use caution and common sense around campfires.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1219,
+    "id": "achievement_name_46",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1220,
+    "id": "achievement_description_46",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1221,
+    "id": "achievement_name_47",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Mint Condition",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1222,
+    "id": "achievement_description_47",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Collect all Cipher Coins.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1223,
+    "id": "achievement_name_48",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Maxed Out",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1224,
+    "id": "achievement_description_48",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Purchase or unlock all relics equipment and upgrades.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1225,
+    "id": "achievement_name_49",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1226,
+    "id": "achievement_description_49",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish New Game Plus.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1227,
+    "id": "achievement_name_50",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hall Villain",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1228,
+    "id": "achievement_description_50",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Clear the the Hall of Champions in 3 minutes and 30 seconds or less.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1229,
+    "id": "achievement_name_51",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "No Damage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1230,
+    "id": "achievement_description_51",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish any stage without taking damage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1231,
+    "id": "achievement_name_52",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Penny Pincher",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1232,
+    "id": "achievement_description_52",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without spending any money... including Cipher Coins!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1233,
+    "id": "achievement_name_53",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Naked Plague",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1234,
+    "id": "achievement_description_53",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without collecting any arcana, bomb parts, or armors.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1235,
+    "id": "achievement_name_54",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hurry Up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1236,
+    "id": "achievement_description_54",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Beat the game within 1 hour and 30 minutes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1237,
+    "id": "achievement_name_55",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Checkpointless",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1238,
+    "id": "achievement_description_55",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Destroy every possible checkpoint in the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1239,
+    "id": "achievement_name_56",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Untouched",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1240,
+    "id": "achievement_description_56",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Emerge unscathed from a battle with any Knight of the Order of No Quarter... except for King Knight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1241,
+    "id": "achievement_name_57",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defend the Lab!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1242,
+    "id": "achievement_description_57",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Retake the Explodatorium without breaking any grey blocks during the boss fight.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1243,
+    "id": "achievement_name_58",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Trading Up",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1244,
+    "id": "achievement_description_58",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Trade each of the useless relics to Chester.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1245,
+    "id": "achievement_name_59",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hang Time",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1246,
+    "id": "achievement_description_59",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Stay in the air for 10 seconds without landing on anything.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1247,
+    "id": "achievement_name_60",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Bomb Jump Blitz",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1248,
+    "id": "achievement_description_60",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat an Order Knight using only bomb jump explosions.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1249,
+    "id": "achievement_name_61",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Poor Oolong",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1250,
+    "id": "achievement_description_61",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Give Oolong a sample of every explosion.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1251,
+    "id": "achievement_name_62",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Creep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1252,
+    "id": "achievement_description_62",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Watch all of Mona's dance.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1253,
+    "id": "achievement_name_63",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Bomb Economy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1254,
+    "id": "achievement_description_63",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish any order of no quarter stage using 15 bombs or fewer.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1255,
+    "id": "achievement_name_64",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Teetotaler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1256,
+    "id": "achievement_description_64",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without drinking any tonics.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1257,
+    "id": "achievement_name_65",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Get out of my room!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1258,
+    "id": "achievement_description_65",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Find Plague Knight's secret room.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1259,
+    "id": "achievement_name_66",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1260,
+    "id": "achievement_description_66",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1261,
+    "id": "achievement_name_67",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Skull Seeker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1262,
+    "id": "achievement_description_67",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Find and return all Red Skulls.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1263,
+    "id": "achievement_name_68",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Spec'd Out",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1264,
+    "id": "achievement_description_68",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Acquire all armor, curios, and upgrades.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1265,
+    "id": "achievement_name_69",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1266,
+    "id": "achievement_description_69",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish New Game Plus.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1267,
+    "id": "achievement_name_70",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Naked Specter",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1268,
+    "id": "achievement_description_70",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without acquiring any Will or Darkness upgrades.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1269,
+    "id": "achievement_name_71",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "No Damage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1270,
+    "id": "achievement_description_71",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish any main stage without taking damage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1271,
+    "id": "achievement_name_72",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hurry Up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1272,
+    "id": "achievement_description_72",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Beat the game within 1 hour and 30 minutes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1273,
+    "id": "achievement_name_73",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Checkpointless",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1274,
+    "id": "achievement_description_73",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Destroy every possible checkpoint in the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1275,
+    "id": "achievement_name_74",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Untouched",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1276,
+    "id": "achievement_description_74",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Emerge unscathed from a battle with any boss besides Black Knight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1277,
+    "id": "achievement_name_75",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Wisp Whisperer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1278,
+    "id": "achievement_description_75",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Obtain all Darkness and Will upgrades from within the stages.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1279,
+    "id": "achievement_name_76",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Vector Victor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1280,
+    "id": "achievement_description_76",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Reach the top of the climbing minigame.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1281,
+    "id": "achievement_name_77",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Make A Killing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1282,
+    "id": "achievement_description_77",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Without replaying any stage or minigame, finish the game while holding 60000 gold or more.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1283,
+    "id": "achievement_name_78",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Inhuman Resources",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1284,
+    "id": "achievement_description_78",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Speak with every recruit within the tower.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1285,
+    "id": "achievement_name_79",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Harvest of Heights",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1286,
+    "id": "achievement_description_79",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Chain together multiple targets with dash slashes 500 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1287,
+    "id": "achievement_name_80",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Scythe Economy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1288,
+    "id": "achievement_description_80",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Complete any Order of No Quarter recruit stage using your standing slash 10 times or fewer. Dash Slashes are ok!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1289,
+    "id": "achievement_name_81",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Get Out Of My Room!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1290,
+    "id": "achievement_description_81",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Find Specter Knight's secret room!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1291,
+    "id": "achievement_name_82",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Spirit of Giving",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1292,
+    "id": "achievement_description_82",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Fill both of the tower's mysterious jars.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1293,
+    "id": "achievement_name_83",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Darkslide",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1294,
+    "id": "achievement_description_83",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Land all 3 rail tricks in a single grind.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1295,
+    "id": "achievement_name_84",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Curio Conquest",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1296,
+    "id": "achievement_description_84",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Use only curios to defeat any boss Specter Knight is trying to recruit!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1297,
+    "id": "achievement_name_85",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Melancholy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1298,
+    "id": "achievement_description_85",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Reminisce and remain still on the tower's rooftop for 30 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1299,
+    "id": "achievement_name_86",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1300,
+    "id": "achievement_description_86",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1301,
+    "id": "achievement_name_87",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Merit Badge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1302,
+    "id": "achievement_description_87",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Collect all Merit Medals.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1303,
+    "id": "achievement_name_88",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Decked Out",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1304,
+    "id": "achievement_description_88",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Acquire all armor, heirlooms, fancy things, and upgrades.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1305,
+    "id": "achievement_name_89",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1306,
+    "id": "achievement_description_89",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish New Game Plus.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1307,
+    "id": "achievement_name_90",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Cartography King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1308,
+    "id": "achievement_description_90",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Find and complete all stages and stage paths, and defeat all wandering travelers.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1309,
+    "id": "achievement_name_91",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Card Completionist",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1310,
+    "id": "achievement_description_91",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Obtain all Joustus cards.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1311,
+    "id": "achievement_name_92",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "House Champ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1312,
+    "id": "achievement_description_92",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Clear all 4 houses of Joustus, and win the final battle...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1313,
+    "id": "achievement_name_93",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Beeline",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1314,
+    "id": "achievement_description_93",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Complete the game in fewer than 25 stages.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1315,
+    "id": "achievement_name_94",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Naked King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1316,
+    "id": "achievement_description_94",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish the game without acquiring any heirlooms, health upgrades, or vigor upgrades. Armors are ok!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1317,
+    "id": "achievement_name_95",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Hurry Up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1318,
+    "id": "achievement_description_95",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Beat the game within 1 hour and 30 minutes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1319,
+    "id": "achievement_name_96",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Fearless Champ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1320,
+    "id": "achievement_description_96",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Clear all 4 houses of Joustus without buying or reclaiming cards from Chester. (Not in New Game+)",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1321,
+    "id": "achievement_name_97",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "King of Cards",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1322,
+    "id": "achievement_description_97",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Defeat every possible Joustus opponent.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1323,
+    "id": "achievement_name_98",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Patron of the Arts",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1324,
+    "id": "achievement_description_98",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Commission a finished portrait!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1325,
+    "id": "achievement_name_99",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Get Out Of My Room!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1326,
+    "id": "achievement_description_99",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Find King Knight's secret room!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1327,
+    "id": "achievement_name_100",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "That's Mine!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1328,
+    "id": "achievement_description_100",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Lose a unique card, then win it back!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1329,
+    "id": "achievement_name_101",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "I'm a Cheater!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1330,
+    "id": "achievement_description_101",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Use each one of Chester's Cheat Cards.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1331,
+    "id": "achievement_name_102",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Heirlooms Only!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1332,
+    "id": "achievement_description_102",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Use only heirlooms to defeat any boss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1333,
+    "id": "achievement_name_103",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Jump Economy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1334,
+    "id": "achievement_description_103",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish a stage and jump fewer than 10 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1335,
+    "id": "achievement_name_104",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Heartless",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1336,
+    "id": "achievement_description_104",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Finish a Joustus Judge stage without dying or collecting any food or health hearts.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1337,
+    "id": "achievement_name_105",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "Gem Sweep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1338,
+    "id": "achievement_description_105",
+    "category": "achievement",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 896
+    },
+    "eng": "In a Joustus match with more than one gem, win by claiming every gem.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1127,
+    "id": "achievements_page_indicators",
+    "category": "achievements",
+    "width_budget": null,
+    "eng": "%i of %i",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1520,
+    "id": "active_user_logout_xb1",
+    "category": "active",
+    "width_budget": null,
+    "eng": "The active user has signed out, please sign back in to continue.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1521,
+    "id": "active_user_logout_guest_xb1",
+    "category": "active",
+    "width_budget": null,
+    "eng": "Saving and achievements will be disabled until the game is restarted.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2273,
+    "id": "amiibo_saveneeded_multi",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=p%i>Player %i's</f> amiibo progress has not been saved. Would you like to save your <f cn=kk>CUSTOM KNIGHT</f> now?",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2274,
+    "id": "amiibo_saveneeded",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo progress has not been saved! Would you like to save your <f cn=kk>CUSTOM KNIGHT</f> now?",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2275,
+    "id": "amiibo_taporpress",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Tap or Press <b menuaction=buttonB></b>",
+    "tags_signature": [
+      "<b menuaction=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2276,
+    "id": "amiibo_taporpress_select",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Tap or Press <b action=select></b>",
+    "tags_signature": [
+      "<b action=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2277,
+    "id": "amiibo_touch_3ds",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Touch your amiibo to <b anim=menus/touchPointIcon.anb> to bring it to life!",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2278,
+    "id": "amiibo_touch_wiiu",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Touch your amiibo to <b anim=menus/touchPointIcon.anb> on the Gamepad to bring it to life!",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2279,
+    "id": "amiibo_touch_nx",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Touch your amiibo to <b anim=menus/touchPointIcon.anb> to bring it to life!",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2280,
+    "id": "amiibo_touch_save",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Hold <f cn=p%i>Player %i's</f> amiibo to <b anim=menus/touchPointIcon.anb> to save progress!",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>",
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2281,
+    "id": "amiibo_touch_save1p",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Hold amiibo to <b anim=menus/touchPointIcon.anb> to save progress!",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2282,
+    "id": "amiibo_touch_saving",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<w>Saving...</w>\nHold amiibo in place on <b anim=menus/touchPointIcon.anb> until save is complete!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2283,
+    "id": "amiibo_restore",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Hold amiibo to <b anim=menus/touchPointIcon.anb> to restore data!",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2284,
+    "id": "amiibo_restoring",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<w>Restore...</w>\nHold amiibo in place on <b anim=menus/touchPointIcon.anb> until operation is completed!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<b anim=menus/touchPointIcon.anb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2285,
+    "id": "amiibo_restore_success",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo data was restored! You may remove the amiibo figure from the NFC touchpoint.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2286,
+    "id": "amiibo_scan_success",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Scanned amiibo!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2287,
+    "id": "amiibo_data_corrupt",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Unfortunately, the data is corrupt! Would you like to restore it using the data saved on the system?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2288,
+    "id": "amiibo_data_corrupt_nobackup_wiiu",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "The amiibo data is corrupted. If you have used this amiibo on a Nintendo device before, then you can use that device to restore the data. If not, please reset the amiibo via System Settings → amiibo Settings.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2289,
+    "id": "amiibo_data_corrupt_nobackup_3ds",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "The amiibo data is corrupted. If you have used this amiibo on a Nintendo device before, then you can use that device to restore the data. If not, please reset the amiibo via HOME Menu Settings → amiibo Settings.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2290,
+    "id": "amiibo_data_corrupt_nobackup_nx",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "The amiibo data is corrupted. If you have used this amiibo on a Nintendo device before, then you can use that device to restore the data. If not, please reset the amiibo via System Settings → amiibo.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2291,
+    "id": "amiibo_save",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Saving to the amiibo figure. Do not remove figure from the NFC touchpoint.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2292,
+    "id": "amiibo_support",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Unfortunately, this is not an amiibo supported by Shovel Knight.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2293,
+    "id": "amiibo_save_error",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred while saving amiibo data. Check that you're using the correct amiibo figure, and then touch to <b anim=menus/touchPointIcon.anb seq=swap> again.",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb seq=swap>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2294,
+    "id": "amiibo_save_success",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo data was saved! You may remove the amiibo figure from the NFC touchpoint.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2295,
+    "id": "amiibo_pleasedeactivate",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=kk>CUSTOM KNIGHT</f> is already active. Please leave game or deactivate amiibo to set new <f cn=kk>CUSTOM KNIGHT</f>. ",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2296,
+    "id": "amiibo_register",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Before creating your own custom character with new abilities for Shovel Knight, you must register your amiibo with the game. Would you like to do that now?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2297,
+    "id": "amiibo_chooseplay",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Choose your way to play!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2300,
+    "id": "amiibo_chooseplay_custom",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Scan amiibo!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2303,
+    "id": "amiibo_fight",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "How would you like to play?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2304,
+    "id": "amiibo_fight_1p",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Set <f cn=p1>P1</f> as <f cn=kk>CUSTOM KNIGHT</f>",
+    "tags_signature": [
+      "<f cn=p1>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2305,
+    "id": "amiibo_fight_2p",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Set <f cn=p2>P2</f> as <f cn=kk>CUSTOM KNIGHT</f>",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2306,
+    "id": "amiibo_fight_2p_clone",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Set <f cn=p2>P2</f> as <f cn=sk>Classic KNIGHT</f>",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2307,
+    "id": "amiibo_fight_1p_tip",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "find treasure to level up and unlock new abilities as <f cn=p1>Player 1</f>!",
+    "tags_signature": [
+      "<f cn=p1>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2308,
+    "id": "amiibo_fight_2p_tip",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=p2>Player 2</f> joins as <f cn=kk>CUSTOM KNIGHT</f>. find treasure and unlock new abilities!",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2309,
+    "id": "amiibo_fight_2p_clone_tip",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=p2>Player 2</f> joins as <f cn=sk>Classic KNIGHT</f>. earn equipment as normal.",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2310,
+    "id": "amiibo_fight_1p_tip_invalid",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Deactivate <f cn=p1>Player 1's</f> amiibo to set <f cn=kk>CUSTOM KNIGHT</f>.",
+    "tags_signature": [
+      "<f cn=p1>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2311,
+    "id": "amiibo_fight_2p_tip_invalid",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Leave game or Deactivate <f cn=p2>Player 2's</f> amiibo to set <f cn=kk>CUSTOM KNIGHT</f>.",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  }
+]

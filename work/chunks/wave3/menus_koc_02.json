@@ -1,0 +1,1748 @@
+[
+  {
+    "index": 2180,
+    "id": "deck_remove",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=buttonA></b>:Remove from deck",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2181,
+    "id": "deck_remove_card",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=buttonA></b>:Remove %s",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2182,
+    "id": "deck_add",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=buttonA></b>:ADD TO DECK",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2183,
+    "id": "deck_add_card",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=buttonA></b>:ADD %s",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2184,
+    "id": "deck_back",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=buttonB></b>:<b anim=cards/carder.anb seq=back>",
+    "tags_signature": [
+      "<b menuaction=buttonB>",
+      "</b>",
+      "<b anim=cards/carder.anb seq=back>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2185,
+    "id": "deck_empty_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Deck",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2186,
+    "id": "deck_info_owned",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Owned: %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2187,
+    "id": "deck_info_filter",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=start></b>:Filter",
+    "tags_signature": [
+      "<b menuaction=start>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2188,
+    "id": "deck_info_arrows",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Card Info",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2189,
+    "id": "deck_info_deckinfo",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Deck Info",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2190,
+    "id": "deck_info_pageicon",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=select></b>:<b anim=cards/carder.anb rate=0.0 seq=pagesIcon>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>",
+      "<b anim=cards/carder.anb rate=0.0 seq=pagesIcon>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2191,
+    "id": "card_info_cardinfo",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<b menuaction=select></b>:<b anim=cards/carder.anb seq=cardInfo>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>",
+      "<b anim=cards/carder.anb seq=cardInfo>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2192,
+    "id": "card_select_ff",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<b split=select></b>:<b anim=cards/carder.anb seq=fastForward>",
+    "tags_signature": [
+      "<b split=select>",
+      "</b>",
+      "<b anim=cards/carder.anb seq=fastForward>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2193,
+    "id": "deck_fail_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Deck not complete!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2194,
+    "id": "deck_fail_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "You must completely fill your deck to proceed. Please add cards to your deck!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2195,
+    "id": "deck_filter_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "-Filter Library-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2196,
+    "id": "deck_filter_owned",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Discovered",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2197,
+    "id": "deck_filter_id",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Sequential",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2198,
+    "id": "deck_filter_undiscovered",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "undiscovered",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2199,
+    "id": "deck_filter_std",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Standard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2200,
+    "id": "deck_filter_dble",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Double",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2201,
+    "id": "deck_filter_bomb",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2202,
+    "id": "deck_filter_switch",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Switch",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2203,
+    "id": "deck_filter_wall",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Wall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2204,
+    "id": "deck_filter_ctd",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Count",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2205,
+    "id": "deck_filter_cvr",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Conveyor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2206,
+    "id": "deck_filter_slm",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Slam",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2207,
+    "id": "deck_filter_grv",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Grave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2208,
+    "id": "deck_filter_csc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Cascade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2209,
+    "id": "deck_info_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Info",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2210,
+    "id": "deck_info_rock_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Rock",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2211,
+    "id": "deck_info_rock_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "cannot have cards placed on it. Blow it up with a bomb arrow!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2212,
+    "id": "deck_info_gem_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<f cn=green>gem</f>",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2213,
+    "id": "deck_info_gem_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Win by claiming <f cn=green>gems</f>! \n\nTo claim a <f cn=green>gem</f>, push a card onto it. \n\nYou cannot place a card directly onto a <f cn=green>gem</f>.  ",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "<f cn=green>",
+      "</f>",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2214,
+    "id": "deck_info_graveyard_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Graveyard Square",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2215,
+    "id": "deck_info_graveyard_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Cards in the graveyard become inactive.\n\nCards cannot normally be placed in the graveyard. Cards can only be pushed into the graveyard.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2216,
+    "id": "deck_info_place_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "open Square",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2217,
+    "id": "deck_info_place_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Any card can be placed here.\n\nthe game ends when all open squares are filled.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2218,
+    "id": "deck_info_pit_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Pit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2219,
+    "id": "deck_info_pit_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "When a card is placed or pushed into a pit, it will fall in and return to the deck.\n\nthe pit becomes an open square.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2220,
+    "id": "deck_info_empty",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "--",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2221,
+    "id": "deck_info_select",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "--",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2222,
+    "id": "deck_info_noselection",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "select a card to learn more!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2223,
+    "id": "deck_info_unlimited",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Unlimited",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2224,
+    "id": "deck_info_undiscovered",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Unknown card!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2225,
+    "id": "deck_info_undiscovered_title",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Undiscovered",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2226,
+    "id": "deck_info_undiscovered_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "collect this card to reveal its info.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2227,
+    "id": "deck_info_crystal_owner",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Owner:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2228,
+    "id": "deck_info_crystal_location",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Location:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2229,
+    "id": "deck_info_crystal_chest",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Chest",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2230,
+    "id": "deck_info_crystal_unknown",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Unknown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2231,
+    "id": "deck_filter_std_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Pushes cards without opposing arrows and blocks standard arrows.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2232,
+    "id": "deck_filter_dble_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "pushes standard arrows and blocks double arrows.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2233,
+    "id": "deck_filter_bomb_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "After placement, pushes cards to blow them up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2234,
+    "id": "deck_filter_switch_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "After placement, arrows reverse sides after each push.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2235,
+    "id": "deck_filter_ctd_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "A triple arrow that disappears after 3 turns of play.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2236,
+    "id": "deck_filter_cvr_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "A double arrow. After placement, tries to push every turn.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2237,
+    "id": "deck_filter_slm_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "On placement, all arrows try to push at once.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2238,
+    "id": "deck_filter_grv_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Can be played in graveyard squares!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2239,
+    "id": "deck_filter_csc_desc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "On initial push, any card pushed will swap teams temporarily.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2240,
+    "id": "deck_filter_icn_crystal",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=crystal>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=crystal>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2241,
+    "id": "deck_filter_icn_std",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=normalUp>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=normalUp>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2242,
+    "id": "deck_filter_icn_dble",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=double>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=double>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2243,
+    "id": "deck_filter_icn_bomb",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=bomb>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=bomb>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2244,
+    "id": "deck_filter_icn_switch",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=switch>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=switch>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2245,
+    "id": "deck_filter_icn_wall",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=wall>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=wall>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2246,
+    "id": "deck_filter_icn_ctd",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=countdown>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=countdown>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2247,
+    "id": "deck_filter_icn_cvr",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=conveyor>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=conveyor>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2248,
+    "id": "deck_filter_icn_slm",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=slammer>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=slammer>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2249,
+    "id": "deck_filter_icn_grv",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=gravewalker>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=gravewalker>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2250,
+    "id": "deck_filter_icn_csc",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b anim=cards/filterIcons.anb seq=propeller>",
+    "tags_signature": [
+      "<b anim=cards/filterIcons.anb seq=propeller>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2253,
+    "id": "card_menutab_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Joustus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2258,
+    "id": "deck_addToReminder",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Don't forget to add it to your deck!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2259,
+    "id": "deck_cardsReclaimedTitle",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Lost Cards Reclaimed!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2260,
+    "id": "deck_addMultiReminder",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "Don't forget to add them to your deck!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2623,
+    "id": "king_w1_house",
+    "category": "king",
+    "width_budget": null,
+    "eng": "The Homestead",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2624,
+    "id": "king_w1_plains_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Valley of Dawn",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2625,
+    "id": "king_w1_plains_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Mossy Mountain",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2626,
+    "id": "king_w1_plains_boss",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Spectral Ravine",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2627,
+    "id": "king_w1_lichyard_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Ectoplasm Chasm",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2628,
+    "id": "king_w1_lichyard_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Sunken Town",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2629,
+    "id": "king_w1_pridemoor_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Bounding Battlements",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2630,
+    "id": "king_w1_pridemoor_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "enchanted conclave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2631,
+    "id": "king_w1_pridemoor_boss",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Grand Hall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2632,
+    "id": "king_w1_card_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "House of <f cn=jst>Joustus</f>",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2633,
+    "id": "king_w1_relic_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Backyard Lab",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2634,
+    "id": "king_w1_relic_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Duelist's Grave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2635,
+    "id": "king_w1_relic_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Turncoat's tower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2636,
+    "id": "king_cardChest",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Card Chest",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2637,
+    "id": "king_goldChest",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Gold Chest",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2638,
+    "id": "king_w1_screenevent_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Seer's Study",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2639,
+    "id": "king_w1_screenevent_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Old King's Crypt",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2640,
+    "id": "king_w1_rollcourse",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Rolling Roadhouse",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2641,
+    "id": "king_map_airship",
+    "category": "king",
+    "width_budget": null,
+    "eng": "The Glidewing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2642,
+    "id": "king_w1_bigGhost",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Eerie Manor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2643,
+    "id": "king_w2_lostcity_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Excavation Station",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2644,
+    "id": "king_w2_lostcity_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Goo Gorge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2645,
+    "id": "king_w2_lostcity_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "bohto's big bounce",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2646,
+    "id": "king_w2_ironwhale_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Lunkeroth's Lagoon",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2647,
+    "id": "king_w2_ironwhale_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Deep sea trench",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2648,
+    "id": "king_w2_explodatorium_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Ratsploder Runway",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2649,
+    "id": "king_w2_explodatorium_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "pressure plant",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2650,
+    "id": "king_w2_explodatorium_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Alchemical Aqueducts",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2651,
+    "id": "king_w2_troupple_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "floating frog fen",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2652,
+    "id": "king_w2_troupple_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Axolongl Alcove",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2653,
+    "id": "king_w2_troupple_boss",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Royal Pond",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2654,
+    "id": "king_w2_card_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Cavern of <f cn=jst>Joustus</f>",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2655,
+    "id": "king_w2_relic_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Bubbling Bayou",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2656,
+    "id": "king_w2_relic_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Volcanic Vault",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2657,
+    "id": "king_w2_relic_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Sprinter's Shoals",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2658,
+    "id": "king_w2_screenevent_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Sunken Stockpile",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2659,
+    "id": "king_w2_screenevent_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Gatherer's Grove",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2660,
+    "id": "king_w3_strandedship_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "slippery summit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2661,
+    "id": "king_w3_strandedship_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Spinwulf Sanctuary",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2662,
+    "id": "king_w3_clockworktower_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "shock assembly",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2663,
+    "id": "king_w3_clockworktower_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Torque Lift Torsion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2664,
+    "id": "king_w3_flyingmachine_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "aerial brigade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2665,
+    "id": "king_w3_flyingmachine_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "ladder factory",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2666,
+    "id": "king_w3_flyingmachine_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Heavyweight Heights",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2667,
+    "id": "king_w3_birder_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Cyclone Sierra",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2668,
+    "id": "king_w3_bonus_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Birder Platform Bonus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2669,
+    "id": "king_w3_hat",
+    "category": "king",
+    "width_budget": null,
+    "eng": "fancy shop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2670,
+    "id": "king_w3_hat_crater",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Void Crater",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2671,
+    "id": "king_w3_birder_boss",
+    "category": "king",
+    "width_budget": null,
+    "eng": "King's Roost",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2672,
+    "id": "king_w3_rose",
+    "category": "king",
+    "width_budget": null,
+    "eng": "lover's vista",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2673,
+    "id": "king_w3_relic_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "gyro foundry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2674,
+    "id": "king_w3_card_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Crag of <f cn=jst>Joustus</f>",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2675,
+    "id": "king_w3_screenevent_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Sealed Cellar",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2676,
+    "id": "king_w3_screenevent_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Ice House",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2677,
+    "id": "king_w3_screenevent_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "King's Roost?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2678,
+    "id": "king_w4_tower_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Shrouded Spires",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2679,
+    "id": "king_w4_tower_2",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Lava Well",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2680,
+    "id": "king_w4_tower_3",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Warp Wrap Keep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2681,
+    "id": "king_w4_tower_4",
+    "category": "king",
+    "width_budget": null,
+    "eng": "????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2682,
+    "id": "king_w4_card_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Tower of <f cn=jst>Joustus</f>",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2683,
+    "id": "king_map1_title",
+    "category": "king",
+    "width_budget": null,
+    "eng": "<f cn=mk>Pridemoor Kingdom</f>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2684,
+    "id": "king_map2_title",
+    "category": "king",
+    "width_budget": null,
+    "eng": "<f cn=green>Troupple Kingdom</f>",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2685,
+    "id": "king_map3_title",
+    "category": "king",
+    "width_budget": null,
+    "eng": "<f cn=blue>Birder Kingdom</f>",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2686,
+    "id": "king_map4_title",
+    "category": "king",
+    "width_budget": null,
+    "eng": "<f cn=en>The Tower of Fate</f>",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2687,
+    "id": "king_map_travel",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Travel <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2688,
+    "id": "king_dtalk_pridemoor_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "...and so, the good <f cn=red>King Pridemoor</f> shared his kingly wisdom,\nand his knowledge of the <f cn=red>Troupple King</f>.\n\n<f cn=kk>King Knight</f> nodded along vacantly.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=red>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2689,
+    "id": "king_dtalk_troupple_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "...and so, the <f cn=red>Troupple King</f> shared\nhis kingly insight,\nhis knowledge of the <f cn=jst>Joustus crown</f>,\nand even a few dance moves.\n\n<f cn=kk>King Knight</f> pretended to listen.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2690,
+    "id": "king_dtalk_birder_1",
+    "category": "king",
+    "width_budget": null,
+    "eng": "...and so, the innocent \"<f cn=blue>King Birder</f>\" shared his kingly misgivings\nabout <f cn=en>The Enchantress</f>' evil scheme.\n\n<f cn=kk>King Knight</f> failed to grasp\nthe gravity of the situation.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<f cn=en>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2719,
+    "id": "king_weapon_name",
+    "category": "king",
+    "width_budget": null,
+    "eng": "shoulder of bashing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2720,
+    "id": "king_weapon_desc",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Make way! Plow through your problems with pugilism!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2762,
+    "id": "king_gear_magic_desc",
+    "category": "king",
+    "width_budget": null,
+    "eng": "Magic Upgrades: %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2763,
+    "id": "king_upgrade_health_name",
+    "category": "king",
+    "width_budget": null,
+    "eng": "hearty meat pie",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2764,
+    "id": "king_upgrade_health_desc",
+    "category": "king",
+    "width_budget": null,
+    "eng": "baked with love by your mom. permanently gain 1 <f cn=red>health heart</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2765,
+    "id": "king_upgrade_magic_name",
+    "category": "king",
+    "width_budget": null,
+    "eng": "vigor cream pie",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2766,
+    "id": "king_upgrade_magic_desc",
+    "category": "king",
+    "width_budget": null,
+    "eng": "baked with love by your mom. permanently gain 10 <f cn=purple>vigor</f>.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3029,
+    "id": "card_item_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Joustus Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3030,
+    "id": "card_item_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Card lost in a Joustus game.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3031,
+    "id": "card_mystery_1_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Level 1 Mystery Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3032,
+    "id": "card_mystery_1_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "What will it be? It should be helpful!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3033,
+    "id": "card_mystery_2_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Level 2 Mystery Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3034,
+    "id": "card_mystery_2_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "What will it be? It might be good.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3035,
+    "id": "card_mystery_3_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Level 3 Mystery Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3036,
+    "id": "card_mystery_3_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "What will it be? It will be great!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3037,
+    "id": "card_mystery_4_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Level 4 Mystery Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3038,
+    "id": "card_mystery_4_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "What will it be? It will be amazing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3039,
+    "id": "card_mystery_2_lock",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Clear House of <f cn=jst>Joustus</f> to make these available for purchase.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3040,
+    "id": "card_mystery_3_lock",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Clear Cavern of <f cn=jst>Joustus</f> to make these available for purchase.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3041,
+    "id": "card_mystery_4_lock",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Clear Crag of <f cn=jst>Joustus</f> to make these available for purchase.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3042,
+    "id": "card_cheat_Empty_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Cheat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3043,
+    "id": "card_cheat_Empty_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "???",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3044,
+    "id": "card_cheat_OneTurnHand_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "cheat: Play 'em all",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3045,
+    "id": "card_cheat_OneTurnHand_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Play all 3 cards in your hand at once!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3046,
+    "id": "card_cheat_GemFlip_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "cheat: Gem thief",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3047,
+    "id": "card_cheat_GemFlip_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "All cards on a <f cn=green>gem</f> flip to become yours!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3048,
+    "id": "card_cheat_BeetoTransmute_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "cheat: beeto swap",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3049,
+    "id": "card_cheat_BeetoTransmute_desc",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Change your opponent's hand to 3 weak cards!",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

@@ -1,0 +1,1844 @@
+[
+  {
+    "index": 1,
+    "id": "yes",
+    "eng": "Yes",
+    "ukr": "Так"
+  },
+  {
+    "index": 2,
+    "id": "no",
+    "eng": "No",
+    "ukr": "Ні"
+  },
+  {
+    "index": 3,
+    "id": "confirm_ok",
+    "eng": "OK",
+    "ukr": "Гаразд"
+  },
+  {
+    "index": 4,
+    "id": "confirm",
+    "eng": "Are you sure?",
+    "ukr": "Ви впевнені?"
+  },
+  {
+    "index": 5,
+    "id": "back",
+    "eng": "BACK",
+    "ukr": "НАЗАД"
+  },
+  {
+    "index": 6,
+    "id": "done",
+    "eng": "done",
+    "ukr": "готово"
+  },
+  {
+    "index": 7,
+    "id": "pause",
+    "eng": "-PAUSED-",
+    "ukr": "-ПАУЗА-"
+  },
+  {
+    "index": 8,
+    "id": "anybutton_continue",
+    "eng": "Press any button to continue",
+    "ukr": "Натисніть будь-яку кнопку"
+  },
+  {
+    "index": 9,
+    "id": "button_b",
+    "eng": "<b action=buttonB></b>",
+    "ukr": "<b action=buttonB></b>"
+  },
+  {
+    "index": 10,
+    "id": "menu_button_b",
+    "eng": "<b menuaction=buttonB></b>",
+    "ukr": "<b menuaction=buttonB></b>"
+  },
+  {
+    "index": 11,
+    "id": "button_select",
+    "eng": "<b action=select></b>",
+    "ukr": "<b action=select></b>"
+  },
+  {
+    "index": 12,
+    "id": "menu_button_select",
+    "eng": "<b menuaction=select></b>",
+    "ukr": "<b menuaction=select></b>"
+  },
+  {
+    "index": 13,
+    "id": "back_button_b",
+    "eng": "Back: <b menuaction=buttonB></b>",
+    "ukr": "Назад: <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 14,
+    "id": "back_button_menu",
+    "eng": "Back: <b menuaction=cancelMenu></b>",
+    "ukr": "Назад: <b menuaction=cancelMenu></b>"
+  },
+  {
+    "index": 15,
+    "id": "confirm_button_a",
+    "eng": "Confirm: <b menuaction=buttonA></b>",
+    "ukr": "Підтв.: <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 16,
+    "id": "confirm_button_menu",
+    "eng": "Confirm: <b menuaction=selectMenu></b>",
+    "ukr": "Підтв.: <b menuaction=selectMenu></b>"
+  },
+  {
+    "index": 17,
+    "id": "button_file_game_plus",
+    "eng": "Game+: <b menuaction=start></b>",
+    "ukr": "Гра+: <b menuaction=start></b>"
+  },
+  {
+    "index": 18,
+    "id": "start_to_skip",
+    "eng": "<f cn=gray>Press <b action=start></b> to skip</f>",
+    "ukr": "<f cn=gray>Натисніть <b action=start></b>, щоб пропустити</f>"
+  },
+  {
+    "index": 20,
+    "id": "title_start",
+    "eng": "START GAME",
+    "ukr": "ГРАТИ ҐґЇїЄєІі’"
+  },
+  {
+    "index": 21,
+    "id": "title_battle",
+    "eng": "SHOWDOWN",
+    "ukr": "СУТИЧКА"
+  },
+  {
+    "index": 22,
+    "id": "title_challenge",
+    "eng": "CHALLENGE MODE",
+    "ukr": "ВИПРОБУВАННЯ"
+  },
+  {
+    "index": 23,
+    "id": "gen_achievements",
+    "eng": "FEATS",
+    "ukr": "ПОДВИГИ"
+  },
+  {
+    "index": 24,
+    "id": "gen_soundtest",
+    "eng": "SOUND TEST",
+    "ukr": "ТЕСТ ЗВУКУ"
+  },
+  {
+    "index": 25,
+    "id": "gen_bodyswap",
+    "eng": "BODY SWAP",
+    "ukr": "ОБМІН ТІЛАМИ"
+  },
+  {
+    "index": 26,
+    "id": "gen_options",
+    "eng": "OPTIONS",
+    "ukr": "НАЛАШТУВАННЯ"
+  },
+  {
+    "index": 27,
+    "id": "title_exit",
+    "eng": "EXIT",
+    "ukr": "ВИХІД"
+  },
+  {
+    "index": 28,
+    "id": "title_unknown",
+    "eng": "????????",
+    "ukr": "????????"
+  },
+  {
+    "index": 29,
+    "id": "title_footer",
+    "eng": "© 2014-2019 YACHT CLUB GAMES",
+    "ukr": "© 2014-2019 YACHT CLUB GAMES"
+  },
+  {
+    "index": 30,
+    "id": "file_header",
+    "eng": "-Profile Select-",
+    "ukr": "-Вибір профілю-"
+  },
+  {
+    "index": 31,
+    "id": "file_profile_confirm",
+    "eng": "Choose this profile?",
+    "ukr": "Обрати цей профіль?"
+  },
+  {
+    "index": 32,
+    "id": "file_delete_confirm",
+    "eng": "Delete this profile?",
+    "ukr": "Видалити цей профіль?"
+  },
+  {
+    "index": 33,
+    "id": "file_copy_confirm",
+    "eng": "Copy over this profile?",
+    "ukr": "Перезаписати цей профіль?"
+  },
+  {
+    "index": 34,
+    "id": "file_delete_all_confirm",
+    "eng": "Delete all profiles?",
+    "ukr": "Видалити всі профілі?"
+  },
+  {
+    "index": 35,
+    "id": "file_name_entry",
+    "eng": "Register your name",
+    "ukr": "Введіть ваше ім’я"
+  },
+  {
+    "index": 36,
+    "id": "file_name_hiragana",
+    "eng": "Hiragana",
+    "ukr": "Хірагана"
+  },
+  {
+    "index": 37,
+    "id": "file_name_katakana",
+    "eng": "Katakana",
+    "ukr": "Катакана"
+  },
+  {
+    "index": 38,
+    "id": "file_name_alphanumeric",
+    "eng": "ABC",
+    "ukr": "ABC"
+  },
+  {
+    "index": 39,
+    "id": "file_name_done",
+    "eng": "done",
+    "ukr": "готово"
+  },
+  {
+    "index": 40,
+    "id": "file_name_cheat",
+    "eng": "Activate cheat code?",
+    "ukr": "Активувати чит-код?"
+  },
+  {
+    "index": 41,
+    "id": "file_name_cheat_desc",
+    "eng": "Cheat Code Discovered!\nActivating this code cannot be undone, and feats will not unlock for this profile!\n\nAre you absolutely sure?",
+    "ukr": "Чит-код знайдено!\nАктивацію цього коду неможливо скасувати, а подвиги в цьому профілі не відкриватимуться!\n\nВи точно впевнені?"
+  },
+  {
+    "index": 42,
+    "id": "file_name_cheat_desc_feat",
+    "eng": "Cheat Code Discovered!\nActivating this code cannot be undone!\n\nAre you absolutely sure?",
+    "ukr": "Чит-код знайдено!\nАктивацію цього коду неможливо скасувати!\n\nВи точно впевнені?"
+  },
+  {
+    "index": 43,
+    "id": "file_name_cheat_activated",
+    "eng": "Cheat Code Activated!",
+    "ukr": "Чит-код активовано!"
+  },
+  {
+    "index": 44,
+    "id": "file_name_feat_disabled",
+    "eng": "Feats will not unlock for this profile.",
+    "ukr": "Подвиги не відкриватимуться для цього профілю."
+  },
+  {
+    "index": 45,
+    "id": "file_name_bodyswap",
+    "eng": "Body Swap?",
+    "ukr": "Обмін тілами?"
+  },
+  {
+    "index": 46,
+    "id": "file_name_bodyswap_desc",
+    "eng": "Enter Body Swap Mode!\nBefore you begin, would you like to swap the bodies of any characters in the main cast? Note: you can perform this action at any time in the pause menu.",
+    "ukr": "Увімкнути режим обміну тілами!\nПеред початком бажаєте поміняти місцями тіла персонажів основного складу? Примітка: це можна зробити будь-коли в меню паузи."
+  },
+  {
+    "index": 47,
+    "id": "file_new",
+    "eng": "-New Game-",
+    "ukr": "-Нова гра-"
+  },
+  {
+    "index": 48,
+    "id": "file_delete",
+    "eng": "-Delete Mode-",
+    "ukr": "-Видалення-"
+  },
+  {
+    "index": 49,
+    "id": "file_copy",
+    "eng": "-Copy Mode-",
+    "ukr": "-Копіювання-"
+  },
+  {
+    "index": 50,
+    "id": "file_next",
+    "eng": "-Next Profiles-",
+    "ukr": "-Наступні профілі-"
+  },
+  {
+    "index": 51,
+    "id": "file_header_delete",
+    "eng": "-Profile Delete-",
+    "ukr": "-Видалити профіль-"
+  },
+  {
+    "index": 52,
+    "id": "file_header_copy",
+    "eng": "-Profile Copy-",
+    "ukr": "-Копіювати профіль-"
+  },
+  {
+    "index": 53,
+    "id": "file_delete_all",
+    "eng": "-Delete All Data-",
+    "ukr": "-Видалити всі дані-"
+  },
+  {
+    "index": 54,
+    "id": "file_game_cleared",
+    "eng": "Clear!",
+    "ukr": "Пройдено!"
+  },
+  {
+    "index": 55,
+    "id": "file_game_plus",
+    "eng": "Game+",
+    "ukr": "Гра+"
+  },
+  {
+    "index": 56,
+    "id": "file_game_plus_cleared",
+    "eng": "Clear+!",
+    "ukr": "Пройдено+!"
+  },
+  {
+    "index": 57,
+    "id": "file_game_plus_confirm",
+    "eng": "Start New Game Plus?",
+    "ukr": "Почати Нову гру+?"
+  },
+  {
+    "index": 58,
+    "id": "file_game_plus_desc",
+    "eng": "Would you like to start New Game Plus? You will begin a more challenging quest, but retain your collected equipment!",
+    "ukr": "Бажаєте почати Нову гру+? На вас чекає складніша пригода, але все зібране спорядження збережеться!"
+  },
+  {
+    "index": 59,
+    "id": "file_game_plus_spk_desc",
+    "eng": "Darkness and Will are fused together as one ever-depleting resource!",
+    "ukr": "Темрява й Воля зливаються в єдиний ресурс, що невпинно вичерпується!"
+  },
+  {
+    "index": 60,
+    "id": "file_game_plus_kk_desc",
+    "eng": "Your health hearts are fewer but your riches can multiply! Spend your fortune to use heirlooms and don't spill your gems!\nJoustus Difficulty increased.",
+    "ukr": "Сердець здоров’я менше, але багатство може примножуватись! Витрачайте золото на родові цінності та не розгубіть самоцвіти!\nСкладність Джаустусу підвищено."
+  },
+  {
+    "index": 61,
+    "id": "file_game_plus_copy_tip",
+    "eng": "This cannot be undone! Create a <f cn=green>copy</f> of the save profile before proceeding.\n\nAre you absolutely sure?",
+    "ukr": "Цю дію неможливо скасувати! Створіть <f cn=green>копію</f> профілю збереження перед продовженням.\n\nВи точно впевнені?"
+  },
+  {
+    "index": 62,
+    "id": "file_game_plus_cleared_desc",
+    "eng": "Would you like to restart New Game Plus? You will retain your collected equipment!",
+    "ukr": "Бажаєте перезапустити Нову гру+? Усе зібране спорядження збережеться!"
+  },
+  {
+    "index": 63,
+    "id": "file_delete_all_desc",
+    "eng": "This will delete all saved profiles. This cannot be undone!\n\nAre you absolutely sure?",
+    "ukr": "Це видалить усі збережені профілі. Дію неможливо скасувати!\n\nВи точно впевнені?"
+  },
+  {
+    "index": 64,
+    "id": "file_all",
+    "eng": "All",
+    "ukr": "Усе"
+  },
+  {
+    "index": 65,
+    "id": "file_charselect_title",
+    "eng": "-Choose A Character-",
+    "ukr": "-Оберіть героя-"
+  },
+  {
+    "index": 66,
+    "id": "file_charselect_sk_desc",
+    "eng": "Dig your way through the main storyline!",
+    "ukr": "Прокопайте шлях крізь головну історію!"
+  },
+  {
+    "index": 67,
+    "id": "file_charselect_plk_desc",
+    "eng": "Toss bombs in this tricky alternate quest!",
+    "ukr": "Жбурляйте бомби в цій хитромудрій пригоді!"
+  },
+  {
+    "index": 68,
+    "id": "file_charselect_spk_desc",
+    "eng": "slice and dice through the tragic prequel!",
+    "ukr": "Рубайте ворогів у трагічному приквелі!"
+  },
+  {
+    "index": 69,
+    "id": "file_charselect_kk_desc",
+    "eng": "match brains and brawn in this regal prequel!",
+    "ukr": "Поєднайте розум і силу в королівському приквелі!"
+  },
+  {
+    "index": 70,
+    "id": "file_title_sk",
+    "eng": "<f cn=sk>Shovel of Hope</f>",
+    "ukr": "<f cn=sk>Лопата надії</f>"
+  },
+  {
+    "index": 71,
+    "id": "file_title_plk",
+    "eng": "<f cn=plk>Plague of Shadows</f>",
+    "ukr": "<f cn=plk>Чума тіней</f>"
+  },
+  {
+    "index": 72,
+    "id": "file_title_spk",
+    "eng": "<f cn=spk>Specter of Torment</f>",
+    "ukr": "<f cn=spk>Примара мук</f>"
+  },
+  {
+    "index": 73,
+    "id": "file_title_kk",
+    "eng": "<f cn=kk>King of Cards</f>",
+    "ukr": "<f cn=kk>Король карт</f>"
+  },
+  {
+    "index": 74,
+    "id": "file_title_battle",
+    "eng": "Showdown",
+    "ukr": "Сутичка"
+  },
+  {
+    "index": 75,
+    "id": "file_title_playing",
+    "eng": "Playing",
+    "ukr": "У грі"
+  },
+  {
+    "index": 76,
+    "id": "file_campaignselect_title",
+    "eng": "-Choose A Game-",
+    "ukr": "-Оберіть гру-"
+  },
+  {
+    "index": 77,
+    "id": "file_delete_all_data_desc",
+    "eng": "This will delete all saved profiles, feats, challenges, and options. This cannot be undone!\n\nAre you absolutely sure?",
+    "ukr": "Це видалить усі збережені профілі, подвиги, випробування та налаштування. Дію неможливо скасувати!\n\nВи точно впевнені?"
+  },
+  {
+    "index": 78,
+    "id": "file_delete_all_battle_data_desc",
+    "eng": "This will delete all showdown progress, settings, unlockables, and records. This cannot be undone!\n\nAre you absolutely sure?",
+    "ukr": "Це видалить увесь прогрес Сутички, налаштування, відкриття та рекорди. Дію неможливо скасувати!\n\nВи точно впевнені?"
+  },
+  {
+    "index": 79,
+    "id": "file_delete_all_battle_game_data_desc",
+    "eng": "This will delete all progress, settings, unlockables, and records. This cannot be undone!\n\nAre you absolutely sure?",
+    "ukr": "Це видалить увесь прогрес, налаштування, відкриття та рекорди. Дію неможливо скасувати!\n\nВи точно впевнені?"
+  },
+  {
+    "index": 80,
+    "id": "file_delete_all_data_hold_desc",
+    "eng": "<f cn=h1>Delete:</f> Hold <b menuaction=select></b>",
+    "ukr": "<f cn=h1>Видалити:</f> Утрим. <b menuaction=select></b>"
+  },
+  {
+    "index": 83,
+    "id": "switch_changegrip_line",
+    "eng": "<b anim=menus/buttons_switch.anb x=-0.1 seq=JOYCON>Change Grip/Order: <b menuaction=select></b>",
+    "ukr": "<b anim=menus/buttons_switch.anb x=-0.1 seq=JOYCON>Зміна хвату/порядку: <b menuaction=select></b>"
+  },
+  {
+    "index": 84,
+    "id": "pause_resume",
+    "eng": "Resume",
+    "ukr": "Продовжити"
+  },
+  {
+    "index": 85,
+    "id": "pause_retry",
+    "eng": "Retry",
+    "ukr": "Повторити"
+  },
+  {
+    "index": 86,
+    "id": "pause_exitMap",
+    "eng": "Return to Map",
+    "ukr": "На мапу"
+  },
+  {
+    "index": 87,
+    "id": "pause_exitMapSpecter",
+    "eng": "Return to Tower",
+    "ukr": "До Вежі"
+  },
+  {
+    "index": 88,
+    "id": "pause_exitMapKing",
+    "eng": "Return to Airship",
+    "ukr": "На дирижабль"
+  },
+  {
+    "index": 89,
+    "id": "pause_giveupCards",
+    "eng": "Forfeit game",
+    "ukr": "Здатися"
+  },
+  {
+    "index": 90,
+    "id": "pause_exitChallenge",
+    "eng": "Back to Challenges",
+    "ukr": "До випробувань"
+  },
+  {
+    "index": 91,
+    "id": "pause_exitTitle",
+    "eng": "Back to Title Screen",
+    "ukr": "На головний екран"
+  },
+  {
+    "index": 92,
+    "id": "pause_exitCharacter",
+    "eng": "Back to Character Select",
+    "ukr": "До вибору героя"
+  },
+  {
+    "index": 93,
+    "id": "pause_exitDesktop",
+    "eng": "Quit to Desktop",
+    "ukr": "Вийти на робочий стіл"
+  },
+  {
+    "index": 94,
+    "id": "pause_battleOptions",
+    "eng": "View Options",
+    "ukr": "Налаштування"
+  },
+  {
+    "index": 95,
+    "id": "pause_battleResync",
+    "eng": "Resync Controllers",
+    "ukr": "Перепідкл. геймпади"
+  },
+  {
+    "index": 96,
+    "id": "pause_confirm_giveup",
+    "eng": "Any of your cards on the table could be stolen by your opponent!",
+    "ukr": "Будь-яку з ваших карт на столі може забрати суперник!"
+  },
+  {
+    "index": 97,
+    "id": "pause_confirm_giveup_onecard",
+    "eng": "You must have at least one card on the board before you can forfeit.",
+    "ukr": "На полі має бути хоча б одна ваша карта, щоб здатися."
+  },
+  {
+    "index": 98,
+    "id": "exit_confirm_stage",
+    "eng": "Return everything to the state it was in before entering this area?",
+    "ukr": "Повернути все до стану, який був перед входом у цю зону?"
+  },
+  {
+    "index": 99,
+    "id": "exit_confirm",
+    "eng": "Are you sure?",
+    "ukr": "Ви впевнені?"
+  },
+  {
+    "index": 100,
+    "id": "save_display",
+    "eng": "Saving...",
+    "ukr": "Збереження..."
+  },
+  {
+    "index": 101,
+    "id": "save_display_small",
+    "eng": "Saving",
+    "ukr": "Збереження"
+  },
+  {
+    "index": 102,
+    "id": "options_reset_title",
+    "eng": "Resetting Options",
+    "ukr": "Скидання налаштувань"
+  },
+  {
+    "index": 103,
+    "id": "options_reset_desc",
+    "eng": "All options have been cleared!",
+    "ukr": "Усі налаштування скинуто!"
+  },
+  {
+    "index": 152,
+    "id": "options_title",
+    "eng": "-Options-",
+    "ukr": "-Налаштування-"
+  },
+  {
+    "index": 153,
+    "id": "options_back",
+    "eng": "BACK",
+    "ukr": "НАЗАД"
+  },
+  {
+    "index": 154,
+    "id": "options_controls",
+    "eng": "Controls",
+    "ukr": "Керування"
+  },
+  {
+    "index": 155,
+    "id": "options_game",
+    "eng": "Game",
+    "ukr": "Гра"
+  },
+  {
+    "index": 156,
+    "id": "options_video",
+    "eng": "Video",
+    "ukr": "Відео"
+  },
+  {
+    "index": 157,
+    "id": "options_audio",
+    "eng": "Audio",
+    "ukr": "Звук"
+  },
+  {
+    "index": 158,
+    "id": "options_accessibility",
+    "eng": "Accessibility",
+    "ukr": "Доступність"
+  },
+  {
+    "index": 159,
+    "id": "options_accessibility_title",
+    "eng": "-Accessibility-",
+    "ukr": "-Доступність-"
+  },
+  {
+    "index": 160,
+    "id": "options_data",
+    "eng": "Delete Data",
+    "ukr": "Видалити дані"
+  },
+  {
+    "index": 161,
+    "id": "options_battle_data",
+    "eng": "Delete Showdown Data",
+    "ukr": "Видалити дані Сутички"
+  },
+  {
+    "index": 162,
+    "id": "option_enabled",
+    "eng": "Enabled",
+    "ukr": "Увімк."
+  },
+  {
+    "index": 163,
+    "id": "option_disabled",
+    "eng": "Disabled",
+    "ukr": "Вимк."
+  },
+  {
+    "index": 164,
+    "id": "option_full",
+    "eng": "Full",
+    "ukr": "Повний"
+  },
+  {
+    "index": 165,
+    "id": "option_minimal",
+    "eng": "Minimal",
+    "ukr": "Мінім."
+  },
+  {
+    "index": 166,
+    "id": "option_miniHUDAllowed",
+    "eng": "Mini HUD",
+    "ukr": "Міні-HUD"
+  },
+  {
+    "index": 167,
+    "id": "option_HUDAllowed",
+    "eng": "HUD",
+    "ukr": "HUD"
+  },
+  {
+    "index": 168,
+    "id": "option_configAllowed",
+    "eng": "Allow Custom Controls",
+    "ukr": "Дозволити власне керування"
+  },
+  {
+    "index": 169,
+    "id": "option_on",
+    "eng": "On",
+    "ukr": "Увімк."
+  },
+  {
+    "index": 170,
+    "id": "option_off",
+    "eng": "Off",
+    "ukr": "Вимк."
+  },
+  {
+    "index": 171,
+    "id": "option_borderless",
+    "eng": "No Border",
+    "ukr": "Без рамок"
+  },
+  {
+    "index": 172,
+    "id": "option_subscreen",
+    "eng": "Sub",
+    "ukr": "Дод."
+  },
+  {
+    "index": 173,
+    "id": "option_mainscreen",
+    "eng": "Main",
+    "ukr": "Осн."
+  },
+  {
+    "index": 174,
+    "id": "data_title",
+    "eng": "-Delete Data-",
+    "ukr": "-Видалити дані-"
+  },
+  {
+    "index": 176,
+    "id": "controls_title",
+    "eng": "-Controls-",
+    "ukr": "-Керування-"
+  },
+  {
+    "index": 177,
+    "id": "game_title",
+    "eng": "-Game-",
+    "ukr": "-Гра-"
+  },
+  {
+    "index": 178,
+    "id": "option_showAchievements",
+    "eng": "Show Feats",
+    "ukr": "Показувати подвиги"
+  },
+  {
+    "index": 179,
+    "id": "option_networkMiiverse",
+    "eng": "Miiverse Functions",
+    "ukr": "Функції Miiverse"
+  },
+  {
+    "index": 180,
+    "id": "option_confirmCancel",
+    "eng": "Confirm/Cancel",
+    "ukr": "Підтв./Скасувати"
+  },
+  {
+    "index": 181,
+    "id": "option_input_AB",
+    "eng": "<b menuaction=buttonA></b> / <b menuaction=buttonB></b>",
+    "ukr": "<b menuaction=buttonA></b> / <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 182,
+    "id": "option_input_BA",
+    "eng": "<b menuaction=buttonB></b> / <b menuaction=buttonA></b>",
+    "ukr": "<b menuaction=buttonB></b> / <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 183,
+    "id": "option_menu_ConfirmCancel",
+    "eng": "<b menuaction=selectMenu></b> / <b menuaction=cancelMenu></b>",
+    "ukr": "<b menuaction=selectMenu></b> / <b menuaction=cancelMenu></b>"
+  },
+  {
+    "index": 184,
+    "id": "option_amiiboFunctions",
+    "eng": "amiibo Functions",
+    "ukr": "Функції amiibo"
+  },
+  {
+    "index": 185,
+    "id": "option_pauseOnLostFocus",
+    "eng": "Pause on Lost Focus",
+    "ukr": "Пауза при втраті фокусу"
+  },
+  {
+    "index": 186,
+    "id": "option_relicInput",
+    "eng": "Relic Input Type",
+    "ukr": "Кнопка реліквії"
+  },
+  {
+    "index": 187,
+    "id": "option_subweaponInput",
+    "eng": "Subweapon Input Type",
+    "ukr": "Кнопка спецзброї"
+  },
+  {
+    "index": 188,
+    "id": "option_subweaponInput_title",
+    "eng": "-Subweapon Input-",
+    "ukr": "-Кнопка спецзброї-"
+  },
+  {
+    "index": 189,
+    "id": "option_sk_subweaponInput",
+    "eng": "Relic",
+    "ukr": "Реліквія"
+  },
+  {
+    "index": 190,
+    "id": "option_plk_subweaponInput",
+    "eng": "Arcana",
+    "ukr": "Аркана"
+  },
+  {
+    "index": 191,
+    "id": "option_spk_subweaponInput",
+    "eng": "Curio",
+    "ukr": "Дивовижа"
+  },
+  {
+    "index": 192,
+    "id": "option_kk_subweaponInput",
+    "eng": "Heirloom",
+    "ukr": "Цінності"
+  },
+  {
+    "index": 193,
+    "id": "option_relicQuickSelect",
+    "eng": "Relic Quick Select",
+    "ukr": "Швидкий вибір реліквії"
+  },
+  {
+    "index": 194,
+    "id": "option_subweaponQuickSelect",
+    "eng": "Quick Select",
+    "ukr": "Швидкий вибір"
+  },
+  {
+    "index": 195,
+    "id": "option_relicIsAttack",
+    "eng": "Subweapon button also attacks",
+    "ukr": "Кнопка спецзброї також атакує"
+  },
+  {
+    "index": 196,
+    "id": "option_alchemyQuickSelect",
+    "eng": "Alchemy Quick Select",
+    "ukr": "Швидкий вибір алхімії"
+  },
+  {
+    "index": 197,
+    "id": "option_controllerInput",
+    "eng": "Controller",
+    "ukr": "Геймпад"
+  },
+  {
+    "index": 198,
+    "id": "option_controllerStickInput",
+    "eng": "Left Stick",
+    "ukr": "Лівий стік"
+  },
+  {
+    "index": 199,
+    "id": "option_relicInput_button",
+    "eng": "Button",
+    "ukr": "Кнопка"
+  },
+  {
+    "index": 200,
+    "id": "option_spotpass",
+    "eng": "SpotPass",
+    "ukr": "SpotPass"
+  },
+  {
+    "index": 201,
+    "id": "option_miiverse",
+    "eng": "Miiverse",
+    "ukr": "Miiverse"
+  },
+  {
+    "index": 202,
+    "id": "option_language",
+    "eng": "Language",
+    "ukr": "Мова"
+  },
+  {
+    "index": 203,
+    "id": "option_screenEffect",
+    "eng": "Screen Flash",
+    "ukr": "Спалахи екрана"
+  },
+  {
+    "index": 204,
+    "id": "option_screenShake",
+    "eng": "Screen Shake",
+    "ukr": "Трясіння екрана"
+  },
+  {
+    "index": 205,
+    "id": "option_colorblind_mode",
+    "eng": "Colorblind Mode",
+    "ukr": "Режим для дальтоніків"
+  },
+  {
+    "index": 206,
+    "id": "option_cardcolors_mode",
+    "eng": "Joustus Colors",
+    "ukr": "Кольори Джаустусу"
+  },
+  {
+    "index": 207,
+    "id": "option_colorblind_standard",
+    "eng": "Standard",
+    "ukr": "Звичайні"
+  },
+  {
+    "index": 208,
+    "id": "option_colorblind_on",
+    "eng": "Colorblind",
+    "ukr": "Контрастні"
+  },
+  {
+    "index": 209,
+    "id": "option_cardgame_change",
+    "eng": "Changes will take effect during next Joustus action.",
+    "ukr": "Зміни діятимуть із наступної дії Джаустусу."
+  },
+  {
+    "index": 210,
+    "id": "option_touchEffect",
+    "eng": "Touch Effects",
+    "ukr": "Ефекти дотику"
+  },
+  {
+    "index": 211,
+    "id": "option_rumble",
+    "eng": "Rumble",
+    "ukr": "Вібрація"
+  },
+  {
+    "index": 212,
+    "id": "option_streamMode",
+    "eng": "Stream Mode",
+    "ukr": "Режим трансляції"
+  },
+  {
+    "index": 213,
+    "id": "language_title",
+    "eng": "-Language-",
+    "ukr": "-Мова-"
+  },
+  {
+    "index": 214,
+    "id": "video_title",
+    "eng": "-Video-",
+    "ukr": "-Відео-"
+  },
+  {
+    "index": 215,
+    "id": "video_scale",
+    "eng": "Screen Scale",
+    "ukr": "Масштаб екрана"
+  },
+  {
+    "index": 216,
+    "id": "video_scale_desc",
+    "eng": "Use <b menuaction=up></b> and <b menuaction=down></b> to scale the screen until the arrows fit into the corners.",
+    "ukr": "Натискайте <b menuaction=up></b> і <b menuaction=down></b>, щоб підігнати стрілки до кутів екрана."
+  },
+  {
+    "index": 217,
+    "id": "video_scale_oneone_desc",
+    "eng": "Use <b menuaction=up></b> and <b menuaction=down></b> to scale the screen.",
+    "ukr": "Натискайте <b menuaction=up></b> і <b menuaction=down></b>, щоб змінити масштаб."
+  },
+  {
+    "index": 218,
+    "id": "video_scale_mode_prompt",
+    "eng": "Mode <b menuaction=select></b>:",
+    "ukr": "Режим <b menuaction=select></b>:"
+  },
+  {
+    "index": 219,
+    "id": "video_screen_scale_mode",
+    "eng": "Scale Mode",
+    "ukr": "Режим масштабу"
+  },
+  {
+    "index": 220,
+    "id": "video_scale_mode_fit",
+    "eng": "Fit",
+    "ukr": "Заповнити"
+  },
+  {
+    "index": 221,
+    "id": "video_scale_mode_oneone",
+    "eng": "1:1",
+    "ukr": "1:1"
+  },
+  {
+    "index": 222,
+    "id": "video_bright_desc",
+    "eng": "Use <b menuaction=left></b> and <b menuaction=right></b> to adjust brightness.",
+    "ukr": "Натискайте <b menuaction=left></b> і <b menuaction=right></b> для налаштування яскравості."
+  },
+  {
+    "index": 223,
+    "id": "menu_lookat_tv",
+    "eng": "Please look at the TV screen.",
+    "ukr": "Будь ласка, подивіться на екран ТБ."
+  },
+  {
+    "index": 224,
+    "id": "video_calibrate_tv",
+    "eng": "Look at the TV to calibrate.",
+    "ukr": "Дивіться на ТБ для калібрування."
+  },
+  {
+    "index": 225,
+    "id": "video_bright_default",
+    "eng": "Set To Default: <b menuaction=buttonB></b>",
+    "ukr": "Скинути: <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 226,
+    "id": "video_bright_confirm",
+    "eng": "Confirm: <b menuaction=buttonA></b>",
+    "ukr": "Підтв.: <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 227,
+    "id": "video_brightness",
+    "eng": "Brightness",
+    "ukr": "Яскравість"
+  },
+  {
+    "index": 228,
+    "id": "video_border",
+    "eng": "Window Border",
+    "ukr": "Рамка вікна"
+  },
+  {
+    "index": 229,
+    "id": "video_fullscreen",
+    "eng": "Fullscreen",
+    "ukr": "Повний екран"
+  },
+  {
+    "index": 230,
+    "id": "video_monitor",
+    "eng": "Fullscreen Monitor",
+    "ukr": "Монітор"
+  },
+  {
+    "index": 231,
+    "id": "video_resolution",
+    "eng": "Resolution",
+    "ukr": "Роздільність"
+  },
+  {
+    "index": 232,
+    "id": "resolution_title",
+    "eng": "-Resolution-",
+    "ukr": "-Роздільність-"
+  },
+  {
+    "index": 234,
+    "id": "video_vsync",
+    "eng": "Vsync",
+    "ukr": "VSync"
+  },
+  {
+    "index": 235,
+    "id": "video_gamepadscreen",
+    "eng": "Gamepad Screen",
+    "ukr": "Екран геймпада"
+  },
+  {
+    "index": 236,
+    "id": "button_gamepadscreen",
+    "eng": "Gamepad Screen: <b action=select></b>",
+    "ukr": "Екран геймпада: <b action=select></b>"
+  },
+  {
+    "index": 237,
+    "id": "audio_title",
+    "eng": "-Audio-",
+    "ukr": "-Звук-"
+  },
+  {
+    "index": 240,
+    "id": "bind_cancel_backspace",
+    "eng": "Cancel: <b key=backspace></b>",
+    "ukr": "Скасувати: <b key=backspace></b>"
+  },
+  {
+    "index": 241,
+    "id": "bind_cancel_start",
+    "eng": "Cancel: <b action=start></b>",
+    "ukr": "Скасувати: <b action=start></b>"
+  },
+  {
+    "index": 242,
+    "id": "bind_num_quick",
+    "eng": "Relic Select:\n<b key=1></b>...<b key=+></b>",
+    "ukr": "Вибір реліквії:\n<b key=1></b>...<b key=+></b>"
+  },
+  {
+    "index": 243,
+    "id": "bind_num_quickSubweapon",
+    "eng": "Subweapons:\n<b key=1></b>...<b key=+></b>",
+    "ukr": "Спецзброя:\n<b key=1></b>...<b key=+></b>"
+  },
+  {
+    "index": 244,
+    "id": "bind_confirm_b",
+    "eng": "Back: <b menuaction=buttonB></b>",
+    "ukr": "Назад: <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 245,
+    "id": "bind_cancelmenu",
+    "eng": "Back: <b menuaction=cancelMenu></b>",
+    "ukr": "Назад: <b menuaction=cancelMenu></b>"
+  },
+  {
+    "index": 246,
+    "id": "bind_confirmmenu_b",
+    "eng": "Back: <b menuaction=buttonB></b>",
+    "ukr": "Назад: <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 247,
+    "id": "controls_bind_all",
+    "eng": "Edit All",
+    "ukr": "Змінити все"
+  },
+  {
+    "index": 248,
+    "id": "controls_bind_single",
+    "eng": "Edit Single",
+    "ukr": "Змінити одну"
+  },
+  {
+    "index": 249,
+    "id": "controls_gamepad",
+    "eng": "Edit Controller",
+    "ukr": "Геймпад"
+  },
+  {
+    "index": 250,
+    "id": "controls_edit",
+    "eng": "Edit Controls",
+    "ukr": "Налашт. кноп."
+  },
+  {
+    "index": 251,
+    "id": "controls_keyboard",
+    "eng": "Edit Keyboard",
+    "ukr": "Клавіатура"
+  },
+  {
+    "index": 252,
+    "id": "controls_default",
+    "eng": "Set to default",
+    "ukr": "Скинути"
+  },
+  {
+    "index": 254,
+    "id": "gamepad_title",
+    "eng": "-Controller-",
+    "ukr": "-Геймпад-"
+  },
+  {
+    "index": 255,
+    "id": "keyboard_title",
+    "eng": "-Keyboard-",
+    "ukr": "-Клавіатура-"
+  },
+  {
+    "index": 256,
+    "id": "controls_press_key",
+    "eng": "Press!",
+    "ukr": "Тисніть!"
+  },
+  {
+    "index": 257,
+    "id": "controls_press_button",
+    "eng": "Press!",
+    "ukr": "Тисніть!"
+  },
+  {
+    "index": 258,
+    "id": "controls_dir_up",
+    "eng": "Up",
+    "ukr": "Вгору"
+  },
+  {
+    "index": 259,
+    "id": "controls_dir_down",
+    "eng": "Down",
+    "ukr": "Вниз"
+  },
+  {
+    "index": 260,
+    "id": "controls_dir_left",
+    "eng": "Left",
+    "ukr": "Ліворуч"
+  },
+  {
+    "index": 261,
+    "id": "controls_dir_right",
+    "eng": "Right",
+    "ukr": "Праворуч"
+  },
+  {
+    "index": 262,
+    "id": "controls_button_jump",
+    "eng": "Jump",
+    "ukr": "Стрибок"
+  },
+  {
+    "index": 263,
+    "id": "controls_button_attack",
+    "eng": "Attack",
+    "ukr": "Атака"
+  },
+  {
+    "index": 264,
+    "id": "controls_button_relic",
+    "eng": "Relic",
+    "ukr": "Реліквія"
+  },
+  {
+    "index": 265,
+    "id": "controls_button_relic_r",
+    "eng": "Relic Next",
+    "ukr": "Релік. +1"
+  },
+  {
+    "index": 266,
+    "id": "controls_button_relic_l",
+    "eng": "Relic Prev",
+    "ukr": "Релік. -1"
+  },
+  {
+    "index": 267,
+    "id": "controls_button_subweapon",
+    "eng": "Subweapon",
+    "ukr": "Спецзброя"
+  },
+  {
+    "index": 268,
+    "id": "controls_button_subweapon_r",
+    "eng": "Subweapon Next",
+    "ukr": "Спец. +1"
+  },
+  {
+    "index": 269,
+    "id": "controls_button_subweapon_l",
+    "eng": "Subweapon Prev",
+    "ukr": "Спец. -1"
+  },
+  {
+    "index": 270,
+    "id": "controls_button_parry",
+    "eng": "Parry",
+    "ukr": "Парирування"
+  },
+  {
+    "index": 271,
+    "id": "controls_button_attack2",
+    "eng": "Special",
+    "ukr": "Спецприйом"
+  },
+  {
+    "index": 272,
+    "id": "controls_button_direction",
+    "eng": "Dir.",
+    "ukr": "Напр."
+  },
+  {
+    "index": 273,
+    "id": "controls_button_inventory",
+    "eng": "Inventory",
+    "ukr": "Інвентар"
+  },
+  {
+    "index": 274,
+    "id": "controls_button_pause",
+    "eng": "Pause",
+    "ukr": "Пауза"
+  },
+  {
+    "index": 275,
+    "id": "controls_combo_up_B",
+    "eng": "Up+Attack",
+    "ukr": "Вгору+Атака"
+  },
+  {
+    "index": 299,
+    "id": "title_battle_start",
+    "eng": "Battle",
+    "ukr": "Бій"
+  },
+  {
+    "index": 300,
+    "id": "title_battle_practice",
+    "eng": "Practice",
+    "ukr": "Тренування"
+  },
+  {
+    "index": 301,
+    "id": "title_battle_targets",
+    "eng": "Targets",
+    "ukr": "Мішені"
+  },
+  {
+    "index": 302,
+    "id": "title_battle_arcade",
+    "eng": "Story",
+    "ukr": "Сюжет"
+  },
+  {
+    "index": 303,
+    "id": "title_battle_unlock",
+    "eng": "Unlockables",
+    "ukr": "Відкриття"
+  },
+  {
+    "index": 304,
+    "id": "title_battle_campign",
+    "eng": "Back To Main Title",
+    "ukr": "На головний екран"
+  },
+  {
+    "index": 455,
+    "id": "challenge_tryagain",
+    "eng": "Try Again?",
+    "ukr": "Ще раз?"
+  },
+  {
+    "index": 456,
+    "id": "challenge_ok",
+    "eng": "Ok",
+    "ukr": "Гаразд"
+  },
+  {
+    "index": 457,
+    "id": "challenge_quit",
+    "eng": "Quit",
+    "ukr": "Вийти"
+  },
+  {
+    "index": 1103,
+    "id": "menu_song_exit",
+    "eng": "Exit <b menuaction=buttonB></b>",
+    "ukr": "Вихід <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 1104,
+    "id": "menu_song_info",
+    "eng": "Info <b menuaction=start></b>",
+    "ukr": "Інфо <b menuaction=start></b>"
+  },
+  {
+    "index": 1105,
+    "id": "menu_mirror_info",
+    "eng": "Info <b menuaction=select></b>",
+    "ukr": "Інфо <b menuaction=select></b>"
+  },
+  {
+    "index": 1106,
+    "id": "menu_song_play",
+    "eng": "Pause <b menuaction=buttonA></b>",
+    "ukr": "Пауза <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 1107,
+    "id": "menu_song_select",
+    "eng": "Select <b menuaction=buttonA></b>",
+    "ukr": "Обрати <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 1108,
+    "id": "menu_song_choose",
+    "eng": "Choose <b action=left></b> <b action=right></b>",
+    "ukr": "Вибір <b action=left></b> <b action=right></b>"
+  },
+  {
+    "index": 1109,
+    "id": "menu_unlock",
+    "eng": "Unlock <b menuaction=buttonA></b>",
+    "ukr": "Відкрити <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 1124,
+    "id": "achievements_checklist_title",
+    "eng": "-Feats-",
+    "ukr": "-Подвиги-"
+  },
+  {
+    "index": 1125,
+    "id": "achievements_checklist_subtitletotal",
+    "eng": "%i of %i (%i%%) Total ",
+    "ukr": "%i з %i (%i%%) всього "
+  },
+  {
+    "index": 1126,
+    "id": "achievements_checklist_subtitle",
+    "eng": "%i of %i (%i%%) Earned",
+    "ukr": "%i з %i (%i%%) здобуто"
+  },
+  {
+    "index": 1342,
+    "id": "title_update",
+    "eng": "Update",
+    "ukr": "Оновлення"
+  },
+  {
+    "index": 1347,
+    "id": "language_english",
+    "eng": "English",
+    "ukr": "English"
+  },
+  {
+    "index": 1348,
+    "id": "language_french",
+    "eng": "Français",
+    "ukr": "Français"
+  },
+  {
+    "index": 1349,
+    "id": "language_german",
+    "eng": "DEUTSCH",
+    "ukr": "Українська"
+  },
+  {
+    "index": 1350,
+    "id": "language_spanish",
+    "eng": "Español",
+    "ukr": "Español"
+  },
+  {
+    "index": 1351,
+    "id": "language_italian",
+    "eng": "ITALIANO",
+    "ukr": "ITALIANO"
+  },
+  {
+    "index": 1352,
+    "id": "language_japanese - Kanji",
+    "eng": "Japanese - Kanji",
+    "ukr": "Japanese - Kanji"
+  },
+  {
+    "index": 1353,
+    "id": "language_japanese - Kana",
+    "eng": "Japanese - Kana",
+    "ukr": "Japanese - Kana"
+  },
+  {
+    "index": 1354,
+    "id": "language_russian",
+    "eng": "Русский",
+    "ukr": "Русский"
+  },
+  {
+    "index": 1355,
+    "id": "language_brazilian Portuguese",
+    "eng": "Português brasileiro",
+    "ukr": "Português brasileiro"
+  },
+  {
+    "index": 1356,
+    "id": "language_korean",
+    "eng": "Korean",
+    "ukr": "Korean"
+  },
+  {
+    "index": 1357,
+    "id": "language_chinese - Simplified",
+    "eng": "Simplified Chinese",
+    "ukr": "Simplified Chinese"
+  },
+  {
+    "index": 1358,
+    "id": "language_chinese - Traditional",
+    "eng": "Traditional Chinese",
+    "ukr": "Traditional Chinese"
+  },
+  {
+    "index": 1474,
+    "id": "hud_plk_power",
+    "eng": "POWER",
+    "ukr": "ЕНЕРГІЯ"
+  },
+  {
+    "index": 1475,
+    "id": "hud_plk_tonic",
+    "eng": "TONIC",
+    "ukr": "ТОНІК"
+  },
+  {
+    "index": 1476,
+    "id": "hud_plk_burst",
+    "eng": "BURST",
+    "ukr": "РИВОК"
+  },
+  {
+    "index": 1477,
+    "id": "hud_plk_arcana",
+    "eng": "ARCANA",
+    "ukr": "АРКАНА"
+  },
+  {
+    "index": 1478,
+    "id": "hud_plk_bomb",
+    "eng": "BOMB",
+    "ukr": "БОМБА"
+  },
+  {
+    "index": 1479,
+    "id": "hud_plk_info",
+    "eng": "INFO",
+    "ukr": "ІНФО"
+  },
+  {
+    "index": 1486,
+    "id": "title_transfer",
+    "eng": "Cross-Save",
+    "ukr": "Перехресне збереження"
+  },
+  {
+    "index": 1509,
+    "id": "menu_presstobegin",
+    "eng": "Press <b menuaction=buttonA></b> to begin!",
+    "ukr": "Натисніть <b menuaction=buttonA></b>, щоб почати!"
+  },
+  {
+    "index": 1510,
+    "id": "menu_switchprofile",
+    "eng": "Switch Profile",
+    "ukr": "Змінити профіль"
+  },
+  {
+    "index": 1511,
+    "id": "menu_helpoptions",
+    "eng": "Help & Options",
+    "ukr": "Довідка й опції"
+  },
+  {
+    "index": 1512,
+    "id": "options_help",
+    "eng": "Help",
+    "ukr": "Довідка"
+  },
+  {
+    "index": 1513,
+    "id": "options_manual",
+    "eng": "Manual",
+    "ukr": "Посібник"
+  },
+  {
+    "index": 1531,
+    "id": "save_retry_option",
+    "eng": "Save",
+    "ukr": "Зберегти"
+  },
+  {
+    "index": 2269,
+    "id": "video_vsync_legacy",
+    "eng": "Legacy",
+    "ukr": "Застарілий"
+  },
+  {
+    "index": 2270,
+    "id": "video_vsync_legacy_warning_title",
+    "eng": "NOTICE: VSync Legacy",
+    "ukr": "УВАГА: Застарілий VSync"
+  },
+  {
+    "index": 2271,
+    "id": "video_vsync_legacy_warning_desc",
+    "eng": "This setting may improve performance.\n\nHowever some gameplay behavior may be <f cn=red>inconsistent.</f>\n\n\nConfirm: <b menuaction=buttonA></b>",
+    "ukr": "Це налаштування може покращити швидкодію.\n\nОднак поведінка гри може бути <f cn=red>нестабільною.</f>\n\n\nПідтв.: <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 2272,
+    "id": "menu_coop_playcoop",
+    "eng": "Co-op",
+    "ukr": "КООП"
+  },
+  {
+    "index": 2298,
+    "id": "coop_chooseplay_title",
+    "eng": "<f cn=shk>-Co-op-</f>",
+    "ukr": "<f cn=shk>-Кооп-</f>"
+  },
+  {
+    "index": 2299,
+    "id": "chooseplay_coop",
+    "eng": "Play Co-op!",
+    "ukr": "Грати разом!"
+  },
+  {
+    "index": 2301,
+    "id": "coop_cancel",
+    "eng": "Cancel",
+    "ukr": "Скасувати"
+  },
+  {
+    "index": 2302,
+    "id": "coop_chooseplay",
+    "eng": "Would you like to activate Co-op?",
+    "ukr": "Активувати режим кооперативу?"
+  },
+  {
+    "index": 2320,
+    "id": "coop_2p_join",
+    "eng": "Hold any button on your controller to join as <f cn=p%i>Player %i</f>!",
+    "ukr": "Утримуйте будь-яку кнопку на геймпаді, щоб приєднатися як <f cn=p%i>Гравець %i</f>!"
+  },
+  {
+    "index": 2333,
+    "id": "amiibo_campaignsupport",
+    "eng": "Sorry! This amiibo is currently not supported in this campaign.",
+    "ukr": "На жаль, цей amiibo наразі не підтримується в цій кампанії."
+  },
+  {
+    "index": 2361,
+    "id": "amiibo_edit",
+    "eng": "CUSTOM KNIGHT",
+    "ukr": "ВЛАСНИЙ ЛИЦАР"
+  },
+  {
+    "index": 2372,
+    "id": "option_none",
+    "eng": "None",
+    "ukr": "Немає"
+  },
+  {
+    "index": 2381,
+    "id": "amiibo_pause_leavegame",
+    "eng": "Leave game",
+    "ukr": "Вийти з гри"
+  },
+  {
+    "index": 2383,
+    "id": "pause_leavegame_req",
+    "eng": "<f cn=p%i>P%i</f> Leave game: <b menuaction=select></b>",
+    "ukr": "<f cn=p%i>Г%i</f> Вийти: <b menuaction=select></b>"
+  },
+  {
+    "index": 2384,
+    "id": "pause_leavegame_confirm",
+    "eng": "Are you sure you want <f cn=p%i>Player %i</f> to leave the game?",
+    "ukr": "Ви впевнені, що <f cn=p%i>Гравець %i</f> має вийти з гри?"
+  },
+  {
+    "index": 2446,
+    "id": "file_amiibo_mismatch",
+    "eng": "Continue without amiibo?",
+    "ukr": "Продовжити без amiibo?"
+  },
+  {
+    "index": 2448,
+    "id": "file_amiibo_mismatch_desc",
+    "eng": "amiibo can only be used with the <f cn=sk>Shovel Knight</f> campaign. Disable amiibo and continue?",
+    "ukr": "amiibo можна використовувати лише в кампанії <f cn=sk>Лицаря Лопати</f>. Вимкнути amiibo й продовжити?"
+  },
+  {
+    "index": 2449,
+    "id": "file_coop_mismatch",
+    "eng": "Continue without co-op?",
+    "ukr": "Продовжити без кооперативу?"
+  },
+  {
+    "index": 2450,
+    "id": "file_coop_mismatch_desc",
+    "eng": "Co-op can only be used with the <f cn=sk>Shovel Knight</f> campaign. Disable co-op and continue?",
+    "ukr": "Кооператив доступний лише в кампанії <f cn=sk>Лицаря Лопати</f>. Вимкнути кооператив і продовжити?"
+  },
+  {
+    "index": 2451,
+    "id": "file_customknight_mismatch_desc",
+    "eng": "Custom Knight can only be used with the <f cn=sk>Shovel Knight</f> campaign. Disable Custom Knight and continue?",
+    "ukr": "Власного лицаря можна використовувати лише в кампанії <f cn=sk>Лицаря Лопати</f>. Вимкнути й продовжити?"
+  },
+  {
+    "index": 2452,
+    "id": "file_feats_disable_coop_desc",
+    "eng": "Feats will no longer unlock for this profile once co-op has been activated!\n\nActivate co-op?",
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації кооперативу!\n\nАктивувати кооператив?"
+  },
+  {
+    "index": 2453,
+    "id": "file_feats_disable_custom_desc",
+    "eng": "Feats will no longer unlock for this profile once <f cn=kk>CUSTOM KNIGHT</f> has been activated!\n\nActivate amiibo?",
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>!\n\nАктивувати amiibo?"
+  },
+  {
+    "index": 2454,
+    "id": "file_feats_disable_coop_desc_nc",
+    "eng": "Feats will no longer unlock for this profile once co-op has been activated!",
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації кооперативу!"
+  },
+  {
+    "index": 2455,
+    "id": "file_feats_disable_custom_desc_nc",
+    "eng": "Feats will no longer unlock for this profile once <f cn=kk>CUSTOM KNIGHT</f> has been activated!",
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>!"
+  },
+  {
+    "index": 2456,
+    "id": "menu_player_short",
+    "eng": "P%i",
+    "ukr": "Г%i"
+  },
+  {
+    "index": 2457,
+    "id": "menu_ai_short",
+    "eng": "C%i",
+    "ukr": "C%i"
+  },
+  {
+    "index": 2458,
+    "id": "menu_level_short",
+    "eng": "L%i",
+    "ukr": "Р%i"
+  },
+  {
+    "index": 2480,
+    "id": "title_soundTest",
+    "eng": "Sound Test\n%s",
+    "ukr": "Тест звуку\n%s"
+  },
+  {
+    "index": 2529,
+    "id": "confirm_yes",
+    "eng": "Yes: <b menuaction=buttonA></b>",
+    "ukr": "Так: <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 2530,
+    "id": "confirm_no",
+    "eng": "No: <b menuaction=buttonB></b>",
+    "ukr": "Ні: <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 2610,
+    "id": "hud_gold",
+    "eng": "Gold",
+    "ukr": "ЗОЛОТО"
+  },
+  {
+    "index": 2611,
+    "id": "hud_item",
+    "eng": "Item",
+    "ukr": "ПРЕДМЕТ"
+  },
+  {
+    "index": 2612,
+    "id": "hud_life",
+    "eng": "Life",
+    "ukr": "ЖИТТЯ"
+  },
+  {
+    "index": 2613,
+    "id": "hud_boss",
+    "eng": "Boss",
+    "ukr": "БОС"
+  },
+  {
+    "index": 2614,
+    "id": "hud_power",
+    "eng": "Power",
+    "ukr": "Енергія"
+  },
+  {
+    "index": 2615,
+    "id": "hud_darkness",
+    "eng": "Darkness",
+    "ukr": "Темрява"
+  },
+  {
+    "index": 2616,
+    "id": "hud_will",
+    "eng": "Will",
+    "ukr": "Воля"
+  },
+  {
+    "index": 2617,
+    "id": "hud_sp_you",
+    "eng": "YOU",
+    "ukr": "ВИ"
+  },
+  {
+    "index": 2618,
+    "id": "hud_sp_time",
+    "eng": "TIME",
+    "ukr": "ЧАС"
+  },
+  {
+    "index": 2619,
+    "id": "hud_sp_rival",
+    "eng": "RIVAL",
+    "ukr": "ВОРОГ"
+  },
+  {
+    "index": 2790,
+    "id": "pause_battleMoves",
+    "eng": "Moves List",
+    "ukr": "Список прийомів"
+  },
+  {
+    "index": 3023,
+    "id": "menu_moneyexchange_message",
+    "eng": "Exchange your <f cn=kk>merit medals</f> for gold!",
+    "ukr": "Обміняйте <f cn=kk>медалі за заслуги</f> на золото!"
+  },
+  {
+    "index": 3024,
+    "id": "menu_moneyexchange_action",
+    "eng": "Exchange <b menuaction=buttonA></b>",
+    "ukr": "Обміняти <b menuaction=buttonA></b>"
+  }
+]

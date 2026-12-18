@@ -1,0 +1,2860 @@
+[
+  {
+    "index": 2312,
+    "id": "amiibo_fight_2p_clone_tip_invalid1",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Leave game or Deactivate <f cn=p2>Player 2's</f> amiibo to set  <f cn=sk>Classic KNIGHT</f>.",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2313,
+    "id": "amiibo_fight_2p_clone_tip_invalid2",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=p2>Player 2</f> already is active as <f cn=sk>Classic KNIGHT</f>. Leave game to deactivate.",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2314,
+    "id": "amiibo_savequit1p",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo is already active! choose an option.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2315,
+    "id": "amiibo_savequit",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo is already active! <f cn=p%i>Player %i</f>, choose an option.",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2316,
+    "id": "amiibo_savequit_continue",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Save and Continue",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2317,
+    "id": "amiibo_savequit_quit",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Save and deactivate this amiibo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2318,
+    "id": "amiibo_clonequit",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo is already active! <f cn=p2>Player 2</f>, would you like to leave game?",
+    "tags_signature": [
+      "<f cn=p2>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2323,
+    "id": "amiibo_name",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "NAME: %s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2324,
+    "id": "amiibo_level",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Lvl. %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2325,
+    "id": "amiibo_level_up",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Level Up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2326,
+    "id": "amiibo_level_reached",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "LEVEL %i REACHED!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2327,
+    "id": "amiibo_level_max",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Max Level attained! Congratulations!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2328,
+    "id": "amiibo_unlocked",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": " Unlocked!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2329,
+    "id": "amiibo_ability",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Abilities",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2330,
+    "id": "amiibo_health_magic_up",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Maximum <f cn=red>Health</f> and <f cn=blue>Magic</f> Increased!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2331,
+    "id": "amiibo_error_check",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Please check your amiibo figure and then touch to <b anim=menus/touchPointIcon.anb seq=swap> again.",
+    "tags_signature": [
+      "<b anim=menus/touchPointIcon.anb seq=swap>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2332,
+    "id": "amiibo_error",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred and the operation could not complete. Please try again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2334,
+    "id": "amiibo_shovelknight",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=sk>Shovel Knight</f>",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2335,
+    "id": "amiibo_plagueknight",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=plk>Plague Knight</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2336,
+    "id": "amiibo_specterknight",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2337,
+    "id": "amiibo_kingknight",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=kk>King Knight</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2338,
+    "id": "amiibo_shovelknight_gold",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=kk>Gold Shovel Knight</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2339,
+    "id": "amiibo_unsupported_gamestate",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Sorry! This amiibo cannot be used here.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2340,
+    "id": "amiibo_use_meeber",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Scan at <f cn=pink>Madame Meeber</f>.",
+    "tags_signature": [
+      "<f cn=pink>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2341,
+    "id": "amiibo_use_fileselect",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Scan at File Select.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2342,
+    "id": "amiibo_use_challengemode",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Scan in Challenge Mode.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2343,
+    "id": "amiibo_use_battlemode",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Scan in Showdown.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2344,
+    "id": "amiibo_wifi",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Wireless communication is currently disabled. Please enable wireless communication.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2345,
+    "id": "amiibo_wrongtag",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. This is not the same amiibo. Please use the correct amiibo.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2346,
+    "id": "amiibo_notconnectedNX",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Please enable NFC reader.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2347,
+    "id": "amiibo_notconnected",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Please turn the NFC reader/writer on, and place it facing the Nintendo 3DS system's infrared transceiver.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2348,
+    "id": "amiibo_notconnectedgamepadNX",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Please connect a controller with an NFC reader.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2349,
+    "id": "amiibo_maxNFCActivated",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Too many NFC readers connected, please reduce and retry.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2350,
+    "id": "amiibo_conflictFunction",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. Please resolve device conflicting with NFC reader.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2351,
+    "id": "amiibo_notconnectedgamepad",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "An error occurred. The Wii U GamePad is not connected.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2352,
+    "id": "amiibo_format",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "The amiibo figure isn't registered with Shovel Knight. Would you like to instead register it for Shovel Knight? Note, you will lose game data stored on the amiibo.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2353,
+    "id": "amiibo_errortitle",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Error!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2354,
+    "id": "amiibo_saveoption",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Save <f cn=kk>CUSTOM KNIGHT</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2355,
+    "id": "amiibo_challenges_custom",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "New amiibo Challenges Unlocked!!\n Prove your skills by using custom abilities!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2356,
+    "id": "amiibo_challenges",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "New amiibo Challenges Unlocked!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2357,
+    "id": "amiibo_challenges_coop",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Also, take on co-op challenges with a second player!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2359,
+    "id": "amiibo_challenges_prev",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "You've already unlocked challenges with this amiibo!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2360,
+    "id": "amiibo_battle_prev",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "You've already unlocked all content with this amiibo!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2362,
+    "id": "amiibo_edit_title",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "-CUSTOM KNIGHT-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2363,
+    "id": "amiibo_choose_look",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "-customize appearance-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2364,
+    "id": "amiibo_palette",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Palette",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2365,
+    "id": "amiibo_specialFX",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Special FX",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2366,
+    "id": "amiibo_uniqueAbility",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Gesture",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2367,
+    "id": "amiibo_costume",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Costume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2373,
+    "id": "amiibo_saveedit",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Save <f cn=kk>CUSTOM KNIGHT</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2374,
+    "id": "amiibo_cancel",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Cancel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2375,
+    "id": "amiibo",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2376,
+    "id": "amiibo_challenge_subtitle",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "amiibo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2378,
+    "id": "amiibo_palette_num",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2379,
+    "id": "amiibo_challenge_coop",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "(CO-OP)",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2380,
+    "id": "amiibo_pause_player",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<f cn=p%i>Player %i</f>",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2382,
+    "id": "amiibo_pause_leavegame_title",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "-Leave game-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2385,
+    "id": "amiibo_costume_fileselect_plague",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Boomtech costume unlocked in <f cn=plk>Plague of Shadows</f>! Play as <f cn=plk>Plague Knight</f> to begin.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2386,
+    "id": "amiibo_costume_fileselect_specter",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Lich Lord costume unlocked in <f cn=spk>Specter of Torment</f>! Play as <f cn=spk>Specter Knight</f> to begin.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2387,
+    "id": "amiibo_costume_fileselect_king",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Ultimate Supreme costume unlocked in <f cn=kk>King of Cards</f>! Play as <f cn=kk>King Knight</f> to begin.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2459,
+    "id": "amiibo_wiiu_freeSpace",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "You need at least 9 MB of free space in the system memory to use amiibo. Please go to Data Management in System Settings and free up some space.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2460,
+    "id": "amiibo_3ds_readerUpdate",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "You must update the NFC Reader/Writer. Would you like to update the NFC Reader/Writer now?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2461,
+    "id": "amiibo_3ds_readerUpdateSuccess",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "The NFC Reader/Writer was updated successfully!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3050,
+    "id": "amiibo_costume_switch_normal",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<b action=select></b> Switch To Normal Armor",
+    "tags_signature": [
+      "<b action=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3051,
+    "id": "amiibo_costume_switch_plague",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<b action=select></b> Switch To Boomtech Costume",
+    "tags_signature": [
+      "<b action=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3052,
+    "id": "amiibo_costume_switch_specter",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<b action=select></b> Switch To Lich Lord Costume",
+    "tags_signature": [
+      "<b action=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3053,
+    "id": "amiibo_costume_switch_king",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "<b action=select></b> Switch To ultimate supreme costume",
+    "tags_signature": [
+      "<b action=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1480,
+    "id": "artifact_chaos_name",
+    "category": "artifact",
+    "width_budget": null,
+    "eng": "Curious Map",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1481,
+    "id": "artifact_chaos_desc",
+    "category": "artifact",
+    "width_budget": null,
+    "eng": "A map with a strange symbol... perhaps it was lost by someone?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1482,
+    "id": "artifact_toad_name",
+    "category": "artifact",
+    "width_budget": null,
+    "eng": "Curious Map",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1483,
+    "id": "artifact_toad_desc",
+    "category": "artifact",
+    "width_budget": null,
+    "eng": "A map with a weird symbol... and there are some extra markings here!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1484,
+    "id": "artifact_graveshovel_name",
+    "category": "artifact",
+    "width_budget": null,
+    "eng": "Grave Digger's Shovel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1485,
+    "id": "artifact_graveshovel_desc",
+    "category": "artifact",
+    "width_budget": null,
+    "eng": "A decrepit shovel, fit only to move dirt.\n\nMaybe a <f cn=red>smithy</f> could find a use for it?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 238,
+    "id": "audio_sound_volume",
+    "category": "audio",
+    "width_budget": null,
+    "eng": "Sound Volume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 239,
+    "id": "audio_music_volume",
+    "category": "audio",
+    "width_budget": null,
+    "eng": "Music Volume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1115,
+    "id": "bodyswap_title",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "-Body Swap-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1116,
+    "id": "bodyswap_character",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "-Character-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1117,
+    "id": "bodyswap_body",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "-Body-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1118,
+    "id": "bodyswap_text",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "-Text-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1119,
+    "id": "bodyswap_all",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "All",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1120,
+    "id": "bodyswap_random",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "Random",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1121,
+    "id": "bodyswap_default",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "Default",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1122,
+    "id": "bodyswap_opposite",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "Opposite",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1123,
+    "id": "bodyswap_q",
+    "category": "bodyswap",
+    "width_budget": null,
+    "eng": "?????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2267,
+    "id": "cardBattleTheme_cardia",
+    "category": "cardBattleTheme",
+    "width_budget": null,
+    "eng": "celestial plane",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2268,
+    "id": "cardBattleTitle",
+    "category": "cardBattleTitle",
+    "width_budget": null,
+    "eng": "-JOUSTUS FREE PLAY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2263,
+    "id": "cardLibraryComplete_name",
+    "category": "cardLibraryComplete",
+    "width_budget": null,
+    "eng": "All Cards Collected!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2264,
+    "id": "cardLibraryComplete_desc",
+    "category": "cardLibraryComplete",
+    "width_budget": null,
+    "eng": "You've collected every single <f cn=jst>Joustus</f> card! head to the bow of The Glidewing - a little surprise has been arranged in your honor.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2265,
+    "id": "cardReclaimAll_name",
+    "category": "cardReclaimAll",
+    "width_budget": null,
+    "eng": "Reclaim All",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2266,
+    "id": "cardReclaimAll_desc",
+    "category": "cardReclaimAll",
+    "width_budget": null,
+    "eng": "Reclaim all lost cards.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2251,
+    "id": "carddeck_name",
+    "category": "carddeck",
+    "width_budget": null,
+    "eng": "<f cn=jst>Joustus</f> Deck",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2252,
+    "id": "carddeck_desc",
+    "category": "carddeck",
+    "width_budget": null,
+    "eng": "A starter deck of <f cn=jst>Joustus</f> cards. Finally, your card quest can begin! ",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2254,
+    "id": "carddeckbuilder_name",
+    "category": "carddeckbuilder",
+    "width_budget": null,
+    "eng": "Deck Builder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2255,
+    "id": "carddeckbuilder_desc",
+    "category": "carddeckbuilder",
+    "width_budget": null,
+    "eng": "edit your deck.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2256,
+    "id": "carddeckbuilder_action",
+    "category": "carddeckbuilder",
+    "width_budget": null,
+    "eng": "Edit: <b menuaction=buttonA>",
+    "tags_signature": [
+      "<b menuaction=buttonA>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2257,
+    "id": "cardguide_action",
+    "category": "cardguide",
+    "width_budget": null,
+    "eng": "View: <b menuaction=buttonA>",
+    "tags_signature": [
+      "<b menuaction=buttonA>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2261,
+    "id": "cardshop_owner",
+    "category": "cardshop",
+    "width_budget": null,
+    "eng": "Owner: <b menuaction=select>",
+    "tags_signature": [
+      "<b menuaction=select>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2262,
+    "id": "cardshop_card",
+    "category": "cardshop",
+    "width_budget": null,
+    "eng": "Card: <b menuaction=select>",
+    "tags_signature": [
+      "<b menuaction=select>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 445,
+    "id": "cchallenge_intro_spk",
+    "category": "cchallenge",
+    "width_budget": null,
+    "eng": "-ESCAPE!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 400,
+    "id": "chalice_healthmagic_name",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Ichor of Renewal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 401,
+    "id": "chalice_healthmagic_desc",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Refills all <f cn=red>health</f> and <f cn=blue>magic</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 402,
+    "id": "chalice_healthmagic_prompt",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Refills all <f cn=red>health</f> and <f cn=blue>magic</f>. Popular with adventurers!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 403,
+    "id": "chalice_invincible_name",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Ichor of Boldness",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 404,
+    "id": "chalice_invincible_desc",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Become invincible for 10 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 405,
+    "id": "chalice_invincible_prompt",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Become invincible for 10 seconds. Great for those tough spots!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 406,
+    "id": "chalice_celerity_name",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Ichor of Fortune",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 407,
+    "id": "chalice_celerity_desc",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Absorb nearby treasure for 60 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 408,
+    "id": "chalice_celerity_prompt",
+    "category": "chalice",
+    "width_budget": null,
+    "eng": "Absorb nearby treasure for 60 seconds... Even through walls!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 458,
+    "id": "challenge_failure",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Miss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 459,
+    "id": "challenge_clear",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Challenge Clear!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 460,
+    "id": "challenge_intro_gold",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-COLLECT %i GOLD-",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 461,
+    "id": "challenge_intro_defeat",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-DEFEAT ALL ENEMIES-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 462,
+    "id": "challenge_intro_boss",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-DEFEAT THE BOSS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 463,
+    "id": "challenge_intro_goal",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-REACH THE GOAL-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 464,
+    "id": "challenge_intro_survive",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-SURVIVE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 465,
+    "id": "challenge_intro_youwin",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-YOU WIN-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 466,
+    "id": "challenge_intro_rivalwin",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-RIVAL WINS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 467,
+    "id": "challenge_intro_draw",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-DRAW-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 468,
+    "id": "challenge_intro_timeup",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-TIME'S UP-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 469,
+    "id": "challenge_intro_over",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-MATCH OVER-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 470,
+    "id": "challenge_intro_recorddone",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-RECORDING COMPLETE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 471,
+    "id": "challenge_intro_viewdone",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-VIEWING COMPLETE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 472,
+    "id": "challenge_intro_goodluck",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "GOOD LUCK!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 473,
+    "id": "challenge_intro_youwinmatch",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-YOU WIN THE MATCH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 474,
+    "id": "challenge_intro_rivalwinmatch",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-RIVAL WINS THE MATCH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 475,
+    "id": "challenge_intro_stalemate",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-STALEMATE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 476,
+    "id": "challenge_complete",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-CHALLENGE COMPLETE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 477,
+    "id": "challenge_01",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dagger Dash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 478,
+    "id": "challenge_01_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "master the Propeller Dagger to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 479,
+    "id": "challenge_02",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Double Bubble",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 480,
+    "id": "challenge_02_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "stay atop the rising tide of bubbles!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 481,
+    "id": "challenge_03",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Super Jump Scourge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 482,
+    "id": "challenge_03_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Stay low! <f cn=sk>shovel knight</f>'s jump and bounce height is out of control!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 483,
+    "id": "challenge_04",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dirt Clod Dive",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 484,
+    "id": "challenge_04_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Bounce off those dirt clods to victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 485,
+    "id": "challenge_05",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Tick Tock Tower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 486,
+    "id": "challenge_05_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Prevail on a crazy elevator ride without swinging the shovel!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 487,
+    "id": "challenge_06",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Extendo Retracto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 488,
+    "id": "challenge_06_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "cleverly use the phase locket to help your timing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 489,
+    "id": "challenge_07",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Birder Herder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 490,
+    "id": "challenge_07_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Collect the gold while avoiding those unpredictable birders!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 491,
+    "id": "challenge_08",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Storms a Brewing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 492,
+    "id": "challenge_08_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat two Wizards and one Air knight with low health!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 493,
+    "id": "challenge_09",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Skull Mania",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 494,
+    "id": "challenge_09_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Reach the goal...but don't forget the skull!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 495,
+    "id": "challenge_10",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Anchors Aweigh",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 496,
+    "id": "challenge_10_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "survive an endless onslaught of propeller rats!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 497,
+    "id": "challenge_11",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Gooey Gears",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 498,
+    "id": "challenge_11_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "use the gear, and you're in the clear!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 499,
+    "id": "challenge_12",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Chunder Dragon",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 500,
+    "id": "challenge_12_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "make your way to the goal on a stream of rainbows!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 501,
+    "id": "challenge_13",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Hot Hot Hot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 502,
+    "id": "challenge_13_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Keep your cool while avoiding the lava!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 503,
+    "id": "challenge_14",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Water Tower Climb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 504,
+    "id": "challenge_14_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Reach the top of this water shaft!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 505,
+    "id": "challenge_15",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Pugilist's Plunge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 506,
+    "id": "challenge_15_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "traverse the submerged airship with the Dust Knuckles!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 507,
+    "id": "challenge_16",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Unarmed Ascent",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 508,
+    "id": "challenge_16_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Climb to the top without swinging the shovel!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 509,
+    "id": "challenge_17",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Hyper Trowel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 510,
+    "id": "challenge_17_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Reach the goal in a world where time moves twice as fast!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 511,
+    "id": "challenge_18",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Cog Bounce Chaos",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 512,
+    "id": "challenge_18_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "shovel your way through the gear onslaught!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 513,
+    "id": "challenge_19",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dragon Chase Race",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 514,
+    "id": "challenge_19_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "bounce on your divedrake pals to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 515,
+    "id": "challenge_20",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat and Conquer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 516,
+    "id": "challenge_20_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat the birders and make sure to grab the cash to win!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 517,
+    "id": "challenge_21",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Ladder Leaper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 518,
+    "id": "challenge_21_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Quickly bomb burst from ladder to ladder!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 519,
+    "id": "challenge_22",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Grave Robber",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 520,
+    "id": "challenge_22_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Grab all of the gems using only your spin bomb burst!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 521,
+    "id": "challenge_23",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Fleet Flight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 522,
+    "id": "challenge_23_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "collect all the treasure, but don't stop!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 523,
+    "id": "challenge_24",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Vats all, Folks!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 524,
+    "id": "challenge_24_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Low Magic, Vat Arcana only, and no stopping! Can you reach the goal?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 525,
+    "id": "challenge_25",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Cluster Bomb Clamber",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 526,
+    "id": "challenge_25_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat all the enemies before the time runs out!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 527,
+    "id": "challenge_26",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Gear Grinder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 528,
+    "id": "challenge_26_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Collect all treasure before the clock counts down!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 529,
+    "id": "challenge_27",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Missile Ride Mayhem",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 530,
+    "id": "challenge_27_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat all the enemies while hopping from missile to missile!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 531,
+    "id": "challenge_28",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Scrollin' In The Rain",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 532,
+    "id": "challenge_28_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "brave battles, rain, and darkness!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 533,
+    "id": "challenge_29",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Pitch'em and Switch'em",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 534,
+    "id": "challenge_29_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the Float Casing to hit switches and reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 535,
+    "id": "challenge_30",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Peacetime Climb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 536,
+    "id": "challenge_30_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Weave between gears and gizmos until you reach the top!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 537,
+    "id": "challenge_amiibo_01",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Diving Dash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 538,
+    "id": "challenge_amiibo_01_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Blink Dash through the Iron Whale quickly without swinging the shovel blade!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 539,
+    "id": "challenge_amiibo_02",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Anchor Management",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 540,
+    "id": "challenge_amiibo_02_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Collect gold by mastering the Tow Anchor!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 541,
+    "id": "challenge_amiibo_03",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Bomb Burst Bounce",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 542,
+    "id": "challenge_amiibo_03_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Bomb Burst over the gaps and Shovel Drop to the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 543,
+    "id": "challenge_amiibo_04",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Log Toggler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 544,
+    "id": "challenge_amiibo_04_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "use your flare wand and shovel blade to switch things up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 545,
+    "id": "challenge_amiibo_05",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Shadow Boxing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 546,
+    "id": "challenge_amiibo_05_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat all enemies with the help of the Shadow Knight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 547,
+    "id": "challenge_amiibo_06",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "goo boogaloo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 548,
+    "id": "challenge_amiibo_06_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "collect gold using only the goo garment and bomb burst!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 549,
+    "id": "challenge_amiibo_07",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Zap 'n' Flap",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 550,
+    "id": "challenge_amiibo_07_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Make your way through this puzzling labyrinth.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 551,
+    "id": "challenge_amiibo_08",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Fly Fission",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 552,
+    "id": "challenge_amiibo_08_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Collect all the gems while avoiding lunkeroth!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 553,
+    "id": "challenge_amiibo_09",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Tectonic Plains",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 554,
+    "id": "challenge_amiibo_09_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Survive while avoiding an onslaught of sine daggers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 555,
+    "id": "challenge_amiibo_10",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Plague Invaders",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 556,
+    "id": "challenge_amiibo_10_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the bullet burst to defeat the encroaching Flareys!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 557,
+    "id": "challenge_amiibo_11",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Leaping Lanterns",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 558,
+    "id": "challenge_amiibo_11_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dash slash your way across a chasm of lanterns to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 559,
+    "id": "challenge_amiibo_12",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "money mirror",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 560,
+    "id": "challenge_amiibo_12_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Collect the gold by using the Shadow Mirror!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 561,
+    "id": "challenge_amiibo_13",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "hover plume havoc",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 562,
+    "id": "challenge_amiibo_13_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the hover plume to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 563,
+    "id": "challenge_amiibo_14",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Ring around the Birder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 564,
+    "id": "challenge_amiibo_14_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "use the chronos coin to collect all the gold while avoiding the birders.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 565,
+    "id": "challenge_amiibo_15",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Axolongl Ascent",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 566,
+    "id": "challenge_amiibo_15_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Climb the axolongl procession to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 567,
+    "id": "challenge_amiibo_16",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Air to the Thrown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 568,
+    "id": "challenge_amiibo_16_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Collect all treasure before the clock counts down!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 569,
+    "id": "challenge_amiibo_17",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Get Rich Quick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 570,
+    "id": "challenge_amiibo_17_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the lightweight plate to grab the gems quickly!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 571,
+    "id": "challenge_amiibo_18",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "whirl lord",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 572,
+    "id": "challenge_amiibo_18_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "grab all the gems through the walls!\nupgrade: wealth whirl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 573,
+    "id": "challenge_amiibo_19",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dirt Clod Bash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 574,
+    "id": "challenge_amiibo_19_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "bash against those dirt clods to victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 575,
+    "id": "challenge_amiibo_20",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Saber Survival",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 576,
+    "id": "challenge_amiibo_20_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the scorching saber to survive !",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 577,
+    "id": "challenge_coop_amiibo_01",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Delving Duo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 578,
+    "id": "challenge_coop_amiibo_01_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Work together to navigate a dangerous dirt maze!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 579,
+    "id": "challenge_coop_amiibo_02",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Switch Hitters",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 580,
+    "id": "challenge_coop_amiibo_02_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Stand on Switches to open up new paths for your partner!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 581,
+    "id": "challenge_coop_amiibo_03",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Alternating Arsenal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 582,
+    "id": "challenge_coop_amiibo_03_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the Propeller Dagger and Dust Knuckles in tandem!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 583,
+    "id": "challenge_coop_amiibo_04",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Tandem Travels",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 584,
+    "id": "challenge_coop_amiibo_04_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Stick together and move quickly to survive!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 585,
+    "id": "challenge_coop_amiibo_05",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dead Weight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 586,
+    "id": "challenge_coop_amiibo_05_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Throw your weight around and rise to the occasion!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 587,
+    "id": "challenge_kingSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: King Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 588,
+    "id": "challenge_kingSK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 589,
+    "id": "challenge_specterSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Specter Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 590,
+    "id": "challenge_plagueSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Plague Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 591,
+    "id": "challenge_plaguePK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Plague of Shadows",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 592,
+    "id": "challenge_shovelPK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Shovel Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 593,
+    "id": "challenge_treasureSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Treasure knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 594,
+    "id": "challenge_moleSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Mole Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 595,
+    "id": "challenge_moleSK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit!!\nUpgrade: Charge Handle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 596,
+    "id": "challenge_tinkerSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Tinker Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 597,
+    "id": "challenge_propellerSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Propeller Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 598,
+    "id": "challenge_propellerSK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit!!\nUpgrades: Charge Handle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 599,
+    "id": "challenge_polarSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Polar Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 600,
+    "id": "challenge_blackKnightSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Black Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 601,
+    "id": "challenge_enchantressSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Enchantress",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 602,
+    "id": "challenge_remnantSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Remnant of Fate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 603,
+    "id": "challenge_remnantPK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Corrupted Essence",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 604,
+    "id": "challenge_reizeSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Reize",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

@@ -1,0 +1,318 @@
+{
+  "summary": {
+    "total_files": 30,
+    "total_rows": 6354,
+    "non_empty_eng": 6347,
+    "pretranslated_ukr": 307,
+    "remaining_to_translate": 6040
+  },
+  "waves": {
+    "wave1": {
+      "files": 6,
+      "total_rows": 1280,
+      "non_empty_eng": 1279,
+      "pretranslated_ukr": 307,
+      "remaining_to_translate": 972
+    },
+    "wave2": {
+      "files": 6,
+      "total_rows": 1159,
+      "non_empty_eng": 1158,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 1158
+    },
+    "wave3": {
+      "files": 6,
+      "total_rows": 1319,
+      "non_empty_eng": 1317,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 1317
+    },
+    "wave4": {
+      "files": 5,
+      "total_rows": 1043,
+      "non_empty_eng": 1043,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 1043
+    },
+    "wave5": {
+      "files": 7,
+      "total_rows": 1553,
+      "non_empty_eng": 1550,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 1550
+    }
+  },
+  "files": [
+    {
+      "wave": "wave1",
+      "file": "wave1/speakers.json",
+      "kind": "speakers",
+      "total_rows": 222,
+      "non_empty_eng": 222,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 222
+    },
+    {
+      "wave": "wave1",
+      "file": "wave1/menus_nav_01.json",
+      "kind": "menus",
+      "total_rows": 260,
+      "non_empty_eng": 260,
+      "pretranslated_ukr": 260,
+      "remaining_to_translate": 0
+    },
+    {
+      "wave": "wave1",
+      "file": "wave1/menus_nav_02.json",
+      "kind": "menus",
+      "total_rows": 47,
+      "non_empty_eng": 47,
+      "pretranslated_ukr": 47,
+      "remaining_to_translate": 0
+    },
+    {
+      "wave": "wave1",
+      "file": "wave1/dialogue_soh_01.json",
+      "kind": "dialogue",
+      "total_rows": 267,
+      "non_empty_eng": 267,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 267
+    },
+    {
+      "wave": "wave1",
+      "file": "wave1/dialogue_soh_02.json",
+      "kind": "dialogue",
+      "total_rows": 255,
+      "non_empty_eng": 254,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 254
+    },
+    {
+      "wave": "wave1",
+      "file": "wave1/dialogue_soh_03.json",
+      "kind": "dialogue",
+      "total_rows": 229,
+      "non_empty_eng": 229,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 229
+    },
+    {
+      "wave": "wave2",
+      "file": "wave2/dialogue_plk_01.json",
+      "kind": "dialogue",
+      "total_rows": 251,
+      "non_empty_eng": 251,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 251
+    },
+    {
+      "wave": "wave2",
+      "file": "wave2/dialogue_plk_02.json",
+      "kind": "dialogue",
+      "total_rows": 254,
+      "non_empty_eng": 254,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 254
+    },
+    {
+      "wave": "wave2",
+      "file": "wave2/dialogue_plk_03.json",
+      "kind": "dialogue",
+      "total_rows": 11,
+      "non_empty_eng": 11,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 11
+    },
+    {
+      "wave": "wave2",
+      "file": "wave2/dialogue_spk_01.json",
+      "kind": "dialogue",
+      "total_rows": 222,
+      "non_empty_eng": 222,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 222
+    },
+    {
+      "wave": "wave2",
+      "file": "wave2/dialogue_spk_02.json",
+      "kind": "dialogue",
+      "total_rows": 198,
+      "non_empty_eng": 198,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 198
+    },
+    {
+      "wave": "wave2",
+      "file": "wave2/menus_equipment_01.json",
+      "kind": "menus",
+      "total_rows": 223,
+      "non_empty_eng": 222,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 222
+    },
+    {
+      "wave": "wave3",
+      "file": "wave3/dialogue_kk_01.json",
+      "kind": "dialogue",
+      "total_rows": 242,
+      "non_empty_eng": 241,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 241
+    },
+    {
+      "wave": "wave3",
+      "file": "wave3/dialogue_kk_02.json",
+      "kind": "dialogue",
+      "total_rows": 243,
+      "non_empty_eng": 242,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 242
+    },
+    {
+      "wave": "wave3",
+      "file": "wave3/dialogue_kk_03.json",
+      "kind": "dialogue",
+      "total_rows": 242,
+      "non_empty_eng": 242,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 242
+    },
+    {
+      "wave": "wave3",
+      "file": "wave3/dialogue_kk_04.json",
+      "kind": "dialogue",
+      "total_rows": 201,
+      "non_empty_eng": 201,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 201
+    },
+    {
+      "wave": "wave3",
+      "file": "wave3/menus_koc_01.json",
+      "kind": "menus",
+      "total_rows": 220,
+      "non_empty_eng": 220,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 220
+    },
+    {
+      "wave": "wave3",
+      "file": "wave3/menus_koc_02.json",
+      "kind": "menus",
+      "total_rows": 171,
+      "non_empty_eng": 171,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 171
+    },
+    {
+      "wave": "wave4",
+      "file": "wave4/dialogue_def_01.json",
+      "kind": "dialogue",
+      "total_rows": 204,
+      "non_empty_eng": 204,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 204
+    },
+    {
+      "wave": "wave4",
+      "file": "wave4/dialogue_def_02.json",
+      "kind": "dialogue",
+      "total_rows": 103,
+      "non_empty_eng": 103,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 103
+    },
+    {
+      "wave": "wave4",
+      "file": "wave4/menus_battle_01.json",
+      "kind": "menus",
+      "total_rows": 250,
+      "non_empty_eng": 250,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 250
+    },
+    {
+      "wave": "wave4",
+      "file": "wave4/menus_battle_02.json",
+      "kind": "menus",
+      "total_rows": 250,
+      "non_empty_eng": 250,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 250
+    },
+    {
+      "wave": "wave4",
+      "file": "wave4/menus_battle_03.json",
+      "kind": "menus",
+      "total_rows": 236,
+      "non_empty_eng": 236,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 236
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/menus_misc_01.json",
+      "kind": "menus",
+      "total_rows": 255,
+      "non_empty_eng": 255,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 255
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/menus_misc_02.json",
+      "kind": "menus",
+      "total_rows": 255,
+      "non_empty_eng": 255,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 255
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/menus_misc_03.json",
+      "kind": "menus",
+      "total_rows": 255,
+      "non_empty_eng": 253,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 253
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/menus_misc_04.json",
+      "kind": "menus",
+      "total_rows": 255,
+      "non_empty_eng": 255,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 255
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/menus_misc_05.json",
+      "kind": "menus",
+      "total_rows": 255,
+      "non_empty_eng": 254,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 254
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/menus_misc_06.json",
+      "kind": "menus",
+      "total_rows": 229,
+      "non_empty_eng": 229,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 229
+    },
+    {
+      "wave": "wave5",
+      "file": "wave5/credits.json",
+      "kind": "credits",
+      "total_rows": 49,
+      "non_empty_eng": 49,
+      "pretranslated_ukr": 0,
+      "remaining_to_translate": 49
+    }
+  ]
+}

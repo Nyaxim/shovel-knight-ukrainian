@@ -1,0 +1,1778 @@
+[
+  {
+    "row": 1,
+    "id": "ID1",
+    "speaker": "Player",
+    "gender": "M",
+    "eng": "<f cn=sk>Shovel Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 2,
+    "id": "ID2",
+    "speaker": "Player",
+    "gender": "F",
+    "eng": "<f cn=sk>Shovel Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 3,
+    "id": "ID3",
+    "speaker": "Player",
+    "gender": "M",
+    "eng": "<f cn=prk>Propeller Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 4,
+    "id": "ID4",
+    "speaker": "PrK",
+    "gender": "M",
+    "eng": "<f cn=prk>Propeller Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 5,
+    "id": "ID5",
+    "speaker": "BK",
+    "gender": "?",
+    "eng": "<f cn=bk>Black Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 6,
+    "id": "ID6",
+    "speaker": "TiK",
+    "gender": "M",
+    "eng": "<f cn=tik>Tinker Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 7,
+    "id": "ID7",
+    "speaker": "KK",
+    "gender": "M",
+    "eng": "<f cn=kk>King Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 8,
+    "id": "ID8",
+    "speaker": "PoK",
+    "gender": "M",
+    "eng": "<f cn=pok>Polar Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 9,
+    "id": "ID9",
+    "speaker": "TrK",
+    "gender": "M",
+    "eng": "<f cn=trk>Treasure Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 10,
+    "id": "ID10",
+    "speaker": "MK",
+    "gender": "M",
+    "eng": "<f cn=mk>Mole Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 11,
+    "id": "ID11",
+    "speaker": "PlK",
+    "gender": "M",
+    "eng": "<f cn=plk>Plague Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 12,
+    "id": "ID12",
+    "speaker": "SpK",
+    "gender": "M",
+    "eng": "<f cn=spk>Specter Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 13,
+    "id": "ID13",
+    "speaker": "E",
+    "gender": "F",
+    "eng": "<f cn=en>The Enchantress</f>",
+    "ukr": ""
+  },
+  {
+    "row": 14,
+    "id": "ID14",
+    "speaker": "ShK",
+    "gender": "F",
+    "eng": "<f cn=shk>Shield Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 15,
+    "id": "ID15",
+    "speaker": "NPC_A",
+    "gender": "M",
+    "eng": "Adventurer",
+    "ukr": ""
+  },
+  {
+    "row": 16,
+    "id": "ID16",
+    "speaker": "NPC_S",
+    "gender": "M",
+    "eng": "Scholar",
+    "ukr": ""
+  },
+  {
+    "row": 17,
+    "id": "ID17",
+    "speaker": "NPC_M",
+    "gender": "F",
+    "eng": "Maiden",
+    "ukr": ""
+  },
+  {
+    "row": 18,
+    "id": "ID18",
+    "speaker": "NPC_BF",
+    "gender": "M",
+    "eng": "Bag Fellow",
+    "ukr": ""
+  },
+  {
+    "row": 19,
+    "id": "ID19",
+    "speaker": "NPC_PL",
+    "gender": "F",
+    "eng": "Peasant Lady",
+    "ukr": ""
+  },
+  {
+    "row": 20,
+    "id": "ID20",
+    "speaker": "NPC_P",
+    "gender": "F",
+    "eng": "Princess",
+    "ukr": ""
+  },
+  {
+    "row": 21,
+    "id": "ID21",
+    "speaker": "NPC_FISH",
+    "gender": "M",
+    "eng": "Troupple",
+    "ukr": ""
+  },
+  {
+    "row": 22,
+    "id": "ID22",
+    "speaker": "Zubaz",
+    "gender": "M",
+    "eng": "<f cn=tik>Baz</f>",
+    "ukr": ""
+  },
+  {
+    "row": 23,
+    "id": "ID23",
+    "speaker": "Bolt",
+    "gender": "M",
+    "eng": "<f cn=blue>Phantom Striker</f>",
+    "ukr": ""
+  },
+  {
+    "row": 24,
+    "id": "ID24",
+    "speaker": "Reize",
+    "gender": "M",
+    "eng": "<f cn=red>Reize</f>",
+    "ukr": ""
+  },
+  {
+    "row": 25,
+    "id": "ID25",
+    "speaker": "Hat",
+    "gender": "M",
+    "eng": "<f cn=yellow>Mr. Hat</f>",
+    "ukr": ""
+  },
+  {
+    "row": 26,
+    "id": "ID26",
+    "speaker": "Passmaster",
+    "gender": "M",
+    "eng": "Passmaster",
+    "ukr": ""
+  },
+  {
+    "row": 27,
+    "id": "ID27",
+    "speaker": "NPC_barrelGuy",
+    "gender": "M",
+    "eng": "Barrel Carrier",
+    "ukr": ""
+  },
+  {
+    "row": 28,
+    "id": "ID28",
+    "speaker": "NPC_peacock",
+    "gender": "M",
+    "eng": "Peacock Gent",
+    "ukr": ""
+  },
+  {
+    "row": 29,
+    "id": "ID29",
+    "speaker": "NPC_king",
+    "gender": "M",
+    "eng": "Deposed King",
+    "ukr": ""
+  },
+  {
+    "row": 30,
+    "id": "ID30",
+    "speaker": "NPC_hoopKid",
+    "gender": "F",
+    "eng": "Hoop Kid",
+    "ukr": ""
+  },
+  {
+    "row": 31,
+    "id": "ID31",
+    "speaker": "NPC_hedgeFarmer",
+    "gender": "M",
+    "eng": "Hedge Farmer",
+    "ukr": ""
+  },
+  {
+    "row": 32,
+    "id": "ID32",
+    "speaker": "NPC_playKid",
+    "gender": "M",
+    "eng": "Playing Kid",
+    "ukr": ""
+  },
+  {
+    "row": 33,
+    "id": "ID33",
+    "speaker": "NPC_deerLady",
+    "gender": "F",
+    "eng": "Deer Lady",
+    "ukr": ""
+  },
+  {
+    "row": 34,
+    "id": "ID34",
+    "speaker": "NPC_ladyKnight",
+    "gender": "F",
+    "eng": "Lady Knight",
+    "ukr": ""
+  },
+  {
+    "row": 35,
+    "id": "ID35",
+    "speaker": "NPC_pippin",
+    "gender": "M",
+    "eng": "Villager",
+    "ukr": ""
+  },
+  {
+    "row": 36,
+    "id": "ID36",
+    "speaker": "NPC_hank",
+    "gender": "M",
+    "eng": "Villager",
+    "ukr": ""
+  },
+  {
+    "row": 37,
+    "id": "ID37",
+    "speaker": "NPC_horseGuy",
+    "gender": "M",
+    "eng": "Horse Adventurer",
+    "ukr": ""
+  },
+  {
+    "row": 38,
+    "id": "ID38",
+    "speaker": "NPC_mushroom",
+    "gender": "F",
+    "eng": "Gatherer",
+    "ukr": ""
+  },
+  {
+    "row": 39,
+    "id": "ID39",
+    "speaker": "NPC_clergy",
+    "gender": "F",
+    "eng": "<f cn=mona>Mona</f>",
+    "ukr": ""
+  },
+  {
+    "row": 40,
+    "id": "ID40",
+    "speaker": "NPC_axol",
+    "gender": "M",
+    "eng": "Axol",
+    "ukr": ""
+  },
+  {
+    "row": 41,
+    "id": "ID41",
+    "speaker": "NPC_shoresman",
+    "gender": "M",
+    "eng": "Fisherman",
+    "ukr": ""
+  },
+  {
+    "row": 42,
+    "id": "ID42",
+    "speaker": "NPC_dancer",
+    "gender": "F",
+    "eng": "Dancer",
+    "ukr": ""
+  },
+  {
+    "row": 43,
+    "id": "ID43",
+    "speaker": "NPC_goatician",
+    "gender": "M",
+    "eng": "<f cn=tik>Goatician</f>",
+    "ukr": ""
+  },
+  {
+    "row": 44,
+    "id": "ID44",
+    "speaker": "NPC_healthGuy",
+    "gender": "M",
+    "eng": "<f cn=red>Gastronomer</f>",
+    "ukr": ""
+  },
+  {
+    "row": 45,
+    "id": "ID45",
+    "speaker": "NPC_magicGuy",
+    "gender": "F",
+    "eng": "<f cn=blue>Magicist</f>",
+    "ukr": ""
+  },
+  {
+    "row": 46,
+    "id": "ID46",
+    "speaker": "NPC_grandmaSwamp",
+    "gender": "F",
+    "eng": "Grandma Swamp",
+    "ukr": ""
+  },
+  {
+    "row": 47,
+    "id": "ID47",
+    "speaker": "NPC_punGuy",
+    "gender": "M",
+    "eng": "Croaker",
+    "ukr": ""
+  },
+  {
+    "row": 48,
+    "id": "ID48",
+    "speaker": "NPC_miner",
+    "gender": "M",
+    "eng": "Miner",
+    "ukr": ""
+  },
+  {
+    "row": 49,
+    "id": "ID49",
+    "speaker": "NPC_trouppleGuy",
+    "gender": "M",
+    "eng": "<f cn=red>Troupple Acolyte</f>",
+    "ukr": ""
+  },
+  {
+    "row": 50,
+    "id": "ID50",
+    "speaker": "NPC_norseman",
+    "gender": "M",
+    "eng": "Leo",
+    "ukr": ""
+  },
+  {
+    "row": 51,
+    "id": "ID51",
+    "speaker": "NPC_roosterGent",
+    "gender": "M",
+    "eng": "Rooster Gent",
+    "ukr": ""
+  },
+  {
+    "row": 52,
+    "id": "ID52",
+    "speaker": "NPC_marySweets",
+    "gender": "F",
+    "eng": "Mary Sweets",
+    "ukr": ""
+  },
+  {
+    "row": 53,
+    "id": "ID53",
+    "speaker": "NPC_yoppler",
+    "gender": "M",
+    "eng": "Yoppler",
+    "ukr": ""
+  },
+  {
+    "row": 54,
+    "id": "ID54",
+    "speaker": "NPC_robot",
+    "gender": "?",
+    "eng": "automaton",
+    "ukr": ""
+  },
+  {
+    "row": 55,
+    "id": "ID55",
+    "speaker": "NPC_barkeep",
+    "gender": "F",
+    "eng": "juice maid",
+    "ukr": ""
+  },
+  {
+    "row": 56,
+    "id": "ID56",
+    "speaker": "NPC_molly",
+    "gender": "F",
+    "eng": "Molly",
+    "ukr": ""
+  },
+  {
+    "row": 57,
+    "id": "ID57",
+    "speaker": "NPC_farrells",
+    "gender": "M",
+    "eng": "Farrels",
+    "ukr": ""
+  },
+  {
+    "row": 58,
+    "id": "ID58",
+    "speaker": "NPC_tim",
+    "gender": "M",
+    "eng": "Grizzled Seer",
+    "ukr": ""
+  },
+  {
+    "row": 59,
+    "id": "ID59",
+    "speaker": "NPC_waterGal",
+    "gender": "F",
+    "eng": "water carrier",
+    "ukr": ""
+  },
+  {
+    "row": 60,
+    "id": "ID60",
+    "speaker": "NPC_bard",
+    "gender": "M",
+    "eng": "<f cn=orange>Bard</f>",
+    "ukr": ""
+  },
+  {
+    "row": 61,
+    "id": "ID61",
+    "speaker": "NPC_ballooner",
+    "gender": "M",
+    "eng": "airship Enthusiast",
+    "ukr": ""
+  },
+  {
+    "row": 62,
+    "id": "ID62",
+    "speaker": "NPC_armorer",
+    "gender": "M",
+    "eng": "<f cn=red>Armorer</f>",
+    "ukr": ""
+  },
+  {
+    "row": 63,
+    "id": "ID63",
+    "speaker": "NPC_shovelSmith",
+    "gender": "M",
+    "eng": "<f cn=green>Shovel Smith</f>",
+    "ukr": ""
+  },
+  {
+    "row": 64,
+    "id": "ID64",
+    "speaker": "NPC_relicGuy",
+    "gender": "M",
+    "eng": "<f cn=blue>Chester</f>",
+    "ukr": ""
+  },
+  {
+    "row": 65,
+    "id": "ID65",
+    "speaker": "NPC_flowerDolly",
+    "gender": "F",
+    "eng": "Dolly",
+    "ukr": ""
+  },
+  {
+    "row": 66,
+    "id": "ID66",
+    "speaker": "NPC_genericKnight",
+    "gender": "M",
+    "eng": "Knight",
+    "ukr": ""
+  },
+  {
+    "row": 67,
+    "id": "ID67",
+    "speaker": "NPC_museumPatron",
+    "gender": "M",
+    "eng": "Patron",
+    "ukr": ""
+  },
+  {
+    "row": 68,
+    "id": "ID68",
+    "speaker": "NPC_culturedPerson",
+    "gender": "M",
+    "eng": "Cultured Fellow",
+    "ukr": ""
+  },
+  {
+    "row": 69,
+    "id": "ID69",
+    "speaker": "NPC_museumGuard",
+    "gender": "M",
+    "eng": "Ticketer",
+    "ukr": ""
+  },
+  {
+    "row": 70,
+    "id": "ID70",
+    "speaker": "NPC_trouppleKing",
+    "gender": "M",
+    "eng": "<f cn=red>Troupple King</f>",
+    "ukr": ""
+  },
+  {
+    "row": 71,
+    "id": "ID71",
+    "speaker": "NPC_toader",
+    "gender": "M",
+    "eng": "<f cn=green>Toader</f>",
+    "ukr": ""
+  },
+  {
+    "row": 72,
+    "id": "ID72",
+    "speaker": "NPC_armorGoat",
+    "gender": "M",
+    "eng": "<f cn=orange>Goatarmorer</f>",
+    "ukr": ""
+  },
+  {
+    "row": 73,
+    "id": "ID73",
+    "speaker": "NPC_fishHead",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 74,
+    "id": "ID74",
+    "speaker": "NPC_wallace",
+    "gender": "M",
+    "eng": "Wallace",
+    "ukr": ""
+  },
+  {
+    "row": 75,
+    "id": "ID75",
+    "speaker": "Player",
+    "gender": "M",
+    "eng": "<f cn=plk>Plague Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 76,
+    "id": "ID76",
+    "speaker": "Player",
+    "gender": "M",
+    "eng": "<f cn=spk>Specter Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 77,
+    "id": "ID77",
+    "speaker": "Player",
+    "gender": "M",
+    "eng": "<f cn=kk>King Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 78,
+    "id": "ID78",
+    "speaker": "ShoK",
+    "gender": "M",
+    "eng": "<f cn=sk>Shovel Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 79,
+    "id": "ID79",
+    "speaker": "NPC_Mona",
+    "gender": "F",
+    "eng": "<f cn=mona>Mona</f>",
+    "ukr": ""
+  },
+  {
+    "row": 80,
+    "id": "ID80",
+    "speaker": "NPC_plagueMinion",
+    "gender": "M",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 81,
+    "id": "ID81",
+    "speaker": "NPC_plagueMinionAlt",
+    "gender": "M",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 82,
+    "id": "ID82",
+    "speaker": "NPC_plagueMinionBook",
+    "gender": "M",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 83,
+    "id": "ID83",
+    "speaker": "NPC_plagueMinionGirl",
+    "gender": "F",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 84,
+    "id": "ID84",
+    "speaker": "NPC_plagueMinionFat",
+    "gender": "M",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 85,
+    "id": "ID85",
+    "speaker": "NPC_plagueMinionMail",
+    "gender": "M",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 86,
+    "id": "ID86",
+    "speaker": "NPC_plagueMinionBag",
+    "gender": "M",
+    "eng": "Minion",
+    "ukr": ""
+  },
+  {
+    "row": 87,
+    "id": "ID87",
+    "speaker": "NPC_magicist",
+    "gender": "F",
+    "eng": "<f cn=blue>Magicist</f>",
+    "ukr": ""
+  },
+  {
+    "row": 88,
+    "id": "ID88",
+    "speaker": "NPC_Kratos",
+    "gender": "M",
+    "eng": "<f cn=red>Kratos</f>",
+    "ukr": ""
+  },
+  {
+    "row": 89,
+    "id": "ID89",
+    "speaker": "Kratos",
+    "gender": "M",
+    "eng": "<f cn=red>Kratos</f>",
+    "ukr": ""
+  },
+  {
+    "row": 90,
+    "id": "ID90",
+    "speaker": "KratosMystery",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 91,
+    "id": "ID91",
+    "speaker": "Pimple",
+    "gender": "M",
+    "eng": "<f cn=pimple>Pimple</f>",
+    "ukr": ""
+  },
+  {
+    "row": 92,
+    "id": "ID92",
+    "speaker": "Zitz",
+    "gender": "M",
+    "eng": "<f cn=green>Zitz</f>",
+    "ukr": ""
+  },
+  {
+    "row": 93,
+    "id": "ID93",
+    "speaker": "Rash",
+    "gender": "M",
+    "eng": "<f cn=green>Rash</f>",
+    "ukr": ""
+  },
+  {
+    "row": 94,
+    "id": "ID94",
+    "speaker": "ProfBird",
+    "gender": "M",
+    "eng": "<f cn=orange>Professor T. Bird</f>",
+    "ukr": ""
+  },
+  {
+    "row": 95,
+    "id": "ID95",
+    "speaker": "NPC_hedgePupil",
+    "gender": "M",
+    "eng": "Hedge Pupil",
+    "ukr": ""
+  },
+  {
+    "row": 96,
+    "id": "ID96",
+    "speaker": "Percy",
+    "gender": "M",
+    "eng": "<f cn=blue>Percy</f>",
+    "ukr": ""
+  },
+  {
+    "row": 97,
+    "id": "ID97",
+    "speaker": "NPC_guard",
+    "gender": "M",
+    "eng": "Head Guard",
+    "ukr": ""
+  },
+  {
+    "row": 98,
+    "id": "ID98",
+    "speaker": "NPC_oolong",
+    "gender": "?",
+    "eng": "<f cn=migreen>Oolong</f>",
+    "ukr": ""
+  },
+  {
+    "row": 99,
+    "id": "ID99",
+    "speaker": "GigaPlague",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 101,
+    "id": "ID101",
+    "speaker": "NPC_ironKnight",
+    "gender": "M",
+    "eng": "<f cn=kk>Goldarmor</f>",
+    "ukr": ""
+  },
+  {
+    "row": 102,
+    "id": "ID102",
+    "speaker": "NPC_ironKnightAlt",
+    "gender": "M",
+    "eng": "<f cn=kk>Goldarmor</f>",
+    "ukr": ""
+  },
+  {
+    "row": 103,
+    "id": "ID103",
+    "speaker": "NPC_ironKnightDragon",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 104,
+    "id": "ID104",
+    "speaker": "NPC_cardBard",
+    "gender": "M",
+    "eng": "<f cn=orange>card Bard</f>",
+    "ukr": ""
+  },
+  {
+    "row": 105,
+    "id": "ID105",
+    "speaker": "DarkReize",
+    "gender": "M",
+    "eng": "<f cn=purple>Reize</f>",
+    "ukr": ""
+  },
+  {
+    "row": 106,
+    "id": "ID106",
+    "speaker": "SpecterJ",
+    "gender": "M",
+    "eng": "<f cn=spk>Donovan</f>",
+    "ukr": ""
+  },
+  {
+    "row": 107,
+    "id": "ID107",
+    "speaker": "DonovanSepia",
+    "gender": "M",
+    "eng": "<f cn=red>Donovan</f>",
+    "ukr": ""
+  },
+  {
+    "row": 108,
+    "id": "ID108",
+    "speaker": "SpecterSepia",
+    "gender": "M",
+    "eng": "<f cn=red>Specter Knight</f>",
+    "ukr": ""
+  },
+  {
+    "row": 109,
+    "id": "ID109",
+    "speaker": "Luan",
+    "gender": "M",
+    "eng": "<f cn=red>Luan</f>",
+    "ukr": ""
+  },
+  {
+    "row": 110,
+    "id": "ID110",
+    "speaker": "Manny",
+    "gender": "M",
+    "eng": "<f cn=orange>Manny</f>",
+    "ukr": ""
+  },
+  {
+    "row": 111,
+    "id": "ID111",
+    "speaker": "Manny????",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 112,
+    "id": "ID112",
+    "speaker": "RailRider",
+    "gender": "M",
+    "eng": "<f cn=green>Rail Rider</f>",
+    "ukr": ""
+  },
+  {
+    "row": 113,
+    "id": "ID113",
+    "speaker": "GulperMage",
+    "gender": "M",
+    "eng": "<f cn=purple>Gulper Mage</f>",
+    "ukr": ""
+  },
+  {
+    "row": 114,
+    "id": "ID114",
+    "speaker": "Cogslotter",
+    "gender": "M",
+    "eng": "<f cn=tik>Cogslotter</f>",
+    "ukr": ""
+  },
+  {
+    "row": 115,
+    "id": "ID115",
+    "speaker": "Hoppicles",
+    "gender": "M",
+    "eng": "<f cn=red>Hoppicles</f>",
+    "ukr": ""
+  },
+  {
+    "row": 116,
+    "id": "ID116",
+    "speaker": "Boneclang",
+    "gender": "M",
+    "eng": "<f cn=spk>Boneclang</f>",
+    "ukr": ""
+  },
+  {
+    "row": 117,
+    "id": "ID117",
+    "speaker": "Hoverhaft",
+    "gender": "M",
+    "eng": "<f cn=tik>Hoverhaft</f>",
+    "ukr": ""
+  },
+  {
+    "row": 118,
+    "id": "ID118",
+    "speaker": "SuperSkeleton",
+    "gender": "M",
+    "eng": "<f cn=red>Super Skeleton</f>",
+    "ukr": ""
+  },
+  {
+    "row": 119,
+    "id": "ID119",
+    "speaker": "????",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 120,
+    "id": "ID120",
+    "speaker": "DarkJuiceGuy",
+    "gender": "M",
+    "eng": "<f cn=purple>Creech</f>",
+    "ukr": ""
+  },
+  {
+    "row": 121,
+    "id": "ID121",
+    "speaker": "Birder",
+    "gender": "M",
+    "eng": "<f cn=blue>Birder</f>",
+    "ukr": ""
+  },
+  {
+    "row": 122,
+    "id": "ID122",
+    "speaker": "Wizzem",
+    "gender": "M",
+    "eng": "<f cn=red>Wizzem</f>",
+    "ukr": ""
+  },
+  {
+    "row": 123,
+    "id": "ID123",
+    "speaker": "WizzemAlt",
+    "gender": "M",
+    "eng": "<f cn=red>Wizzem</f>",
+    "ukr": ""
+  },
+  {
+    "row": 124,
+    "id": "ID124",
+    "speaker": "hoverMeanie",
+    "gender": "M",
+    "eng": "<f cn=prk>Hover Meanie</f>",
+    "ukr": ""
+  },
+  {
+    "row": 125,
+    "id": "ID125",
+    "speaker": "KingPridemoor",
+    "gender": "M",
+    "eng": "<f cn=mk>King Pridemoor</f>",
+    "ukr": ""
+  },
+  {
+    "row": 126,
+    "id": "ID126",
+    "speaker": "NPC_darkAcolyte",
+    "gender": "M",
+    "eng": "<f cn=green>Dark Acolyte</f>",
+    "ukr": ""
+  },
+  {
+    "row": 127,
+    "id": "ID127",
+    "speaker": "NPC_Missy",
+    "gender": "F",
+    "eng": "<f cn=green>Missy</f>",
+    "ukr": ""
+  },
+  {
+    "row": 128,
+    "id": "ID128",
+    "speaker": "Varry",
+    "gender": "M",
+    "eng": "<f cn=blue>Legion</f>",
+    "ukr": ""
+  },
+  {
+    "row": 129,
+    "id": "ID129",
+    "speaker": "Varry????",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 130,
+    "id": "ID130",
+    "speaker": "NPC_Skull",
+    "gender": "M",
+    "eng": "<f cn=red>Red</f>",
+    "ukr": ""
+  },
+  {
+    "row": 131,
+    "id": "ID131",
+    "speaker": "EdgeFarmer",
+    "gender": "M",
+    "eng": "<f cn=purple>'edge farmer</f>",
+    "ukr": ""
+  },
+  {
+    "row": 132,
+    "id": "ID132",
+    "speaker": "Mimic",
+    "gender": "M",
+    "eng": "<f cn=orange>Memmec</f>",
+    "ukr": ""
+  },
+  {
+    "row": 133,
+    "id": "ID133",
+    "speaker": "Horace",
+    "gender": "M",
+    "eng": "<f cn=orange>Horace</f>",
+    "ukr": ""
+  },
+  {
+    "row": 134,
+    "id": "ID134",
+    "speaker": "NPC_ghost",
+    "gender": "M",
+    "eng": "<f cn=tik>ghost</f>",
+    "ukr": ""
+  },
+  {
+    "row": 135,
+    "id": "ID135",
+    "speaker": "NPC_tundread",
+    "gender": "M",
+    "eng": "<f cn=pok>Tundread</f>",
+    "ukr": ""
+  },
+  {
+    "row": 136,
+    "id": "ID136",
+    "speaker": "NPC_liquidSamurai",
+    "gender": "M",
+    "eng": "<f cn=purple>Liquid Samurai</f>",
+    "ukr": ""
+  },
+  {
+    "row": 137,
+    "id": "ID137",
+    "speaker": "NPC_liquidSamuraiBlob",
+    "gender": "M",
+    "eng": "<f cn=purple>Liquid Samurai</f>",
+    "ukr": ""
+  },
+  {
+    "row": 138,
+    "id": "ID138",
+    "speaker": "NPC_goldarmor",
+    "gender": "M",
+    "eng": "<f cn=kk>Goldarmor</f>",
+    "ukr": ""
+  },
+  {
+    "row": 139,
+    "id": "ID139",
+    "speaker": "NPC_wizzem",
+    "gender": "M",
+    "eng": "<f cn=en>Wizzem</f>",
+    "ukr": ""
+  },
+  {
+    "row": 140,
+    "id": "ID140",
+    "speaker": "NPC_hoverMeanie",
+    "gender": "M",
+    "eng": "<f cn=prk>Hover Meanie</f>",
+    "ukr": ""
+  },
+  {
+    "row": 141,
+    "id": "ID141",
+    "speaker": "NPC_birder",
+    "gender": "M",
+    "eng": "<f cn=blue>Birder</f>",
+    "ukr": ""
+  },
+  {
+    "row": 142,
+    "id": "ID142",
+    "speaker": "battle_random",
+    "gender": "M",
+    "eng": "<f cn=white>Random</f>",
+    "ukr": ""
+  },
+  {
+    "row": 143,
+    "id": "ID143",
+    "speaker": "NPC_grandmaSwampMirror",
+    "gender": "F",
+    "eng": "Scrying Glass",
+    "ukr": ""
+  },
+  {
+    "row": 144,
+    "id": "ID144",
+    "speaker": "NPC_FairyGrandma",
+    "gender": "F",
+    "eng": "<f cn=pink>Madam Meeber</f>",
+    "ukr": ""
+  },
+  {
+    "row": 145,
+    "id": "ID145",
+    "speaker": "NPC_kod",
+    "gender": "M",
+    "eng": "<f cn=blue>Gall</f>",
+    "ukr": ""
+  },
+  {
+    "row": 146,
+    "id": "ID146",
+    "speaker": "NPC_Scarlet",
+    "gender": "F",
+    "eng": "<f cn=red>Scarlet</f>",
+    "ukr": ""
+  },
+  {
+    "row": 148,
+    "id": "ID148",
+    "speaker": "NPC_kingKnightMom",
+    "gender": "F",
+    "eng": "<f cn=kk>Mom</f>",
+    "ukr": ""
+  },
+  {
+    "row": 149,
+    "id": "ID149",
+    "speaker": "NPC_kk_hedge",
+    "gender": "M",
+    "eng": "Hedge Pupil",
+    "ukr": ""
+  },
+  {
+    "row": 150,
+    "id": "ID150",
+    "speaker": "NPC_kk_duelist",
+    "gender": "M",
+    "eng": "<f cn=tik>Duelist Di</f>",
+    "ukr": ""
+  },
+  {
+    "row": 151,
+    "id": "ID151",
+    "speaker": "NPC_kk_wormTongue",
+    "gender": "M",
+    "eng": "<f cn=purple>Traitorus</f>",
+    "ukr": ""
+  },
+  {
+    "row": 152,
+    "id": "ID152",
+    "speaker": "NPC_kk_trouppleGuy",
+    "gender": "M",
+    "eng": "<f cn=red>Troupple Acolyte</f>",
+    "ukr": ""
+  },
+  {
+    "row": 153,
+    "id": "ID153",
+    "speaker": "NPC_kk_A",
+    "gender": "M",
+    "eng": "<f cn=orange>Barton</f>",
+    "ukr": ""
+  },
+  {
+    "row": 154,
+    "id": "ID154",
+    "speaker": "NPC_kk_shoresman",
+    "gender": "M",
+    "eng": "<f cn=blue>Skip</f>",
+    "ukr": ""
+  },
+  {
+    "row": 155,
+    "id": "ID155",
+    "speaker": "NPC_kk_yoppler",
+    "gender": "M",
+    "eng": "Yoppler",
+    "ukr": ""
+  },
+  {
+    "row": 156,
+    "id": "ID156",
+    "speaker": "NPC_kk_robot_gold",
+    "gender": "?",
+    "eng": "<f cn=yellow>TMK-500</f>",
+    "ukr": ""
+  },
+  {
+    "row": 157,
+    "id": "ID157",
+    "speaker": "NPC_kk_cardRival",
+    "gender": "F",
+    "eng": "<f cn=purple>Cardia</f>",
+    "ukr": ""
+  },
+  {
+    "row": 158,
+    "id": "ID158",
+    "speaker": "NPC_kk_cardRivalEsper",
+    "gender": "F",
+    "eng": "<f cn=purple>Cardia</f>",
+    "ukr": ""
+  },
+  {
+    "row": 159,
+    "id": "ID159",
+    "speaker": "NPC_kk_painter",
+    "gender": "M",
+    "eng": "<f cn=orange>Gouache</f>",
+    "ukr": ""
+  },
+  {
+    "row": 160,
+    "id": "ID160",
+    "speaker": "NPC_kk_hengineer",
+    "gender": "F",
+    "eng": "<f cn=red>hengineer</f>",
+    "ukr": ""
+  },
+  {
+    "row": 161,
+    "id": "ID161",
+    "speaker": "King_Birder_Q",
+    "gender": "M",
+    "eng": "????",
+    "ukr": ""
+  },
+  {
+    "row": 162,
+    "id": "ID162",
+    "speaker": "King_Birder",
+    "gender": "M",
+    "eng": "<f cn=blue>King Birder</f>",
+    "ukr": ""
+  },
+  {
+    "row": 163,
+    "id": "ID163",
+    "speaker": "E_Q",
+    "gender": "F",
+    "eng": "<f cn=blue>Cloaked Figure</f>",
+    "ukr": ""
+  },
+  {
+    "row": 164,
+    "id": "ID164",
+    "speaker": "NPC_airshipHelmsman",
+    "gender": "M",
+    "eng": "<f cn=doe>doe</f>",
+    "ukr": ""
+  },
+  {
+    "row": 165,
+    "id": "ID165",
+    "speaker": "NPC_horseRogue",
+    "gender": "M",
+    "eng": "<f cn=green>ruffian</f>",
+    "ukr": ""
+  },
+  {
+    "row": 166,
+    "id": "ID166",
+    "speaker": "NPC_moleMinion",
+    "gender": "M",
+    "eng": "<f cn=red>mole minion</f>",
+    "ukr": ""
+  },
+  {
+    "row": 167,
+    "id": "ID167",
+    "speaker": "NPC_blorb",
+    "gender": "?",
+    "eng": "<f cn=green>blorb</f>",
+    "ukr": ""
+  },
+  {
+    "row": 168,
+    "id": "ID168",
+    "speaker": "NPC_fireBlorb",
+    "gender": "?",
+    "eng": "<f cn=red>blazorb</f>",
+    "ukr": ""
+  },
+  {
+    "row": 169,
+    "id": "ID169",
+    "speaker": "NPC_pippinAlt",
+    "gender": "M",
+    "eng": "<f cn=red>card player</f>",
+    "ukr": ""
+  },
+  {
+    "row": 170,
+    "id": "ID170",
+    "speaker": "NPC_AdventurerPurple",
+    "gender": "M",
+    "eng": "Adventurer",
+    "ukr": ""
+  },
+  {
+    "row": 171,
+    "id": "ID171",
+    "speaker": "NPC_dogs",
+    "gender": "?",
+    "eng": "<f cn=pok>spinwulves</f>",
+    "ukr": ""
+  },
+  {
+    "row": 172,
+    "id": "ID172",
+    "speaker": "NPC_strongMan",
+    "gender": "M",
+    "eng": "Lunk",
+    "ukr": ""
+  },
+  {
+    "row": 173,
+    "id": "ID173",
+    "speaker": "NPC_youngMan",
+    "gender": "M",
+    "eng": "Rookie",
+    "ukr": ""
+  },
+  {
+    "row": 174,
+    "id": "ID174",
+    "speaker": "NPC_cardMaster",
+    "gender": "M",
+    "eng": "Gambler",
+    "ukr": ""
+  },
+  {
+    "row": 175,
+    "id": "ID175",
+    "speaker": "NPC_chokerLady",
+    "gender": "F",
+    "eng": "Visitor",
+    "ukr": ""
+  },
+  {
+    "row": 176,
+    "id": "ID176",
+    "speaker": "NPC_granny",
+    "gender": "F",
+    "eng": "old lady",
+    "ukr": ""
+  },
+  {
+    "row": 177,
+    "id": "ID177",
+    "speaker": "NPC_ledgeHog",
+    "gender": "M",
+    "eng": "Ledge farmer",
+    "ukr": ""
+  },
+  {
+    "row": 178,
+    "id": "ID178",
+    "speaker": "NPC_kk_trouppleGuyAlt",
+    "gender": "F",
+    "eng": "<f cn=red>Troupple Acolyte</f>",
+    "ukr": ""
+  },
+  {
+    "row": 179,
+    "id": "ID179",
+    "speaker": "NPC_PropellerRat",
+    "gender": "M",
+    "eng": "Propeller Rat",
+    "ukr": ""
+  },
+  {
+    "row": 180,
+    "id": "ID180",
+    "speaker": "NPC_Enchroacher",
+    "gender": "M",
+    "eng": "Enchroacher",
+    "ukr": ""
+  },
+  {
+    "row": 181,
+    "id": "ID181",
+    "speaker": "NPC_Beeto",
+    "gender": "M",
+    "eng": "Beeto",
+    "ukr": ""
+  },
+  {
+    "row": 182,
+    "id": "ID182",
+    "speaker": "Fairy_ShoK",
+    "gender": "M",
+    "eng": "<f cn=sk>fairy of shovelry</f>",
+    "ukr": ""
+  },
+  {
+    "row": 183,
+    "id": "ID183",
+    "speaker": "Fairy_PlK",
+    "gender": "M",
+    "eng": "<f cn=plk>fairy of alchemy</f>",
+    "ukr": ""
+  },
+  {
+    "row": 184,
+    "id": "ID184",
+    "speaker": "Fairy_SpK",
+    "gender": "M",
+    "eng": "<f cn=spk>fairy of torment</f>",
+    "ukr": ""
+  },
+  {
+    "row": 185,
+    "id": "ID185",
+    "speaker": "Fairy_KK",
+    "gender": "M",
+    "eng": "<f cn=kk>fairy of royalty</f>",
+    "ukr": ""
+  },
+  {
+    "row": 186,
+    "id": "ID186",
+    "speaker": "Fairy_E",
+    "gender": "M",
+    "eng": "<f cn=en>fairy of fate</f>",
+    "ukr": ""
+  },
+  {
+    "row": 187,
+    "id": "ID187",
+    "speaker": "Fairy_ShK",
+    "gender": "M",
+    "eng": "<f cn=shk>fairy of protection</f>",
+    "ukr": ""
+  },
+  {
+    "row": 188,
+    "id": "ID188",
+    "speaker": "Fairy_BK",
+    "gender": "M",
+    "eng": "<f cn=bk>fairy of vigilance</f>",
+    "ukr": ""
+  },
+  {
+    "row": 189,
+    "id": "ID189",
+    "speaker": "Fairy_PoK",
+    "gender": "M",
+    "eng": "<f cn=pok>fairy of power</f>",
+    "ukr": ""
+  },
+  {
+    "row": 190,
+    "id": "ID190",
+    "speaker": "Fairy_MK",
+    "gender": "M",
+    "eng": "<f cn=mk>fairy of toil</f>",
+    "ukr": ""
+  },
+  {
+    "row": 191,
+    "id": "ID191",
+    "speaker": "Fairy_PrK",
+    "gender": "M",
+    "eng": "<f cn=prk>fairy of fancy</f>",
+    "ukr": ""
+  },
+  {
+    "row": 192,
+    "id": "ID192",
+    "speaker": "Fairy_TiK",
+    "gender": "M",
+    "eng": "<f cn=tik>fairy of invention</f>",
+    "ukr": ""
+  },
+  {
+    "row": 193,
+    "id": "ID193",
+    "speaker": "Fairy_TrK",
+    "gender": "M",
+    "eng": "<f cn=trk>fairy of fortune</f>",
+    "ukr": ""
+  },
+  {
+    "row": 194,
+    "id": "ID194",
+    "speaker": "Fairy_Zubaz",
+    "gender": "M",
+    "eng": "<f cn=tik>fairy of rejection</f>",
+    "ukr": ""
+  },
+  {
+    "row": 195,
+    "id": "ID195",
+    "speaker": "Fairy_Reize",
+    "gender": "M",
+    "eng": "<f cn=red>fairy of naiveté</f>",
+    "ukr": ""
+  },
+  {
+    "row": 196,
+    "id": "ID196",
+    "speaker": "Fairy_Hat",
+    "gender": "M",
+    "eng": "<f cn=yellow>fairy of hats</f>",
+    "ukr": ""
+  },
+  {
+    "row": 197,
+    "id": "ID197",
+    "speaker": "Fairy_Bolt",
+    "gender": "M",
+    "eng": "<f cn=blue>fairy of phantoms</f>",
+    "ukr": ""
+  },
+  {
+    "row": 198,
+    "id": "ID198",
+    "speaker": "Fairy_FairyGrandma",
+    "gender": "M",
+    "eng": "<f cn=pink>fairy of fairies</f>",
+    "ukr": ""
+  },
+  {
+    "row": 199,
+    "id": "ID199",
+    "speaker": "Fairy_toader",
+    "gender": "M",
+    "eng": "<f cn=green>fairy of grumpiness</f>",
+    "ukr": ""
+  },
+  {
+    "row": 200,
+    "id": "ID200",
+    "speaker": "Fairy_punGuy",
+    "gender": "M",
+    "eng": "<f cn=green>fairy of wordplay</f>",
+    "ukr": ""
+  },
+  {
+    "row": 201,
+    "id": "ID201",
+    "speaker": "Fairy_trouppleKing",
+    "gender": "M",
+    "eng": "<f cn=red>fairy of troupples</f>",
+    "ukr": ""
+  },
+  {
+    "row": 202,
+    "id": "ID202",
+    "speaker": "Fairy_trouppleGuy",
+    "gender": "M",
+    "eng": "<f cn=red>fairy of following</f>",
+    "ukr": ""
+  },
+  {
+    "row": 203,
+    "id": "ID203",
+    "speaker": "Fairy_Percy",
+    "gender": "M",
+    "eng": "<f cn=blue>fairy of physics</f>",
+    "ukr": ""
+  },
+  {
+    "row": 204,
+    "id": "ID204",
+    "speaker": "Fairy_clergy",
+    "gender": "M",
+    "eng": "<f cn=mona>fairy of research</f>",
+    "ukr": ""
+  },
+  {
+    "row": 205,
+    "id": "ID205",
+    "speaker": "Fairy_Luan",
+    "gender": "M",
+    "eng": "<f cn=red>fairy of guardians</f>",
+    "ukr": ""
+  },
+  {
+    "row": 206,
+    "id": "ID206",
+    "speaker": "Fairy_kingKnightMom",
+    "gender": "M",
+    "eng": "<f cn=kk>fairy of doting</f>",
+    "ukr": ""
+  },
+  {
+    "row": 207,
+    "id": "ID207",
+    "speaker": "Fairy_KingPridemoor",
+    "gender": "M",
+    "eng": "<f cn=mk>fairy of kingship</f>",
+    "ukr": ""
+  },
+  {
+    "row": 208,
+    "id": "ID208",
+    "speaker": "Fairy_airshipHelmsman",
+    "gender": "M",
+    "eng": "<f cn=mk>fairy of voyaging</f>",
+    "ukr": ""
+  },
+  {
+    "row": 209,
+    "id": "ID209",
+    "speaker": "Fairy_bard",
+    "gender": "M",
+    "eng": "<f cn=orange>fairy of song</f>",
+    "ukr": ""
+  },
+  {
+    "row": 210,
+    "id": "ID210",
+    "speaker": "Fairy_fishHead",
+    "gender": "M",
+    "eng": "<f cn=sk>fairy of ????</f>",
+    "ukr": ""
+  },
+  {
+    "row": 211,
+    "id": "ID211",
+    "speaker": "Fairy_kk_A",
+    "gender": "M",
+    "eng": "<f cn=orange>fairy of exploration</f>",
+    "ukr": ""
+  },
+  {
+    "row": 212,
+    "id": "ID212",
+    "speaker": "Fairy_PropellerRat",
+    "gender": "M",
+    "eng": "<f cn=yellow>fairy of spinning</f>",
+    "ukr": ""
+  },
+  {
+    "row": 213,
+    "id": "ID213",
+    "speaker": "Fairy_Enchroacher",
+    "gender": "M",
+    "eng": "<f cn=gray>fairy of encroachment</f>",
+    "ukr": ""
+  },
+  {
+    "row": 214,
+    "id": "ID214",
+    "speaker": "Fairy_Beeto",
+    "gender": "M",
+    "eng": "<f cn=red>fairy of patrolling</f>",
+    "ukr": ""
+  },
+  {
+    "row": 215,
+    "id": "ID215",
+    "speaker": "Fairy_Birder",
+    "gender": "M",
+    "eng": "<f cn=blue>fairy of angles</f>",
+    "ukr": ""
+  },
+  {
+    "row": 216,
+    "id": "ID216",
+    "speaker": "Fairy_goldarmor",
+    "gender": "M",
+    "eng": "<f cn=kk>fairy of heft</f>",
+    "ukr": ""
+  },
+  {
+    "row": 217,
+    "id": "ID217",
+    "speaker": "NPC_cooper",
+    "gender": "M",
+    "eng": "<f cn=mk>cooper</f>",
+    "ukr": ""
+  },
+  {
+    "row": 218,
+    "id": "ID218",
+    "speaker": "NPC_liquidSamuraiSwordsman",
+    "gender": "M",
+    "eng": "<f cn=purple>Liquid Samurai</f>",
+    "ukr": ""
+  },
+  {
+    "row": 219,
+    "id": "ID219",
+    "speaker": "NPC_kk_assassin",
+    "gender": "M",
+    "eng": "<f cn=purple>Horzio</f>",
+    "ukr": ""
+  },
+  {
+    "row": 220,
+    "id": "ID220",
+    "speaker": "NPC_vicarOfVigor",
+    "gender": "M",
+    "eng": "<f cn=vgr>vicar of vigor</f>",
+    "ukr": ""
+  },
+  {
+    "row": 221,
+    "id": "ID221",
+    "speaker": "NPC_grannyWolf",
+    "gender": "F",
+    "eng": "old lady",
+    "ukr": ""
+  },
+  {
+    "row": 222,
+    "id": "ID222",
+    "speaker": "NPC_liquidSamuraiClaw",
+    "gender": "M",
+    "eng": "<f cn=purple>Liquid Samurai</f>",
+    "ukr": ""
+  },
+  {
+    "row": 223,
+    "id": "ID223",
+    "speaker": "DarkReizeBt",
+    "gender": "M",
+    "eng": "<f cn=purple>Dark Reize</f>",
+    "ukr": ""
+  },
+  {
+    "row": 225,
+    "id": "ID225",
+    "speaker": "NPC_HorseMaidenShawl",
+    "gender": "F",
+    "eng": "Snow Maiden",
+    "ukr": ""
+  }
+]

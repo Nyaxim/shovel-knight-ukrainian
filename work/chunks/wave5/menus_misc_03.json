@@ -1,0 +1,2648 @@
+[
+  {
+    "index": 605,
+    "id": "challenge_bazSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: The Baz",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 606,
+    "id": "challenge_boltSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Phantom Striker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 607,
+    "id": "challenge_boltSK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit!!\nUpgrade: ground spark",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 608,
+    "id": "challenge_hatSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Mr. Hat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 609,
+    "id": "challenge_ghostSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: The Big Creep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 610,
+    "id": "challenge_kratosSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Kratos",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 611,
+    "id": "challenge_zitzSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Zitz in the Wookie Hole",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 612,
+    "id": "challenge_rashSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Pimple in the Turbo Tunnel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 613,
+    "id": "challenge_pimpleSK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Rash and the 'Toads",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 614,
+    "id": "challenge_pridemoorKK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: King Pridemoor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 615,
+    "id": "challenge_trouppleKK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Troupple King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 616,
+    "id": "challenge_birderKK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: King Birder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 617,
+    "id": "challenge_gigaKK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: The Grand Triumvirate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 618,
+    "id": "challenge_cardiaKK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Giga Cardia",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 619,
+    "id": "challenge_treasureKK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit without using your shoulder bash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 620,
+    "id": "challenge_plagueKK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat the boss without using your shoulder bash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 621,
+    "id": "challenge_moleKK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit!\nUpgrade: blast roll",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 622,
+    "id": "challenge_boltKK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss!\nUpgrade: impact sparks",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 623,
+    "id": "challenge_giga1PK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Nightmare Reize",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 624,
+    "id": "challenge_kingSPK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 625,
+    "id": "challenge_boltSPK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss within the time limit!!\nCloak: striker's shawl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 626,
+    "id": "challenge_polarSPK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss without using your scythe. \nCloak: raiment of risk",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 627,
+    "id": "challenge_blackKnightSPK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 628,
+    "id": "challenge_reizeSPK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "defeat the boss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 629,
+    "id": "challenge_shieldSPK",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Rematch: Shield Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 630,
+    "id": "challenge_pimpleSK_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat the bosses within the time limit!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 631,
+    "id": "challenge_boss_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Defeat the boss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 632,
+    "id": "challenge_31",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Spider Scythe Sniper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 633,
+    "id": "challenge_31_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "precisely defeat all enemies with the spider scythe!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 634,
+    "id": "challenge_32",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Dirt Clod Dash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 635,
+    "id": "challenge_32_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "wall jump to release the dirt clods, then dash slash to victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 636,
+    "id": "challenge_33",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "pro scythe slidin'",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 637,
+    "id": "challenge_33_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the Rail Mail to collect all the gems!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 638,
+    "id": "challenge_34",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Streamlined Grind",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 639,
+    "id": "challenge_34_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Grind to the goal without attacking. Swinging your scythe would only slow you down!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 640,
+    "id": "challenge_35",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Lunkeroth's sunken Rodeo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 641,
+    "id": "challenge_35_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "survive lunkeroth's onslaught and reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 642,
+    "id": "challenge_36",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "The Floor is Lava",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 643,
+    "id": "challenge_36_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "master the judgment rush to avoid the lava and reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 644,
+    "id": "challenge_37",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "cannonball hall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 645,
+    "id": "challenge_37_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "slash through cannonballs to Collect the gold!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 646,
+    "id": "challenge_38",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Beeto's Big Break",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 647,
+    "id": "challenge_38_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Juggle the beetle enemy with repeated attacks to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 648,
+    "id": "challenge_39",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Sickle Striker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 649,
+    "id": "challenge_39_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Reach the goal using only the throwing sickle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 650,
+    "id": "challenge_40",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Pipes and Patience",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 651,
+    "id": "challenge_40_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Climb to the goal without using your scythe!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 652,
+    "id": "challenge_41",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Tranquil Tower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 653,
+    "id": "challenge_41_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "reach the goal without using your bash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 654,
+    "id": "challenge_42",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Know your Roll",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 655,
+    "id": "challenge_42_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "master rolling to defeat all enemies!\nupgrade: blast roll",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 656,
+    "id": "challenge_43",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Bubble Frog Bog",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 657,
+    "id": "challenge_43_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the Bubble Frog to collect the treasure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 658,
+    "id": "challenge_44",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Robot Relay",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 659,
+    "id": "challenge_44_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "use a single spin to reach the goal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 660,
+    "id": "challenge_45",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Battery bash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 661,
+    "id": "challenge_45_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Use the battery brigandine to defeat all enemies!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 662,
+    "id": "challenge_46",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Joustus: King Pridemoor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 663,
+    "id": "challenge_46_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "win a balanced match. you both have the same deck!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 664,
+    "id": "challenge_47",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Joustus: Troupple King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 665,
+    "id": "challenge_47_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "win a tough match. you both have the same deck!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 666,
+    "id": "challenge_48",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Joustus: King Birder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 667,
+    "id": "challenge_48_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "win the match on king birder's special birder board!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 668,
+    "id": "challenge_49",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Joustus: Mom",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 669,
+    "id": "challenge_49_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "win a tricky match with only a few cards. you lose if your deck runs out!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 670,
+    "id": "challenge_50",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Joustus: the enchantress",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 671,
+    "id": "challenge_50_desc",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "win the ultimate match of good against evil. you can't see your foe's cards!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1113,
+    "id": "challenge_title",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "-Challenge Mode-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1114,
+    "id": "challenge_term",
+    "category": "challenge",
+    "width_budget": {
+      "eng_p95_px": 496,
+      "eng_max_px": 664
+    },
+    "eng": "Challenge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1973,
+    "id": "cheat_card_1_name",
+    "category": "cheat",
+    "width_budget": null,
+    "eng": "cheat: Play 'em all",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1974,
+    "id": "cheat_card_2_name",
+    "category": "cheat",
+    "width_budget": null,
+    "eng": "cheat: Gem Thief",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1975,
+    "id": "cheat_card_3_name",
+    "category": "cheat",
+    "width_budget": null,
+    "eng": "cheat: Beeto Swap",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 281,
+    "id": "community_error_disabled",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Miiverse functions are unavailable.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 282,
+    "id": "community_intro_title",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Welcome to the Digger's Diary!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 283,
+    "id": "community_intro_desc",
+    "category": "community",
+    "width_budget": null,
+    "eng": "The Digger's Diary is a journal where you can write and read messages from other Shovel Knight players using Miiverse.\n\nIf you are curious about a room, or want to help others out with a trick of your own, use the Digger's Diary!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 284,
+    "id": "community_switchapp_title",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Switch To Miiverse",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 285,
+    "id": "community_switchapp_desc",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Would you like to switch to Miiverse and view this post?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 286,
+    "id": "community_viewprimary_title",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Miiverse Post",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 287,
+    "id": "community_viewprimary_desc",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Use the Gamepad to continue.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 288,
+    "id": "community_icon_select",
+    "category": "community",
+    "width_budget": null,
+    "eng": "-Select Post Avatar-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 289,
+    "id": "community_post_empathy",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Verily!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 290,
+    "id": "community_post_spoiler",
+    "category": "community",
+    "width_budget": null,
+    "eng": "This post contains spoilers.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 291,
+    "id": "community_post_view",
+    "category": "community",
+    "width_budget": null,
+    "eng": "View Post",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 292,
+    "id": "community_event_general",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Write a post on Miiverse!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 293,
+    "id": "community_event_gems",
+    "category": "community",
+    "width_budget": null,
+    "eng": "You got lots of gold! Brag about it on Miiverse?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 294,
+    "id": "community_event_boss",
+    "category": "community",
+    "width_budget": null,
+    "eng": "You defeated the boss! Care to write about it on Miiverse?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 295,
+    "id": "community_event_troubleroom",
+    "category": "community",
+    "width_budget": null,
+    "eng": "You cleared that room! Want to post about it on Miiverse?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 296,
+    "id": "community_event_death",
+    "category": "community",
+    "width_budget": null,
+    "eng": "You died! Want to share your thoughts on Miiverse?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 297,
+    "id": "community_event_troupple",
+    "category": "community",
+    "width_budget": null,
+    "eng": "You met the Troupple King!\nWrite about it on Miiverse?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 298,
+    "id": "community_event_closecall",
+    "category": "community",
+    "width_budget": null,
+    "eng": "Wow, that was a close call!\nWrite about it on Miiverse?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2319,
+    "id": "coop_2p_needed",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "<f cn=p%i>Player %i</f> needed!",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2321,
+    "id": "coop_2p_join_switch",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "Hold <b button=YCINPUT_L1></b> and <b button=YCINPUT_R1></b> on your controller to join as <f cn=p%i>Player %i</f>!",
+    "tags_signature": [
+      "<b button=YCINPUT_L1>",
+      "</b>",
+      "<b button=YCINPUT_R1>",
+      "</b>",
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2388,
+    "id": "coop_revive",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "Rejoin:<b action=buttonA></b>",
+    "tags_signature": [
+      "<b action=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 876,
+    "id": "credits_stats_title_bm",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Battle Log",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 877,
+    "id": "credits_stats_kos",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "KO\nCount",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 878,
+    "id": "credits_stats_title_spk",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Reaper's Record",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 879,
+    "id": "credits_stats_title_kk",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Royal Record",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 880,
+    "id": "credits_stats_title",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Digging Log",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 881,
+    "id": "credits_stats_stage",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Stage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 882,
+    "id": "credits_stats_haul",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Best\nHaul",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 883,
+    "id": "credits_stats_time",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total\nTime",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 884,
+    "id": "credits_stats_deaths",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total\nDeaths",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 885,
+    "id": "credits_stats_totalkos",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total KO Count: %llu",
+    "tags_signature": [
+      "%l"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 886,
+    "id": "credits_stats_totalhaul",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total Haul: %llu",
+    "tags_signature": [
+      "%l"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 887,
+    "id": "credits_stats_totallost",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total Gold Lost: %llu",
+    "tags_signature": [
+      "%l"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 888,
+    "id": "credits_stats_totaltime",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Time Played: %i:%02i:%02i",
+    "tags_signature": [
+      "%i",
+      "%02i",
+      "%02i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 889,
+    "id": "credits_stats_totaldeaths",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total Lives Lost: %llu",
+    "tags_signature": [
+      "%l"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 890,
+    "id": "credits_stats_totalcompletion",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total Item Completion: %i%%",
+    "tags_signature": [
+      "%i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 891,
+    "id": "credits_stats_favoriteCurio",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Favorite Curio:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 892,
+    "id": "credits_stats_favoriteNone",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "None!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 893,
+    "id": "credits_stats_itemcompletion",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Item Completion: %3i%%",
+    "tags_signature": [
+      "%3i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 894,
+    "id": "credits_stats_map",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Map Completion: %3i%%",
+    "tags_signature": [
+      "%3i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 895,
+    "id": "credits_stats_cardcompletion",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Card Completion: %3i%%",
+    "tags_signature": [
+      "%3i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 896,
+    "id": "credits_stats_kk_totalcompletion",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Total Completion: %3i%%",
+    "tags_signature": [
+      "%3i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 897,
+    "id": "credits_stats_favoriteFairy",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Favorite Fairy!\n%s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 898,
+    "id": "credits_stats_uncleared_stages",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Uncleared Stage Count: %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 899,
+    "id": "credits_stats_total_card",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Joustus Total: ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 900,
+    "id": "credits_stats_total_card_won",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Won",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 901,
+    "id": "credits_stats_total_card_lost",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Lost",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 902,
+    "id": "credits_stats_total_card_draw",
+    "category": "credits",
+    "width_budget": null,
+    "eng": "Draw",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2736,
+    "id": "crown_abl_title_volt",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "Impact Sparks",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2737,
+    "id": "crown_abl_desc_volt",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "When your health is full, land while spinning to unleash impact sparks!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2738,
+    "id": "crown_abl_title_vortex",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "wealth whirl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2739,
+    "id": "crown_abl_desc_vortex",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "Spin to absorb nearby gold!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2740,
+    "id": "crown_abl_title_tears",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "Healing Tears",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2741,
+    "id": "crown_abl_desc_tears",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "Hold <b action=down></b> to cry your heart out and restore health!",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2742,
+    "id": "crown_abl_title_roll",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "Blast Roll",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2743,
+    "id": "crown_abl_desc_roll",
+    "category": "crown",
+    "width_budget": null,
+    "eng": "Press <b action=buttonB></b> near the end of a bash to perform a more powerful roll!",
+    "tags_signature": [
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2322,
+    "id": "custom_upgrade_get_desc",
+    "category": "custom",
+    "width_budget": null,
+    "eng": "Upgrades are not used by <f cn=kk>CUSTOM KNIGHT</f>. Upgrades will be available when <f cn=kk>CUSTOM KNIGHT</f> is disabled.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 175,
+    "id": "data_battle_title",
+    "category": "data",
+    "width_budget": null,
+    "eng": "-Delete Showdown Data-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 19,
+    "id": "death_recover",
+    "category": "death",
+    "width_budget": null,
+    "eng": "RECOVER!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2770,
+    "id": "decree_empty_name",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Decree",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2771,
+    "id": "decree_empty_desc",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Write down orders to enact upon your kingdom.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2772,
+    "id": "decree_empty_prompt",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Paper for writing down your decrees. Pretty handy!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2773,
+    "id": "decree_attack_name",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Decree of Destruction",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2774,
+    "id": "decree_attack_desc",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Summon a friendly griffoth to attack your enemies.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2775,
+    "id": "decree_attack_prompt",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "A single-use item. Summon a friendly griffoth to attack your enemies for 20 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2776,
+    "id": "decree_heal_name",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Decree of Rejuvenation",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2777,
+    "id": "decree_heal_desc",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Summon a friendly troupple to restore <f cn=red>health</f> and <f cn=vgr>vigor</f> over time.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=vgr>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2778,
+    "id": "decree_heal_prompt",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "A single-use item. Summon a friendly troupple to restore <f cn=red>health</f> and <f cn=vgr>vigor</f> for 25 seconds.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=vgr>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2779,
+    "id": "decree_fly_name",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Decree of Soaring",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2780,
+    "id": "decree_fly_desc",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "Summon a friendly birder to carry you over pits and obstacles.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2781,
+    "id": "decree_fly_prompt",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "A single-use item. Summon a friendly birder to carry you over pits and obstacles for 35 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2782,
+    "id": "decree_out_of_room",
+    "category": "decree",
+    "width_budget": null,
+    "eng": "<f cn=red>You can't write any more decrees!</f> ",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2475,
+    "id": "defaultName_shovel",
+    "category": "defaultName",
+    "width_budget": null,
+    "eng": "SHOVEL",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2476,
+    "id": "defaultName_plague",
+    "category": "defaultName",
+    "width_budget": null,
+    "eng": "PLAGUE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2477,
+    "id": "defaultName_specter",
+    "category": "defaultName",
+    "width_budget": null,
+    "eng": "SPECTER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2478,
+    "id": "defaultName_donovan",
+    "category": "defaultName",
+    "width_budget": null,
+    "eng": "DONOVAN",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2479,
+    "id": "defaultName_king",
+    "category": "defaultName",
+    "width_budget": null,
+    "eng": "KING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2606,
+    "id": "demo_thanksforplaying",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Thank you for Playing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2607,
+    "id": "demo_engrave",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "ENGRAVE THY NAME",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2608,
+    "id": "demo_hallofhonor",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "-HALL OF HONOR-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2609,
+    "id": "demo_yourscore",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "YOUR SCORE:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3054,
+    "id": "demo_selection_title",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "-Select Demo Type-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3055,
+    "id": "demo_type_platforming",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Platforming",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3056,
+    "id": "demo_type_card",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3057,
+    "id": "demo_type_battle",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Battle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3058,
+    "id": "demo_selection_return",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Return to this menu by holding <b menuaction=buttonL></b> and <b menuaction=select></b> on the title screen.",
+    "tags_signature": [
+      "<b menuaction=buttonL>",
+      "</b>",
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3059,
+    "id": "demo_general_minutes",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "%i Minutes",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3060,
+    "id": "demo_option_timelimit",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Time Limit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3061,
+    "id": "demo_option_unlimited",
+    "category": "demo",
+    "width_budget": null,
+    "eng": "Unlimited",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1514,
+    "id": "demotimeout_display_2m",
+    "category": "demotimeout",
+    "width_budget": null,
+    "eng": "Two Minutes Remaining",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3016,
+    "id": "enchantress_prompt_trunc",
+    "category": "enchantress",
+    "width_budget": null,
+    "eng": "<f cn=en>The Enchantress</f>",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 819,
+    "id": "ending_pridemoor_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Pridemoor Keep - [!KK]",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 820,
+    "id": "ending_flyingmachine_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Flying Machine - <f cn=prk>Propeller Knight</f>",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 821,
+    "id": "ending_lostcity_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Lost City - <f cn=mk>Mole Knight</f>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 822,
+    "id": "ending_ironwhale_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Iron Whale - <f cn=trk>Treasure Knight</f>",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 823,
+    "id": "ending_alchemylab_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Explodatorium - <f cn=plk>Plague Knight</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 824,
+    "id": "ending_clockworktower_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Clockwork Tower - <f cn=tik>Tinker Knight</f>",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 825,
+    "id": "ending_villageofdeath_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "The Lich Yard - <f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 826,
+    "id": "ending_strandedship_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Stranded Ship - <f cn=pok>Polar Knight</f>",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 827,
+    "id": "ending_troupple_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Troupple Pond",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 828,
+    "id": "ending_pridemoor_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the rightful king returns",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 829,
+    "id": "ending_troupple_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "let the celebrations begin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 830,
+    "id": "ending_villageofdeath_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the life of the party",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 831,
+    "id": "ending_ironwhale_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "ill-gotten gains reclaimed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 832,
+    "id": "ending_alchemylab_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "advanced potion class",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 833,
+    "id": "ending_lostcity_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "excavations and expeditions",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 834,
+    "id": "ending_d4d_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the wandering travelers",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 835,
+    "id": "ending_d4d_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "always ready for battle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 836,
+    "id": "ending_flyingmachine_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "living the life carefree",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 837,
+    "id": "ending_clockworktower_desc",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "toys for the children",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 838,
+    "id": "ending_pridemoor_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "knighted by the king",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 839,
+    "id": "ending_troupple_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "dancing the night away",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 840,
+    "id": "ending_villageofdeath_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the missing locket",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 841,
+    "id": "ending_ironwhale_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "pillaging the pillager",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 842,
+    "id": "ending_alchemylab_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "under new management",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 843,
+    "id": "ending_lostcity_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "cooperative cloning",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 844,
+    "id": "ending_d4d_title_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the wandering travelers",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 845,
+    "id": "ending_d4d_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the battle rages on",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 846,
+    "id": "ending_flyingmachine_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 847,
+    "id": "ending_clockworktower_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "tweaking the torque lifts",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 848,
+    "id": "ending_strandedship_desc_plague",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "reunion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 849,
+    "id": "ending_armory_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "armor outpost",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 850,
+    "id": "ending_armory_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "vanquishing the valorous",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 851,
+    "id": "ending_coronation_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "tower of fate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 852,
+    "id": "ending_village_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "village",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 853,
+    "id": "ending_village_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "in safe hands at last",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 854,
+    "id": "ending_pridemoor_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the golden reign begins",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 855,
+    "id": "ending_troupple_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the Fruit of redemption",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 856,
+    "id": "ending_villageofdeath_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "overrun with the undead",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 857,
+    "id": "ending_ironwhale_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "payday",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 858,
+    "id": "ending_alchemylab_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "bubbling chemistry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 859,
+    "id": "ending_lostcity_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "letting off some steam",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 860,
+    "id": "ending_flyingmachine_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the fleet takes flight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 861,
+    "id": "ending_clockworktower_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "automated assembly",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 862,
+    "id": "ending_strandedship_desc_specter",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Tending to the wounded",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 863,
+    "id": "ending_troupple_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Submerged into hiding",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 864,
+    "id": "ending_ironwhale_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Laying Claim To The Sea",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 865,
+    "id": "ending_towerhub_title_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Tower of Fate - <f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 866,
+    "id": "ending_towerhub_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "The Hunt Continues",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 867,
+    "id": "ending_hallofchamps_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Hall of Champions",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 868,
+    "id": "ending_hallofchamps_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "fencing in phantoms",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 869,
+    "id": "ending_armory_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Setting up shop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 870,
+    "id": "ending_kinghouse_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "the homestead",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 871,
+    "id": "ending_kinghouse_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "caring for the betrayed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 872,
+    "id": "ending_cardhouse_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "house of joustus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 873,
+    "id": "ending_cardhouse_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "an Explosive fad ends",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 874,
+    "id": "ending_birder_title",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Birder Bluffs",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 875,
+    "id": "ending_birder_desc_king",
+    "category": "ending",
+    "width_budget": null,
+    "eng": "Accepting an invitation",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1532,
+    "id": "fairy_shovel_title",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "Fairy of Shovelry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1533,
+    "id": "fairy_shovel_desc",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "This greedy fairy is both adorable and stalwart!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1534,
+    "id": "fairy_plague_title",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "Fairy of Alchemy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1535,
+    "id": "fairy_plague_desc",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "An ever-inquisitive but shy fairy! And so cute!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1536,
+    "id": "fairy_specter_title",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "Fairy of Torment",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1537,
+    "id": "fairy_specter_desc",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "Mischievious and quite scary... for a fairy. I'm sure there's a good heart in there!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1538,
+    "id": "fairy_king_title",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "Fairy of Royalty",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1539,
+    "id": "fairy_king_desc",
+    "category": "fairy",
+    "width_budget": null,
+    "eng": "A shining beacon to fairies everywhere. I wonder... what does this one rule over exactly?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2744,
+    "id": "fancy_kk_title_hud",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "display Overhaul",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2745,
+    "id": "fancy_kk_desc_hud",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Give your interface some regal flair! the very height of your status.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2746,
+    "id": "fancy_kk_title_hud_original",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Original display",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2747,
+    "id": "fancy_kk_desc_hud_original",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Your interface will have its original look and feel. how drab!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2748,
+    "id": "fancy_kk_title_ship",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Silver Plating",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2749,
+    "id": "fancy_kk_desc_ship",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "A professional design refits the <f cn=yellow>glidewing</f> to better suit you!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2750,
+    "id": "fancy_kk_title_ship2",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Gold PLating",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2751,
+    "id": "fancy_kk_desc_ship2",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "An even more professional design refits the <f cn=yellow>glidewing</f> to more perfectly suit you!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2752,
+    "id": "fancy_kk_title_ship_original",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Original plating",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2753,
+    "id": "fancy_kk_desc_ship_original",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "An amateur design refits the <f cn=yellow>glidewing</f> to its original look.",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2754,
+    "id": "fancy_kk_title_cards",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Gilded Deck",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2755,
+    "id": "fancy_kk_desc_cards",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Your joustus cards will receive fancier backs. the fronts change a little, too!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2756,
+    "id": "fancy_kk_title_cards_original",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "original deck",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2757,
+    "id": "fancy_kk_desc_cards_original",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Your joustus cards will regain their original look.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2760,
+    "id": "fancy_kk_title_familyportrait",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "Family Portrait",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2761,
+    "id": "fancy_kk_desc_familyportrait",
+    "category": "fancy",
+    "width_budget": null,
+    "eng": "A lovely painting fit for hanging above the hearth! Modest, but has great sentimental value.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1487,
+    "id": "filetransfer_header",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "-Cross-Save-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1488,
+    "id": "filetransfer_upload",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Upload",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1489,
+    "id": "filetransfer_download",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Download",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1490,
+    "id": "filetransfer_upload_desc",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Upload all <f cn=sk>local game data</f> and overwrite <f cn=green>cloud game data</f>.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1491,
+    "id": "filetransfer_download_desc",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Download all <f cn=green>cloud game data</f> and overwrite <f cn=sk>local game data</f>.",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1492,
+    "id": "filetransfer_local_ahead",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "<f cn=red>Warning: This will overwrite</f> <f cn=sk>local game data</f> <f cn=red>which has more playtime.</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1493,
+    "id": "filetransfer_network_ahead",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "<f cn=red>Warning: This will overwrite</f> <f cn=green>cloud game data<f cn=red> which has more playtime.</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=green>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1494,
+    "id": "filetransfer_local_version",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1495,
+    "id": "filetransfer_network_version",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "<f cn=red>Warning:</f> <f cn=green>Cloud game data<f cn=red> is from a higher version. This could result in loss of game progress.</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=green>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1496,
+    "id": "filetransfer_uploading",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Uploading...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1497,
+    "id": "filetransfer_downloading",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Downloading...",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

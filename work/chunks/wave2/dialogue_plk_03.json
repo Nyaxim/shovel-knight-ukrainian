@@ -1,0 +1,169 @@
+[
+  {
+    "index": 1209,
+    "id": "PLK_PreCredits_02-01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_magicist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You see... I've fallen for a <w>real man</w>!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1210,
+    "id": "PLK_PreCredits_03-01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1211,
+    "id": "PLK_PreCredits_04-01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1212,
+    "id": "PLK_PreCredits_05-01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_plagueMinion",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PreCredits_05-02"
+    ],
+    "eng": "Guys! <s>Guys!</s> The villagers are all in the Juice Bar, and they want to buy us a round! Let's go!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1213,
+    "id": "PLK_PreCredits_05-02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PreCredits_05-03"
+    ],
+    "eng": "Hee, that sounds lovely! But I think we'll catch up later. There's science to be done! <f cn=mona>Mona</f>?",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1214,
+    "id": "PLK_PreCredits_05-03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "let's get started, <f cn=plk>Plague Knight</f>. there's no telling what we'll brew up next!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1215,
+    "id": "PLK_NPC_RelicHint_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_plagueMinionFat",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wow, There's a bunch of <f cn=green>Cipher coins</f> down these pits! But it's a long way down... if only you could <f cn=sk>fish 'em up</f>!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1216,
+    "id": "PLK_NPC_RelicHint_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_plagueMinionBook",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "VAST RICHES AHEAD... BUT There are too many bottomless pits! If only there were some way to <f cn=purple>make a platform</f>...",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1217,
+    "id": "PLK_NPC_RelicHint_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_plagueMinionGirl",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "this area is filled with traps, boss. Are you <f cn=orange>fast enough</f> to get by in time?",
+    "tags_signature": [
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1229,
+    "id": "PLK_Pandemonium_Troupple_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Pandemonium_Troupple_02"
+    ],
+    "eng": "Mortal! <s>a Pandemonium Chalice!?</s> Impossible! I thought they'd all been destroyed long ago.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1230,
+    "id": "PLK_Pandemonium_Troupple_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "TriggerPandemonium",
+    "branch": "",
+    "next_ids": [],
+    "eng": "allow me to gaze into its swirling vortex... and hold still for a moment as i grant you new power! <s>*HRP*</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  }
+]

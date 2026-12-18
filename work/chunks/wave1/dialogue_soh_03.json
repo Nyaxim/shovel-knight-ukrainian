@@ -1,0 +1,3206 @@
+[
+  {
+    "index": 461,
+    "id": "Question_joke_1",
+    "campaign": "Shared Questions",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_joke_2"
+    ],
+    "eng": "Um...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 462,
+    "id": "Question_joke_2",
+    "campaign": "Shared Questions",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Uhh...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 509,
+    "id": "Question_TroupleYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_TroupleYesNo_2"
+    ],
+    "eng": "buy!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 510,
+    "id": "Question_TroupleYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_TroupleYesNo_3"
+    ],
+    "eng": "who?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 511,
+    "id": "Question_TroupleYesNo_3",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hail!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 512,
+    "id": "Question_TroupleYesNo2_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_TroupleYesNo2_2"
+    ],
+    "eng": "who?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 513,
+    "id": "Question_TroupleYesNo2_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hail!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 514,
+    "id": "SKM_NPC_museumPatron_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wow! What impressive use of a limited color palette!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 515,
+    "id": "SKM_NPC_museumPatron_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "These bizarre faces reflect the artist's tortured mind.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 516,
+    "id": "SKM_NPC_museumPatron_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I hope no one commissioned these dreadful paintings!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 517,
+    "id": "SKM_NPC_museumPatron_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_culturedPerson",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You surprised me! I was absorbed in these paintings.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 518,
+    "id": "SKM_NPC_museumPatron_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_culturedPerson",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It's good to see that even common brutes can appreciate fine artistry!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 519,
+    "id": "SKM_NPC_museumPatron_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_museumPatron_11"
+    ],
+    "eng": "Ack! This place is haunted! There are ghosts roaming the halls and we're all trapped here!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 520,
+    "id": "SKM_NPC_museumPatron_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "that includes you, <w>ha ha ha!</w> so... are you going to do something about it?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 521,
+    "id": "SKM_NPC_museumPatron_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I can't believe I saved up all my money for this!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 522,
+    "id": "SKM_NPC_museumPatron_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumPatron",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I've learned during my travels that ghosts hate light! Now you know too!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 523,
+    "id": "SKM_NPC_museumPatron_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_culturedPerson",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, <s>GREAT!</s> You blew my secret hiding spot! Now the ghosts will get us both!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 524,
+    "id": "SKM_NPC_museumPatron_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_culturedPerson",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hah, the ghosts'll never reach me in here. Solid walls, my friend. Totally safe.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 525,
+    "id": "SKM_NPC_museumGuard_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "TriggerMuseumOpened",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_museumGuard_02"
+    ],
+    "eng": "This is the hall of champions, a living monument to the founders of this great land.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 526,
+    "id": "SKM_NPC_museumGuard_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "Question_museumYesNo_1",
+    "next_ids": [
+      "SKM_NPC_museumGuard_03",
+      "SKM_NPC_museumGuard_08"
+    ],
+    "eng": "admission for one? that will be 5000 gold, please.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 527,
+    "id": "SKM_NPC_museumGuard_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "TriggerOpenMuseum",
+    "branch": "",
+    "next_ids": [],
+    "eng": "wonderful! clearly a discerning patron of the arts. enjoy your visit!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 528,
+    "id": "SKM_NPC_museumGuard_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "oh, I'm sorry, you can't afford admission. maybe you could start a <f cn=plk>fundraising campaign</f>? <w>pah ha ha!</w>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 529,
+    "id": "SKM_NPC_museumGuard_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_museumGuard_06"
+    ],
+    "eng": "Hero! Thank you <w>soooooo much</w> for saving us from the ghost menace!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 530,
+    "id": "SKM_NPC_museumGuard_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_museumGuard_10"
+    ],
+    "eng": "How thoughtless of me, not telling you the place was haunted!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 531,
+    "id": "SKM_NPC_museumGuard_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_museumGuard_07"
+    ],
+    "eng": "Then again, that's the risk you run, <f cn=plk>paying</f> for something in advance before you know the details!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 532,
+    "id": "SKM_NPC_museumGuard_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Please allow me to reward you for your gallant bravery!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 533,
+    "id": "SKM_NPC_museumGuard_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah well, I understand, the arts can't expect real support from peasants.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 534,
+    "id": "SKM_NPC_museumGuard_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_museumGuard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Please come back and enjoy the collection any time!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 535,
+    "id": "Question_museumYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_museumYesNo_2"
+    ],
+    "eng": "One please",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 536,
+    "id": "Question_museumYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "no way!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 537,
+    "id": "SKM_NPC_trouppleExplorer_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_trouppleExplorer_02"
+    ],
+    "eng": "Hmm.. something seems fishy... what was that guy back in town goin' on about?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 538,
+    "id": "SKM_NPC_trouppleExplorer_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know, I oughtta march right back there and give him a piece of my mind.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 539,
+    "id": "SKM_NPC_trouppleExplorerSafe_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Whoa there, pal, barely caught you in time! Trust me, you <s>don't</s> wanna know what's under the surface here.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 550,
+    "id": "SKM_NPC_trouppleKing_Mad_1",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>WHAT DO YOU THINK YOU'RE DOING, MORTAL!?</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 551,
+    "id": "SKM_NPC_trouppleKing_StaySafe_1",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Do not sully our waters with thy filthy body! Next time, I won't be so merciful!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 552,
+    "id": "Question_trouppleKingYesNoDance_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_trouppleKingYesNoDance_2"
+    ],
+    "eng": "Aid me!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 553,
+    "id": "Question_trouppleKingYesNoDance_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_trouppleKingYesNoDance_3"
+    ],
+    "eng": "Dance?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 554,
+    "id": "Question_trouppleKingYesNoDance_3",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "No thanks",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 555,
+    "id": "Question_trouppleKingYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_trouppleKingYesNo_2"
+    ],
+    "eng": "Aid me!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 556,
+    "id": "Question_trouppleKingYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "No thanks",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 557,
+    "id": "SKM_fishHead_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_fishHead",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh hey how's it going? <w>Ahh</w>, it's nice to get that helmet off sometimes!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 558,
+    "id": "SKM_Fish_NoChalice_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_FISH",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_Fish_NoChalice_02"
+    ],
+    "eng": "Wait! Don't eat me, knight! I bear gifts from the <f cn=red>Troupple King</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 559,
+    "id": "SKM_Fish_NoChalice_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_FISH",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, but you don't have a <f cn=gray>troupple chalice</f>. Return when you have one!",
+    "tags_signature": [
+      "<f cn=gray>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 560,
+    "id": "SKM_Fish_FullChalice_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_FISH",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_Fish_FullChalice_02"
+    ],
+    "eng": "Wait! Stay thy fork, Knight! I bring gifts from the <f cn=red>Troupple King</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 561,
+    "id": "SKM_Fish_FullChalice_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_FISH",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, but...you can't carry any more! Come find me again once you have a spare <f cn=gray>chalice</f>!",
+    "tags_signature": [
+      "<f cn=gray>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 562,
+    "id": "SKM_Fish_FillChalice_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_FISH",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_Fish_FillChalice_02"
+    ],
+    "eng": "Wait! Don't eat me, knight! The <f cn=red>Troupple King</f> commands me to share his bounty with you!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 563,
+    "id": "SKM_Fish_FillChalice_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_FISH",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "all hail the <f cn=red>Troupple King</f>! <w>the king of fish and fruit! Long may his stem grow!</w>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 564,
+    "id": "SKM_NPC_flowerDolly_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_flowerDolly",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_flowerDolly_04"
+    ],
+    "eng": "Oh, such a charming beret! If only I had the means to afford it!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 565,
+    "id": "SKM_NPC_flowerDolly_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_flowerDolly",
+    "trigger": "",
+    "branch": "Question_fancyShop_PayNah_01",
+    "next_ids": [
+      "SKM_NPC_flowerDolly_03",
+      "SKM_NPC_flowerDolly_02"
+    ],
+    "eng": "All I need is a mere 1000 gold!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 566,
+    "id": "SKM_NPC_flowerDolly_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_flowerDolly",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Sigh</w>... such a lovely piece, I can't live without it!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 567,
+    "id": "SKM_NPC_flowerDolly_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_flowerDolly",
+    "trigger": "fancyPayOff",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hooray! This is just what I needed! Thank you, hero!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 568,
+    "id": "SKM_NPC_flowerDolly_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_flowerDolly",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Even with a new beret, my life feels incomplete... maybe I need a new dress to go with it!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 569,
+    "id": "SKM_NPC_peacock_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_peacock",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_peacock_04"
+    ],
+    "eng": "With my vast riches, I could buy this whole store! But I forgot my wallet.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 570,
+    "id": "SKM_NPC_peacock_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_peacock",
+    "trigger": "",
+    "branch": "Question_fancyShop_PayNah_01",
+    "next_ids": [
+      "SKM_NPC_peacock_03",
+      "SKM_NPC_peacock_02"
+    ],
+    "eng": "Oh! Upstanding Knight! You could part with a paltry 1000 gold, no?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 571,
+    "id": "SKM_NPC_peacock_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_peacock",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Surely you're in a similar situation, friend? You forgot your wallet too, yes?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 572,
+    "id": "SKM_NPC_peacock_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_peacock",
+    "trigger": "fancyPayOff",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wow, thanks! I can't believe that worked!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 573,
+    "id": "SKM_NPC_peacock_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_peacock",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I just love coming to this fancy store. It makes me feel so... <w>fancy!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 574,
+    "id": "SKM_NPC_norseman_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_norseman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_norseman_04"
+    ],
+    "eng": "I buy only the best! And for my latest purchase, unfortunately...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 575,
+    "id": "SKM_NPC_norseman_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_norseman",
+    "trigger": "",
+    "branch": "Question_fancyShop_PayNah_01",
+    "next_ids": [
+      "SKM_NPC_norseman_03",
+      "SKM_NPC_norseman_02"
+    ],
+    "eng": "I'm only 1000 gold short!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 576,
+    "id": "SKM_NPC_norseman_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_norseman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "not enough to loan me, eh? Come now, [ShoK]sir, I assure you I'm good for it!",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 577,
+    "id": "SKM_NPC_norseman_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_norseman",
+    "trigger": "fancyPayOff",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Excelsior! Now that I have my purchase, I shall take my leave!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 578,
+    "id": "SKM_NPC_norseman_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_norseman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I thought I saw some commotion in here from outside. What happened?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 579,
+    "id": "Question_fancyShop_PayNah_01",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_fancyShop_PayNah_02"
+    ],
+    "eng": "Pay",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 580,
+    "id": "Question_fancyShop_PayNah_02",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Nay",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 581,
+    "id": "SKM_SPArena_Passmaster_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "SPOpen",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_02"
+    ],
+    "eng": "You now stand within the StreetPass Arena! Here, we compete as battle ghosts using Streetpass!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 582,
+    "id": "SKM_SPArena_Passmaster_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "SPRecord",
+    "branch": "Question_SPArena_Record1_01",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_04",
+      "SKM_SPArena_Passmaster_05"
+    ],
+    "eng": "Would you like to record a new battle ghost?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 583,
+    "id": "SKM_SPArena_Passmaster_02-2",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "Question_SPArena_Record2_01",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_18",
+      "SKM_SPArena_Passmaster_04",
+      "SKM_SPArena_Passmaster_05"
+    ],
+    "eng": "Would you like to record a new battle ghost or view your last recording?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 584,
+    "id": "SKM_SPArena_Passmaster_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_17",
+      "SKM_SPArena_Passmaster_05"
+    ],
+    "eng": "Before we can begin, you must activate StreetPass.\n\nActivate StreetPass for this software?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 585,
+    "id": "SKM_SPArena_Passmaster_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "SPArena",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Excellent! The arena awaits! Best of luck! <s>NYAH HAH HAH HAH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 586,
+    "id": "SKM_SPArena_Passmaster_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>What!?</s> Gather your wits, and then return! The StreetPass arena will be waiting! <s>NYAH HAH HAH HAH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 587,
+    "id": "SKM_SPArena_Passmaster_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_07"
+    ],
+    "eng": "The StreetPass arena works with other Shovel Knight players tagged through Streetpass!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 588,
+    "id": "SKM_SPArena_Passmaster_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_08"
+    ],
+    "eng": "First, enter the arena alone and show off your winning strategy! This exhibition will create a ghost that mimics you.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 589,
+    "id": "SKM_SPArena_Passmaster_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_09"
+    ],
+    "eng": "You'll automatically exchange ghosts with other users you tag with StreetPass, even in sleep mode!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 590,
+    "id": "SKM_SPArena_Passmaster_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Finally, leave and return to the arena to watch the battle play out using your battle ghosts. Winners get prizes!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 591,
+    "id": "SKM_SPArena_Passmaster_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_11"
+    ],
+    "eng": "a battle ghost awaits in the arena!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 592,
+    "id": "SKM_SPArena_Passmaster_10_1",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_11"
+    ],
+    "eng": "@a battle ghosts await in the arena!",
+    "tags_signature": [
+      "@a"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 593,
+    "id": "SKM_SPArena_Passmaster_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "Question_SPArena_Watch_01",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_12",
+      "SKM_SPArena_Passmaster_15"
+    ],
+    "eng": "Would you like to experience the battle with @p?",
+    "tags_signature": [
+      "@p"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 594,
+    "id": "SKM_SPArena_Passmaster_12",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "SPBattle",
+    "branch": "",
+    "next_ids": [],
+    "eng": "let the battle begin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 595,
+    "id": "SKM_SPArena_Passmaster_13",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "looks like your strategy was superior! Enjoy your prize, <s>NYAH HAH HAH HAH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 596,
+    "id": "SKM_SPArena_Passmaster_14",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you've been beaten, but each loss is a lesson. Revise your strategy!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 597,
+    "id": "SKM_SPArena_Passmaster_15",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "come back when you want to watch the carnage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 598,
+    "id": "SKM_SPArena_Passmaster_16",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_02"
+    ],
+    "eng": "<w>sorry, Warrior!</w> It appears you have no StreetPasses yet! But welcome back to the streetpass arena, all the same!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 599,
+    "id": "SKM_SPArena_Passmaster_17",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "SPEnabled",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well then, warrior, it shall be enabled for you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 600,
+    "id": "SKM_SPArena_Passmaster_18",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "SPView",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Excellent!</s> Let's have a look at your amazing tactical performance, shall we?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 601,
+    "id": "SKM_SPArena_Passmaster_19",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "A draw?! How <w>boring</w>. Spice it up a bit next time!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 602,
+    "id": "SKM_SPArena_Passmaster_20",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_02"
+    ],
+    "eng": "Wonderful! You can now participate in the StreetPass arena!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 603,
+    "id": "SKM_SPArena_Passmaster_21",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Uh-Oh!!</s> StreetPass cannot be activated for any more software titles on this system. Go to StreetPass Management in the System Settings and deactivate StreetPass for some other title.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 604,
+    "id": "SKM_SPArena_Passmaster_22",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "An error occurred activating StreetPass. Try again later! <s>NYAH HAH HAH HAH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 605,
+    "id": "SKM_SPArena_Passmaster_23",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "An error occurred recording for StreetPass. Try again later! <s>NYAH HAH HAH HAH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 606,
+    "id": "SKM_SPArena_Passmaster_24",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "To use StreetPass, you must accept the terms of the Nintendo 3DS Service User Agreement.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 607,
+    "id": "SKM_SPArena_Passmaster_25",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This software cannot use StreetPass because StreetPass is restricted by Parental Controls.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 608,
+    "id": "SKM_SPArena_Passmaster_26",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You completed your recording.  Make sure to come back to battle other ghosts through StreetPass!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 609,
+    "id": "SKM_SPArena_Passmaster_27",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well now, THAT was some quality entertainment!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 610,
+    "id": "SKM_SPArena_Passmaster_28",
+    "campaign": "Shovel of Hope",
+    "speaker": "Passmaster",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_Passmaster_02"
+    ],
+    "eng": "Warrior! Now that everything is in order, you must record your Battle Ghost!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 611,
+    "id": "Question_SPArena_Watch_01",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_SPArena_Watch_02"
+    ],
+    "eng": "yeah!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 612,
+    "id": "Question_SPArena_Watch_02",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "nah",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 613,
+    "id": "Question_SPArena_Record1_01",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_SPArena_Record1_02"
+    ],
+    "eng": "Begin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 614,
+    "id": "Question_SPArena_Record1_02",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not now",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 615,
+    "id": "Question_SPArena_Record2_01",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_SPArena_Record2_02"
+    ],
+    "eng": "View!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 616,
+    "id": "Question_SPArena_Record2_02",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_SPArena_Record2_03"
+    ],
+    "eng": "Record!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 617,
+    "id": "Question_SPArena_Record2_03",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not now",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 618,
+    "id": "Question_SPArena_YesNoExplain_01",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_SPArena_YesNoExplain_02"
+    ],
+    "eng": "Begin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 619,
+    "id": "Question_SPArena_YesNoExplain_02",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_SPArena_YesNoExplain_03"
+    ],
+    "eng": "Explain?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 620,
+    "id": "Question_SPArena_YesNoExplain_03",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not now",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 621,
+    "id": "SKM_SPArena_NPC_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "After years of adventuring...I have finally arrived at the StreetPass Arena.\nOnce I rest mah hoofs, I'm going to record my secret battle technique.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 622,
+    "id": "SKM_SPArena_NPC_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ladyKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hmm... Do you think I should focus on landing an attack on the opponent, or on going after the gems?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 623,
+    "id": "SKM_SPArena_NPC_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_genericKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "StreetPass Arena is too random for me. Once I record my ghost, I'm just going to enjoy meeting other adventurers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 624,
+    "id": "SKM_SPArena_NPC_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_NPC_05"
+    ],
+    "eng": "The Passmaster is a Super Skeleton, undefeated in the Streetpass Arena! Now let's see how you've fared...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 625,
+    "id": "SKM_SPArena_NPC_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_SPArena_NPC_06"
+    ],
+    "eng": "your wins: @w\nYour losses: @l\nyour draws: @i",
+    "tags_signature": [
+      "@w",
+      "@l",
+      "@i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 626,
+    "id": "SKM_SPArena_NPC_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Keep training, and one day you might live up to the glory of the Super Skeleton!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 627,
+    "id": "PRK_BossIntro_01",
+    "campaign": "Propeller Knight",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PRK_BossIntro_02"
+    ],
+    "eng": "Bonjour, <f cn=prk>Propeller Knight</f>",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 628,
+    "id": "PRK_BossIntro_02",
+    "campaign": "Propeller Knight",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PRK_BossIntro_03"
+    ],
+    "eng": "Get down here and face the blade of my chopper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 629,
+    "id": "PRK_BossIntro_03",
+    "campaign": "Propeller Knight",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "En garde!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 630,
+    "id": "PRK_KK_BossIntro_01",
+    "campaign": "Propeller Knight",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PRK_KK_BossIntro_02"
+    ],
+    "eng": "Prepare to taste justice!\n\n\nShovel Justice!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 631,
+    "id": "PRK_KK_BossIntro_02",
+    "campaign": "Propeller Knight",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Silence!!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 632,
+    "id": "SKM_Event_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "Question_YesNoMaybe_1",
+    "next_ids": [
+      "SKM_Event_02",
+      "SKM_Event_03",
+      "SKM_Event_01"
+    ],
+    "eng": "Don't look now, but the horse people showed up.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 633,
+    "id": "SKM_Event_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_Event_03"
+    ],
+    "eng": "Where?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 634,
+    "id": "SKM_Event_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Just over there. I don't trust 'em!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 635,
+    "id": "SKM_HorseScience_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_S",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm so handsome! Forget the neigh-sayers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 636,
+    "id": "SKM_Link_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Where's the oats, I'm starving!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 637,
+    "id": "SKM_Competition_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_PL",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Uh-oh, I think we have ourselves a little competition going on.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 638,
+    "id": "SKM_QuarrelGirl_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_M",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "No, my dress is prettier!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 639,
+    "id": "SKM_QuarrelHorse_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_P",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "No, my dress is prettier!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 640,
+    "id": "SKM_NPC_barrelGuy_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_barrelGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Whoa, I hope no one knocks this barrel out of my hands!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 641,
+    "id": "SKM_NPC_axol_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_axol",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hail, [ShoK]lad. All was well until <f cn=tik>Tinker Knight</f> took over the clockwork tower. [TiK]He's using [TiK]his genius to help [!E]!",
+    "tags_signature": [
+      "[ShoK]",
+      "<f cn=tik>",
+      "</f>",
+      "[TiK]",
+      "[TiK]",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 642,
+    "id": "SKM_NPC_miner_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_miner",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "the lost city is a fascinating treasure of the past! If that awful  <f cn=mk>Mole Knight</f> disturbs the relics, I'll be very upset!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 643,
+    "id": "SKM_NPC_roosterGent_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_roosterGent",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Bartender! Another corn juice please!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 644,
+    "id": "SKM_NPC_robot_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_robot",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_robot_02"
+    ],
+    "eng": "TURN MY KEY TURN MY KEY TURN MY KEY TURN MY KEY...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 645,
+    "id": "SKM_NPC_robot_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_robot",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "BEEP BEEPIN BEEP BEEPER BEEP THAAANNNNNNNKKSSSSS. NOW ITS PARTY TIME!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 646,
+    "id": "SKM_MapHint_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey! I heard that there is a super-hidden double secret in the <f cn=blue>hall of champions</f>... where could it be?",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 647,
+    "id": "SKM_MapHint_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You found the <f cn=blue>hall of champions</f> secret already!? Back in my hayday, I'd have found it first!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 648,
+    "id": "SKM_Kratos_BossIntro_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_Kratos_BossIntro_02"
+    ],
+    "eng": "<f cn=bk>Black Knight</f>, is that you?! Why have you lured me here?",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 649,
+    "id": "SKM_Kratos_BossIntro_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "KratosMystery",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know not to whom you speak, <f cn=sk>gardener</f>. <s>GET out of my way!!</s> ",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 650,
+    "id": "SKM_Kratos_BossIntro2_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_Kratos_BossIntro2_02"
+    ],
+    "eng": "Nonsense! Your disguises and trickery won't deter me! Show yourself, or be gone!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 651,
+    "id": "SKM_Kratos_BossIntro2_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "KratosMystery",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>ATHENA!!!</s><s> Is this yet another test</s>? Am I to face this foolish peasant, without even a proper weapon?",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 652,
+    "id": "SKM_Kratos_BossIntro3_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Kratos",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Then so be it... Prepare yourself for the Spartan wrath of the <f cn=boc>Blades of Chaos</f>!",
+    "tags_signature": [
+      "<f cn=boc>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 658,
+    "id": "SKM_ToadsIntro_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_02"
+    ],
+    "eng": "Hey, <f cn=pimple>Pimple</f>, I thought we were just goin' out for a burger and flies! Where'd that crazy space warp take us?",
+    "tags_signature": [
+      "<f cn=pimple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 659,
+    "id": "SKM_ToadsIntro_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_03"
+    ],
+    "eng": "Whoa, <f cn=green>Rash</f>, get a load of that shovel [ShoK]dude!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 660,
+    "id": "SKM_ToadsIntro_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_03_1"
+    ],
+    "eng": "... Er... Greetings, amphibians! I'm <f cn=sk>Shovel Knight</f>, on my quest to defeat [!E]!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 661,
+    "id": "SKM_ToadsIntro_03_1",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_04"
+    ],
+    "eng": "Well, that's a neat story! Anyway, we're the <f cn=green>BATTLETOADS</f>!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 662,
+    "id": "SKM_ToadsIntro_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_05"
+    ],
+    "eng": "Wait a minute, <f cn=green>Zitz</f>, is this [ShoK]guy talkin' about the <f cn=en>Dark Queen</f>, bros?! Lemme at her!!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "[ShoK]",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 663,
+    "id": "SKM_ToadsIntro_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_06"
+    ],
+    "eng": "Hm, I suppose one <s>might</s> think of [E]her as a <f cn=en>Dark [E]Queen</f> of sorts... ",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "[E]",
+      "<f cn=en>",
+      "[E]",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 664,
+    "id": "SKM_ToadsIntro_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_06_1"
+    ],
+    "eng": "Well, lemme tell ya, we know a thing or two about fighting <f cn=en>Dark Queens</f>...",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 665,
+    "id": "SKM_ToadsIntro_06_1",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_07"
+    ],
+    "eng": "And no offense, tadpole, but you look like you could use some help!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 666,
+    "id": "SKM_ToadsIntro_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "",
+    "branch": "ToadsYesNo_1",
+    "next_ids": [
+      "SKM_ToadsIntro_11",
+      "SKM_ToadsIntro_10"
+    ],
+    "eng": "How about we give you some training, <f cn=green>Battletoads</f> style?",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 669,
+    "id": "SKM_ToadsIntro_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, well look at this tough [ShoK]guy! Fine! We'll be stickin' around, come back when you wanna <s>toad it up</s>! ",
+    "tags_signature": [
+      "[ShoK]",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 670,
+    "id": "SKM_ToadsIntro_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsIntro_12"
+    ],
+    "eng": "didja hear that, toads!? [ShoK]he said yes!!",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 671,
+    "id": "SKM_ToadsIntro_12",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "start",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Righteous! Okay then, <s>LET'S HOP TO IT!!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 667,
+    "id": "ToadsYesNo_1",
+    "campaign": "Battletoads",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "ToadsYesNo_2"
+    ],
+    "eng": "Toadally!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 668,
+    "id": "ToadsYesNo_2",
+    "campaign": "Battletoads",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "No.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 672,
+    "id": "SKM_ToadsOutro_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsOutro_02"
+    ],
+    "eng": "Wow, <f cn=sk>Shovel Knight</f>! You've got some crazy moves!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 673,
+    "id": "SKM_ToadsOutro_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsOutro_03"
+    ],
+    "eng": "Er, I... thank you, kind sirs!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 674,
+    "id": "SKM_ToadsOutro_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsOutro_04"
+    ],
+    "eng": "Well, all this turbo training was draining. We oughtta bug out and find some grub! Care to join us, Shovel [ShoK]Guy?",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 675,
+    "id": "SKM_ToadsOutro_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsOutro_05"
+    ],
+    "eng": "I... I'll pass, thank you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 676,
+    "id": "SKM_ToadsOutro_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Your loss! Oh hey, meet us back at camp, though. We wanna give you a little token of toad gratitude!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 677,
+    "id": "SKM_ToadsGift_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsGift_02"
+    ],
+    "eng": "Most righteous Shovel [ShoK]Bro, we hereby name you an <s>HONORARY TOAD!</s> To aid you in battle against your own <f cn=en>Dark Queen</f>...",
+    "tags_signature": [
+      "[ShoK]",
+      "<s>",
+      "</s>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 678,
+    "id": "SKM_ToadsGift_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsGift_04"
+    ],
+    "eng": "We bestow upon you this most excellent <f cn=green>Toad Gear</f>! Now you'll have cool moves just like us!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 679,
+    "id": "SKM_ToadsGift_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SKM_ToadsGift_05",
+      "SKM_ToadsGift_06"
+    ],
+    "eng": "Want to equip the <f cn=green>Toad Gear</f>?",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 680,
+    "id": "SKM_ToadsGift_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "TriggerToadGuantlets",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Nice, you'll look stylish! I'm green with envy! Have fun with those Smash Hits!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 681,
+    "id": "SKM_ToadsGift_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey, no problemo, but this super powered <f cn=green>Toad Gear</f> isn't gonna wear itself!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 682,
+    "id": "SKM_ToadsGift_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SKM_ToadsGift_10",
+      "SKM_ToadsGift_09"
+    ],
+    "eng": "Wanna take off your <f cn=green>Toad Gear</f>?",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 683,
+    "id": "SKM_ToadsGift_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Excellent choice, amigo! Nothin' beats bein' a toad!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 684,
+    "id": "SKM_ToadsGift_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "TriggerToadGuantletsOff",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Your decision, pal! But it'll be right here waitin' for you... if you come to yer senses!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 685,
+    "id": "SKM_ToadsGift_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zitz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsGift_04"
+    ],
+    "eng": "Whoa, [ShoK]Battle-Bro, not cool! You switched out of your <f cn=green>Toad Gear</f>! What gives?",
+    "tags_signature": [
+      "[ShoK]",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 686,
+    "id": "SKM_ToadsPimple_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsPimple_02"
+    ],
+    "eng": "Yo <f cn=sk>Shovel Knight</f>! Wanna rip down the Turbo Tunnel again? If you finish, you can win big!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 687,
+    "id": "SKM_ToadsPimple_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SKM_ToadsPimple_03",
+      "SKM_ToadsPimple_04"
+    ],
+    "eng": "I'll just need 200 gold to cover, uh... the jet fuel!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 688,
+    "id": "SKM_ToadsPimple_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "TriggerBTPay",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Cha-ching! Make it to the end and you'll be a true toad! But you only get... 4 tries!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 689,
+    "id": "SKM_ToadsPimple_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not cool enough to ride? I get it. Well, come back when you're ready to shred some ramps.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 690,
+    "id": "SKM_ToadsPimple_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Looks like you're a little short... on gold! These jets won't fuel themselves!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 691,
+    "id": "SKM_ToadsPimple_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Aw man, you ALMOST had it! Victory was so close! Try again, [ShoK]chromeboy!",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 692,
+    "id": "SKM_ToadsPimple_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "Pimple",
+    "trigger": "TriggerBTPayOut",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wow, you took that run to the <s>NEXT LEVEL</s>! I am so not worthy! Here, take this!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 693,
+    "id": "SKM_ToadsRooster_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_roosterGent",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsRooster_02"
+    ],
+    "eng": "I say! This airship rivals the Aerial Anvil... and so advanced! Who is the proprietor!?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 694,
+    "id": "SKM_ToadsRooster_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "ProfBird",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Greetings, fellow bird nerd! Ah, yes! The Vulture is my finest creation!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 695,
+    "id": "SKM_ToadsBaz_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "WHOA, these guys are packin' <s>MAXIMUM ATTITUDE</s>! The spikes, the outfits! <s>EXTREME</s>!! Please, teach the <f cn=tik>Baz</f>!!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 696,
+    "id": "SKM_ToadsBaz_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I already think you're the greatest, <f cn=tik>Baz</f>! will you be my teacher?",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 697,
+    "id": "SKM_ToadsRash_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "Rash",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What's happenin', honorary toad? we were just about to strike a TOADALLY AWESOME POSE! Get in on this!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 698,
+    "id": "SKM_ToadsCroaker_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_ToadsCroaker_02"
+    ],
+    "eng": "Whoa, hey, we should join these guys! And then we'd call you...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 699,
+    "id": "SKM_ToadsCroaker_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Battle Toader!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 700,
+    "id": "SKM_ToadsCroaker_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Face to Face with the <f cn=green>Battletoads</f>! What a <f cn=kk><w>RARE</w></f> opportunity!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "<f cn=kk>",
+      "<w>",
+      "</w>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 701,
+    "id": "SKM_ToadsCroaker_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You see <f cn=sk>Shovel Knight's</f> new <f cn=green>Toad Gear</f>? Looks like [ShoK]he got it at a Pond Shop!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "<f cn=green>",
+      "</f>",
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 702,
+    "id": "SKM_ToadsCroaker_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "We Toads are just too extreme for SOME people... You could say we're a... tad polarizing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 703,
+    "id": "SKM_ToadsToader_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_toader",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 705,
+    "id": "SKM_NPC_toader_poked_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_toader",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ooh, yeah that's nice.. I mean, <s>argh</s> I hate that!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 792,
+    "id": "Question_MonaShopPrompt_1",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MonaShopPrompt_2"
+    ],
+    "eng": "Shop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 793,
+    "id": "Question_MonaShopPrompt_2",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MonaShopPrompt_3"
+    ],
+    "eng": "Research",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 794,
+    "id": "Question_MonaShopPrompt_3",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 795,
+    "id": "Question_MonaShopPrompt_RL_1",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MonaShopPrompt_RL_2"
+    ],
+    "eng": "Research",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 796,
+    "id": "Question_MonaShopPrompt_RL_2",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 797,
+    "id": "Question_MonaShopPrompt_SL_1",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MonaShopPrompt_SL_2"
+    ],
+    "eng": "Shop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 798,
+    "id": "Question_MonaShopPrompt_SL_2",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1045,
+    "id": "Question_RecruitLeave_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_RecruitLeave_2"
+    ],
+    "eng": "Recruit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1046,
+    "id": "Question_RecruitLeave_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1235,
+    "id": "Question_MirrorYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MirrorYesNo_2"
+    ],
+    "eng": "Do it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1236,
+    "id": "Question_MirrorYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not now...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1238,
+    "id": "Question_MirrorChoice_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MirrorYesNo_2"
+    ],
+    "eng": "Do it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1239,
+    "id": "Question_MirrorChoice_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not Now...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1241,
+    "id": "Question_MirrorYesNoDark_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_MirrorYesNoDark_2",
+      "   "
+    ],
+    "eng": "I am ready.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1242,
+    "id": "Question_MirrorYesNoDark_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1451,
+    "id": "Question_godmother_scan_3_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_godmother_scan_3_2"
+    ],
+    "eng": "Summon",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1452,
+    "id": "Question_godmother_scan_3_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_godmother_scan_3_3"
+    ],
+    "eng": "Scan amiibo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1453,
+    "id": "Question_godmother_scan_3_3",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Dismiss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1759,
+    "id": "Question_barkeep_01",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_barkeep_02"
+    ],
+    "eng": "Here's the gold!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1760,
+    "id": "Question_barkeep_02",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1831,
+    "id": "Question_w3_explain_01",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_grannyWolf",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_w3_explain_02"
+    ],
+    "eng": "when?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1832,
+    "id": "Question_w3_explain_02",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_grannyWolf",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_w3_explain_03"
+    ],
+    "eng": "how?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1833,
+    "id": "Question_w3_explain_03",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_grannyWolf",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "never mind.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2253,
+    "id": "Question_Helmsman_TSL_1",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_Helmsman_TSL_2"
+    ],
+    "eng": "Travel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2254,
+    "id": "Question_Helmsman_TSL_2",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_Helmsman_TSL_3"
+    ],
+    "eng": "Your Story",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2255,
+    "id": "Question_Helmsman_TSL_3",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2256,
+    "id": "Question_Helmsman_SL_1",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_Helmsman_SL_2"
+    ],
+    "eng": "Your Story",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2257,
+    "id": "Question_Helmsman_SL_2",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2258,
+    "id": "Question_Helmsman_TL_1",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_Helmsman_TL_2"
+    ],
+    "eng": "Travel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2259,
+    "id": "Question_Helmsman_TL_2",
+    "campaign": "Shared Questions",
+    "speaker": "NPC_airshipHelmsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Leave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2405,
+    "id": "Question_painterRevYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_painterRevYesNo_2"
+    ],
+    "eng": "first rev.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2406,
+    "id": "Question_painterRevYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_painterRevYesNo_2a"
+    ],
+    "eng": "second rev.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2407,
+    "id": "Question_painterRevYesNo_2a",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_painterRevYesNo_3"
+    ],
+    "eng": "third rev.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2408,
+    "id": "Question_painterRevYesNo_3",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It's fine.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2409,
+    "id": "Question_painterYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_painterYesNo_2"
+    ],
+    "eng": "paint me!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2410,
+    "id": "Question_painterYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "no way!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2411,
+    "id": "Question_painterYesNo_3",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "never mind.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2428,
+    "id": "Question_CardsMaybe_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_CardsMaybe_2"
+    ],
+    "eng": "Go",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2429,
+    "id": "Question_CardsMaybe_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_CardsMaybe_3"
+    ],
+    "eng": "Stay",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2430,
+    "id": "Question_CardsMaybe_3",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Play cards?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2493,
+    "id": "Question_PlatformingCards_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_PlatformingCards_2"
+    ],
+    "eng": "Adventure",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2494,
+    "id": "Question_PlatformingCards_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Joustus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2516,
+    "id": "Question_AdventureYesNo_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_AdventureYesNo_2"
+    ],
+    "eng": "i'm not afraid.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2517,
+    "id": "Question_AdventureYesNo_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Maybe later...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2519,
+    "id": "Question_YesYes_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_YesYes_2"
+    ],
+    "eng": "Certainly not!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2520,
+    "id": "Question_YesYes_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Definitely not!",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

@@ -1,0 +1,3145 @@
+[
+  {
+    "index": 1540,
+    "id": "battle_option_mode",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Game Type",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1541,
+    "id": "battle_mode_survival",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Showdown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1542,
+    "id": "battle_mode_targets",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Targets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1543,
+    "id": "battle_mode_time",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Timed Match",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1544,
+    "id": "battle_mode_treasure",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Treasure Clash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1545,
+    "id": "battle_mode_roulette",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Chester's Choice",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1546,
+    "id": "battle_option_timelimit",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Time Limit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1547,
+    "id": "battle_option_stock",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stock",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1548,
+    "id": "battle_option_hazard",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hazards",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1549,
+    "id": "battle_option_leader",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stage Choice",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1550,
+    "id": "battle_option_leader_first",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Default",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1551,
+    "id": "battle_option_leader_loser",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Loser picks",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1552,
+    "id": "battle_option_leader_winner",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Winner picks",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1553,
+    "id": "battle_option_leader_random",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Random",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1554,
+    "id": "battle_option_leader_turns",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "take Turns",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1555,
+    "id": "battle_option_autobalance",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Auto-Balance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1556,
+    "id": "battle_option_items",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Items",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1557,
+    "id": "battle_option_suddendeath",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Sudden Death",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1558,
+    "id": "battle_option_seconds",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i Seconds",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1559,
+    "id": "battle_option_minutesf",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%.1f Minutes",
+    "tags_signature": [
+      "%.1f"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1560,
+    "id": "battle_option_minutes",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i Minutes",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1561,
+    "id": "battle_option_minute",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i Minute",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1562,
+    "id": "battle_option_stockcount",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1563,
+    "id": "battle_option_gems",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Gem Goal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1564,
+    "id": "battle_option_gemscount",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1565,
+    "id": "battle_option_gemscount_f",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%.1fX",
+    "tags_signature": [
+      "%.1f"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1566,
+    "id": "battle_option_gemscount_d",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%iX",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1567,
+    "id": "battle_option_stage_default",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stage Default",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1568,
+    "id": "battle_option_team_shuffle",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shuffle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1569,
+    "id": "battle_option_none",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "None",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1570,
+    "id": "battle_option_unlimited",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Unlimited",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1571,
+    "id": "battle_option_stage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Stage Select-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1572,
+    "id": "battle_option_roulette",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-chester's choice-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1573,
+    "id": "battle_achivement_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "BATTLE MODE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1574,
+    "id": "battle_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-BATTLE MODE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1575,
+    "id": "battle_story_difficulty",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "- Difficulty -",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1576,
+    "id": "battle_story_difficulty_choose",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Difficulty Level?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1577,
+    "id": "battle_press_start",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "PRESS\n<b menuaction=start></b>",
+    "tags_signature": [
+      "<b menuaction=start>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1578,
+    "id": "battle_over",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Winner!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1579,
+    "id": "battle_timeup",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Time Up!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1580,
+    "id": "battle_targetoutoflives",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1581,
+    "id": "battle_hudMode",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Get <b anim=HUD/HUD_battle.anb seq=gemIcon x=-0.1 y=0.3></b>%i ",
+    "tags_signature": [
+      "<b anim=HUD/HUD_battle.anb seq=gemIcon x=-0.1 y=0.3>",
+      "</b>",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1582,
+    "id": "battle_hudModeShort",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Get <b anim=HUD/HUD_battle.anb seq=gemIcon x=-0.1 y=0.3></b>%i ",
+    "tags_signature": [
+      "<b anim=HUD/HUD_battle.anb seq=gemIcon x=-0.1 y=0.3>",
+      "</b>",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1583,
+    "id": "battle_timeleft",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Time",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1584,
+    "id": "battle_overtime",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Overtime!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1585,
+    "id": "battle_ready",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Ready?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1586,
+    "id": "battle_ready_boss",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Defeat the boss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1587,
+    "id": "battle_ready_ignoredamage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Player Damage Ignored",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1588,
+    "id": "battle_ready_gems",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Collect %i Gems to Win!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1589,
+    "id": "battle_ready_targets",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Break The Targets!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1590,
+    "id": "battle_ready_targets_pts",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Break the targets!\n%i Points to Win!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1591,
+    "id": "battle_target_chain",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%ix Chain: %i\n +%i sec",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1592,
+    "id": "battle_target_clock",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "+ %i sec",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1593,
+    "id": "battle_target_revive",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "- %i sec",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1594,
+    "id": "battle_go_treasure",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Treasure Clash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1595,
+    "id": "battle_go_showdown",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Showdown!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1596,
+    "id": "battle_go_target",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Targets!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1597,
+    "id": "battle_go_fight",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1598,
+    "id": "battle_score",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Score",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1599,
+    "id": "battle_besttime",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Best Time",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1600,
+    "id": "battle_goalscore",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Goal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1601,
+    "id": "battle_highscore",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "High Score",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1602,
+    "id": "battle_totalhighscore",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Total High Score",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1603,
+    "id": "battle_timer",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Round",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1604,
+    "id": "battle_combo",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%.1fx",
+    "tags_signature": [
+      "%.1f"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1605,
+    "id": "battle_cooperative",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cooperative",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1606,
+    "id": "battle_sudden_death",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<s>Sudden Death!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1607,
+    "id": "battle_victory",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1608,
+    "id": "battle_defeat",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Defeat!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1609,
+    "id": "battle_press",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Press",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1610,
+    "id": "battle_exit",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Exit?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1611,
+    "id": "battle_bind_name",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Name\nConfig",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1612,
+    "id": "battle_bind_invalid_type",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Input Mismatch",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1613,
+    "id": "battle_bind_invalid_delete",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Config In use",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1614,
+    "id": "battle_bind_invalid_name",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Name\nTaken",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1615,
+    "id": "battle_bind_choose",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Choose Config",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1616,
+    "id": "battle_bind_remove",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Remove Config",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1617,
+    "id": "battle_bind_new",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "New",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1618,
+    "id": "battle_bind_delete",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Delete",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1619,
+    "id": "battle_bind_confirm",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Confirm <b menuaction=buttonL>\nCancel <b menuaction=buttonL>",
+    "tags_signature": [
+      "<b menuaction=buttonL>",
+      "<b menuaction=buttonL>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1620,
+    "id": "battle_bind_confirming",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Confirm <b menuaction=buttonL>",
+    "tags_signature": [
+      "<b menuaction=buttonL>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1621,
+    "id": "battle_bind_canceling",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cancel <b menuaction=buttonL>",
+    "tags_signature": [
+      "<b menuaction=buttonL>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1622,
+    "id": "battle_name_confirm",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Confirm <b menuaction=start>",
+    "tags_signature": [
+      "<b menuaction=start>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1623,
+    "id": "battle_bind",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Bind Controls?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1624,
+    "id": "battle_join",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Join In!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1625,
+    "id": "battle_jointext",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Press any button!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1626,
+    "id": "battle_jointext_switch",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Press <b menuaction=buttonL>+<b menuaction=buttonR>",
+    "tags_signature": [
+      "<b menuaction=buttonL>",
+      "<b menuaction=buttonR>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1627,
+    "id": "battle_jointext_ai",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Press <b menuaction=buttonA></b> to add CPU",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1628,
+    "id": "battle_joined",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Player %i joined!!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1629,
+    "id": "battle_joined_ai",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "CPU %i added!!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1630,
+    "id": "battle_cpu_level",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "CPU Difficulty Level?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1631,
+    "id": "battle_cpu_1",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Easy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1632,
+    "id": "battle_cpu_2",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Medium",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1633,
+    "id": "battle_cpu_3",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1634,
+    "id": "battle_bound",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Controls bound!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1635,
+    "id": "battle_config_deleted",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Config %s deleted!",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1636,
+    "id": "battle_edit_ai_edit",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Edit: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1637,
+    "id": "battle_edit_ai_remove",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Remove: <b menuaction=buttonR></b>",
+    "tags_signature": [
+      "<b menuaction=buttonR>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1638,
+    "id": "battle_options",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Options: <b menuaction=select></b>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1639,
+    "id": "battle_palette",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Costume: <b menuaction=buttonC></b>",
+    "tags_signature": [
+      "<b menuaction=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1640,
+    "id": "battle_palette_switch",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Costume: <b menuaction=buttonB></b>",
+    "tags_signature": [
+      "<b menuaction=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1641,
+    "id": "battle_ai",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "CPU: <b menuaction=buttonR></b>",
+    "tags_signature": [
+      "<b menuaction=buttonR>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1642,
+    "id": "battle_ai_choose",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "P%i is choosing cpu...",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1643,
+    "id": "battle_ai_choose_done",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "P%i done editing CPU",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1644,
+    "id": "battle_stageselect",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stage Select: <b menuaction=select></b>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1645,
+    "id": "battle_confirm",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Confirm: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1646,
+    "id": "battle_play",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Play!: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1647,
+    "id": "battle_round",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Battle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1648,
+    "id": "battle_roundnum",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "#%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1649,
+    "id": "battle_gameover",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Retry?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1650,
+    "id": "battle_story_attempts",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Continues: %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1651,
+    "id": "battle_story_lives",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "x%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1652,
+    "id": "battle_roulette_go",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Go: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1653,
+    "id": "battle_roulette_info",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Info: <b menuaction=select></b>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1654,
+    "id": "battle_leader",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Leader: P%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1655,
+    "id": "battle_defaults",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Set to Default: <b menuaction=buttonR></b>",
+    "tags_signature": [
+      "<b menuaction=buttonR>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1656,
+    "id": "battle_team",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Teams",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1657,
+    "id": "battle_team_on",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Teams:on",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1658,
+    "id": "battle_team_off",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Teams:off",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1659,
+    "id": "battle_team_cpu",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "CPU:<b menuaction=up></b> <b x=-0.3 menuaction=down></b>",
+    "tags_signature": [
+      "<b menuaction=up>",
+      "</b>",
+      "<b x=-0.3 menuaction=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1660,
+    "id": "battle_hud_stock",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.5 y=0.35></b>%i",
+    "tags_signature": [
+      "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.5 y=0.35>",
+      "</b>",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1661,
+    "id": "battle_hud_stock_inf",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.5 y=0.35></b><b anim=HUD/infinity.anb seq=infiniteSmall x=0.0 y=0.0></b>",
+    "tags_signature": [
+      "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.5 y=0.35>",
+      "</b>",
+      "<b anim=HUD/infinity.anb seq=infiniteSmall x=0.0 y=0.0>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1662,
+    "id": "battle_hud_player",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-P%i-",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1663,
+    "id": "battle_hud_cpu",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-C%i-",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1664,
+    "id": "battle_hud_boss",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-BOSS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1665,
+    "id": "battle_respawn",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b anim=HUD/HUD_battle.anb ignoretint=true seq=respawnIcon x=0.5 y=0.35>(%i)",
+    "tags_signature": [
+      "<b anim=HUD/HUD_battle.anb ignoretint=true seq=respawnIcon x=0.5 y=0.35>",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1666,
+    "id": "battle_respawn_steal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.3 y=0.35></b><b action=buttonA></b>",
+    "tags_signature": [
+      "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.3 y=0.35>",
+      "</b>",
+      "<b action=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1667,
+    "id": "battle_team_p",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Team %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1668,
+    "id": "battle_choose_team",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Choose a Team-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1669,
+    "id": "battle_cheats",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cheats",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1670,
+    "id": "battle_cheats_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Cheats-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1671,
+    "id": "battle_items_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Items-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1672,
+    "id": "battle_cheat_jump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "High Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1673,
+    "id": "battle_cheat_run",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "fast run",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1674,
+    "id": "battle_cheat_giant",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "giant characters",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1675,
+    "id": "battle_cheat_slow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "slow motion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1676,
+    "id": "battle_cheat_fast",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "fast motion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1677,
+    "id": "battle_cheat_damage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "4X Damage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1678,
+    "id": "battle_cheat_playerignore",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Ignore Player Damage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1679,
+    "id": "battle_cheat_beeto",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Beeto breach",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1680,
+    "id": "battle_cheat_fairy",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "forever fairies",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1681,
+    "id": "battle_cheat_knock",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Strong knockback",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1682,
+    "id": "battle_cheat_health",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "2 Health Max ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1683,
+    "id": "battle_cheat_wind",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "hurricane",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1684,
+    "id": "battle_cheat_allgems",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "KO drops all gems ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1685,
+    "id": "battle_item_frequency",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Appear rate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1686,
+    "id": "battle_item_frequency_none",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "None",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1687,
+    "id": "battle_item_frequency_low",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Low",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1688,
+    "id": "battle_item_frequency_med",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Medium",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1689,
+    "id": "battle_item_frequency_high",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "High",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1690,
+    "id": "battle_item_powerups",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Powerups",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1691,
+    "id": "battle_item_bubbles",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "item Bubbles",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1692,
+    "id": "battle_item_platters",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "item Platters",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1693,
+    "id": "battle_item_magnet",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Repeller",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1694,
+    "id": "battle_item_damage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "berserker bee",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1695,
+    "id": "battle_item_potion",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "ichor of fortitude",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1696,
+    "id": "battle_item_griffin",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Griffoth egg",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1697,
+    "id": "battle_item_bubble",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Bubble",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1698,
+    "id": "battle_item_fairyFollow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "fairy egg",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1699,
+    "id": "battle_item_lightning",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Witherbolt",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1700,
+    "id": "battle_item_fairy",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fairy Wand",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1701,
+    "id": "battle_item_timeSlow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Chronos Coin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1702,
+    "id": "battle_item_bomb",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1703,
+    "id": "battle_item_bomb_bubble",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "bubble bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1704,
+    "id": "battle_item_bomb_platter",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "platter bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1705,
+    "id": "battle_item_flying_chicken",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Chicken Wings",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1706,
+    "id": "battle_item_mirror",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "warping glass",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1707,
+    "id": "battle_item_laser",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cube of Zorix",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1708,
+    "id": "battle_item_bombbasket",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "boom basket",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1709,
+    "id": "battle_item_propeller",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Propeller Pack",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1710,
+    "id": "battle_item_card",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Joustus Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1711,
+    "id": "battle_item_superbomb",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Siege Bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1712,
+    "id": "battle_item_birder",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Birder egg",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1713,
+    "id": "battle_item_anvil",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Slamvil",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1714,
+    "id": "battle_item_orb",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Remnant Spiral",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1715,
+    "id": "battle_draw",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Draw!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1716,
+    "id": "battle_draw_m",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Draw:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1717,
+    "id": "battle_tally_1",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "1st",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1718,
+    "id": "battle_tally_2",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "2nd",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1719,
+    "id": "battle_tally_3",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "3rd",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1720,
+    "id": "battle_tally_4",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "4th",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1721,
+    "id": "battle_tally_target_hit",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1722,
+    "id": "battle_tally_stat_time",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Time",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1723,
+    "id": "battle_tally_stat_score",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Score",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1724,
+    "id": "battle_tally_stat_ACC",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Acc.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1725,
+    "id": "battle_tally_stat_chain",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Chain",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1726,
+    "id": "battle_tally_stat_ko",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "K.O.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1727,
+    "id": "battle_tally_stat_deaths",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1728,
+    "id": "battle_tally_stat_damage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "DMG.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1729,
+    "id": "battle_tally_stat_gems",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Gems",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1730,
+    "id": "battle_tally_stat_food",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Food",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1731,
+    "id": "battle_tally_stat_powerup",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Item",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1732,
+    "id": "battle_goal_gems",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "treasure Clash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1733,
+    "id": "battle_goal_survival",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "showdown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1734,
+    "id": "battle_goal_targets",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Targets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1735,
+    "id": "battle_tally_ready",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Player %i ready",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1736,
+    "id": "battle_roulette_suddendeath",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Sudden Death",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1737,
+    "id": "battle_roulette_suddendeath_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "match begins in Sudden Death. Be the last one standing.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1738,
+    "id": "battle_roulette_giant",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "giants",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1739,
+    "id": "battle_roulette_giant_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Everyone is huge. throw your weight around!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1740,
+    "id": "battle_roulette_speed",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hyper Brawl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1741,
+    "id": "battle_roulette_speed_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Everyone runs fast and jumps high!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1742,
+    "id": "battle_roulette_omega",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Field of Honor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1743,
+    "id": "battle_roulette_omega_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "No Items. No hazards. A showdown with No holds barred.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1744,
+    "id": "battle_roulette_onestock",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Single Stock",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1745,
+    "id": "battle_roulette_onestock_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Each player has one stock. Make the most of it!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1746,
+    "id": "battle_roulette_bombsaway",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Bombs away",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1747,
+    "id": "battle_roulette_bombsaway_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Bomb items are set to high. Don't explode!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1748,
+    "id": "battle_roulette_treasure",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Treasure Clash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1749,
+    "id": "battle_roulette_treasure_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "battle over gems with standard rules.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1750,
+    "id": "battle_roulette_showdown",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Showdown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1751,
+    "id": "battle_roulette_showdown_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "battle to be the last one standing with standard rules.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1752,
+    "id": "battle_roulette_unending_show",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Timeless Battle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1753,
+    "id": "battle_roulette_unending_show_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Battle without a time limit! it could go on forever!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1754,
+    "id": "battle_roulette_justgems",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Just Gems",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1755,
+    "id": "battle_roulette_justgems_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Treasure clash with No items and No Hazards. just gems!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1756,
+    "id": "battle_roulette_justbubbles",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Bubble Bonanza",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1757,
+    "id": "battle_roulette_justbubbles_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fight among endless empty bubbles!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1758,
+    "id": "battle_roulette_justfairy",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fairy Frenzy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1759,
+    "id": "battle_roulette_justfairy_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "everyone is fairies. flutter to victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1760,
+    "id": "battle_roulette_justmagnet",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Repeller rally",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1761,
+    "id": "battle_roulette_justmagnet_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "repellers are set to high. don't get pushed around!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1762,
+    "id": "battle_roulette_knockout",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Big Hits",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1763,
+    "id": "battle_roulette_knockout_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "attacks have strong knockback. Hold your footing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1764,
+    "id": "battle_roulette_hurricane",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hurricane",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1765,
+    "id": "battle_roulette_hurricane_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "a hurricane has landed! watch for the ever-changing winds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1766,
+    "id": "battle_roulette_beeto",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Beeto Breach",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1767,
+    "id": "battle_roulette_beeto_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Beetos rain from the sky. take cover!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1768,
+    "id": "battle_roulette_winnertakes",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Winner takes all",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1769,
+    "id": "battle_roulette_winnertakes_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "When a player is knocked out, they drop all of their gems!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1770,
+    "id": "battle_roulette_onehit",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "One hit KO",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1771,
+    "id": "battle_roulette_onehit_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "all attacks are 4x more powerful. All items are turned off.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1772,
+    "id": "battle_roulette_laser",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Duel of Zorix",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1773,
+    "id": "battle_roulette_laser_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "players cannot hit one another. use propeller packs and the cube of zorix to battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1774,
+    "id": "battle_roulette_basket",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Duel of Bombs",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1775,
+    "id": "battle_roulette_basket_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "players cannot damage one another. use the boom basket instead!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1776,
+    "id": "battle_roulette_birder",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Birder Paradise",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1777,
+    "id": "battle_roulette_birder_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "birder eggs are everywhere. hatch a plan!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1778,
+    "id": "battle_roulette_mirror",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fight of Fate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1779,
+    "id": "battle_roulette_mirror_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "battle using the Warping glass and remnant spiral! Don't lose yourself in the shuffle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1780,
+    "id": "battle_roulette_hud",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Covert Combat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1781,
+    "id": "battle_roulette_hud_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "battle without any HUD to guide you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1782,
+    "id": "battle_roulette_egg",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Eggstravaganza",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1783,
+    "id": "battle_roulette_egg_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Griffoth, Birder, and Fairy eggs are set to high. recruit some friends!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1784,
+    "id": "battle_arcade_target",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Targets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1785,
+    "id": "battle_arcade_target_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Destroy targets, avoid bombs, and rack up a huge combo!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1786,
+    "id": "battle_arcade_bigopponent",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Big Fighter Brawl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1787,
+    "id": "battle_arcade_bigopponent_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "one of your opponents is huge and has more health!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1788,
+    "id": "battle_arcade_onoquarter",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Order of No Quarter",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1789,
+    "id": "battle_arcade_onoquarter_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Face the whole order of no quarter in one match!",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

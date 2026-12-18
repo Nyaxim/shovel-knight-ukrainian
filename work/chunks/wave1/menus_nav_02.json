@@ -1,0 +1,551 @@
+[
+  {
+    "index": 1511,
+    "id": "menu_helpoptions",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Help & Options",
+    "tags_signature": [],
+    "ukr": "Довідка й опції"
+  },
+  {
+    "index": 1512,
+    "id": "options_help",
+    "category": "options",
+    "width_budget": null,
+    "eng": "Help",
+    "tags_signature": [],
+    "ukr": "Довідка"
+  },
+  {
+    "index": 1513,
+    "id": "options_manual",
+    "category": "options",
+    "width_budget": null,
+    "eng": "Manual",
+    "tags_signature": [],
+    "ukr": "Посібник"
+  },
+  {
+    "index": 1531,
+    "id": "save_retry_option",
+    "category": "save",
+    "width_budget": null,
+    "eng": "Save",
+    "tags_signature": [],
+    "ukr": "Зберегти"
+  },
+  {
+    "index": 2269,
+    "id": "video_vsync_legacy",
+    "category": "video",
+    "width_budget": null,
+    "eng": "Legacy",
+    "tags_signature": [],
+    "ukr": "Застарілий"
+  },
+  {
+    "index": 2270,
+    "id": "video_vsync_legacy_warning_title",
+    "category": "video",
+    "width_budget": null,
+    "eng": "NOTICE: VSync Legacy",
+    "tags_signature": [],
+    "ukr": "УВАГА: Застарілий VSync"
+  },
+  {
+    "index": 2271,
+    "id": "video_vsync_legacy_warning_desc",
+    "category": "video",
+    "width_budget": null,
+    "eng": "This setting may improve performance.\n\nHowever some gameplay behavior may be <f cn=red>inconsistent.</f>\n\n\nConfirm: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": "Це налаштування може покращити швидкодію.\n\nОднак поведінка гри може бути <f cn=red>нестабільною.</f>\n\n\nПідтв.: <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 2272,
+    "id": "menu_coop_playcoop",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Co-op",
+    "tags_signature": [],
+    "ukr": "КООП"
+  },
+  {
+    "index": 2298,
+    "id": "coop_chooseplay_title",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "<f cn=shk>-Co-op-</f>",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": "<f cn=shk>-Кооп-</f>"
+  },
+  {
+    "index": 2299,
+    "id": "chooseplay_coop",
+    "category": "chooseplay",
+    "width_budget": null,
+    "eng": "Play Co-op!",
+    "tags_signature": [],
+    "ukr": "Грати разом!"
+  },
+  {
+    "index": 2301,
+    "id": "coop_cancel",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "Cancel",
+    "tags_signature": [],
+    "ukr": "Скасувати"
+  },
+  {
+    "index": 2302,
+    "id": "coop_chooseplay",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "Would you like to activate Co-op?",
+    "tags_signature": [],
+    "ukr": "Активувати режим кооперативу?"
+  },
+  {
+    "index": 2320,
+    "id": "coop_2p_join",
+    "category": "coop",
+    "width_budget": null,
+    "eng": "Hold any button on your controller to join as <f cn=p%i>Player %i</f>!",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": "Утримуйте будь-яку кнопку на геймпаді, щоб приєднатися як <f cn=p%i>Гравець %i</f>!"
+  },
+  {
+    "index": 2333,
+    "id": "amiibo_campaignsupport",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Sorry! This amiibo is currently not supported in this campaign.",
+    "tags_signature": [],
+    "ukr": "На жаль, цей amiibo наразі не підтримується в цій кампанії."
+  },
+  {
+    "index": 2361,
+    "id": "amiibo_edit",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "CUSTOM KNIGHT",
+    "tags_signature": [],
+    "ukr": "ВЛАСНИЙ ЛИЦАР"
+  },
+  {
+    "index": 2372,
+    "id": "option_none",
+    "category": "option",
+    "width_budget": {
+      "eng_p95_px": 168,
+      "eng_max_px": 416
+    },
+    "eng": "None",
+    "tags_signature": [],
+    "ukr": "Немає"
+  },
+  {
+    "index": 2381,
+    "id": "amiibo_pause_leavegame",
+    "category": "amiibo",
+    "width_budget": null,
+    "eng": "Leave game",
+    "tags_signature": [],
+    "ukr": "Вийти з гри"
+  },
+  {
+    "index": 2383,
+    "id": "pause_leavegame_req",
+    "category": "pause",
+    "width_budget": {
+      "eng_p95_px": 544,
+      "eng_max_px": 544
+    },
+    "eng": "<f cn=p%i>P%i</f> Leave game: <b menuaction=select></b>",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>",
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": "<f cn=p%i>Г%i</f> Вийти: <b menuaction=select></b>"
+  },
+  {
+    "index": 2384,
+    "id": "pause_leavegame_confirm",
+    "category": "pause",
+    "width_budget": {
+      "eng_p95_px": 544,
+      "eng_max_px": 544
+    },
+    "eng": "Are you sure you want <f cn=p%i>Player %i</f> to leave the game?",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": "Ви впевнені, що <f cn=p%i>Гравець %i</f> має вийти з гри?"
+  },
+  {
+    "index": 2446,
+    "id": "file_amiibo_mismatch",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Continue without amiibo?",
+    "tags_signature": [],
+    "ukr": "Продовжити без amiibo?"
+  },
+  {
+    "index": 2448,
+    "id": "file_amiibo_mismatch_desc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "amiibo can only be used with the <f cn=sk>Shovel Knight</f> campaign. Disable amiibo and continue?",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": "amiibo можна використовувати лише в кампанії <f cn=sk>Лицаря Лопати</f>. Вимкнути amiibo й продовжити?"
+  },
+  {
+    "index": 2449,
+    "id": "file_coop_mismatch",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Continue without co-op?",
+    "tags_signature": [],
+    "ukr": "Продовжити без кооперативу?"
+  },
+  {
+    "index": 2450,
+    "id": "file_coop_mismatch_desc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Co-op can only be used with the <f cn=sk>Shovel Knight</f> campaign. Disable co-op and continue?",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": "Кооператив доступний лише в кампанії <f cn=sk>Лицаря Лопати</f>. Вимкнути кооператив і продовжити?"
+  },
+  {
+    "index": 2451,
+    "id": "file_customknight_mismatch_desc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Custom Knight can only be used with the <f cn=sk>Shovel Knight</f> campaign. Disable Custom Knight and continue?",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": "Власного лицаря можна використовувати лише в кампанії <f cn=sk>Лицаря Лопати</f>. Вимкнути й продовжити?"
+  },
+  {
+    "index": 2452,
+    "id": "file_feats_disable_coop_desc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Feats will no longer unlock for this profile once co-op has been activated!\n\nActivate co-op?",
+    "tags_signature": [],
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації кооперативу!\n\nАктивувати кооператив?"
+  },
+  {
+    "index": 2453,
+    "id": "file_feats_disable_custom_desc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Feats will no longer unlock for this profile once <f cn=kk>CUSTOM KNIGHT</f> has been activated!\n\nActivate amiibo?",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>!\n\nАктивувати amiibo?"
+  },
+  {
+    "index": 2454,
+    "id": "file_feats_disable_coop_desc_nc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Feats will no longer unlock for this profile once co-op has been activated!",
+    "tags_signature": [],
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації кооперативу!"
+  },
+  {
+    "index": 2455,
+    "id": "file_feats_disable_custom_desc_nc",
+    "category": "file",
+    "width_budget": {
+      "eng_p95_px": 784,
+      "eng_max_px": 1216
+    },
+    "eng": "Feats will no longer unlock for this profile once <f cn=kk>CUSTOM KNIGHT</f> has been activated!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": "Подвиги перестануть відкриватися для цього профілю після активації <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>!"
+  },
+  {
+    "index": 2456,
+    "id": "menu_player_short",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "P%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": "Г%i"
+  },
+  {
+    "index": 2457,
+    "id": "menu_ai_short",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "C%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": "C%i"
+  },
+  {
+    "index": 2458,
+    "id": "menu_level_short",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "L%i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": "Р%i"
+  },
+  {
+    "index": 2480,
+    "id": "title_soundTest",
+    "category": "title",
+    "width_budget": null,
+    "eng": "Sound Test\n%s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": "Тест звуку\n%s"
+  },
+  {
+    "index": 2529,
+    "id": "confirm_yes",
+    "category": "confirm",
+    "width_budget": null,
+    "eng": "Yes: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": "Так: <b menuaction=buttonA></b>"
+  },
+  {
+    "index": 2530,
+    "id": "confirm_no",
+    "category": "confirm",
+    "width_budget": null,
+    "eng": "No: <b menuaction=buttonB></b>",
+    "tags_signature": [
+      "<b menuaction=buttonB>",
+      "</b>"
+    ],
+    "ukr": "Ні: <b menuaction=buttonB></b>"
+  },
+  {
+    "index": 2610,
+    "id": "hud_gold",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Gold",
+    "tags_signature": [],
+    "ukr": "ЗОЛОТО"
+  },
+  {
+    "index": 2611,
+    "id": "hud_item",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Item",
+    "tags_signature": [],
+    "ukr": "ПРЕДМЕТ"
+  },
+  {
+    "index": 2612,
+    "id": "hud_life",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Life",
+    "tags_signature": [],
+    "ukr": "ЖИТТЯ"
+  },
+  {
+    "index": 2613,
+    "id": "hud_boss",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Boss",
+    "tags_signature": [],
+    "ukr": "БОС"
+  },
+  {
+    "index": 2614,
+    "id": "hud_power",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Power",
+    "tags_signature": [],
+    "ukr": "Енергія"
+  },
+  {
+    "index": 2615,
+    "id": "hud_darkness",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Darkness",
+    "tags_signature": [],
+    "ukr": "Темрява"
+  },
+  {
+    "index": 2616,
+    "id": "hud_will",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "Will",
+    "tags_signature": [],
+    "ukr": "Воля"
+  },
+  {
+    "index": 2617,
+    "id": "hud_sp_you",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "YOU",
+    "tags_signature": [],
+    "ukr": "ВИ"
+  },
+  {
+    "index": 2618,
+    "id": "hud_sp_time",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "TIME",
+    "tags_signature": [],
+    "ukr": "ЧАС"
+  },
+  {
+    "index": 2619,
+    "id": "hud_sp_rival",
+    "category": "hud",
+    "width_budget": {
+      "eng_p95_px": 64,
+      "eng_max_px": 64
+    },
+    "eng": "RIVAL",
+    "tags_signature": [],
+    "ukr": "ВОРОГ"
+  },
+  {
+    "index": 2790,
+    "id": "pause_battleMoves",
+    "category": "pause",
+    "width_budget": {
+      "eng_p95_px": 544,
+      "eng_max_px": 544
+    },
+    "eng": "Moves List",
+    "tags_signature": [],
+    "ukr": "Список прийомів"
+  },
+  {
+    "index": 3023,
+    "id": "menu_moneyexchange_message",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Exchange your <f cn=kk>merit medals</f> for gold!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": "Обміняйте <f cn=kk>медалі за заслуги</f> на золото!"
+  },
+  {
+    "index": 3024,
+    "id": "menu_moneyexchange_action",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Exchange <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": "Обміняти <b menuaction=buttonA></b>"
+  }
+]

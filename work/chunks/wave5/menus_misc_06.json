@@ -1,0 +1,2217 @@
+[
+  {
+    "index": 970,
+    "id": "songscroll_34_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Short in stature, short in speech, short on patience!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 971,
+    "id": "songscroll_35_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Destroyer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 972,
+    "id": "songscroll_35_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "...But very large in ambition, and heavy in firepower.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 973,
+    "id": "songscroll_36_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Cool Reception",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 974,
+    "id": "songscroll_36_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "In the absence of solar heating, prepare to take a polar beating!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 975,
+    "id": "songscroll_37_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Stalwart",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 976,
+    "id": "songscroll_37_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Hmph! <f cn=pok>Polar Knight</f> has no time for your temperate silliness.",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 977,
+    "id": "songscroll_38_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "High Above the Land",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 978,
+    "id": "songscroll_38_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A grand airship, once the pinnacle of luxury transportation.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 979,
+    "id": "songscroll_39_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Spin Controller",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 980,
+    "id": "songscroll_39_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Don't go overboard, or you will find yourself foiled by <f cn=prk>Propeller Knight</f>!",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 981,
+    "id": "songscroll_40_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Fateful Return",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 982,
+    "id": "songscroll_40_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Climb the <f cn=tof>Tower of Fate</f> and meet your destiny!",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 983,
+    "id": "songscroll_41_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Inner Struggle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 984,
+    "id": "songscroll_41_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "As the drama mounts, be ready for anything!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 985,
+    "id": "songscroll_42_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Forlorn Sanctum",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 986,
+    "id": "songscroll_42_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The quiet is disquieting, but your mission must not fail!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 987,
+    "id": "songscroll_43_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Possessor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 988,
+    "id": "songscroll_43_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "If you could only convince [E|him]her to listen to reason! Alas... battle it is.",
+    "tags_signature": [
+      "[E|him]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 989,
+    "id": "songscroll_44_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Betrayer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 990,
+    "id": "songscroll_44_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "With the amulet shattered and [!E] subdued, the true evil is exposed.",
+    "tags_signature": [
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 991,
+    "id": "songscroll_45_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Return to Order",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 992,
+    "id": "songscroll_45_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The land is free, and the danger is over. So ends this adventure...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 993,
+    "id": "songscroll_46_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Reprise",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 994,
+    "id": "songscroll_46_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "One last celebration is in order! For shovelry!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 995,
+    "id": "songscroll_bt_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Meet the Toads",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 996,
+    "id": "songscroll_bt_1_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Kick some amphibious beats with the Battletoads!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 997,
+    "id": "songscroll_bt_2_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Wookie Hole",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 998,
+    "id": "songscroll_bt_2_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The perfect soundtrack for your descent into madness.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 999,
+    "id": "songscroll_bt_3_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "To the Turbo Tunnel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1000,
+    "id": "songscroll_bt_3_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A song for a leisurely bike ride.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1001,
+    "id": "songscroll_bt_4_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Battle the Battletoads",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1002,
+    "id": "songscroll_bt_4_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "It all comes down to this! Show your <f cn=green>true colors</f>!",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1003,
+    "id": "songscroll_bt_5_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Pause",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1004,
+    "id": "songscroll_bt_5_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Stomp your feet! Clap your hands! Stomp your feet! Clap your hands!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1005,
+    "id": "songscroll_kr_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Blades of Chaos",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1006,
+    "id": "songscroll_kr_1_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Take on the God of War and prove your mettle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1007,
+    "id": "songscroll_pl_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Steel Thy Shovel!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1008,
+    "id": "songscroll_pl_1_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Good song for thinking.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1009,
+    "id": "songscroll_pl_2_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Decisive Blow",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1010,
+    "id": "songscroll_pl_2_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Exciting song. Battle! Challenge!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1011,
+    "id": "songscroll_pl_3_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "No Weapons Here",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1012,
+    "id": "songscroll_pl_3_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "People above like this song. hear it from topside sometimes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1013,
+    "id": "songscroll_pl_4_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Alchemist's Haven",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1014,
+    "id": "songscroll_pl_4_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "everyone like this song, so play it always!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1015,
+    "id": "songscroll_pl_5_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Prime Your Potions!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1016,
+    "id": "songscroll_pl_5_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Is scary song, but also adventure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1017,
+    "id": "songscroll_pl_6_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Flowers of Antimony",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1018,
+    "id": "songscroll_pl_6_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Doctor Knight like this one. <f cn=migreen>Oolong</f> sorry he forget.",
+    "tags_signature": [
+      "<f cn=migreen>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1019,
+    "id": "songscroll_pl_7_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Waltz for One",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1020,
+    "id": "songscroll_pl_7_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Relaxing song, but so lonely...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1021,
+    "id": "songscroll_pl_8_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Disturbing the Peace",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1022,
+    "id": "songscroll_pl_8_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "big trouble make for exciting battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1023,
+    "id": "songscroll_pl_9_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Art Through Adversity",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1024,
+    "id": "songscroll_pl_9_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "song for appreciating art. why so crazy?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1025,
+    "id": "songscroll_pl_10_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Tango of the Troupple King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1026,
+    "id": "songscroll_pl_10_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "<f cn=migreen>Oolong</f> hope to meet <f cn=red>Troupple King</f> one day. Play musics at him.",
+    "tags_signature": [
+      "<f cn=migreen>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1027,
+    "id": "songscroll_pl_11_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Vital Vitriol",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1028,
+    "id": "songscroll_pl_11_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "this song explode with excitement!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1029,
+    "id": "songscroll_pl_12_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Battling the Burrower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1030,
+    "id": "songscroll_pl_12_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "fighting with blue knight. Why does he have a shovel?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1031,
+    "id": "songscroll_pl_13_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Battle Within",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1032,
+    "id": "songscroll_pl_13_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Very scary. sometimes scariest thing is self!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1033,
+    "id": "songscroll_pl_14_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Out of the Shadows",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1034,
+    "id": "songscroll_pl_14_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "everyone rejoice! can <f cn=migreen>Oolong</f> party too?",
+    "tags_signature": [
+      "<f cn=migreen>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1035,
+    "id": "songscroll_pl_15_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Final Note",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1036,
+    "id": "songscroll_pl_15_desc",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Song of dancing! <f cn=migreen>Oolong</f> can't handle the romance!",
+    "tags_signature": [
+      "<f cn=migreen>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1037,
+    "id": "songscroll_spk_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Know Thy True Self",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1038,
+    "id": "songscroll_spk_2_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Embraced by Darkness",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1039,
+    "id": "songscroll_spk_3_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Final Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1040,
+    "id": "songscroll_spk_4_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Fate Approaches",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1041,
+    "id": "songscroll_spk_5_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Lonely Parapet",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1042,
+    "id": "songscroll_spk_6_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Tools of War",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1043,
+    "id": "songscroll_spk_7_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Incompleto Sin Ti",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1044,
+    "id": "songscroll_spk_8_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Aqua Vitae",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1045,
+    "id": "songscroll_spk_9_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Cargo of Fineries",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1046,
+    "id": "songscroll_spk_10_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Price of Doing Business",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1047,
+    "id": "songscroll_spk_11_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Facing the Task",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1048,
+    "id": "songscroll_spk_12_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Struggle Never Ends",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1049,
+    "id": "songscroll_spk_13_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "From the Shadows",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1050,
+    "id": "songscroll_spk_14_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "In the Halls of the King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1051,
+    "id": "songscroll_spk_15_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Wintry Paradise",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1052,
+    "id": "songscroll_spk_16_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Hidden by Night",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1053,
+    "id": "songscroll_spk_17_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Hitting Close to Home",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1054,
+    "id": "songscroll_spk_18_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Magic Mirror",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1055,
+    "id": "songscroll_spk_19_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Fool's Wager",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1056,
+    "id": "songscroll_spk_20_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Final Redemption",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1057,
+    "id": "songscroll_spk_21_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "One Dark Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1058,
+    "id": "songscroll_spk_22_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "An Imposition of Order",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1059,
+    "id": "songscroll_spk_23_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Both Eyes Open",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1060,
+    "id": "songscroll_spk_24_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Watch My Sweet Dance Routine!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1061,
+    "id": "songscroll_spk_25_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Go No Further!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1062,
+    "id": "songscroll_kk_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Proclamation Most High",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1063,
+    "id": "songscroll_kk_2_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Visiting Mom",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1064,
+    "id": "songscroll_kk_3_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Cruise Control",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1065,
+    "id": "songscroll_kk_4_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Crowd Control",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1066,
+    "id": "songscroll_kk_5_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "These Noble Halls",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1067,
+    "id": "songscroll_kk_6_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Earthen Waltz",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1068,
+    "id": "songscroll_kk_7_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Overlook Interlude",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1069,
+    "id": "songscroll_kk_8_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Étude de L'ordre",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1070,
+    "id": "songscroll_kk_9_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Troops, Form Up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1071,
+    "id": "songscroll_kk_10_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Canon in B-Flat Major",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1072,
+    "id": "songscroll_kk_11_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Just A Minuet",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1073,
+    "id": "songscroll_kk_12_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Royal Overture",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1074,
+    "id": "songscroll_kk_13_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Magmazurka in A Mine-r",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1075,
+    "id": "songscroll_kk_14_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Hatchling's Reflection",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1076,
+    "id": "songscroll_kk_15_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Sonatina Della Torre",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1077,
+    "id": "songscroll_kk_16_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Infinity's Prelude",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1078,
+    "id": "songscroll_kk_17_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Round on the Crown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1079,
+    "id": "songscroll_kk_18_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Swift Kicker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1080,
+    "id": "songscroll_kk_19_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "I Shall Be King For All Time",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1081,
+    "id": "songscroll_kk_20_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Pride Before Order",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1082,
+    "id": "songscroll_kk_21_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "A Silly Talking Fish",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1083,
+    "id": "songscroll_kk_22_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Some Blasted Hill",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1084,
+    "id": "songscroll_kk_23_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "My Ascent Looms",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1085,
+    "id": "songscroll_kk_24_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Buzz in the Grotto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1086,
+    "id": "songscroll_kk_25_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Ye Fruitly Benediction",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1087,
+    "id": "songscroll_kk_26_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Crosswise Crosswinds",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1088,
+    "id": "songscroll_kk_27_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Oblique Angel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1089,
+    "id": "songscroll_kk_28_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Twilight of Tomorrow",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1090,
+    "id": "songscroll_kk_29_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The Fairy Glade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1091,
+    "id": "songscroll_kk_30_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "All Hail the Fairy King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1092,
+    "id": "songscroll_kk_31_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Fit to Be Crowned",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1093,
+    "id": "songscroll_kk_32_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Coup D'état",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1094,
+    "id": "songscroll_battle_1_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Fields of Fire",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1095,
+    "id": "songscroll_battle_2_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Select A Character!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1096,
+    "id": "songscroll_battle_3_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Showdown Results",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1097,
+    "id": "songscroll_battle_4_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Make Haste!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1098,
+    "id": "songscroll_battle_5_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Some Kind of Colosseum",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1099,
+    "id": "songscroll_battle_6_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "The War in the Mirror",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1100,
+    "id": "songscroll_battle_7_name",
+    "category": "songscroll",
+    "width_budget": null,
+    "eng": "Par-tay rap!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2481,
+    "id": "soundTest_NowPlaying",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Now Playing: <f cn=shk>%s</f>\nMode: %s",
+    "tags_signature": [
+      "<f cn=shk>",
+      "%s",
+      "</f>",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2482,
+    "id": "soundTest_Resume",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Resume <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2483,
+    "id": "soundTest_Play",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Play <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2484,
+    "id": "soundTest_Pause",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Pause <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2485,
+    "id": "soundTest_Mode",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Mode <b menuaction=select></b>: %s",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2486,
+    "id": "soundTest_Next",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Next <b action=start></b>",
+    "tags_signature": [
+      "<b action=start>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2487,
+    "id": "soundTest_Restart",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Restart <b action=start></b>",
+    "tags_signature": [
+      "<b action=start>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2488,
+    "id": "soundTest_PlaySingle",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Play Single",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2489,
+    "id": "soundTest_LoopSingle",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Repeat Single",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2490,
+    "id": "soundTest_PlayAllInOrder",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Play All",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2491,
+    "id": "soundTest_PlayAllShuffle",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Play All Shuffled",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2492,
+    "id": "soundTest_RepeatAll",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Repeat All",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2493,
+    "id": "soundTest_RepeatAllShuffled",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Repeat All Shuffled",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2494,
+    "id": "soundTest_battle",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Showdown",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2495,
+    "id": "soundTest_all",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "All",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2496,
+    "id": "soundTest_songno",
+    "category": "soundTest",
+    "width_budget": null,
+    "eng": "Song No. %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2358,
+    "id": "special_challenges",
+    "category": "special",
+    "width_budget": null,
+    "eng": "New Special Challenges Unlocked!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2377,
+    "id": "special_challenge_subtitle",
+    "category": "special",
+    "width_budget": null,
+    "eng": "Special",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 781,
+    "id": "spk_map_sepia_1",
+    "category": "spk",
+    "width_budget": null,
+    "eng": "Memory of Adventure",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 782,
+    "id": "spk_map_sepia_2",
+    "category": "spk",
+    "width_budget": null,
+    "eng": "Memory of Conflict",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 783,
+    "id": "spk_map_tower_hub",
+    "category": "spk",
+    "width_budget": null,
+    "eng": "Tower of Fate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2622,
+    "id": "spk_shop_trunc",
+    "category": "spk",
+    "width_budget": null,
+    "eng": "<f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2462,
+    "id": "stageTally_EnemiesDefeated",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Enemies Defeated",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2463,
+    "id": "stageTally_LivesRemaining",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "stock Remaining",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2464,
+    "id": "stageTally_Score",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Score",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2465,
+    "id": "stageTally_KO",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "K.O. earned",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2466,
+    "id": "stageTally_Deaths",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "falls",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2467,
+    "id": "stageTally_TargetScore",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Targets Score",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2468,
+    "id": "stageTally_GoldCollected",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Gems Collected",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2469,
+    "id": "stageTally_Results",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Knight Rankings",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2472,
+    "id": "stageTally_Winner",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Winner:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2473,
+    "id": "stageTally_NewHighScore",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "New High Score:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2474,
+    "id": "stageTally_HighScore",
+    "category": "stageTally",
+    "width_budget": null,
+    "eng": "Score:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1339,
+    "id": "steam_sync_start",
+    "category": "steam",
+    "width_budget": null,
+    "eng": "<b key=F4></b> Steam Sync",
+    "tags_signature": [
+      "<b key=F4>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1340,
+    "id": "steam_sync_syncing",
+    "category": "steam",
+    "width_budget": null,
+    "eng": "Syncing...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1341,
+    "id": "steam_sync_done",
+    "category": "steam",
+    "width_budget": null,
+    "eng": "Complete!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 784,
+    "id": "storybook_1",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Long ago, the lands were untamed,\nand roamed by legendary adventurers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 785,
+    "id": "storybook_2",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Of all heroes, none shone brighter than\n<f cn=sk>Shovel Knight</f> and <f cn=shk>Shield Knight</f>.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 786,
+    "id": "storybook_3",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "But their travels together ended at\n the <f cn=tof>Tower of Fate</f>;\nwhen a cursed amulet\nwrought a terrible magic.",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 787,
+    "id": "storybook_4",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "When <f cn=sk>Shovel Knight</f> awoke,\nthe Tower was sealed,\nand <f cn=shk>Shield Knight</f> was gone.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 788,
+    "id": "storybook_5",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "[ShoK]His spirit broken,\na grieving <f cn=sk>Shovel Knight</f>\nwent into a life of solitude.",
+    "tags_signature": [
+      "[ShoK]",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 789,
+    "id": "storybook_6",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "But without champions, the land was\nseized by a vile power:\n[!E] and [E|his]her\n<f cn=onq>Order of No Quarter</f>!",
+    "tags_signature": [
+      "[!E]",
+      "[E|his]",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 790,
+    "id": "storybook_7",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Now, the Tower is unsealed,\nand devastation looms.\n A new adventure is about to begin...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 791,
+    "id": "storybook_plague_1",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Long ago, the lands were untamed,\nand roamed by legendary adventurers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 792,
+    "id": "storybook_plague_2",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "But villainy ran rampant, and in time,\neven the most stalwart heroes fell.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 793,
+    "id": "storybook_plague_3",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "In the absence of champions, <f cn=en>The Enchantress</f> and her <f cn=onq>Order of No Quarter</f> swept into power.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 794,
+    "id": "storybook_plague_4",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Unbeknownst to everyone,\nthe maniacal alchemist <f cn=plk>Plague Knight</f>\nhad plans of his own.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 795,
+    "id": "storybook_plague_5",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "He sought nothing less than to \nconcoct a potion of unlimited power!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 796,
+    "id": "storybook_plague_6",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "A draft so fiendishly potent that nothing he desired\nwould be out of his reach.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 797,
+    "id": "storybook_plague_7",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Each Knight unknowingly guards a crucial ingredient.\nNow, the collection must begin...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 798,
+    "id": "storybook_specter_1",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Long ago, the lands were untamed, and roamed by legendary adventurers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 799,
+    "id": "storybook_specter_2",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "but although the land is peaceful... for some, freedom is a far gone memory.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 800,
+    "id": "storybook_specter_3",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "<f cn=spk>Specter Knight</f>, servant to \n<f cn=en>The Enchantress</f>, has been given a harrowing task.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 801,
+    "id": "storybook_specter_4",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "he must recruit a group of knights and form an invincible order!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 802,
+    "id": "storybook_specter_5",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "with each member gathered, a treasured keepsake grows in power...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 803,
+    "id": "storybook_specter_6",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "an artifact that can restore his humanity, but only when his task is complete.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 804,
+    "id": "storybook_specter_7",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Now, he leaves the confines of the <f cn=tof>Tower of Fate</f>. It's time for the reaper to pursue his quarry.",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 805,
+    "id": "storybook_king_1",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "Long ago, the lands were untamed, and roamed by legendary adventurers!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 806,
+    "id": "storybook_king_2",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "by all appearances, peace\nhas flourished, and carefree\nnew pastimes have taken hold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 807,
+    "id": "storybook_king_3",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "a card game called <f cn=jst>Joustus</f>\nhas swept the land, and with it,\nword of a grand tournament.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 808,
+    "id": "storybook_king_4",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "presiding over the contest are\nthree <f cn=jst>Joustus judges</f>.\nthese wise kings have been\nchosen to spread joy and unity.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 809,
+    "id": "storybook_king_5",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "this contest is of great interest to <f cn=kk>King Knight</f>. for though some call him a fool who plays at king,\neven fools know this:",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 810,
+    "id": "storybook_king_6",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "whoever defeats all three <f cn=jst>Joustus judges</f> will win an incredible treasure, and be crowned\n<f cn=kk>king of cards</f>!",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 811,
+    "id": "storybook_king_7",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "competing for the <f cn=jst>Joustus crown</f>\nis no simple matter, but\n<f cn=kk>King Knight</f> schemes, undeterred,\ntoward a kingdom of his own.",
+    "tags_signature": [
+      "<f cn=jst>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 812,
+    "id": "storybook_battle_1",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "All was not well at the <f cn=tof>Tower of Fate</f>. a terrible truth had been revealed.",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 813,
+    "id": "storybook_battle_2",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "<f cn=spk>Specter Knight</f> stormed off,\nfilled with rage at <f cn=en>the enchantress</f>.\ntheir final battle was imminent!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 814,
+    "id": "storybook_battle_3",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "the residents of the tower gathered.\nthey boldly decided to rebel\nand help their friend.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 815,
+    "id": "storybook_battle_4",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "hastily, they hatched a plan to modify the magic mirror. perhaps they could trap <f cn=en>The Enchantress</f> inside!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 816,
+    "id": "storybook_battle_5",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "with the preparations complete, the ramshackle contraption sprang to life.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 817,
+    "id": "storybook_battle_6",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "but something went terribly wrong...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 818,
+    "id": "storybook_battle_7",
+    "category": "storybook",
+    "width_budget": null,
+    "eng": "but something went terribly wrong...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1111,
+    "id": "streetpass_notification",
+    "category": "streetpass",
+    "width_budget": null,
+    "eng": "%s awaits you in the Streetpass Arena!",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1112,
+    "id": "streetpass_fakename",
+    "category": "streetpass",
+    "width_budget": null,
+    "eng": "S. Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 81,
+    "id": "switch_changegrip",
+    "category": "switch",
+    "width_budget": null,
+    "eng": "<b anim=menus/buttons_switch.anb seq=JOYCON> <b menuaction=select></b>",
+    "tags_signature": [
+      "<b anim=menus/buttons_switch.anb seq=JOYCON>",
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 82,
+    "id": "switch_changegrip_r",
+    "category": "switch",
+    "width_budget": null,
+    "eng": "<b anim=menus/buttons_switch.anb seq=JOYCON> <b menuaction=buttonR></b>",
+    "tags_signature": [
+      "<b anim=menus/buttons_switch.anb seq=JOYCON>",
+      "<b menuaction=buttonR>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 276,
+    "id": "tab_items",
+    "category": "tab",
+    "width_budget": null,
+    "eng": "RELICS",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 277,
+    "id": "tab_gear",
+    "category": "tab",
+    "width_budget": null,
+    "eng": "GEAR",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 278,
+    "id": "tab_journal",
+    "category": "tab",
+    "width_budget": null,
+    "eng": "DIARY",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 279,
+    "id": "tab_alchemy",
+    "category": "tab",
+    "width_budget": null,
+    "eng": "ALCHEMY",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 280,
+    "id": "tab_curios",
+    "category": "tab",
+    "width_budget": null,
+    "eng": "CURIOS",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2716,
+    "id": "tab_heirlooms",
+    "category": "tab",
+    "width_budget": null,
+    "eng": "HEIRLOOMS",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 325,
+    "id": "upgrade_health_name",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Healthy Meal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 326,
+    "id": "upgrade_health_desc",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "//",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 327,
+    "id": "upgrade_magic_name",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Magic Drink",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 328,
+    "id": "upgrade_magic_desc",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Boost your <f cn=blue>maximum magic</f> by 10 points with this lovely tonic!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 351,
+    "id": "upgrade_charge_name",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Charge Handle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 352,
+    "id": "upgrade_charge_desc",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Hold your attack to unleash a powerful Charge Slash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 353,
+    "id": "upgrade_bigdig_name",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Trench Blade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 354,
+    "id": "upgrade_bigdig_desc",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Dig up a whole pile in one mighty motion.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 355,
+    "id": "upgrade_spark_name",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Drop Spark",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 356,
+    "id": "upgrade_spark_desc",
+    "category": "upgrade",
+    "width_budget": null,
+    "eng": "Slash to Spark the ground when you're at full health.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2587,
+    "id": "upgradeDarkness_name",
+    "category": "upgradeDarkness",
+    "width_budget": null,
+    "eng": "Darkness Wisp",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2588,
+    "id": "upgradeDarkness_desc",
+    "category": "upgradeDarkness",
+    "width_budget": null,
+    "eng": "increases max <f cn=curioPurple>darkness</f> for more <f cn=curioPurple>curio</f> use!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>",
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2584,
+    "id": "upgradeShop_split",
+    "category": "upgradeShop",
+    "width_budget": null,
+    "eng": "%s\n%s",
+    "tags_signature": [
+      "%s",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2585,
+    "id": "upgradeWill_name",
+    "category": "upgradeWill",
+    "width_budget": null,
+    "eng": "Willful Wisp",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2586,
+    "id": "upgradeWill_desc",
+    "category": "upgradeWill",
+    "width_budget": null,
+    "eng": "prolongs your undeath by increasing max <f cn=will>will</f>!",
+    "tags_signature": [
+      "<f cn=will>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2620,
+    "id": "uwp_login_error",
+    "category": "uwp",
+    "width_budget": null,
+    "eng": "An error occurred and the operation could not complete. Please try again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2621,
+    "id": "uwp_login_required",
+    "category": "uwp",
+    "width_budget": null,
+    "eng": "Please sign in to continue.",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

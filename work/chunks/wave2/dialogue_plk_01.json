@@ -1,0 +1,3761 @@
+[
+  {
+    "index": 706,
+    "id": "PLK_NPC_farrells_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_farrells_03"
+    ],
+    "eng": "Halt! No weapons allowed! Wait a minute!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 707,
+    "id": "PLK_NPC_farrells_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_farrells_04"
+    ],
+    "eng": "Let's just pretend I don't recognize you, and you go safely on your merry way. This doesn't have to get messy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 708,
+    "id": "PLK_NPC_farrells_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "And don't show your creepy bird face around here again, <s>freak</s>!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 709,
+    "id": "PLK_NPC_farrells_stop_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Halt! Maybe you didn't hear me through that mask.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 710,
+    "id": "PLK_NPC_farrells_stayout_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "We already had this conversation, pal. You're not supposed to be here. Now get lost before I lose my patience.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 711,
+    "id": "PLK_NPC_farrells_stayout_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Look, buddy, don't make me call for backup. I'll do it. Just take a hike, all right?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 712,
+    "id": "PLK_NPC_farrells_stayout_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Okay, now you're just pullin' my pauldrons. I'm a busy guard, I don't have time for this. Can you just go?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 713,
+    "id": "PLK_NPC_hedgePupil_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_hedgePupil",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_hedgePupil_01_01"
+    ],
+    "eng": "Psst... hey, <f cn=plk>Plague Knight</f>. I'm still guarding your <w>secret entrance</w>, but I lost the key.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 714,
+    "id": "PLK_NPC_hedgePupil_01_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_hedgePupil",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The locksmith should be here in a week or two. maybe you could wait until then?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 715,
+    "id": "PLK_NPC_hedgePupil_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_hedgePupil",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well, I guess I'm cancelling the locksmith appointment. <w>*sigh*</w> ...This was the house i grew up in...",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 716,
+    "id": "PLK_NPC_hedgePupil_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_hedgePupil",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "So many memories... maybe one day I'll restore my childhood home.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 717,
+    "id": "PLK_BK_Plains_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BK_Plains_BossIntro_02"
+    ],
+    "eng": "Listen to me, <f cn=blue>Magicist</f>! I know you're aiding <s>him</s> in his quest for the <f cn=red>ultimate potion</f>!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<s>",
+      "</s>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 718,
+    "id": "PLK_BK_Plains_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_magicist",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BK_Plains_BossIntro_03"
+    ],
+    "eng": "Ultimate... what? I haven't seen him since he fled to join the <f cn=onq>Order of No Quarter</f>!",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 719,
+    "id": "PLK_BK_Plains_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BK_Plains_BossIntro_04"
+    ],
+    "eng": "Ahhh, alchemical trickery. You can't fool me! I know he plans to use the potion to beguile you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 720,
+    "id": "PLK_BK_Plains_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_magicist",
+    "trigger": "run",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wait... Me?! What are you insinuating-- <s>Oh!</s> Someone's coming!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 721,
+    "id": "PLK_BK_Plains_BossIntro2_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BK_Plains_BossIntro2_02"
+    ],
+    "eng": "Oh, it's the <f cn=plk>panicky pushover</f>! Is winning the <f cn=blue>Magicist's</f> heart worth betraying your allies?",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 722,
+    "id": "PLK_BK_Plains_BossIntro2_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BK_Plains_BossIntro2_03"
+    ],
+    "eng": "Hee hee hee, what? Where in the world did you hear that?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 723,
+    "id": "PLK_BK_Plains_BossIntro2_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BK_Plains_BossIntro2_04"
+    ],
+    "eng": "And I know how you plan to gather ingredients! The only thing worse than a deranged alchemist.. is a <s>traitor</s>!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 724,
+    "id": "PLK_BK_Plains_BossIntro2_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Do what you will with the <f cn=onq>Order</f>, but none threaten <f cn=en>The Enchantress</f> and live!!",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 725,
+    "id": "PLK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BossIntro_02"
+    ],
+    "eng": "They let airheads have airships? Hee hee, ha ha ha! Come down here, I need to borrow something!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 726,
+    "id": "PLK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BossIntro_03"
+    ],
+    "eng": "How pedestrian! I was expecting the grand entrance! Substance over style, always with you scientists.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 727,
+    "id": "PLK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BossIntro_04"
+    ],
+    "eng": "So, I heard the most delicious rumor - you envy my suave, daring nature, do you? Get in line!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 728,
+    "id": "PLK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BossIntro_05"
+    ],
+    "eng": "Haha, don't flatter yourself, flyboy! Your essence is the teensiest part of my plan!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 729,
+    "id": "PLK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_BossIntro_06"
+    ],
+    "eng": "My essence can't be taken from me! But if you ask nicely, I'd consider giving you flying lessons!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 730,
+    "id": "PLK_BossIntro_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Of course, my pernicious pupil... <s>I'll have to charge!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 731,
+    "id": "PLK_KK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_KK_BossIntro_02"
+    ],
+    "eng": "<f cn=plk>Plague Knight</f>!? You double-crossing constable of crucibles!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 732,
+    "id": "PLK_KK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_KK_BossIntro_03"
+    ],
+    "eng": "Hee hee hee, having fun in your little kingdom? Oh, ha ha ha, sorry, I meant <w>\"Kingdom\"</w>!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 733,
+    "id": "PLK_KK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_KK_BossIntro_04"
+    ],
+    "eng": "Oh, this lavish lifestyle is in my blood, peon! Bask in the glimmering grace... of a true monarch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 734,
+    "id": "PLK_KK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_KK_BossIntro_05"
+    ],
+    "eng": "As the embodiment of opulence, I demand tribute!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 735,
+    "id": "PLK_KK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Aaaa-ha-ha</s>, let's have that essence. I think I'll take that nice crown, too!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 736,
+    "id": "PLK_MK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MK_BossIntro_02"
+    ],
+    "eng": "You've gotta be kidding me. <s>You're</s> the demolitions expert? You're a day late!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 737,
+    "id": "PLK_MK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MK_BossIntro_03"
+    ],
+    "eng": "Don't just stand there! Start blasting! Hop to it!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 738,
+    "id": "PLK_MK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MK_BossIntro_04"
+    ],
+    "eng": "Hee hee, I'm afraid I'm not exactly here to help with your dig..",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 739,
+    "id": "PLK_MK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MK_BossIntro_05"
+    ],
+    "eng": "But... I'm certainly here for demolitions! Hee hee hahaha! <s>Boooooom!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 740,
+    "id": "PLK_MK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MK_BossIntro_06"
+    ],
+    "eng": "I should have known you were just gonna clown around. Can't let that happen on my watch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 741,
+    "id": "PLK_MK_BossIntro_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Let's make this quick!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 742,
+    "id": "PLK_TrK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TrK_BossIntro_02"
+    ],
+    "eng": "What's the matter, <f cn=plk>Plague Knight</f>, alchemy business slowing down? Here to make some coin?",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 743,
+    "id": "PLK_TrK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TrK_BossIntro_03"
+    ],
+    "eng": "Or are the <f cn=onq>Order's</f> coffers running dry? Can't you just synthesize all the fool's gold you want?",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 744,
+    "id": "PLK_TrK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TrK_BossIntro_04"
+    ],
+    "eng": "Ha! Good guess! But no, it's something <w>far</w> more important than mere gold.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 745,
+    "id": "PLK_TrK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TrK_BossIntro_05"
+    ],
+    "eng": "!!! <w>more important than gold?</w> Now you're just being ridiculous. Get out of here, you bottom-feeder!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 746,
+    "id": "PLK_TrK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Ooooooooh</w>, your essence is showing, <s>hee hee hee!</s> I hope you don't mind if I help myself!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 747,
+    "id": "PLK_TIK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TIK_BossIntro_02"
+    ],
+    "eng": "Oh, look, it's <f cn=plk>Plague Knight</f>! I heard you might show up! Why have you come here?",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 748,
+    "id": "PLK_TIK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TIK_BossIntro_03"
+    ],
+    "eng": "Ah, the esteemed inventor! I <w>do</w> so respect your craft, hee hee...",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 749,
+    "id": "PLK_TIK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_TIK_BossIntro_04"
+    ],
+    "eng": "Relinquish your essence and you won't be harmed.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 750,
+    "id": "PLK_TIK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "TiK",
+    "trigger": "Yes",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What? I don't think so, bird mask. You have your own brain, use it or lose it!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 752,
+    "id": "PLK_PLK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PLK_BossIntro_02"
+    ],
+    "eng": "<s>...Hee!</s> Leave me alone!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 753,
+    "id": "PLK_PLK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "ShoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PLK_BossIntro_03"
+    ],
+    "eng": "Show yourself, <f cn=plk>Plague Knight</f>! Your trickery will not stop me.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 754,
+    "id": "PLK_PLK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PLK_BossIntro_04"
+    ],
+    "eng": "<w>Trickery?!</w> <s>Hee!</s> The fruits of my research are no mere trick!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 755,
+    "id": "PLK_PLK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "Yes",
+    "branch": "",
+    "next_ids": [
+      "PLK_PLK_BossIntro_05"
+    ],
+    "eng": "<s>Boooom! Hee hee hee hee!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 756,
+    "id": "PLK_PLK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Now let's have a lesson, shall we? I promise... <s>Hee!</s> It will be <w>enlightening!</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1070,
+    "id": "PLK_Reize_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_02"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1071,
+    "id": "PLK_Reize_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "stand",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_03"
+    ],
+    "eng": "<s>*gasp*</s> I thought I heard someone. Hey, You! With the bird mask! I know <w>alllll</w> about you...",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1072,
+    "id": "PLK_Reize_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_04"
+    ],
+    "eng": "You're a legendary alchemist! I'm a hero too, I'll have you know. a hero in training, of course!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1073,
+    "id": "PLK_Reize_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_05"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1074,
+    "id": "PLK_Reize_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_06"
+    ],
+    "eng": "You look like someone I can trust, so I'll let you in on a huge secret: I have a crush on a girl!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1075,
+    "id": "PLK_Reize_BossIntro_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_07"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1076,
+    "id": "PLK_Reize_BossIntro_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_08"
+    ],
+    "eng": "You know how to brew love potions, right? How about this! If I can beat you in a friendly sparring match....",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1077,
+    "id": "PLK_Reize_BossIntro_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossIntro_09"
+    ],
+    "eng": "I don't have time to play around with you, kid!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1078,
+    "id": "PLK_Reize_BossIntro_09",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "Yes",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh come on, ya big <s>stick in the mud!</s> If you win, I'll... Tell you my funniest joke!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1079,
+    "id": "PLK_Reize_BossDefeat_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossDefeat_02"
+    ],
+    "eng": "Well, you beat me fair and square! Guess I'm gonna have to woo my beloved the <s>old-fashioned</s> way!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1080,
+    "id": "PLK_Reize_BossDefeat_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossDefeat_03"
+    ],
+    "eng": "Ah, win some, lose some. well, whatever... It's <w>tellin' a joke time!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1081,
+    "id": "PLK_Reize_BossDefeat_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossDefeat_04"
+    ],
+    "eng": "How many tickles does it take to make an octopus laugh?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1082,
+    "id": "PLK_Reize_BossDefeat_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossDefeat_05"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1083,
+    "id": "PLK_Reize_BossDefeat_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "Yes",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossDefeat_06"
+    ],
+    "eng": "Ten tickles! <s>Gahahahaha!</s> Tee-hee! ",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1084,
+    "id": "PLK_Reize_BossDefeat_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_Reize_BossDefeat_07"
+    ],
+    "eng": "Ten... ten tickles...... <s>TEN TICKLES!</s> <w>AAAAAAHAHAHAHAHAHAHA!</w> Oh, how devious! hee hee!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1085,
+    "id": "PLK_Reize_BossDefeat_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Yeah!!!!! It's a <f cn=red>Reize</f> Original. Just remember - knight's code, fifty-fifth vow: Mirth makes worth!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 751,
+    "id": "PLK_PLK_BossSetup_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I hear footsteps! someone's near, <s>Hee hee hee!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 757,
+    "id": "PLK_SpK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_SpK_BossIntro_02"
+    ],
+    "eng": "So, reaper meets reaper. but you are no kindred spirit. What have you come to harvest, foolish alchemist? ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 758,
+    "id": "PLK_SpK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_SpK_BossIntro_03"
+    ],
+    "eng": "Hahaha, if only you could see me yawning under this mask! <w>Ooooooh, spooky ghost!</w> Whee hee haa haaaa!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 759,
+    "id": "PLK_SpK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_SpK_BossIntro_04"
+    ],
+    "eng": "<w>hss....</w> A mask indeed. As befits a hollow, blustering fool. You hide only from yourself!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 760,
+    "id": "PLK_SpK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_SpK_BossIntro_05"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 761,
+    "id": "PLK_SpK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "How tragic that you shall never emerge from cowardice! For here... your story must end. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 762,
+    "id": "PLK_PoK_BossIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_02"
+    ],
+    "eng": "Boom! <s>Hee hee hee!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 763,
+    "id": "PLK_PoK_BossIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 764,
+    "id": "PLK_PoK_BossIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_04"
+    ],
+    "eng": "Hah! Hey, beard knight! You got something in your ears? ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 765,
+    "id": "PLK_PoK_BossIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "PoK",
+    "trigger": "FaceP",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_05"
+    ],
+    "eng": "Hmph. Weakling.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 766,
+    "id": "PLK_PoK_BossIntro_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_06"
+    ],
+    "eng": "Hee hee, you've likely figured out why I'm here, yes? I need something that you have!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 767,
+    "id": "PLK_PoK_BossIntro_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_07"
+    ],
+    "eng": "You know, I never liked you, wizard. Masks.. books... cheap tricks.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 768,
+    "id": "PLK_PoK_BossIntro_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_08"
+    ],
+    "eng": "<s>You're nothing but a weakling.</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 769,
+    "id": "PLK_PoK_BossIntro_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PoK_BossIntro_09"
+    ],
+    "eng": "<w>Wheeeeee!</w> Hahaha! How Grumpy!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 770,
+    "id": "PLK_PoK_BossIntro_09",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Let's settle this with a snowball fight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 771,
+    "id": "PLK_CampfireSteal_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hee hee hee! Thought you'd get away with your essence, huh?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 772,
+    "id": "PLK_CampfireSteal_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>HA HA HA!</s> Sleeping like a blue baby.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 773,
+    "id": "PLK_RoundTableIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro_02"
+    ],
+    "eng": "!!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 774,
+    "id": "PLK_RoundTableIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro_03"
+    ],
+    "eng": "Hoh! Look who's shown up to our ... <w>little soiree</w>!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 775,
+    "id": "PLK_RoundTableIntro_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro_04"
+    ],
+    "eng": "You're late on your membership dues, alchemist...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 776,
+    "id": "PLK_RoundTableIntro_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "TrK",
+    "trigger": "interrupt",
+    "branch": "",
+    "next_ids": [],
+    "eng": "and now the time has come for you to remit payment.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 777,
+    "id": "PLK_RoundTableIntro2_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_02"
+    ],
+    "eng": "<s><f cn=sk>Shovel Knight</f>?!</s> You led him here too? What madness is this?",
+    "tags_signature": [
+      "<s>",
+      "<f cn=sk>",
+      "</f>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 778,
+    "id": "PLK_RoundTableIntro2_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_03"
+    ],
+    "eng": "We'll deal with him soon. But first, I want to know why <f cn=plk>Plague Knight</f> is showing his mask around here.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 779,
+    "id": "PLK_RoundTableIntro2_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_04"
+    ],
+    "eng": "Yes! Yes! You've stolen all of my essence, you maniac! All I have left is my wits!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 780,
+    "id": "PLK_RoundTableIntro2_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_05"
+    ],
+    "eng": "... Unlike wits, <f cn=kk>King Knight</f>, you actually have some essence. It's merely weakened.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 781,
+    "id": "PLK_RoundTableIntro2_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_06"
+    ],
+    "eng": "We were strong as a team, but you just care for you! for shame!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 782,
+    "id": "PLK_RoundTableIntro2_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_07"
+    ],
+    "eng": "Haha! Might makes right, isn't that the <f cn=onq>Order's</f> motto? I just took some initiative!",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 783,
+    "id": "PLK_RoundTableIntro2_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_RoundTableIntro2_08"
+    ],
+    "eng": "We'll never stand for this. You're gonna pay for what you've done, <f cn=plk>Plague Knight</f>.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 784,
+    "id": "PLK_RoundTableIntro2_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hmph. Pass the salt.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 785,
+    "id": "PLK_RoundTableHangEscape_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Hee hee hee!</s> Now <s>that's</s> what I call a party! Enjoy the cleanup!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 786,
+    "id": "PLK_MonaShop_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "Question_MonaShopPrompt_1",
+    "next_ids": [
+      "TriggerShop",
+      "PLK_MonaShop_Coins_Upgrade",
+      "PLK_MonaShop_Leave"
+    ],
+    "eng": "So, what are we working on?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 787,
+    "id": "PLK_MonaShop_RL_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "Question_MonaShopPrompt_RL_1",
+    "next_ids": [
+      "PLK_MonaShop_Coins_Upgrade",
+      "PLK_MonaShop_Leave"
+    ],
+    "eng": "So, what are we working on?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 788,
+    "id": "PLK_MonaShop_SL_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "Question_MonaShopPrompt_SL_1",
+    "next_ids": [
+      "TriggerShop",
+      "PLK_MonaShop_Leave"
+    ],
+    "eng": "So, what are we working on?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 789,
+    "id": "PLK_PercyShop_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "Question_MonaShopPrompt_1",
+    "next_ids": [
+      "TriggerShop",
+      "PLK_PercyShop_Coins_Upgrade",
+      "PLK_PercyShop_Leave"
+    ],
+    "eng": "What should we work on today?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 790,
+    "id": "PLK_PercyShop_RL_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "Question_MonaShopPrompt_RL_1",
+    "next_ids": [
+      "PLK_PercyShop_Coins_Upgrade",
+      "PLK_PercyShop_Leave"
+    ],
+    "eng": "What should we work on today?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 791,
+    "id": "PLK_PercyShop_SL_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "Question_MonaShopPrompt_SL_1",
+    "next_ids": [
+      "TriggerShop",
+      "PLK_PercyShop_Leave"
+    ],
+    "eng": "What should we work on today?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 799,
+    "id": "PLK_MonaShop_Coins_Upgrade",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaShop_Coins_Upgrade_1"
+    ],
+    "eng": "Okay, I have a bunch of new toys designed, but we still have to build them!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 800,
+    "id": "PLK_MonaShop_Coins_Upgrade_1",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "PLK_MonaShop_Coins_Upgrade_Yes",
+      "PLK_MonaShop_Coins_Upgrade_No"
+    ],
+    "eng": "We'll need @k <f cn=green>Cipher coins</f> for materials!",
+    "tags_signature": [
+      "@k",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 801,
+    "id": "PLK_MonaShop_Coins_Upgrade_Coin",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Look, I can't build this stuff on a shoestring budget, so until you have those <f cn=green>coins</f>, we're kinda stuck.",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 802,
+    "id": "PLK_MonaShop_Coins_Upgrade_Yes",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "researchCoin",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Yep, that'll do it. Okay, stand back as I test my hypotheses.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 803,
+    "id": "PLK_MonaShop_Coins_Upgrade_Shop",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "TriggerShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Take a gander at your new arsenal. Heh. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 804,
+    "id": "PLK_MonaShop_Coins_Upgrade_No",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Fine, don't want firepower? I mean, it's your choice and all.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 805,
+    "id": "PLK_MonaShop_Leave",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That's it then, huh? Well, safe travels out there.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 806,
+    "id": "PLK_PercyShop_Coins_Upgrade",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "PLK_PercyShop_Coins_Upgrade_Yes",
+      "PLK_PercyShop_Coins_Upgrade_No"
+    ],
+    "eng": "Hm, <f cn=mona>Mona's</f> notes are pretty thorough!\n\nLooks like we require @k <f cn=green>cipher coins</f> to complete her design!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>",
+      "@k",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 807,
+    "id": "PLK_PercyShop_Coins_Upgrade_Coin",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Unless I'm reading this wrong, we can't do this with spare parts. We'll need at least @k <f cn=green>Cipher coins</f> for materials!",
+    "tags_signature": [
+      "@k",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 808,
+    "id": "PLK_PercyShop_Coins_Upgrade_Yes",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "researchCoinPercy",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Stellar! Now, simply watch as <f cn=blue>Percy</f> dazzles you with engineering precision!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 809,
+    "id": "PLK_PercyShop_Coins_Upgrade_Shop",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "TriggerShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Now, marvel at the wonders made possible by <f cn=mona>Mona's</f> research!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 810,
+    "id": "PLK_PercyShop_Coins_Upgrade_No",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What, is <f cn=mona>Mona's</f> design substandard? I'm rather fond of her design, personally.",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 811,
+    "id": "PLK_PercyShop_Leave",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Best of luck, my friend! Stop by any time if you need a tune-up.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1135,
+    "id": "PLK_NPC_trouppleGuy2_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "Question_TroupleYesNo2_1",
+    "next_ids": [
+      "PLK_NPC_trouppleGuy_04",
+      "PLK_NPC_trouppleGuy_02"
+    ],
+    "eng": "Hello, birdperson! All hail the <f cn=red>troupple king</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1136,
+    "id": "PLK_NPC_trouppleGuy_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "TriggerChalice",
+    "branch": "Question_TroupleYesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "PLK_NPC_trouppleGuy_04",
+      "PLK_NPC_trouppleGuy_02"
+    ],
+    "eng": "Hello, birdperson! All hail the <f cn=red>troupple king</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1137,
+    "id": "PLK_NPC_trouppleGuy_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "all hail the <f cn=red>Troupple King</f>! <w>the king of fish and fruit! Long may his stem grow!</w>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1138,
+    "id": "PLK_NPC_trouppleGuy_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleGuy_05"
+    ],
+    "eng": "You've never heard of the <f cn=red>troupple king</f>?! Half trout and half apple!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1139,
+    "id": "PLK_NPC_trouppleGuy_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleGuy_06"
+    ],
+    "eng": "Oh, and he gets quite upset if you say it like \"troople\"! He doesn't need troops! It's more like.. <w>\"council\"</w> or <w>\"doubtful\"</w>.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1140,
+    "id": "PLK_NPC_trouppleGuy_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "TriggerChaliceShop",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleGuy_07"
+    ],
+    "eng": "If you ever visit his grotto, hold your <f cn=gray>chalice</f> aloft! The <f cn=red>troupple king</f> will APPEAR and bless you with a sacred dance!",
+    "tags_signature": [
+      "<f cn=gray>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1141,
+    "id": "PLK_NPC_trouppleGuy_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleGuy_08"
+    ],
+    "eng": "(D-dance... that's what <f cn=mona>Mona</f> was doing earlier... Heh, maybe he could.. show me how?)",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1142,
+    "id": "PLK_NPC_trouppleGuy_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleGuy",
+    "trigger": "TriggerShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "As it happens, I have been entrusted to sell <f cn=gray>troupple chalices</f> to believers! Would you like one?",
+    "tags_signature": [
+      "<f cn=gray>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1161,
+    "id": "PLK_NPC_trouppleKing_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_02"
+    ],
+    "eng": "Who has awakened me?! Mortal! Dost thou need... wait a tic! Alchemist!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1162,
+    "id": "PLK_NPC_trouppleKing_01-1",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "Question_trouppleKingYesNoDance_1",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-3",
+      "PLK_NPC_trouppleKing_05",
+      "PLK_NPC_trouppleKing_04"
+    ],
+    "eng": "Who has awakened me?! Mortal! Dost thou need aid?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1163,
+    "id": "PLK_NPC_trouppleKing_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03"
+    ],
+    "eng": "News of thy villainy has reached the troupple pond. Begone from this sacred grotto!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1164,
+    "id": "PLK_NPC_trouppleKing_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "TriggerDance",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-1"
+    ],
+    "eng": "But, uh, my liege... hee hee. I've actually come to learn to d- dance. See, I can only sorta twitch...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1165,
+    "id": "PLK_NPC_trouppleKing_03-1",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-1-1"
+    ],
+    "eng": "Enough! Disgraceful! Where is the <w>motion</w>? Where is the <s>passion</s>!? Thou needst a miracle!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1166,
+    "id": "PLK_NPC_trouppleKing_03-1-1",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-1-2",
+      "PLK_NPC_trouppleKing_04"
+    ],
+    "eng": "Wilt thou receive the gift of rhythm, humble alchemist?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1167,
+    "id": "PLK_NPC_trouppleKing_03-1-2",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "Dance",
+    "branch": "",
+    "next_ids": [],
+    "eng": "As it so happens, We are miracle workers. No one is without hope... Places, everyone!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1168,
+    "id": "PLK_NPC_trouppleKing_03-2",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-2-1"
+    ],
+    "eng": "And that's how it's done!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1169,
+    "id": "PLK_NPC_trouppleKing_03-2-1",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-2-2"
+    ],
+    "eng": "A true dancer Holds <b action=down></b> to practice! I shall grant you my ichors, but...  only for noble causes!",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1170,
+    "id": "PLK_NPC_trouppleKing_03-2-2",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_03-3"
+    ],
+    "eng": "Oh, uh... hahaha, <w>certainly!</w> Noble is my middle name! Hee hee hee!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1171,
+    "id": "PLK_NPC_trouppleKing_03-3",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "TriggerShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I still require a nominal repentance fee, for proper sanctification. Now.... choose your ichor wisely!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1172,
+    "id": "PLK_NPC_trouppleKing_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Thou wouldst be wise to waste not the <f cn=red>Troupple King's</f> time, Mortal!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1173,
+    "id": "PLK_NPC_trouppleKing_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "Dance",
+    "branch": "",
+    "next_ids": [],
+    "eng": "A refresher, eh? Thy footwork grows stale? Very well, then - let us <w>bust a move!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1174,
+    "id": "PLK_NPC_trouppleKing_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_NPC_trouppleKing_06_1"
+    ],
+    "eng": "<s>Yuck!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1175,
+    "id": "PLK_NPC_trouppleKing_06_1",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Keep thy beak clean, oh <f cn=plk>Plagued one</f>! Return if thou hast further need of my blessings!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1176,
+    "id": "PLK_NPC_trouppleKing_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "and that's how it's done!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1177,
+    "id": "PLK_NPC_trouppleKing_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Be well, but walk with care, for the almighty <f cn=red>Troupple King</f> has his eye on thee....",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1178,
+    "id": "PLK_NPC_trouppleKing_09",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_trouppleKing",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Let us begin the dance! If you watch carefully, you may learn some moves of your own!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1218,
+    "id": "PLK_PercyPandemonium_Hint_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PercyPandemonium_Hint_02"
+    ],
+    "eng": "incredible! we've done all the research in <f cn=mona>Mona's</f> notebook!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1219,
+    "id": "PLK_PercyPandemonium_Hint_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PercyPandemonium_Hint_03"
+    ],
+    "eng": "... actually, something's scribbled on the margin! but it seems impossible, even if we collected every last <f cn=green>Cipher coin</f>.",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1220,
+    "id": "PLK_PercyPandemonium_Hint_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "TriggerShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "but enough hypotheticals! I present to you... your full arsenal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1221,
+    "id": "PLK_MonaPandemonium_Hint_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaPandemonium_Hint_02"
+    ],
+    "eng": "wow, that's my whole notebook. thanks so much for helping me with my research... it means a lot to me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1222,
+    "id": "PLK_MonaPandemonium_Hint_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaPandemonium_Hint_03"
+    ],
+    "eng": "what's that scribbled in the margin there?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1223,
+    "id": "PLK_MonaPandemonium_Hint_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaPandemonium_Hint_04"
+    ],
+    "eng": "...honestly, I'm not sure. it probably wouldn't work. even if we collected every last <f cn=green>Cipher coin</f>.",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1224,
+    "id": "PLK_MonaPandemonium_Hint_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "TriggerShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "anyway, that's everything. check out our full arsenal!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1225,
+    "id": "PLK_PercyPandemonium_Returned_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "researchCoinPercy",
+    "branch": "",
+    "next_ids": [],
+    "eng": "great geldings!? is that <w>all</w> of the <f cn=green>Cipher coins</f>!? Give me those. Let's throw caution to the wind and do some science!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1226,
+    "id": "PLK_MonaPandemonium_Returned_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "researchCoin",
+    "branch": "",
+    "next_ids": [],
+    "eng": "is that... every <f cn=green>Cipher coin</f>!? I'm impressed. ok, <f cn=plk>plaguey</f>, you convinced me. Gimme those - let's do some science! ",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1227,
+    "id": "PLK_PercyPandemonium_Returned_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "TrigerCipherComplete",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well, it's finished, but it seems useless. pity since you collected all those coins! anyway, here ya go! ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1228,
+    "id": "PLK_MonaPandemonium_Returned_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "TrigerCipherComplete",
+    "branch": "",
+    "next_ids": [],
+    "eng": "our research produced... this? It's pulsing with power, but I can't figure it out. what are we missing?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 812,
+    "id": "PLK_MonaShop_HealthUpgrade",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "oh, by the way, take a swig of this <f cn=red>health potion</f> I made for you. Maybe it'll help?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 813,
+    "id": "PLK_PercyShop_HealthUpgrade",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "By the way, I noticed <f cn=mona>Mona</f> left a <f cn=red>health potion</f> among her notes. Surely it was meant for you. Take it!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 814,
+    "id": "PLK_banterMinion_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_plagueMinion",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=blue>Mr. Percy</f> is calculating trajectories. I love watchin' him work. He's always right on target!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 815,
+    "id": "PLK_CatapultTrick_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrick_02_01"
+    ],
+    "eng": "Ah, just in time! I've set our coordinates directly to a faraway trove of treasure and armaments!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 816,
+    "id": "PLK_CatapultTrick_02_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrick_02"
+    ],
+    "eng": "Best of all, it's completely unguarded!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 817,
+    "id": "PLK_CatapultTrick_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrick_03"
+    ],
+    "eng": "I want to believe you, <f cn=blue>Percy</f>, but our last \"direct flight\" was directly into the ocean.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 818,
+    "id": "PLK_CatapultTrick_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrick_04"
+    ],
+    "eng": "I can't afford another set of waterlogged bombs!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 819,
+    "id": "PLK_CatapultTrick_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrick_05"
+    ],
+    "eng": "Fear not, friend! I've quadruple-checked my numbers. I just need to change out the torsion rod.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 820,
+    "id": "PLK_CatapultTrick_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "PLK_CatapultTrickYes_01",
+      "PLK_CatapultTrickNo_01"
+    ],
+    "eng": "That's a cheap fix, only 50 <f cn=green>Cipher coins</f>. A pittance for our institution, yes?",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 821,
+    "id": "PLK_CatapultTrickYes_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "TriggerFixCatapult",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Excellent! I'll send for the part. We'll be soaring in no time!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 823,
+    "id": "PLK_CatapultTrickNo_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hmph, not a patron of the hard sciences? Maybe <f cn=mona>Mona</f> wants to fly through the clouds instead.",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 822,
+    "id": "PLK_CatapultTrickBuilt",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Perfect! Now, that's one beautiful torsion rod. Hop aboard, and the spoils are as good as yours!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 824,
+    "id": "PLK_CatapultTrickNotEnough_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Is our endowment that meager? The future of ballistics depends on ample funding!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 825,
+    "id": "PLK_CatapultTrickFail_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrickFail_02"
+    ],
+    "eng": "Well, hello again, <f cn=plk>plague knight</f>! Why the long face?",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 826,
+    "id": "PLK_CatapultTrickFail_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrickFail_03"
+    ],
+    "eng": "Heh, it takes one to know one, you fool! You fired me right into the <f cn=red>Armor Outpost</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 827,
+    "id": "PLK_CatapultTrickFail_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_CatapultTrickFail_04"
+    ],
+    "eng": "Oh bother... where did I go wrong? I see now! Forgot to.... carry... the 1....",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 828,
+    "id": "PLK_CatapultTrickFail_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Perfect! Let's try again. It should be accurate within a centimeter. Just say the word!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 829,
+    "id": "PLK_CatapultTrickFail2_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You don't have to give me that look. I <w>know</w> why it didn't work. Just give me another shot. Hop on!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 830,
+    "id": "PLK_VillageEntrance_Percy_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Greetings! Science awaits. Shall we?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 831,
+    "id": "PLK_VillageEntrance_Mona_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, there you are. C'mon, we've got no time to lose, let's get down there!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 832,
+    "id": "PLK_MonaCampfire_King_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_King_02"
+    ],
+    "eng": "<f cn=kk>King Knight's</f> essence is ours! And I discovered that his crown isn't real gold!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 833,
+    "id": "PLK_MonaCampfire_King_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ha ha ha! I knew it! Pretender, indeed. Well, let's get down to business, then!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 834,
+    "id": "PLK_MonaCampfire_Specter_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Specter_02"
+    ],
+    "eng": "<f cn=spk>Specter Knight</f> has given up the ghost, hee hee hee!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 835,
+    "id": "PLK_MonaCampfire_Specter_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Specter_03"
+    ],
+    "eng": "Great! I needed to swing by the <f cn=spk>Lich Yard</f> and scrape up some Ectoplasm later. Fantastic!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 836,
+    "id": "PLK_MonaCampfire_Specter_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Specter_04"
+    ],
+    "eng": "Your face... you look different! Is something the matter?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 837,
+    "id": "PLK_MonaCampfire_Specter_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Specter_05"
+    ],
+    "eng": "Silly. I'm <w>smiling!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 840,
+    "id": "PLK_MonaCampfire_Treasure_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Treasure_02"
+    ],
+    "eng": "You look like you lost a fight with a pond!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 841,
+    "id": "PLK_MonaCampfire_Treasure_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Treasure_03"
+    ],
+    "eng": "Ocean, actually. Had to go liberate the essence of Avarice. Nice place he's got down there.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 842,
+    "id": "PLK_MonaCampfire_Treasure_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Treasure_04"
+    ],
+    "eng": "I never understood what he saw in gold. You can just make it from sawdust and mouse skulls....",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 843,
+    "id": "PLK_MonaCampfire_Treasure_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Some people do things the hard way! Hee! Let's do some work!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 844,
+    "id": "PLK_MonaCampfire_Mole_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Mole_02"
+    ],
+    "eng": "That insufferable <f cn=mk>Mole Knight</f>! Escaping that sweltering lost city had me dancing for joy!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 845,
+    "id": "PLK_MonaCampfire_Mole_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Mole_03"
+    ],
+    "eng": "<s>*snort*</s> You, dancing? That's ... I can't even imagine what that'd look like.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 846,
+    "id": "PLK_MonaCampfire_Mole_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Uh, <w>um</w>, heh, you see, <w>uh</w>, hee hee hee, <s>uh....</s> hm..... Yes, preposterous, hee...",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 847,
+    "id": "PLK_MonaCampfire_Plague_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Plague_02"
+    ],
+    "eng": "I had to stop by the <f cn=purple>Explodatorium</f> to set my addle-brained minions in order!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 848,
+    "id": "PLK_MonaCampfire_Plague_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Plague_03"
+    ],
+    "eng": "And you'll never believe who was there, wrecking my lab!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 849,
+    "id": "PLK_MonaCampfire_Plague_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Plague_04"
+    ],
+    "eng": "Um........ <f cn=sk>Shovel Knight</f>?",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 850,
+    "id": "PLK_MonaCampfire_Plague_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Plague_05"
+    ],
+    "eng": "Impossible! You read my mind!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 851,
+    "id": "PLK_MonaCampfire_Plague_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I dunno, It's weird. From my limited interaction with him, he just seems to love busting up glassware.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 852,
+    "id": "PLK_MonaCampfire_Propeller_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Propeller_02"
+    ],
+    "eng": "Ergh, something about that <f cn=prk>Propeller Knight</f> just doesn't sit right with me.",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 853,
+    "id": "PLK_MonaCampfire_Propeller_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Propeller_03"
+    ],
+    "eng": "I dunno, Plaguey, I find it hard to resist his dashing, wind-swept look.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 854,
+    "id": "PLK_MonaCampfire_Propeller_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Propeller_04"
+    ],
+    "eng": "D-d-dashing? W-windswept? I, uh, heee haha uhhhhh...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 855,
+    "id": "PLK_MonaCampfire_Propeller_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Relax! I'm only teasing you! Let's do some science!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 856,
+    "id": "PLK_MonaCampfire_Polar_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Polar_02"
+    ],
+    "eng": "Are those icicles I see on your mask? Are you all right? What happened?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 857,
+    "id": "PLK_MonaCampfire_Polar_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Polar_03"
+    ],
+    "eng": "<f cn=pok>Polar Knight</f> happened.. and I wouldn't mind a tropical beach getaway right now, <f cn=mona>Mona</f>...",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>",
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 858,
+    "id": "PLK_MonaCampfire_Polar_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Perhaps, when this is all over....... but Let's focus! We're almost ready!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 859,
+    "id": "PLK_MonaCampfire_Tinker_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Tinker_02"
+    ],
+    "eng": "Hey, I thought my research trip was tough, but you look like you were just hit by a ton of bricks!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 860,
+    "id": "PLK_MonaCampfire_Tinker_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Tinker_03"
+    ],
+    "eng": "Actually, it was a giant machine that shot missiles at me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 861,
+    "id": "PLK_MonaCampfire_Tinker_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_Tinker_04"
+    ],
+    "eng": "<f cn=tik>Tinker Knight</f> is quite an engineer. But there was no way to avoid a confrontation...",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 862,
+    "id": "PLK_MonaCampfire_Tinker_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "He had his chance to surrender... hee hee!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 863,
+    "id": "PLK_PercyCampfire_Propeller_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PercyCampfire_Propeller_02"
+    ],
+    "eng": "Despite <f cn=prk>Propeller Knight's</f> crude courtship rituals, I admit his vessel is romantic.\nA fine setting for wooing a fair mare!",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 864,
+    "id": "PLK_PercyCampfire_Propeller_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [],
+    "eng": "sigh...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 865,
+    "id": "PLK_PercyCampfire_Polar_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PercyCampfire_Polar_02"
+    ],
+    "eng": "Something tells me <f cn=pok>Polar Knight</f> knows how to sling snow. But that shovel is no match for a catapult, eh?",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 866,
+    "id": "PLK_PercyCampfire_Polar_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [],
+    "eng": "heh, exothermic reactions are my specialty. He simply couldn't take the heat, hahaha!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 867,
+    "id": "PLK_PercyCampfire_Tinker_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_PercyCampfire_Tinker_02"
+    ],
+    "eng": "Ah, now <f cn=tik>Tinker Knight</f>. There's an engineer who knows ballistics. Too bad he doesn't know when he's outmatched!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 868,
+    "id": "PLK_PercyCampfire_Tinker_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Heh, yeah, I asked nicely, but he was too stubborn. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 889,
+    "id": "PLK_MonaCampfire_3_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_02"
+    ],
+    "eng": "We've got five essences! We're getting there! Let's relax and let the dynamo decanter do its thing...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 890,
+    "id": "PLK_MonaCampfire_3_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_03"
+    ],
+    "eng": "Hee, but a watched pot never boils!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 891,
+    "id": "PLK_MonaCampfire_3_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_04"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 892,
+    "id": "PLK_MonaCampfire_3_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_04_1"
+    ],
+    "eng": "Sure, but.. right now, <f cn=plk>something else</f> has caught my eye.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 893,
+    "id": "PLK_MonaCampfire_3_04_1",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "dropEssence",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This step takes concentration! We must drop the essence in slowly, it's very-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 900,
+    "id": "PLK_MonaCampfire_3_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_06"
+    ],
+    "eng": "The forces of darkness reign no longer! For I, <f cn=blue>Percy</f>, have fixed the power!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 901,
+    "id": "PLK_MonaCampfire_3_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "percyJump",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_07"
+    ],
+    "eng": "How's it going? Eesh, that's a nasty stuck lever. Need a hoof with that?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 902,
+    "id": "PLK_MonaCampfire_3_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_08"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 903,
+    "id": "PLK_MonaCampfire_3_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_09"
+    ],
+    "eng": "No? You're good? Fair enough! I'll be in the other room. <s>Doing science!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 904,
+    "id": "PLK_MonaCampfire_3_09",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "percyLeave",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well, so much for that. Uh, where were we before? Oh.. oh yeah...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 838,
+    "id": "PLK_EssenceMachineIntro_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_EssenceMachineIntro_02"
+    ],
+    "eng": "Drop the essence into my Dynamo Decanter here. Essences are volatile, but my breakthrough design stabilizes them.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 839,
+    "id": "PLK_EssenceMachineIntro_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Once the essences are all distilled together, if my research is correct, then we can craft the <f cn=red>ultimate potion</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 869,
+    "id": "PLK_MonaFromCatapult_1_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Is the coast clear? good. let's go for a spin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 870,
+    "id": "PLK_PercyFromCatapult_1_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh hi, friend! Did you miss me? Let me take you down to the lab.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 871,
+    "id": "PLK_MonaCampfire_1_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_1_02"
+    ],
+    "eng": "Hee hee hee! <f cn=mona>Mona</f>! We have a big, uhhhh, problem on our hands!! We've been found out!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 872,
+    "id": "PLK_MonaCampfire_1_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_1_03"
+    ],
+    "eng": "Oh, the <f cn=bk>Black Knight</f> thing? Yeah, <f cn=blue>Magicist</f> filled me in. Don't worry your beak. That fool has nothing on us.",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 873,
+    "id": "PLK_MonaCampfire_1_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_1_04"
+    ],
+    "eng": "Look. All we need to worry about is those final ingredients. We're stuck languishing here in obscurity until then.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 874,
+    "id": "PLK_MonaCampfire_1_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_1_05"
+    ],
+    "eng": "Yes, hee hee, the <f cn=red>essences</f>! I shall pay our friends a little visit and, uhhh, haha, <w>\"borrow\"</w> them.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 875,
+    "id": "PLK_MonaCampfire_1_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_1_05_01"
+    ],
+    "eng": "Right. And while you're doing that, I'll keep researching ways to get more.. bang for our buck.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 876,
+    "id": "PLK_MonaCampfire_1_05_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_1_06"
+    ],
+    "eng": "Know what they say... the bigger the explosion...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 877,
+    "id": "PLK_MonaCampfire_1_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...the better the alchemist! yes, hee hee! let's get to work!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 878,
+    "id": "PLK_MonaCampfire_11_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_11_02"
+    ],
+    "eng": "whoa, hee hee hee! These lifts never cease to both amuse and nauseate... <w>*hrp*</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 879,
+    "id": "PLK_MonaCampfire_11_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "talkShop",
+    "branch": "",
+    "next_ids": [],
+    "eng": "truly a dizzying display of technology. heh. anyway, Welcome back to the <f cn=purple>Potionarium</f>!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 880,
+    "id": "PLK_MonaCampfire_2_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_02"
+    ],
+    "eng": "<s>!!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 881,
+    "id": "PLK_MonaCampfire_2_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "runBackMona",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_03"
+    ],
+    "eng": "<f cn=mona>Mona</f>, what were you.. doing in here?",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 882,
+    "id": "PLK_MonaCampfire_2_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "embarassed",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_04"
+    ],
+    "eng": "Ahem! How long were you watching? And you operated my <f cn=purple>Torque Lifts</f> unsupervised?!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 883,
+    "id": "PLK_MonaCampfire_2_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "runBackPlague",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_05"
+    ],
+    "eng": "I.. I just dropped in! I barely saw anything! Come on, heh. I'm not some creep.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 884,
+    "id": "PLK_MonaCampfire_2_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "idle",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_06"
+    ],
+    "eng": "Well, I guess the charade is up. Yeah, I dance down here. All the time. By myself. Big deal.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 885,
+    "id": "PLK_MonaCampfire_2_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_07"
+    ],
+    "eng": "By yourself? Hee, that doesn't sound like fun.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 886,
+    "id": "PLK_MonaCampfire_2_07",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_08"
+    ],
+    "eng": "Well, whatever. I don't see anyone rushing to join me. I'm used to the solitude by now.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 887,
+    "id": "PLK_MonaCampfire_2_08",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_2_09"
+    ],
+    "eng": "wish i could help you there.. but, heh, uh... you know, two left ....f-feet and all.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 888,
+    "id": "PLK_MonaCampfire_2_09",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Yeah. It's no big deal. Anyway...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 894,
+    "id": "PLK_MonaCampfire_3_Stuck1_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_3_Stuck1_02"
+    ],
+    "eng": "Why don't you come over here and help me un-jam this lever?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 895,
+    "id": "PLK_MonaCampfire_3_Stuck1_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The pivot seems to be stuck. It'll take two people to wrench it free...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 896,
+    "id": "PLK_MonaCampfire_3_Stuck2_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Come closer, don't be shy. I'm right here.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 897,
+    "id": "PLK_MonaCampfire_3_Stuck3_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It won't budge... put your hand over mine...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 898,
+    "id": "PLK_MonaCampfire_3_Dark1_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 899,
+    "id": "PLK_MonaCampfire_3_Dark1_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 905,
+    "id": "PLK_MonaCampfire_4_01",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=mona>Mona</f>? Hey, where'd she run off to?",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 906,
+    "id": "PLK_MonaCampfire_4_02",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, <f cn=mona>Mona</f>, good, heh, listen, uh, we have to talk. I'm really sorry that I wasn't forthcoming about...",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 907,
+    "id": "PLK_MonaCampfire_4_03",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_4_04"
+    ],
+    "eng": "<w>Wooooooooooooo!</w> <f cn=blue>Percy</f> on deck!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 908,
+    "id": "PLK_MonaCampfire_4_04",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_4_05"
+    ],
+    "eng": "I love riding that thing. Hey, <f cn=mona>Mona</f> was in a hurry. Gathered some things and took off. Is she ill?",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 909,
+    "id": "PLK_MonaCampfire_4_05",
+    "campaign": "Plague of Shadows",
+    "speaker": "Percy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "PLK_MonaCampfire_4_06"
+    ],
+    "eng": "Well, no matter. Rain or shine, <f cn=blue>Percy</f> will fill in as needed.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 910,
+    "id": "PLK_MonaCampfire_4_06",
+    "campaign": "Plague of Shadows",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "(... is she really gone?)",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

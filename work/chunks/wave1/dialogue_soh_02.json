@@ -1,0 +1,3679 @@
+[
+  {
+    "index": 240,
+    "id": "SKM_NPC_goatician_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_goatician",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_goatician_02"
+    ],
+    "eng": "Ah, decisions, decisions! Should I extend my <f cn=blue>magic</f> or <f cn=red>health</f>? Or just eat a tin can?",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 241,
+    "id": "SKM_NPC_goatician_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_goatician",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "SKM_NPC_goatician_no"
+    ],
+    "eng": "Why not buy my <f cn=yellow>meal ticket</f> and help narrow my options?",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 242,
+    "id": "SKM_NPC_goatician_soldout",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_goatician",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Thanks for buying my <f cn=yellow>Meal Tickets</f>. I'm all out now. Had more, but they became meals before I arrived!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 243,
+    "id": "SKM_NPC_goatician_no",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_goatician",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah, very well. I shall continue to weigh my options! A tactician such as myself should consider all avenues!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 250,
+    "id": "SKM_NPC_healthGuy_out_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_healthGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Your <f cn=red>max health</f> is full and your hunger is sated!\n\nJust look at the strapping strong knight I've created!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 251,
+    "id": "SKM_NPC_magicGuyS_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_magicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Want more use out of your <f cn=yellow>relics</f>? Oh, yes... of course, uh... I can increase your <f cn=blue>maximum magic</f>. Good?",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 252,
+    "id": "SKM_NPC_magicGuy_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_magicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_magicGuy_02"
+    ],
+    "eng": "Want more use out of your <f cn=yellow>relics</f>? Oh, yes... of course, uh ... I can increase your <f cn=blue>maximum magic</f>. Good?",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 253,
+    "id": "SKM_NPC_magicGuy_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_magicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_magicGuy_03"
+    ],
+    "eng": "Oh, but... no <f cn=yellow>relics</f> yet... What? I can't... you have to find some <f cn=yellow>relics</f>!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 254,
+    "id": "SKM_NPC_magicGuy_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_magicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=blue>Chester</f>, down the ladder... he always has the weirdest things... Wait, what was I doing? Hmmm...",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 255,
+    "id": "SKM_NPC_magicGuy_complete_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_magicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=yellow>relics</f>, oh, yes. Already quite the accomplished mage, I see. Sorry, don't think I can help you any further!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 256,
+    "id": "SKM_NPC_grandmaSwamp_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "TriggerAnim1",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_02"
+    ],
+    "eng": "Double, trouble, soil and Shovel. My third eye knows your useless infos!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 257,
+    "id": "SKM_NPC_grandmaSwamp_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "TriggerAnim2",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_03"
+    ],
+    "eng": "<s>Excavatio</s>! The number of dig piles you've dug is @d!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@d"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 258,
+    "id": "SKM_NPC_grandmaSwamp_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_04"
+    ],
+    "eng": "<s>Aurum Infiniosa</s>! The amount of gold you've collected is @m!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@m"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 259,
+    "id": "SKM_NPC_grandmaSwamp_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_05"
+    ],
+    "eng": "<s>Thanato Refutatum</s>! The number of times you've fallen in battle is @x!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@x"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 260,
+    "id": "SKM_NPC_grandmaSwamp_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_06"
+    ],
+    "eng": "<s>Temporum Perpetua</s>! The total time you've spent adventuring is @t!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@t"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 261,
+    "id": "SKM_NPC_grandmaSwamp_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "TriggerAnimIdle",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_07"
+    ],
+    "eng": "I magically see all of your acts, come back again for more useful facts!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 262,
+    "id": "SKM_NPC_grandmaSwamp_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_grandmaSwamp_08"
+    ],
+    "eng": "Thanks for helping me, kindly witch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 263,
+    "id": "SKM_NPC_grandmaSwamp_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_grandmaSwamp",
+    "trigger": "TriggerAnimIdle",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>I'M NOT A WITCH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 304,
+    "id": "SKM_NPC_RelicHint_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_pippin",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Yikes! Spikes! If only I could <f cn=yellow>phase</f> away to safety, i could cross and get so much treasure!...",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 305,
+    "id": "SKM_NPC_RelicHint_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Sigh</w>, there's no way to <f cn=orange>punch</f> through. I wish I could just dash through all this dirt!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 306,
+    "id": "SKM_NPC_RelicHint_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_tim",
+    "trigger": "TriggerAnim1",
+    "branch": "",
+    "next_ids": [],
+    "eng": "what dangerous cliffs! planning to go farther? better learn how to <f cn=green>fly</f>, <w>ha ha ha!</w>",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 317,
+    "id": "SKM_NPC_tim_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_tim",
+    "trigger": "TriggerAnim1",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=sk>Shovel Knight</f>! Many trials await you! Don't despair! May each defeat strengthen your resolve!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 264,
+    "id": "SKM_NPC_punGuy_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey <f cn=sk>Shovel Knight</f>, I know things are tough, but don't throw in the trowel!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 265,
+    "id": "SKM_NPC_punGuy_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Pshh, that [!KK]. You give [KK]him an inch, [KK]he [KK]thinks [KK]he's a ruler!",
+    "tags_signature": [
+      "[!KK]",
+      "[KK]",
+      "[KK]",
+      "[KK]",
+      "[KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 266,
+    "id": "SKM_NPC_punGuy_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I traveled with some horse adventurers, but they were all so neigh-gative!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 267,
+    "id": "SKM_NPC_punGuy_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I was afraid as I jumped over the bottomless pit... but then I got over it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 268,
+    "id": "SKM_NPC_punGuy_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I wondered why the <f cn=bk>Black Knight's</f> shovel was getting bigger. Then it hit me!",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 269,
+    "id": "SKM_NPC_punGuy_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i'm sure your quest will pay off in spades, hero! <w>Hahahahaha!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 270,
+    "id": "SKM_NPC_punGuy_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The <f cn=tik>Goatician</f>? He may feast on valuable <f cn=yellow>meal tickets</f>, but overall, he's not a <w>baa-a-a-a-a-ad</w> fellow!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>",
+      "<f cn=yellow>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 271,
+    "id": "SKM_NPC_punGuy_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Super skeletons are way too serious! They can't take a little humerus ribbing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 272,
+    "id": "SKM_NPC_punGuy_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The <f cn=orange>Bard</f> performs on the street because when he's inside, he can't conduct himself!",
+    "tags_signature": [
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 273,
+    "id": "SKM_NPC_punGuy_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Have I told you about the broken sword? Eh, never mind, it's pointless...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 274,
+    "id": "SKM_NPC_punGuy_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=plk>Plague Knight</f> tried to tell me a joke, but it was too formulaic. [PlK]He failed to get any reaction!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "[PlK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 275,
+    "id": "SKM_NPC_punGuy_12",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I talked with <f cn=mona>Mona</f> the other day...bad attitude, breaking beakers everywhere...such a VIAL woman!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 276,
+    "id": "SKM_NPC_punGuy_13",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Have you talked to the juice maid? I tried to squeeze her for information...\nbut I'm not sure she had anything pulpy to extract! My efforts were toadally fruitless.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 277,
+    "id": "SKM_NPC_punGuy_14",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I applied to be a <f cn=red>Troupple Acolyte</f>, but they said my apple-ication looked fishy..... So they hired me!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 278,
+    "id": "SKM_NPC_punGuy_15",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Using a shovel as a weapon... what a groundbreaking idea!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 279,
+    "id": "SKM_NPC_punGuy_16",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Arrow signs are all the rage in the village these days, but I think they're on the way out.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 280,
+    "id": "SKM_NPC_punGuy_17",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I forgot what <f cn=red>Reize</f> was using as a weapon... but then it came back to me!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 281,
+    "id": "SKM_NPC_punGuy_18",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=prk>Propeller Knight</f> can fly around using a bladed propeller helmet. Now that is cutting edge!",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 282,
+    "id": "SKM_NPC_punGuy_19",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You visited the nightclub down in the mines yet? A swingin' abyss!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 283,
+    "id": "SKM_NPC_punGuy_20",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "How about the new hotel in the Iron Whale? I found their rooms sub-standard, and the place was a wreck.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 284,
+    "id": "SKM_NPC_punGuy_21",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The <f cn=tik>Baz</f> is a master of the rope whip. natural talent, or was he taut?",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 285,
+    "id": "SKM_NPC_punGuy_22",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_punGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Thanks for listening to all of my great jokes! I'd ask for a tip, but a well-told pun is its own re-word.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 286,
+    "id": "SKM_NPC_marySweets_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_02"
+    ],
+    "eng": "Oh, that [!KK], <w>[KK]he's so regal</w>. Such a refined fashion sense!",
+    "tags_signature": [
+      "[!KK]",
+      "<w>",
+      "[KK]",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 287,
+    "id": "SKM_NPC_marySweets_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "But honestly, I'd rather be <w>your</w> queen.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 288,
+    "id": "SKM_NPC_marySweets_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_04"
+    ],
+    "eng": "<f cn=prk>Propeller Knight</f>, now there's a [PrK]guy who knows how to treat [PrK]his fans.",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>",
+      "[PrK]",
+      "[PrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 289,
+    "id": "SKM_NPC_marySweets_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "But you're the one who <w>REALLY blows me away</w>, <f cn=sk>Shovel Knight</f>.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 290,
+    "id": "SKM_NPC_marySweets_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_06"
+    ],
+    "eng": "I find <f cn=tik>Tinker Knight</f> so fascinating! I'd love to talk about literature with [TiK]him!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>",
+      "[TiK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 291,
+    "id": "SKM_NPC_marySweets_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "....Or about love poetry with you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 292,
+    "id": "SKM_NPC_marySweets_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_08"
+    ],
+    "eng": "<f cn=plk>Plague Knight</f>, what a cutie! I love [PlK]his little mask! Is that a bird? A mosquito?",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "[PlK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 293,
+    "id": "SKM_NPC_marySweets_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "All I know is I've been bitten by the love bug, <f cn=sk>Shovel Knight</f>.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 294,
+    "id": "SKM_NPC_marySweets_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_10"
+    ],
+    "eng": "<f cn=mk>Mole Knight</f>, hmmmm. I might fancy [MK]him, if [MK]he weren't so dirty all the time!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "[MK]",
+      "[MK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 295,
+    "id": "SKM_NPC_marySweets_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You're the only one I really dig, though.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 296,
+    "id": "SKM_NPC_marySweets_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_12"
+    ],
+    "eng": "<f cn=trk>Treasure Knight</f>. Well, [TrK]he's a breadwinner, I suppose, at the very least.",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>",
+      "[TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 297,
+    "id": "SKM_NPC_marySweets_12",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "But I only feel truly rich when I see you, <f cn=sk>Shovel Knight</f>.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 298,
+    "id": "SKM_NPC_marySweets_13",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_14"
+    ],
+    "eng": "I could just <s>DIE</s> for <f cn=spk>Specter Knight</f>! Have you seen [SpK]him? [SpK]He's handsome!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=spk>",
+      "</f>",
+      "[SpK]",
+      "[SpK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 299,
+    "id": "SKM_NPC_marySweets_14",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not nearly as handsome as you, though.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 300,
+    "id": "SKM_NPC_marySweets_15",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_16"
+    ],
+    "eng": "I've never met <f cn=pok>Polar Knight</f>, but [PoK]he [PoK]seems like the strong, silent type. That's hot!",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>",
+      "[PoK]",
+      "[PoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 301,
+    "id": "SKM_NPC_marySweets_16",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It would be a cold day without you here, though, blue [ShoK]boy.",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 302,
+    "id": "SKM_NPC_marySweets_17",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_marySweets_18"
+    ],
+    "eng": "<f cn=bk>Black Knight</f>? Hmmmmm, mysterious! I'd love to see what was under that helmet!",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 303,
+    "id": "SKM_NPC_marySweets_18",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_marySweets",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "But I bet you're still stronger, under all that armor.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 307,
+    "id": "SKM_NPC_catapult_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_S",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hmm... if I adjust the trajectory, I should be able to target the village! I simply adore ballistic physics!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 308,
+    "id": "SKM_NPC_yoppler_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_yoppler",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Horns. The finest instruments. But they only <s>really</s> come to life in a <s>duet</s>!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 309,
+    "id": "SKM_NPC_barkeep_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_barkeep",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ahh, a new face! Dancers, acolytes, witches, goats! Everyone's welcome in here!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 310,
+    "id": "SKM_NPC_molly_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_molly",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oooooh, you've got a pretty face! You should come visit often!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 311,
+    "id": "SKM_NPC_farrells_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Cause no trouble, warrior!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 312,
+    "id": "SKM_NPC_farrells_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_farrells_03"
+    ],
+    "eng": "Halt! No weapons! We have enough to worry about lately without everyone swinging swords around!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 313,
+    "id": "SKM_NPC_farrells_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_farrells_04"
+    ],
+    "eng": "Oh, ha ha, that's no weapon, just a shovel... you may enter, then! And don't forget...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 314,
+    "id": "SKM_NPC_farrells_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_farrells",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Press <b action=up></b> to talk to everyone!",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 315,
+    "id": "SKM_NPC_wallace_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_wallace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_wallace_02"
+    ],
+    "eng": "Our scouts saw your approach, and we know of your quest. this is the armor outpost.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 316,
+    "id": "SKM_NPC_wallace_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_wallace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The brave are holed up here, deep in <f cn=en>enemy</f> territory. it's dangerous... get equipped.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 318,
+    "id": "SKM_NPC_waterGal_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_waterGal",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "whew, these buckets are heavy!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 319,
+    "id": "SKM_NPC_bard_initial_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_bard_initial_02"
+    ],
+    "eng": "Hail, traveler! I am but a simple bard, but I have a big problem...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 320,
+    "id": "SKM_NPC_bard_initial_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_bard_initial_03"
+    ],
+    "eng": "I've lost all my <f cn=yellow>music sheets</f>! My entire repertoire lays scattered across the land!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 321,
+    "id": "SKM_NPC_bard_initial_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_bard",
+    "trigger": "Check",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If you ever find a <f cn=yellow>music sheet</f>, return it to me, and I shall reward you... handsomely!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 322,
+    "id": "SKM_NPC_bard_greet_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_bard_greet_02"
+    ],
+    "eng": "Hail, <f cn=sk>Shovel Knight</f>! Hero of music!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 323,
+    "id": "SKM_NPC_bard_greet_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "Question_PlayBye_1",
+    "next_ids": [
+      "SKM_NPC_bard_bard_play_01"
+    ],
+    "eng": "What can the humble <f cn=orange>Bard</f> do for you today?",
+    "tags_signature": [
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 326,
+    "id": "SKM_NPC_bard_bard_play_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_bard",
+    "trigger": "Play",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Splendid! What would you like to hear?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 334,
+    "id": "NPC_bard_cameo1_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_bard_greet_02"
+    ],
+    "eng": "Hey <f cn=sk>Shovel Knight</f>! I just received a book of mysterious songs from a faraway brand! I mean, land!\nAnyway, I've added them to the song list! So...",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 324,
+    "id": "Question_PlayBye_1",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Question_PlayBye_2"
+    ],
+    "eng": "Play me a song!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 325,
+    "id": "Question_PlayBye_2",
+    "campaign": "Shared Questions",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Bye!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 327,
+    "id": "NPC_bard_scrollNew_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "NPC_bard_scrollExchanged_01"
+    ],
+    "eng": "<w>Oooohhhh!</w> You have a <f cn=yellow>music sheet</f>! Please accept 500 gold as a reward!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 328,
+    "id": "NPC_bard_scrollNewMulti_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "NPC_bard_scrollExchanged_01"
+    ],
+    "eng": "<w>Woooah!</w> You have @b <f cn=yellow>music sheets</f>! Magnificent! Take 500 gold for each!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "@b",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 329,
+    "id": "NPC_bard_scrollExchanged_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "Exchange",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wonderful!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 330,
+    "id": "NPC_bard_scrollPreExplain_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "TitleExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Let's see here... Oh, you found\n\"@r!\"",
+    "tags_signature": [
+      "@r"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 331,
+    "id": "NPC_bard_scrollPostExplain_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Now that I have this <f cn=yellow>music sheet</f>, I can perform it for you any time!! just ask!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 332,
+    "id": "NPC_bard_scrollAllCollected_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "NPC_bard_scrollAllCollected_02"
+    ],
+    "eng": "<s>UNBELIEVABLE!</s> You've recovered every single opus in my oeuvre! A chromed-out curator! A heroic historian!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 333,
+    "id": "NPC_bard_scrollAllCollected_02",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You may have saved the village, but your REAL contribution... is to the fine arts! <w>BRAVISSIMO!!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 335,
+    "id": "NPC_bard_scroll_1_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "NPC_bard_scroll_1_desc_02"
+    ],
+    "eng": "You may not know this, but I compose a unique theme for <s>every</s> new adventurer! I don't merely reuse old music!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 336,
+    "id": "NPC_bard_scroll_1_desc_02",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...Well, sometimes I do.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 337,
+    "id": "NPC_bard_scroll_2_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I used to be the \"house band\" at the Hero Registry... but all the applicants kept yelling and throwing things at me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 338,
+    "id": "NPC_bard_scroll_3_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Scoring to a picture is particularly challenging, let alone by dim candlelight! <w>Alas</w>, I press on.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 339,
+    "id": "NPC_bard_scroll_4_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I used an advanced technique to capture the sound of a cheering crowd!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 340,
+    "id": "NPC_bard_scroll_5_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know, I <s>used</s> to get hired to write <s>national anthems</s>....<w>sigh...</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 341,
+    "id": "NPC_bard_scroll_6_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Having my music piped into shopping centers. I ... <w>suppose</w> it does pay the bills..",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 342,
+    "id": "NPC_bard_scroll_7_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Last week I was ...barred from the Juice Bar. What are you, some kind of Bard-tender?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 343,
+    "id": "NPC_bard_scroll_8_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Such a surly lot, those blacksmiths. All doom and gloom. At least they pay decently!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 344,
+    "id": "NPC_bard_scroll_9_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My suggestion to incorporate anvils into this composition was tossed aside. Pah! I say, make music, not <s>war!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 345,
+    "id": "NPC_bard_scroll_10_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "NPC_bard_scroll_10_desc_02"
+    ],
+    "eng": "Upon my first recital, the <f cn=red>Troupple King</f> started flapping his fins and said, \"I'm so happy, I could spit!\"",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 346,
+    "id": "NPC_bard_scroll_10_desc_02",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What happened next.. I prefer not to talk about it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 347,
+    "id": "NPC_bard_scroll_11_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "\"You should write a Tarantella!\" Last time I take the advice of a <s>painter</s>.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 348,
+    "id": "NPC_bard_scroll_12_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The client's only reaction was, \"Oh. It's okay, I guess. Whatever.\" Sorry, was it not <w>brooding</w> enough for you?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 349,
+    "id": "NPC_bard_scroll_13_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This was written for another land's heroic tales, but it was a perfect fit for a grand battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 350,
+    "id": "NPC_bard_scroll_14_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "\"Make it <w>spooky</w>,\" they said. I don't understand, it's an art gallery! Why spooky?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 351,
+    "id": "NPC_bard_scroll_15_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I was honestly too busy to write this song, but it's my policy not to rely on ghost-writers.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 352,
+    "id": "NPC_bard_scroll_16_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'll have you know, I invented a one-of-a-kind instrument that replicates the sound of crickets in a thicket!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 353,
+    "id": "NPC_bard_scroll_17_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My string quartet is available to play weddings AND funerals. Here, take my Bard Card!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 354,
+    "id": "NPC_bard_scroll_18_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know, they've done studies; reading maps is <w>far</w> easier with a musical backing.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 355,
+    "id": "NPC_bard_scroll_19_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know, they've done studies; reading maps was more fun when we had our freedom...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 356,
+    "id": "NPC_bard_scroll_20_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah, ostinato trumpet triplets. Is there anything you can't render into pure magic?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 357,
+    "id": "NPC_bard_scroll_21_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=bk>Black Knight</f> has fine musical taste. Should've studied composition! But, then I suppose <w>I'd</w> be the one with the rival...",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 358,
+    "id": "NPC_bard_scroll_22_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "NPC_bard_scroll_22_desc_02"
+    ],
+    "eng": "I like to keep my songs simple and less intense, so that I can really highlight the dramatic moments...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 359,
+    "id": "NPC_bard_scroll_22_desc_02",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>...HAHAHAHAHA!</w> I slay myself.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 360,
+    "id": "NPC_bard_scroll_23_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My first publicly performed lair theme. You might say it <f cn=plk>kickstarted</f> my career!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 361,
+    "id": "NPC_bard_scroll_24_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You wouldn't <w>believe</w> how many revisions [!KK] demanded. [KK]He's what we call.. a \"Knight-mare client!\"",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "[!KK]",
+      "[KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 362,
+    "id": "NPC_bard_scroll_25_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "\"Dead crowd tonight,\" says I. Lesson learned: never crack jokes in a graveyard. Never ever.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 363,
+    "id": "NPC_bard_scroll_26_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "NPC_bard_scroll_26_desc_02"
+    ],
+    "eng": "When I presented this theme to <f cn=spk>Specter Knight</f>, [SpK]he started \"conducting\" with that huge scythe.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "[SpK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 364,
+    "id": "NPC_bard_scroll_26_desc_02",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm glad I ducked out of the way in time!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 365,
+    "id": "NPC_bard_scroll_27_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Another masterpiece from my foreign colleague. She was serenading adventurers when I was still in Bard College!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 366,
+    "id": "NPC_bard_scroll_28_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This shyster kept trying to low-ball my bid, until I told [TrK]him [TrK]he'd win a gold medal for [TrK]his theme.",
+    "tags_signature": [
+      "[TrK]",
+      "[TrK]",
+      "[TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 367,
+    "id": "NPC_bard_scroll_29_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Full disclosure: I transcribed this opus from another bard in a faraway land. Brilliant!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 368,
+    "id": "NPC_bard_scroll_30_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "NPC_bard_scroll_30_desc_02"
+    ],
+    "eng": "I was feeling uninspired until <f cn=plk>Plague Knight</f> threw some kind of potion in my face.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 369,
+    "id": "NPC_bard_scroll_30_desc_02",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "When I woke up, the song was somehow finished!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 370,
+    "id": "NPC_bard_scroll_31_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This driving ditty was meant to increase productivity. But it backfired completely - everyone started dancing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 371,
+    "id": "NPC_bard_scroll_32_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=mk>Mole Knight</f>. Now <s>there's</s> a [MK]fellow who understands the concept of \"crunch time\".",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<s>",
+      "</s>",
+      "[MK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 372,
+    "id": "NPC_bard_scroll_33_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I tried explaining noise channel manipulation to <f cn=tik>Tinker Knight</f>. [TiK]His response: \"Do your job, <f cn=orange>Bard</f>.\" The nerve!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>",
+      "[TiK]",
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 373,
+    "id": "NPC_bard_scroll_34_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ol' Tinker takes [TiK]his work seriously, so I wanted to keep things <w>completely</w> serious.",
+    "tags_signature": [
+      "[TiK]",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 374,
+    "id": "NPC_bard_scroll_35_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I could hardly hear myself think over that cursed tank, with all those missiles going off!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 375,
+    "id": "NPC_bard_scroll_36_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "How about <w>you</w> try penning a manuscript when it's so cold you can't feel your highly dexterous hands!?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 376,
+    "id": "NPC_bard_scroll_37_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I told <f cn=pok>Polar Knight</f> that this was my greatest composition yet. [PoK]His response? \"Hmph!\"",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>",
+      "[PoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 377,
+    "id": "NPC_bard_scroll_38_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I penned this track in a mere 3 hours, in front of a live audience! How? <w>Years</w> of study!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 378,
+    "id": "NPC_bard_scroll_39_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Never</s> take a gig on an airship. They made me sleep in the cargo bay! Rubbish!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 379,
+    "id": "NPC_bard_scroll_40_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know, there's something about that green rain that really gets my creativity flowing.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 380,
+    "id": "NPC_bard_scroll_41_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Timpani rolls might be a shortcut to sturm-und-drang, but I've no shame, friend Knight.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 381,
+    "id": "NPC_bard_scroll_42_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah, an avant-garde concerto for violins and sconces, with audience participation. Bravissimo!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 382,
+    "id": "NPC_bard_scroll_43_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Say what you will about [!E], but [E]she [E]was great to work with. Gave me this pretty amulet, too!",
+    "tags_signature": [
+      "[!E]",
+      "[E]",
+      "[E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 383,
+    "id": "NPC_bard_scroll_44_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "So, helpful tip for my fellow bards: Never accept amulets as payment. Trust me. Don't.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 384,
+    "id": "NPC_bard_scroll_45_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The Order is vanquished! Hooray! Perhaps now I can afford a studio in this wretched town.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 385,
+    "id": "NPC_bard_scroll_46_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My original plan was to just \"copy and paste\" our main theme, but the Horse Lady kept staring daggers at me. <w>sigh...</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 386,
+    "id": "NPC_bard_scroll_bt_1_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah! A fanfare for the common Toad. Marvelous! Only <f cn=kk><w>rarely</w></f> do I get to re-imagine such a raucous rock-out!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "<w>",
+      "</w>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 387,
+    "id": "NPC_bard_scroll_bt_2_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You might think of this piece as a \"Toad Poem\" - Foreboding, but frognacious! An anthem for vertical victory!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 388,
+    "id": "NPC_bard_scroll_bt_3_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I kept finding myself off to a great start, but then hitting a wall! <s>Writer's block</s>, such an insidious obstacle!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 389,
+    "id": "NPC_bard_scroll_bt_4_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It's time to throw down at the hoedown! This masterpiece will no doubt make your jaw drop! ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 390,
+    "id": "NPC_bard_scroll_bt_5_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I've sampled musical delicacies far and wide, but the only way to accomplish this was to poke at my upper register!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 391,
+    "id": "NPC_bard_scroll_kr_1_desc_01",
+    "campaign": "Shared NPCs",
+    "speaker": "NPC_bard",
+    "trigger": "PostExplain",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ahhh, my first time writing a grand chorale. I had to search outside my usual channels to arrange this divine piece!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 392,
+    "id": "SKM_passersby_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That odd fellow, <f cn=blue>Chester</f>, is selling relics! I'm so tempted to buy some!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 393,
+    "id": "SKM_passersby_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Here's a secret: In Pridemoor Keep, going left first is right!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 394,
+    "id": "SKM_passersby_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If you are getting stressed out, try fishing! You never know what you'll catch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 395,
+    "id": "SKM_passersby_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Head to the Juice bar for fresh-squoze juice! <w>Morning, noon, or night!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 396,
+    "id": "SKM_passersby_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Turkeys and apples can restore your life. I just found this out, so I'm telling everyone!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 397,
+    "id": "SKM_passersby_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_deerLady",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Have you met the <f cn=red>Troupple King</f>? He's quite the character! <w>Ho ho ho!</w>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 398,
+    "id": "SKM_passersby_12",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_deerLady",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I remember before the <f cn=onq>Order of No Quarter</f>, when we weren't afraid to walk around like this!",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 399,
+    "id": "SKM_passersby_13",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_deerLady",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm sorry, but you're a bit too short for me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 400,
+    "id": "SKM_passersby_16",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_mushroom",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Beware of a lich calling himself The Super Skeleton. His jumping attacks are ferocious!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 401,
+    "id": "SKM_passersby_17",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_mushroom",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Our old village is overrun with the undead, and <f cn=spk>Specter Knight</f>! We barely made it out in time!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 402,
+    "id": "SKM_passersby_18",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_mushroom",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I just love living in a village. It's the best!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 403,
+    "id": "SKM_passersby_21",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ladyKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey, I remember you! Where is that <f cn=shk>Red</f> knight you used to hang out with?",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 404,
+    "id": "SKM_passersby_22",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ladyKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Some knights may look down on your choice of weapon, but between us, I dig it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 405,
+    "id": "SKM_passersby_26",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_pippin",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Pick up <f cn=blue>blue jars</f> to restore your magic power!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 406,
+    "id": "SKM_passersby_27",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_pippin",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You know those glass checkpoints? You can break 'em for treasure...\nbut if you do, they stop being checkpoints!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 407,
+    "id": "SKM_passersby_28",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_pippin",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm afraid I'm gonna run out of health! I've gotta get a <f cn=yellow>meal ticket</f>!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 408,
+    "id": "SKM_passersby_31",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_genericKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Bwahaha</s>, get a real weapon!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 409,
+    "id": "SKM_passersby_32",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_genericKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Make sure to press  <b action=up></b> to talk to people, like you did just now!",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 410,
+    "id": "SKM_passersby_36",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_M",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You meet that old witch down in the Juice Bar? I think she tells fortunes, but she won't talk to me!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 411,
+    "id": "SKM_passersby_37",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_M",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I like to look nice on my day off!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 412,
+    "id": "SKM_passersby_41",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Fishin' is easy! Ye just cast yer line off into any pit, then wait for the <s>\"!!\"</s> and haul 'em up!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 413,
+    "id": "SKM_passersby_42",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Have ye ever seen sparkles risin' from a bottomless pit? Those spots is where the real riches is!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 414,
+    "id": "SKM_passersby_43",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shoresman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Did ye know yer Fishin' Rod can haul up faraway bags and gems outta yer reach? Aye, it's the truth!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 415,
+    "id": "SKM_passersby_04",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Where's the oats, I'm starving!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 416,
+    "id": "SKM_passersby_05",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Another knight with a shovel? I just saw one of you guys earlier, but [BK]he [BK]was scary looking!",
+    "tags_signature": [
+      "[BK]",
+      "[BK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 417,
+    "id": "SKM_passersby_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Take on the <f cn=onq>Order of No Quarter</f>? Madness! They are much too powerful!",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 418,
+    "id": "SKM_passersby_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Is that a shovel? What happened to your sword, [ShoK]sir knight? <w>wah ha ha ha ha!</w>",
+    "tags_signature": [
+      "[ShoK]",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 419,
+    "id": "SKM_passersby_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_BF",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This bag of oats weighs a ton!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 420,
+    "id": "SKM_passersby_14",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_deerLady",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh dear! Dreadfully sorry, but I have no time to converse at the moment!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 421,
+    "id": "SKM_passersby_15",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_deerLady",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Heavens me!</w> All this armor clanging about... What an awful racket!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 422,
+    "id": "SKM_passersby_19",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_mushroom",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Please save us from [!E]! <w>Wahhhhhh!</w>",
+    "tags_signature": [
+      "[!E]",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 423,
+    "id": "SKM_passersby_20",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_mushroom",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I told the <f cn=red>Gastronomer</f> he's outside my delivery area, but did he listen? No!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 424,
+    "id": "SKM_passersby_23",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ladyKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wow, you defeated some of the <f cn=onq>Order of No Quarter</f> already! How did you beat <f cn=spk>Specter Knight</f>?",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 425,
+    "id": "SKM_passersby_24",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ladyKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I always prepare for an adventure by stocking up on items. That way, I can't lose my gold in the field!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 426,
+    "id": "SKM_passersby_25",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ladyKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If you cross paths on the road, you must battle. Those are the rules!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 427,
+    "id": "SKM_passersby_29",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_pippin",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The <f cn=red>Armorer</f> will hold onto any armor you buy, and he'll let you swap 'em out whenever you want!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 428,
+    "id": "SKM_passersby_30",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_pippin",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Should I spend my money or save up? Is the risk of losing it all worth it?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 429,
+    "id": "SKM_passersby_33",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_genericKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you say shovelry, I say chivalry. Live and let live, [ShoK]brother!",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 430,
+    "id": "SKM_passersby_34",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_genericKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Once I beat an area's leader, I can return to get the stuff I missed before. That makes it easy!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 431,
+    "id": "SKM_passersby_35",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_genericKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I saved 3 maidens this morning, what did you do?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 432,
+    "id": "SKM_passersby_38",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_M",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm a quarter donkey on my mother's side!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 433,
+    "id": "SKM_passersby_39",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_M",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Say, you ever think a horse maiden like me and a [ShoK]guy like you could... no, never mind.",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 434,
+    "id": "SKM_passersby_40",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_M",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm bringing some oats home to my family! I bet they're hungry.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 435,
+    "id": "SKM_NPC_ballooner_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_ballooner",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I do say, [ShoK]sir! Why, I haven't seen such a decadent airship since I sold mine! Hah!",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 436,
+    "id": "SKM_NPC_armorer_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_armorer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This be the Aerial Anvil! Need an armor upgrade? If you need something forged, I'm your fella! Har har!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 437,
+    "id": "SKM_NPC_armorer_grave_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_armorer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_armorer_grave_01_1"
+    ],
+    "eng": "Need something forged? Har har! ...A <f cn=red>Grave Digger's Shovel</f>?! Where'd ya come across <s>THAT</s> relic?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 438,
+    "id": "SKM_NPC_armorer_grave_01_1",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_armorer",
+    "trigger": "forgeGrave",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Maybe I can temper that tool a bit... Hand her here, [ShoK]fella.",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 439,
+    "id": "SKM_NPC_armorer_grave_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_armorer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_armorer_grave_03"
+    ],
+    "eng": "Well, good news and bad news, [ShoK]boyo. The shovel? She fell to pieces. The pieces? Smelted 'em into some fine <s>ARMOR!</s>",
+    "tags_signature": [
+      "[ShoK]",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 440,
+    "id": "SKM_NPC_armorer_grave_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_armorer",
+    "trigger": "equipChaos",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The armor? I call it... THE <f cn=red>ARMOR OF CHAOS</f>! Y'see, the only thing I forge better than armor... is <s>NAMES!</s> HAR HAR!!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 441,
+    "id": "SKM_NPC_armorGoat_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_armorGoat",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I've been sent here to convene with Aerial Anvil customers! please, enjoy this convenience!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 442,
+    "id": "SKM_NPC_shovelSmith_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shovelSmith",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That's a nice Shovel Blade you have there, [ShoK]lad... but I can improve it! Unlock its true abilities!",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 443,
+    "id": "SKM_NPC_shovelSmith_complete_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shovelSmith",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You now hold in your hands the ultimate Shovel Blade. How you use it now is your choice, [ShoK]lad.",
+    "tags_signature": [
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 444,
+    "id": "SKM_NPC_shovelSmith_grave_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shovelSmith",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_shovelSmith_grave_02"
+    ],
+    "eng": "Much as I hate to admit it, [ShoK]lad, I'm a Shovel Blade specialist. So this <f cn=red>Grave Digger's Shovel</f> is... ",
+    "tags_signature": [
+      "[ShoK]",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 445,
+    "id": "SKM_NPC_shovelSmith_grave_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_shovelSmith",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "a bit out o' my wheelhouse. Maybe the <f cn=red>Armorer'd</f> have some insight?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 446,
+    "id": "SKM_NPC_relicGuy_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_relicGuy_02"
+    ],
+    "eng": "Psst... hey, blue [ShoK]guy. You wouldn't <s>believe</s> the merchandise I've got for ya today...",
+    "tags_signature": [
+      "[ShoK]",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 447,
+    "id": "SKM_NPC_relicGuy_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop"
+    ],
+    "eng": "Why not have a look?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 448,
+    "id": "SKM_NPC_relicGuy_out_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey, you bought up all the <f cn=yellow>relics</f> I had on hand, but don't worry, I'm already planning my next trip!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 449,
+    "id": "SKM_NPC_relicGuy_complete_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Brings a tear to my eye to see a walking reliquary like yourself. Reminds me of why I got into this business, buddy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 450,
+    "id": "SKM_NPC_relicChest_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_relicChest_02"
+    ],
+    "eng": "In the village or out in the field, I have all the deals!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 451,
+    "id": "SKM_NPC_relicChest_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "SKM_NPC_relicChest_03"
+    ],
+    "eng": "You're not gonna <s>believe</s> what I just found in this chest. Want to see?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 452,
+    "id": "SKM_NPC_relicChest_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Not your style, eh? Well, if you change your mind, you know where to find me - in the village, that's where!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 453,
+    "id": "SKM_NPC_relicChest_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "So how's that investment working out? It's a pretty great relic, y'know. <s>sniffle</s>, I miss it already!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 454,
+    "id": "SKM_NPC_relicChest_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_relicChest_08"
+    ],
+    "eng": "Eels alive! I haven't had a ride like that in ages! I... <w>think I'm gonna be sick</w>...",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 455,
+    "id": "SKM_NPC_relicChest_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_relicGuy",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "SKM_NPC_relicChest_03"
+    ],
+    "eng": "Anyway, I'm about to drop another great deal on you! Want to see?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 456,
+    "id": "SKM_NPC_toader_reply_why",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "TriggerWhy",
+    "branch": "",
+    "next_ids": [],
+    "eng": "-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 457,
+    "id": "SKM_NPC_toader_reply_what",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "TriggerWhat",
+    "branch": "",
+    "next_ids": [],
+    "eng": "-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 458,
+    "id": "SKM_NPC_toader_01",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_toader",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_02"
+    ],
+    "eng": "I'm so grumpy! I'm just not in a good mood...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 459,
+    "id": "SKM_NPC_toader_02",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_toader",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_03"
+    ],
+    "eng": "I wish someone could cheer me up...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 460,
+    "id": "SKM_NPC_toader_03",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "Question_joke_1",
+    "next_ids": [
+      "SKM_NPC_toader_reply_why",
+      "SKM_NPC_toader_reply_what"
+    ],
+    "eng": "(Well, ok. I'll give it a shot.)",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 463,
+    "id": "SKM_NPC_toader_06",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 464,
+    "id": "SKM_NPC_toader_07",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_08"
+    ],
+    "eng": "What did I say as a rat knocked me into the bottomless pit?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 465,
+    "id": "SKM_NPC_toader_08",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Rats!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 466,
+    "id": "SKM_NPC_toader_09",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_10"
+    ],
+    "eng": "Why is it called the Dark Ages?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 467,
+    "id": "SKM_NPC_toader_10",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Because there's no shortage of Knights!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 468,
+    "id": "SKM_NPC_toader_11",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_12"
+    ],
+    "eng": "Why does <f cn=mk>Mole Knight</f> keep digging all the time?",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 469,
+    "id": "SKM_NPC_toader_12",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Just beclaws.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 470,
+    "id": "SKM_NPC_toader_13",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_14"
+    ],
+    "eng": "Why don't the rats in the clockwork tower make good pets?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 471,
+    "id": "SKM_NPC_toader_14",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "they are full of ticks!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 472,
+    "id": "SKM_NPC_toader_15",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_16"
+    ],
+    "eng": "Why did [!KK] go to the dentist?",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 473,
+    "id": "SKM_NPC_toader_16",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Because [KK]he needed a new crown!",
+    "tags_signature": [
+      "[KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 474,
+    "id": "SKM_NPC_toader_17",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_18"
+    ],
+    "eng": "Why didn't <f cn=spk>Specter Knight</f> go to the dance?",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 475,
+    "id": "SKM_NPC_toader_18",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "[SpK]He didn't have any body to go with!",
+    "tags_signature": [
+      "[SpK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 476,
+    "id": "SKM_NPC_toader_19",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_20"
+    ],
+    "eng": "Why is <f cn=mona>Mona</f> like a math book?",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 477,
+    "id": "SKM_NPC_toader_20",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Because they both have problems!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 478,
+    "id": "SKM_NPC_toader_21",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_22"
+    ],
+    "eng": "Did you see my painting of the <f cn=red>troupple king</f>?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 479,
+    "id": "SKM_NPC_toader_22",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm not one to brag, but it's the spitting image!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 480,
+    "id": "SKM_NPC_toader_23",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_24"
+    ],
+    "eng": "What do they serve for breakfast on the Flying Machine?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 481,
+    "id": "SKM_NPC_toader_24",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Two eggs, Hover-easy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 482,
+    "id": "SKM_NPC_toader_25",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_26"
+    ],
+    "eng": "Why was <f cn=trk>Treasure Knight</f> talking to a therapist?",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 483,
+    "id": "SKM_NPC_toader_26",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "[TrK]He had deep sea-ted anchor issues.",
+    "tags_signature": [
+      "[TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 484,
+    "id": "SKM_NPC_toader_27",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_28"
+    ],
+    "eng": "Why don't the snow wolves make any sound?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 485,
+    "id": "SKM_NPC_toader_28",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "They don't know howl.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 486,
+    "id": "SKM_NPC_toader_29",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_30"
+    ],
+    "eng": "Did you hear about my battle with <f cn=pok>Polar Knight</f>?",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 487,
+    "id": "SKM_NPC_toader_30",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Snow problem!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 488,
+    "id": "SKM_NPC_toader_31",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_32"
+    ],
+    "eng": "Did you hear about the time <f cn=tik>Tinker Knight</f> went on a date?",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 489,
+    "id": "SKM_NPC_toader_32",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It was heart-wrenching!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 490,
+    "id": "SKM_NPC_toader_33",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_34"
+    ],
+    "eng": "I tried to pick up some gauntlets the other day...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 491,
+    "id": "SKM_NPC_toader_34",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...But the blacksmith said \"Arm working on 'em, but Armor not finished yet!\"",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 492,
+    "id": "SKM_NPC_toader_35",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_36"
+    ],
+    "eng": "New disciples always ask about weapons besides the shovel blade...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 493,
+    "id": "SKM_NPC_toader_36",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...But we'll hear nothing of the sword!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 494,
+    "id": "SKM_NPC_toader_37",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_38"
+    ],
+    "eng": "How did <f cn=tik>Baz</f> feel after being rejected by the <f cn=onq>Order of No Quarter</f>?",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 495,
+    "id": "SKM_NPC_toader_38",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wrestle-less!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 496,
+    "id": "SKM_NPC_toader_39",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_40"
+    ],
+    "eng": "Why would they just leave the catapult unattended?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 497,
+    "id": "SKM_NPC_toader_40",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The operator is out to launch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 498,
+    "id": "SKM_NPC_toader_41",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_42"
+    ],
+    "eng": "I applied for a job at the juice bar...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 499,
+    "id": "SKM_NPC_toader_42",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I said, \"put me to good juice!\"",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 500,
+    "id": "SKM_NPC_toader_43",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SKM_NPC_toader_44"
+    ],
+    "eng": "Have you heard the <f cn=red>Gastronomer</f> is starting to cook with bullion?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 501,
+    "id": "SKM_NPC_toader_44",
+    "campaign": "Shovel of Hope",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I tried some, but my soup was gold!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 704,
+    "id": "SKM_NPC_toader_poked",
+    "campaign": "Shovel of Hope",
+    "speaker": "NPC_toader",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ahhh my back itches and you just made it itch more! <s>UGH!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  }
+]

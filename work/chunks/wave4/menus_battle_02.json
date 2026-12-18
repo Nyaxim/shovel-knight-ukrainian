@@ -1,0 +1,3230 @@
+[
+  {
+    "index": 1790,
+    "id": "battle_arcade_manystrong",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Multitudes",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1791,
+    "id": "battle_arcade_manystrong_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Face 20 of the same foe! luckily, they are weaker.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1792,
+    "id": "battle_arcade_8fighters",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "8 Fighters",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1793,
+    "id": "battle_arcade_8fighters_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "this battle is crowded! find some room to manuever.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1794,
+    "id": "battle_arcade_clonebattle",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Mirror Clone Mayhem",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1795,
+    "id": "battle_arcade_clonebattle_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fight against your evil mirror images!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1796,
+    "id": "battle_arcade_finalBoss",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Mirror of Fate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1797,
+    "id": "battle_unlock_header",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Unlockables-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1798,
+    "id": "battle_unlock_name",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i- %s- %s",
+    "tags_signature": [
+      "%i",
+      "%s",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1799,
+    "id": "battle_unlock_name_unknown",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i- %s- ????",
+    "tags_signature": [
+      "%i",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1800,
+    "id": "battle_unlock_name_unknown2",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i- ????- ????",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1801,
+    "id": "battle_unlock_count",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i/%i",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1802,
+    "id": "battle_unlock_desc_unknown",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "No hint available...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1803,
+    "id": "battle_unlock_total",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i of %i (%i%%) Unlocked Total",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1804,
+    "id": "battle_unlock_earned",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i of %i (%i%%) Feats",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1805,
+    "id": "battle_unlock_earned_multi",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%i of %i (%i%%) Timed",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "%%"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1806,
+    "id": "battle_unlock_toggle",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b menuaction=select></b> switch",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1807,
+    "id": "battle_unlock_mutl",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Timed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1808,
+    "id": "battle_unlock_sing",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Feats",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1809,
+    "id": "battle_unlock_category_character",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Character",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1810,
+    "id": "battle_unlock_category_costume",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Costume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1811,
+    "id": "battle_unlock_category_stage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1812,
+    "id": "battle_unlock_category_palette",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Palette Set",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1813,
+    "id": "battle_unlock_all_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Unlock!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1814,
+    "id": "battle_unlock__title_prevunlocked",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Unlock!! (Already obtained)",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1815,
+    "id": "battle_costume_sk_fish",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fish Head Shovel Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1816,
+    "id": "battle_costume_sk_baron",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Baron Set Shovel Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1817,
+    "id": "battle_costume_spk_lich",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Lich Lord Specter Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1818,
+    "id": "battle_costume_pk_potion",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "boomtech plague knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1819,
+    "id": "battle_costume_kk_crown",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "ultimate supreme king knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1820,
+    "id": "battle_costume_spk_donovan",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Donovan Set specter knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1821,
+    "id": "battle_costume_ga_dragon",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dragon goldarmor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1822,
+    "id": "battle_message_unlockalltemp_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Temporary Unlock Cheat Activated",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1823,
+    "id": "battle_message_unlockalltemp_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "All Shovel Knight Showdown content will now be unlocked. No progress will be saved during this time. this cheat will only last for this play session. Would you like to continue?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1824,
+    "id": "battle_message_unlockallperm_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Unlock Cheat Activated",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1825,
+    "id": "battle_message_unlockallperm_desc",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "All Shovel Knight Showdown content will now be unlocked permanently. This is only recommended for players who have completed the game. Would you like to continue?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1826,
+    "id": "battle_new_unlock_stage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "New Stage Unlocked!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1827,
+    "id": "battle_new_unlock_pal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "New Palette Set Unlocked!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1828,
+    "id": "battle_new_unlock_costume",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "New Costume Unlocked!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1829,
+    "id": "battle_new_unlock_quick",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold <b menuaction=buttonC></b> on Character select to Change costume!",
+    "tags_signature": [
+      "<b menuaction=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1830,
+    "id": "battle_new_unlock_done",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Done <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1831,
+    "id": "battle_new_unlock_next",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "OK <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1832,
+    "id": "battle_shuffle_ad",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<f cn=red>tip</f>: hear more music for\nthis stage by choosing\nbgm type <f cn=red>theme shuffle</f>\nin the audio options!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1833,
+    "id": "battle_hazards_ad",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<f cn=red>tip</f>: play a less chaotic\nversion of this stage by\nsetting <f cn=red>hazards to off</f>\nin the game options!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1834,
+    "id": "battle_chester_ad",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<f cn=red>tip</f>: play wacky variations\nof this stage by setting\ngame type to <f cn=red>chester's choice</f>\nin the game options!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1835,
+    "id": "battle_unlock_message_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Special Message!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1836,
+    "id": "battle_unlock_allchars",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've unlocked all characters!\n\nwho will emerge victorious?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1837,
+    "id": "battle_unlock_allstages",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've unlocked all stages!\n\nThe world is your battlefield!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1838,
+    "id": "battle_unlock_allcontent",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've unlocked all content!\n\nnow the true showdown can commence!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1839,
+    "id": "battle_unlock_20hr",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've played 20 hours!\n\nwow, that really flew by!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1840,
+    "id": "battle_unlock_50hr",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've played 50 hours!\n\nyou must really like playing this game!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1841,
+    "id": "battle_unlock_100hr",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've played 100 hours!\n\nincredible! that's real staying power!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1842,
+    "id": "battle_unlock_500hr",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "you've played 500 hours!\n\nit's official:\nYou're an honorary\n<f cn=sk>knight of showdown</f>!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1843,
+    "id": "battle_unlock_multi",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Play %i minutes of multiplayer.",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1844,
+    "id": "battle_unlock_desc_1",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=plk>Plague Knight</f>.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1845,
+    "id": "battle_unlock_desc_1_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "get ready for research!\nYou unlocked <f cn=mona>Mona</f>!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1846,
+    "id": "battle_unlock_desc_2_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Done In One",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1847,
+    "id": "battle_unlock_desc_2",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode without using a continue.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1848,
+    "id": "battle_unlock_desc_2_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "the storm has arrived! <s>can you feel it!?</s>\nYou unlocked the <f cn=tik>Baz</f>!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1849,
+    "id": "battle_unlock_desc_3",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=purple>Dark Reize</f>.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1850,
+    "id": "battle_unlock_desc_3_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "villains everywhere, watch out!\nYou unlocked <f cn=red>Reize</f>!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1851,
+    "id": "battle_unlock_desc_4",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=spk>Specter Knight</f>.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1852,
+    "id": "battle_unlock_desc_4_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "from the shadows, your next test emerges.\nYou unlocked <f cn=blue>Phantom Striker</f>!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1853,
+    "id": "battle_unlock_desc_5",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=tik>Baz</f>.",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1854,
+    "id": "battle_unlock_desc_5_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "hold on to your head gear!\nYou unlocked <f cn=yellow>Mr. Hat</f>!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1855,
+    "id": "battle_unlock_desc_7",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=mona>Mona</f>.",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1856,
+    "id": "battle_unlock_desc_7_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "formless and infinite are they.\nYou unlocked <f cn=purple>Liquid Samurai</f>!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1857,
+    "id": "battle_unlock_desc_8",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=yellow>Mr. Hat</f>.",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1858,
+    "id": "battle_unlock_desc_8_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "ready and reporting for duty!\nYou unlocked <f cn=kk>Goldarmor</f>!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1859,
+    "id": "battle_unlock_desc_9",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=shk>Shield Knight</f>.",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1860,
+    "id": "battle_unlock_desc_9_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "You made the same mistake as <f cn=shk>Shield Knight</f>!\nYou unlocked <f cn=en>The Enchantress</f>!",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1861,
+    "id": "battle_unlock_desc_11",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=blue>Phantom Striker</f>.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1862,
+    "id": "battle_unlock_desc_11_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "From the murky depths of darkness, he arises!\nYou unlocked <f cn=purple>Dark Reize</f>!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1863,
+    "id": "battle_unlock_desc_57",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=prk>Propeller Knight</f>.",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1864,
+    "id": "battle_unlock_desc_57_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "all these blueprints need a thorough test!\nYou unlocked <f cn=tik>Tinker Knight</f>!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1865,
+    "id": "battle_unlock_desc_58",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=mk>Mole Knight</f>.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1866,
+    "id": "battle_unlock_desc_58_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "the opportunistic angler has surfaced!\nYou unlocked <f cn=trk>Treasure Knight</f>!",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1867,
+    "id": "battle_unlock_desc_59",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=tik>Tinker Knight</f>.",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1868,
+    "id": "battle_unlock_desc_59_reveal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "no time for rest, there's work to do!\nYou unlocked <f cn=mk>Mole Knight</f>!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1869,
+    "id": "battle_unlock_desc_12",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Unlock all other feats and win a match!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1870,
+    "id": "battle_unlock_desc_13",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "as specter knight, sit still and reminisce at the tower of fate: spires for 10 seconds.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1871,
+    "id": "battle_unlock_desc_14",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=kk>Goldarmor</f>.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1872,
+    "id": "battle_unlock_name_16",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Smack Back",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1873,
+    "id": "battle_unlock_desc_16",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Shovel Knight, win the match with a reflected projectile.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1874,
+    "id": "battle_unlock_name_17",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Destruction Dominoes",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1875,
+    "id": "battle_unlock_desc_17",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Plague Knight, defeat multiple foes by hurtling through them with a single Spin Burst.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1876,
+    "id": "battle_unlock_name_18",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Dunk",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1877,
+    "id": "battle_unlock_desc_18",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Specter Knight, use a Dash Slash to win by dunking a foe into lava or a pit that you would've fallen into.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1878,
+    "id": "battle_unlock_name_19",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fancy Feet",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1879,
+    "id": "battle_unlock_desc_19",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As King Knight, reach the winning gem while still spinning after bashing into a foe.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1880,
+    "id": "battle_unlock_name_20",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stay Where You Are!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1881,
+    "id": "battle_unlock_desc_20",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Shield Knight, use a single Shield Rush to both block a projectile and win the match.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1882,
+    "id": "battle_unlock_name_21",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "From Shadow!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1883,
+    "id": "battle_unlock_desc_21",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Black Knight, win the match by dodging a player and hitting them with a Dark Wave.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1884,
+    "id": "battle_unlock_name_22",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Aerial Ace",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1885,
+    "id": "battle_unlock_desc_22",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Propeller Knight, defeat 2 or more foes without touching the ground. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1886,
+    "id": "battle_unlock_name_23",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Undermined",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1887,
+    "id": "battle_unlock_desc_23",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Mole Knight, absorb 10 hits while submerged in a single match.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1888,
+    "id": "battle_unlock_name_24",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Chain Reaction",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1889,
+    "id": "battle_unlock_desc_24",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Treasure Knight, win the match by defeating a foe with a bouncing diamond that you popped.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1890,
+    "id": "battle_unlock_name_25",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Plower Power",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1891,
+    "id": "battle_unlock_desc_25",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Polar Knight, defeat multiple foes with a single use of the Polar Plow.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1892,
+    "id": "battle_unlock_name_26",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Whoops!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1893,
+    "id": "battle_unlock_desc_26",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Tinker Knight, win the match by knocking an enemy into lava or a pit with the Definitely Intentional Trip.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1894,
+    "id": "battle_unlock_name_27",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hover Queenie",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1895,
+    "id": "battle_unlock_desc_27",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As The Enchantress, remain in the air for 30 seconds without touching the ground.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1896,
+    "id": "battle_unlock_name_28",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "The Storm Is Coming!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1897,
+    "id": "battle_unlock_desc_28",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Baz, stun multiple foes using one use of Electrify, then hit them before they recover.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1898,
+    "id": "battle_unlock_name_29",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Reize for the Sky",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1899,
+    "id": "battle_unlock_desc_29",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Reize, win the match by Dive Kicking an enemy to propel yourself to the winning gem.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1900,
+    "id": "battle_unlock_name_30",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hat Trick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1901,
+    "id": "battle_unlock_desc_30",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Mr. Hat, get a KO with each of your 3 hats in a single match.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1902,
+    "id": "battle_unlock_name_31",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shrouded Strike",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1903,
+    "id": "battle_unlock_desc_31",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Phantom Striker, use the Strike Step to reach the winning gem while donning the Phantom Shroud.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1904,
+    "id": "battle_unlock_name_32",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Elementary!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1905,
+    "id": "battle_unlock_desc_32",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Mona, win a match by knocking a charged hazardous potion at a foe.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1906,
+    "id": "battle_unlock_name_33",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "From Nowhere",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1907,
+    "id": "battle_unlock_desc_33",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Dark Reize, defeat 3 foes as you exit your teleport in a single match.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1908,
+    "id": "battle_unlock_name_34",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hops and Dreams",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1909,
+    "id": "battle_unlock_desc_34",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Goldarmor, win the match by down thrusting off of the Throwing Anchor to reach the winning gem.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1910,
+    "id": "battle_unlock_name_37",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Liquid Assets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1911,
+    "id": "battle_unlock_desc_37",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "As Liquid Samurai, win a match by collecting 3 gems without breaking your run stride.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1912,
+    "id": "battle_unlock_desc_60",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "complete a match on every stage.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1913,
+    "id": "battle_unlock_desc_39",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=sk>Shovel Knight</f>.",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1914,
+    "id": "battle_unlock_desc_38",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=red>Reize</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1915,
+    "id": "battle_unlock_desc_40",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=trk>Treasure Knight</f>.",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1916,
+    "id": "battle_unlock_name_41",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Percy's Pal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1917,
+    "id": "battle_unlock_desc_41",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Attain a score of 100,000 in Targets.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1918,
+    "id": "battle_unlock_name_42",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Sure-Footed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1919,
+    "id": "battle_unlock_desc_42",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish 10 matches in any stage with lava or a pit without falling in.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1920,
+    "id": "battle_unlock_desc_43",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=en>The Enchantress</f>.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1921,
+    "id": "battle_unlock_name_44",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Item Lord",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1922,
+    "id": "battle_unlock_desc_44",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Use each of the items once.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1923,
+    "id": "battle_unlock_name_45",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Order of Thwarters",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1924,
+    "id": "battle_unlock_desc_45",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Successfully parry 10 times during one match.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1925,
+    "id": "battle_unlock_desc_46",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=bk>Black Knight</f>.",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1926,
+    "id": "battle_unlock_name_47",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Warp Walker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1927,
+    "id": "battle_unlock_desc_47",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Fall through the warp floor 50 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1928,
+    "id": "battle_unlock_name_48",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shatterer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1929,
+    "id": "battle_unlock_desc_48",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Complete Story Mode on Hard difficulty.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1930,
+    "id": "battle_unlock_name_49",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Magma Day",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1931,
+    "id": "battle_unlock_desc_49",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Knock opponents into lava 50 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1932,
+    "id": "battle_unlock_desc_50",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=purple>Liquid Samurai</f>.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1933,
+    "id": "battle_unlock_desc_51",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=kk>King Knight</f>.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1934,
+    "id": "battle_unlock_name_52",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Troupple Tango",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1935,
+    "id": "battle_unlock_desc_52",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Defeat 50 Troupples during an encounter with the <f cn=red>Troupple King</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1936,
+    "id": "battle_unlock_name_53",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Eliminator",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1937,
+    "id": "battle_unlock_desc_53",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "KO 100 total opponents.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1938,
+    "id": "battle_unlock_name_54",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stomped!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1939,
+    "id": "battle_unlock_desc_54",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Win a stock match of 3 or more without losing a single stock.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1940,
+    "id": "battle_unlock_name_55",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Clutch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1941,
+    "id": "battle_unlock_desc_55",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Win Sudden Death 5 times.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1942,
+    "id": "battle_unlock_name_56",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Chester's Chum",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1943,
+    "id": "battle_unlock_desc_56",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "See 20 different modes in Chester's Choice.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1944,
+    "id": "battle_unlock_desc_61",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Finish Story Mode with <f cn=pok>Polar Knight</f>.",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1945,
+    "id": "battle_p_needed",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<f cn=bp%i>Player %i</f> needed!",
+    "tags_signature": [
+      "<f cn=bp%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1946,
+    "id": "battle_p_join",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold any button on your controller to join as <f cn=bp%i>Player %i</f>!",
+    "tags_signature": [
+      "<f cn=bp%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1947,
+    "id": "battle_p_join_switch",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold <b button=YCINPUT_L1></b> and <b button=YCINPUT_R1></b> on your controller to join as <f cn=bp%i>Player %i</f>!",
+    "tags_signature": [
+      "<b button=YCINPUT_L1>",
+      "</b>",
+      "<b button=YCINPUT_R1>",
+      "</b>",
+      "<f cn=bp%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1951,
+    "id": "battle_unlock_name_platinum",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "World Champion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2470,
+    "id": "battle_stageTally_Results",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%s - %s",
+    "tags_signature": [
+      "%s",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2471,
+    "id": "battle_stageTally_Results_Single",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "%s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2791,
+    "id": "battle_moves_general_parry",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Parry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2792,
+    "id": "battle_moves_general_parry_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=buttonL></b>,<b action=buttonR></b>",
+    "tags_signature": [
+      "<b action=buttonL>",
+      "</b>",
+      "<b action=buttonR>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2793,
+    "id": "battle_moves_general_jump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2794,
+    "id": "battle_moves_general_jump_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=buttonA></b>",
+    "tags_signature": [
+      "<b action=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2795,
+    "id": "battle_moves_general_doublejump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Double Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2796,
+    "id": "battle_moves_general_inair_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While in air",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2797,
+    "id": "battle_moves_general_hold_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2798,
+    "id": "battle_moves_general_charge_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold, then release",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2799,
+    "id": "battle_moves_general_holdInAir_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold while in air",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2800,
+    "id": "battle_moves_general_down_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=down></b>",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2801,
+    "id": "battle_moves_general_up_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=up></b>",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2802,
+    "id": "battle_moves_general_attack_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=buttonB></b>",
+    "tags_signature": [
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2803,
+    "id": "battle_moves_general_relic_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=buttonC></b>",
+    "tags_signature": [
+      "<b action=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2804,
+    "id": "battle_moves_general_upRelic_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=up></b>+<b action=buttonC></b>",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>",
+      "<b action=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2805,
+    "id": "battle_moves_general_downRelic_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=down></b>+<b action=buttonC></b>",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>",
+      "<b action=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2806,
+    "id": "battle_moves_general_upAttack_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=up></b>+<b action=buttonB></b>",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>",
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2807,
+    "id": "battle_moves_general_downAttack_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=down></b>+<b action=buttonB></b>",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>",
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2808,
+    "id": "battle_moves_general_leftRight_buttons",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "<b action=left></b>,<b action=right></b>",
+    "tags_signature": [
+      "<b action=left>",
+      "</b>",
+      "<b action=right>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2809,
+    "id": "battle_moves_sk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dig Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2810,
+    "id": "battle_moves_sk_charge",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Charge Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2811,
+    "id": "battle_moves_sk_drop",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shovel Drop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2812,
+    "id": "battle_moves_sk_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Flare Wand",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2813,
+    "id": "battle_moves_bk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dig Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2814,
+    "id": "battle_moves_bk_drop",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shovel Dive",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2815,
+    "id": "battle_moves_bk_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stone Strike",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2816,
+    "id": "battle_moves_bk_relic_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "aim with Left/Right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2817,
+    "id": "battle_moves_bk_atk_charge",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Wave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2818,
+    "id": "battle_moves_bk_atk_dodge",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Wave Dodge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2819,
+    "id": "battle_moves_bk_atk_dodge_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold, then release",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2820,
+    "id": "battle_moves_bk_atk_dodgeF",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dodge Forward",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2821,
+    "id": "battle_moves_bk_atk_dodgeF_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "hold, then release while holding forward",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2822,
+    "id": "battle_moves_en_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "magic shot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2823,
+    "id": "battle_moves_en_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "aim with Up/Down/Left/Right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2824,
+    "id": "battle_moves_en_float",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "hover",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2825,
+    "id": "battle_moves_en_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Scream Dash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2826,
+    "id": "battle_moves_en_relic_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Aim with up/down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2827,
+    "id": "battle_moves_en_flight",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Strafe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2828,
+    "id": "battle_moves_en_flight_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold, then release.\naim with Up/Down/Left/Right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2829,
+    "id": "battle_moves_spk_doublejump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hover Plume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2830,
+    "id": "battle_moves_spk_wall_climb",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Wall Climb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2831,
+    "id": "battle_moves_spk_wall_climb_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Touch wall while falling",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2832,
+    "id": "battle_moves_spk_wall_jump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Wall Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2833,
+    "id": "battle_moves_spk_wall_jump_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "while climbing wall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2834,
+    "id": "battle_moves_spk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Scythe Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2835,
+    "id": "battle_moves_spk_attack_alt",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dash Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2836,
+    "id": "battle_moves_spk_attack_alt_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "while in air near target",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2837,
+    "id": "battle_moves_spk_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Throwing Sickle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2838,
+    "id": "battle_moves_trk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Diamond Shot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2839,
+    "id": "battle_moves_trk_attack_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold any direction",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2840,
+    "id": "battle_moves_trk_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Anchor Launch",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2841,
+    "id": "battle_moves_trk_relic_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Aim up/left/right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2842,
+    "id": "battle_moves_trk_grapple",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Anchor Zip",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2843,
+    "id": "battle_moves_trk_grapple_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold during Anchor Shot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2844,
+    "id": "battle_moves_trk_dash",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Swim Dash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2845,
+    "id": "battle_moves_trk_dash_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold at end of Anchor Zip",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2846,
+    "id": "battle_moves_trk_slam",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Scuttle Slam",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2847,
+    "id": "battle_moves_plk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Bomb Toss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2848,
+    "id": "battle_moves_plk_burst",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Spin Burst",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2849,
+    "id": "battle_moves_plk_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Staff of Surging",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2850,
+    "id": "battle_moves_mk_jump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2851,
+    "id": "battle_moves_mk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Claw Swipe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2852,
+    "id": "battle_moves_mk_attack_alt",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Belly Slide",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2853,
+    "id": "battle_moves_mk_burrow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Burrow Dig",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2854,
+    "id": "battle_moves_mk_spiral",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Spiral Drill",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2855,
+    "id": "battle_moves_mk_burrowAir",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Diving Dig",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2856,
+    "id": "battle_moves_mk_inground_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While in ground.\nhold to jump higher",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2857,
+    "id": "battle_moves_mk_erupt",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Erupt",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2858,
+    "id": "battle_moves_tik_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Wrench Toss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2859,
+    "id": "battle_moves_tik_attack_alt",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Wrench Barrage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2860,
+    "id": "battle_moves_tik_gearWheel",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Mobile Gear Wheel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2861,
+    "id": "battle_moves_tik_gearWheel_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While on foot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2862,
+    "id": "battle_moves_tik_gearFlight",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Mobile Gear Flight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2863,
+    "id": "battle_moves_tik_gearFlight_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While on wheel",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2864,
+    "id": "battle_moves_tik_gearHop",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Zap Drop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2865,
+    "id": "battle_moves_tik_gearHop_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While on wheel and falling",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2866,
+    "id": "battle_moves_tik_trip",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Definitely Intentional Trip",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2867,
+    "id": "battle_moves_tik_trip_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "After trip, while on the ground",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2868,
+    "id": "battle_moves_tik_barrage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Wrench Rain",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2869,
+    "id": "battle_moves_tik_barrage_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "After trip, while face down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2870,
+    "id": "battle_moves_prk_fall",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Glide",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2871,
+    "id": "battle_moves_prk_fall_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold while in air",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2872,
+    "id": "battle_moves_prk_guard",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Saber Guard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2873,
+    "id": "battle_moves_prk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Saber Strike",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2874,
+    "id": "battle_moves_prk_attack_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Release during Saber Guard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2875,
+    "id": "battle_moves_prk_longcharge",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Saber Lunge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2876,
+    "id": "battle_moves_prk_longcharge_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Release during Saber Guard,\nAfter gleam",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2877,
+    "id": "battle_moves_prk_drop",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Corkscrew Kick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2878,
+    "id": "battle_moves_prk_fan",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Headwind",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2879,
+    "id": "battle_moves_prk_fan_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold left/right",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

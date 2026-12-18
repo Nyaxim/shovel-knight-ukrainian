@@ -1,0 +1,2574 @@
+[
+  {
+    "index": 1498,
+    "id": "filetransfer_complete",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Complete!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1499,
+    "id": "filetransfer_server_title",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "<f cn=green>Cloud</f>",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1500,
+    "id": "filetransfer_local_title",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "<f cn=sk>Local</f>",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1501,
+    "id": "filetransfer_refresh",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Obtaining Cloud Information",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1502,
+    "id": "filetransfer_failed",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Failed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1503,
+    "id": "filetransfer_version",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "Version",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1504,
+    "id": "filetransfer_load_error",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "An error occurred when downloading game data from the cloud.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1505,
+    "id": "filetransfer_nodatafound",
+    "category": "filetransfer",
+    "width_budget": null,
+    "eng": "There is no save data on the <f cn=green>cloud</f>.",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1948,
+    "id": "game_p_needed",
+    "category": "game",
+    "width_budget": null,
+    "eng": "<f cn=p%i>Player %i</f> needed!",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1949,
+    "id": "game_p_join",
+    "category": "game",
+    "width_budget": null,
+    "eng": "Hold any button on your controller to join as <f cn=p%i>Player %i</f>!",
+    "tags_signature": [
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1950,
+    "id": "game_p_join_switch",
+    "category": "game",
+    "width_budget": null,
+    "eng": "Hold <b button=YCINPUT_L1></b> and <b button=YCINPUT_R1></b> on your controller to join as <f cn=p%i>Player %i</f>!",
+    "tags_signature": [
+      "<b button=YCINPUT_L1>",
+      "</b>",
+      "<b button=YCINPUT_R1>",
+      "</b>",
+      "<f cn=p%i>",
+      "%i",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 357,
+    "id": "gear_health_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Health Capacity",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 358,
+    "id": "gear_health_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Health Upgrades: %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 359,
+    "id": "gear_magic_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Magic Capacity",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 360,
+    "id": "gear_magic_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Magic Upgrades: %i\n\n\nVisit the <f cn=blue>Magicist</f> to upgrade your magic!",
+    "tags_signature": [
+      "%i",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 361,
+    "id": "gear_songscroll_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Music Sheets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 362,
+    "id": "gear_songscroll_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Returned: %i/%i\nTo Return: %i\n\nVisit the <f cn=orange>Bard</f> to return <f cn=yellow>music sheets</f>!",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "<f cn=orange>",
+      "</f>",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 363,
+    "id": "gear_mealticket_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Meal Tickets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 364,
+    "id": "gear_mealticket_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "To exchange: %i\n\n\nVisit the <f cn=red>Gastronomer</f> to upgrade your health!",
+    "tags_signature": [
+      "%i",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1466,
+    "id": "gear_plk_songscroll_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Scrap Sheet",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1467,
+    "id": "gear_plk_songscroll_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Returned: %i/%i\nTo Return: %i\n\nGive these to <f cn=blue>Percy</f> for a reward...",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1468,
+    "id": "gear_plk_coin_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "<f cn=green>Cipher coin</f>",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1469,
+    "id": "gear_plk_coin_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Total: %i/%i\nStage: %i/%i\n\nGive these to <f cn=mona>Mona</f> to unlock new items!",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "%i",
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1470,
+    "id": "gear_plk_relicheap_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Relic Heap",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1471,
+    "id": "gear_plk_relicheap_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Useless antiques. Trade these to <f cn=blue>Chester</f>.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1472,
+    "id": "gear_plk_upgrade_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Health & Alchemy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1473,
+    "id": "gear_plk_upgrade_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Health Upgrades: %i\nAlchemy Upgrades: %i\nMax Tonics: %i",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2574,
+    "id": "gear_spk_will_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Will Capacity",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2575,
+    "id": "gear_spk_will_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Willful wisps: %i\nWill max: %i",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2576,
+    "id": "gear_spk_darkness_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Darkness Capacity",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2577,
+    "id": "gear_spk_darkness_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "darkness wisps: %i\nDarkness Total: %i",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2578,
+    "id": "gear_spk_skull_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "<f cn=spkp>Red Skulls</f>",
+    "tags_signature": [
+      "<f cn=spkp>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2579,
+    "id": "gear_spk_skull_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Total: %i/%i\nStage: %i/%i\n\nTrade these in to unlock new curios!",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2580,
+    "id": "gear_spk_locket_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Keepsake Locket",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2581,
+    "id": "gear_spk_locket_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Knights Recruited: %i/%i\n\nStirs memories of the past, and is a constant reminder of your future.",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2717,
+    "id": "gear_kk_coin_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "<f cn=kk>merit medal</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2718,
+    "id": "gear_kk_coin_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Total: %i/%i\nArea: %i/%i\n\n",
+    "tags_signature": [
+      "%i",
+      "%i",
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2721,
+    "id": "gear_kk_upgrade_name",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "Health & Vigor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2722,
+    "id": "gear_kk_upgrade_desc",
+    "category": "gear",
+    "width_budget": null,
+    "eng": "hearty meat pies: %i\nvigor cream pies: %i",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1363,
+    "id": "healthtonic_long_desc",
+    "category": "healthtonic",
+    "width_budget": null,
+    "eng": "A full bag of tonics to upgrade your <f cn=red>max health</f>. just open the menu with <b action=select></b> and drink 'em down!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<b action=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2603,
+    "id": "idleArmCross_name",
+    "category": "idleArmCross",
+    "width_budget": null,
+    "eng": "Cold Shoulder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2604,
+    "id": "idleArmCross_prompt_desc",
+    "category": "idleArmCross",
+    "width_budget": null,
+    "eng": "You steeled your resolve and remained cool in the face of jubilance. Summon this ability at any time by holding <b action=down></b>.",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2605,
+    "id": "idleArmCross_desc",
+    "category": "idleArmCross",
+    "width_budget": null,
+    "eng": "Hold <b action=down></b> to strike a defiant pose.",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1110,
+    "id": "info_button_a",
+    "category": "info",
+    "width_budget": null,
+    "eng": "Info: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1516,
+    "id": "insufficient_space_ps3",
+    "category": "insufficient",
+    "width_budget": null,
+    "eng": "Insufficient free space, please exit the game and ensure at least %d kilobytes are free.",
+    "tags_signature": [
+      "%d"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1528,
+    "id": "insufficient_space_ps4",
+    "category": "insufficient",
+    "width_budget": null,
+    "eng": "Insufficient free space, the game will continue without saving.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2131,
+    "id": "inventory_menu_close",
+    "category": "inventory",
+    "width_budget": null,
+    "eng": "Close <b menuaction=select></b>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2132,
+    "id": "inventory_menu_next",
+    "category": "inventory",
+    "width_budget": null,
+    "eng": "Next <b menuaction=buttonB></b>",
+    "tags_signature": [
+      "<b menuaction=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 365,
+    "id": "item_mealticket_name",
+    "category": "item",
+    "width_budget": null,
+    "eng": "Meal Ticket",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 366,
+    "id": "item_mealticket_prompt",
+    "category": "item",
+    "width_budget": null,
+    "eng": "Visit the <f cn=red>Gastronomer</f> to upgrade your health!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 321,
+    "id": "iteminfo_use",
+    "category": "iteminfo",
+    "width_budget": null,
+    "eng": "(Hold <b action=up></b> + Press <b action=buttonB></b>)",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>",
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 322,
+    "id": "iteminfo_use_alt",
+    "category": "iteminfo",
+    "width_budget": null,
+    "eng": "(Press <b action=buttonC></b>)",
+    "tags_signature": [
+      "<b action=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 323,
+    "id": "iteminfo_use_option",
+    "category": "iteminfo",
+    "width_budget": null,
+    "eng": "<b action=up></b> + Press <b action=buttonB></b>",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>",
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 324,
+    "id": "iteminfo_use_option_alt",
+    "category": "iteminfo",
+    "width_budget": null,
+    "eng": "Press <b action=buttonC></b>",
+    "tags_signature": [
+      "<b action=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3018,
+    "id": "kingIdlePose_name",
+    "category": "kingIdlePose",
+    "width_budget": null,
+    "eng": "King's Chair",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3019,
+    "id": "kingIdlePose_prompt_desc",
+    "category": "kingIdlePose",
+    "width_budget": null,
+    "eng": "you took credit for creating art! Lounge like a real king by holding <b action=up></b> at any time.",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3020,
+    "id": "kingIdlePose_desc",
+    "category": "kingIdlePose",
+    "width_budget": null,
+    "eng": "Lounge like a real king by holding <b action=up></b> at any time.",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3021,
+    "id": "kingRose_name",
+    "category": "kingRose",
+    "width_budget": null,
+    "eng": "True Love's Rose",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3022,
+    "id": "kingRose_desc",
+    "category": "kingRose",
+    "width_budget": null,
+    "eng": "Who locks up a rose? Must be meaningful to someone...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2783,
+    "id": "kk_demo_easy",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "Pridemoor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2784,
+    "id": "kk_demo_easy_desc",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "Conquer the keep and duel King Pridemoor!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2785,
+    "id": "kk_demo_medium",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "Troupple",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2786,
+    "id": "kk_demo_medium_desc",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "Jump and bash through this tricky stage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2787,
+    "id": "kk_demo_card",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "Card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2788,
+    "id": "kk_demo_card_desc",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "Show your strategic mastery, with cards!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2789,
+    "id": "kk_demo_title",
+    "category": "kk",
+    "width_budget": null,
+    "eng": "-Choose Your Stage-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 409,
+    "id": "level_intro_sk_0",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-READY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 410,
+    "id": "level_intro_sk_1",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-IT'S SHOVELING TIME-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 411,
+    "id": "level_intro_sk_2",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-GET DIGGING-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 412,
+    "id": "level_intro_sk_3",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-DIG IN-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 413,
+    "id": "level_intro_sk_4",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-LET'S GET SHOVELING-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 414,
+    "id": "level_intro_sk_5",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-JUSTICE IN SPADES-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 415,
+    "id": "level_intro_sk_6",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-STRIKE THE EARTH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 416,
+    "id": "level_intro_sk_7",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-SHARPEN THY SHOVEL-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 417,
+    "id": "level_intro_sk_8",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-FOR SHOVELRY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 418,
+    "id": "level_intro_catchher",
+    "category": "level",
+    "width_budget": null,
+    "eng": "<w>-CATCH [ShK]HER-</w>",
+    "tags_signature": [
+      "<w>",
+      "[ShK]",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 419,
+    "id": "level_intro_saveher",
+    "category": "level",
+    "width_budget": null,
+    "eng": "<w>-SAVE [ShK]HER-</w>",
+    "tags_signature": [
+      "<w>",
+      "[ShK]",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 420,
+    "id": "level_intro_sp_record",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-RECORD YOUR GHOST-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 421,
+    "id": "level_intro_sp_round",
+    "category": "level",
+    "width_budget": null,
+    "eng": "ROUND %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 422,
+    "id": "level_intro_sp_fight",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-WIN TWO GAMES FOR VICTORY!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 423,
+    "id": "level_intro_sp_view",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-VIEW YOUR GHOST-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 424,
+    "id": "level_intro_plk_0",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-READY?!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 425,
+    "id": "level_intro_plk_1",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-LET'S GET VOLATILE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 426,
+    "id": "level_intro_plk_2",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-BOOM!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 427,
+    "id": "level_intro_plk_3",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-HEE HEE HEE!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 428,
+    "id": "level_intro_plk_4",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-TIME FOR RESEARCH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 429,
+    "id": "level_intro_plk_5",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-FOR SCIENCE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 430,
+    "id": "level_intro_plk_6",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-BOMBS AWAY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 431,
+    "id": "level_intro_plk_7",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-PRIME YOUR POTIONS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 432,
+    "id": "level_intro_plk_8",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-LET'S EXPERIMENT-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 433,
+    "id": "level_intro_spk_sepia_0",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-PRESS ONWARD!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 434,
+    "id": "level_intro_spk_sepia_1",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-REAP YOUR REWARDS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 435,
+    "id": "level_intro_spk_sepia_2",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-INTO THE SHADOWS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 436,
+    "id": "level_intro_spk_0",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-HONE YOUR EDGE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 437,
+    "id": "level_intro_spk_1",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-DASH AND SLASH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 438,
+    "id": "level_intro_spk_2",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-FROM THE SHADOWS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 439,
+    "id": "level_intro_spk_3",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-DARKNESS LOOMS-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 440,
+    "id": "level_intro_spk_4",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-THE REAPER COMETH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 441,
+    "id": "level_intro_spk_5",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-BLIGHT THE EARTH-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 442,
+    "id": "level_intro_spk_6",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-INTO OBLIVION-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 443,
+    "id": "level_intro_spk_7",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-SUMMON THY SCYTHE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 444,
+    "id": "level_intro_spk_8",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-DARKNESS!-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 446,
+    "id": "level_intro_kk_0",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-READY?-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 447,
+    "id": "level_intro_kk_1",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-LET'S GET ROYAL-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 448,
+    "id": "level_intro_kk_2",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-A BATTLE ROYALE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 449,
+    "id": "level_intro_kk_3",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-REIGN OF DECADENCE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 450,
+    "id": "level_intro_kk_4",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-GOLD AND GLORY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 451,
+    "id": "level_intro_kk_5",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-FOR ROYALTY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 452,
+    "id": "level_intro_kk_6",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-MAKE WAY-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 453,
+    "id": "level_intro_kk_7",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-SHINE YOUR CROWN-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 454,
+    "id": "level_intro_kk_8",
+    "category": "level",
+    "width_budget": null,
+    "eng": "-HEAR YE, HEAR YE-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1359,
+    "id": "magicistshop_potion_name",
+    "category": "magicistshop",
+    "width_budget": null,
+    "eng": "Health Tonic",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1360,
+    "id": "magicistshop_potion_desc",
+    "category": "magicistshop",
+    "width_budget": null,
+    "eng": "Gain a <f cn=red>health bubble</f> until you fall in battle!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1361,
+    "id": "magicistshop_potionmax_name",
+    "category": "magicistshop",
+    "width_budget": null,
+    "eng": "Health Tonic Max",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1362,
+    "id": "magicistshop_potionmax_desc",
+    "category": "magicistshop",
+    "width_budget": null,
+    "eng": "Buy the max number of health tonics you can hold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1364,
+    "id": "magicistshop_magicupgrade_name",
+    "category": "magicistshop",
+    "width_budget": null,
+    "eng": "Alchemy Power Upgrade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1365,
+    "id": "magicistshop_magicupgrade_desc",
+    "category": "magicistshop",
+    "width_budget": null,
+    "eng": "Increase your alchemy power bar for more arcana use!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 672,
+    "id": "map_stage",
+    "category": "map",
+    "width_budget": null,
+    "eng": "STAGE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 673,
+    "id": "map_boss",
+    "category": "map",
+    "width_budget": null,
+    "eng": "BOSS",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 674,
+    "id": "map_plains",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Plains",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 675,
+    "id": "map_pridemoor",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Pridemoor Keep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 676,
+    "id": "map_flying",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Flying Machine",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 677,
+    "id": "map_lost",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lost City",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 678,
+    "id": "map_whale",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Iron Whale",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 679,
+    "id": "map_lab",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Explodatorium",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 680,
+    "id": "map_clockwork",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Clockwork Tower",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 681,
+    "id": "map_village",
+    "category": "map",
+    "width_budget": null,
+    "eng": "The Lich Yard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 682,
+    "id": "map_ship",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Stranded Ship",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 683,
+    "id": "map_tower1",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Tower of Fate: Entrance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 684,
+    "id": "map_tower2",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Tower of Fate II",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 685,
+    "id": "map_tower3",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Tower of Fate: Ascent",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 686,
+    "id": "map_tower4",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Tower of Fate: ????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 687,
+    "id": "map_random",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Random!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 688,
+    "id": "map_clear",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Clear!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 689,
+    "id": "map_event_fort",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Fort Klop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 690,
+    "id": "map_event_relic_shop",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Reliquary",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 691,
+    "id": "map_event_shovel_smith",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Shovelsmith",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 692,
+    "id": "map_event_troupple_king",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Troupple Pond",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 693,
+    "id": "map_event_village",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Village",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 694,
+    "id": "map_event_armorer",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Armor Outpost",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 695,
+    "id": "map_event_sp_arena",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Streetpass Arena",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 696,
+    "id": "map_event_sp_arena_new",
+    "category": "map",
+    "width_budget": null,
+    "eng": "A NEW CHALLENGER AWAITS!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 697,
+    "id": "map_event_sp_arena_new_m",
+    "category": "map",
+    "width_budget": null,
+    "eng": "%i NEW CHALLENGERS AWAIT!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 698,
+    "id": "map_event_catapult",
+    "category": "map",
+    "width_budget": null,
+    "eng": "shortcut?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 699,
+    "id": "map_event_hall_of_champs",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Hall of Champions",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 700,
+    "id": "map_stage_display",
+    "category": "map",
+    "width_budget": null,
+    "eng": "-%s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 701,
+    "id": "map_battle_lab",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Explodatorium-\npotion drains",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 702,
+    "id": "map_battle_flying_skiffs",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Flying machine-\nfleet tour",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 703,
+    "id": "map_battle_plains_trans",
+    "category": "map",
+    "width_budget": null,
+    "eng": "stranded ship-\ngrinding glaciers",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 704,
+    "id": "map_battle_colosseum",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Colosseum-\nmorningstar arena",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 705,
+    "id": "map_battle_colosseum_flat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "event horizon-\ncelestial plane",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 706,
+    "id": "map_battle_colosseum_flat_small",
+    "category": "map",
+    "width_budget": null,
+    "eng": "campsite-\ndream",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 707,
+    "id": "map_battle_colosseum_3plats",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Colosseum-\ntriad hill",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 708,
+    "id": "map_battle_bolt",
+    "category": "map",
+    "width_budget": null,
+    "eng": "wilderness-\nProving Grounds",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 709,
+    "id": "map_battle_birder",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Birder Bluffs-\nshifting balcony",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 710,
+    "id": "map_battle_card_house",
+    "category": "map",
+    "width_budget": null,
+    "eng": "village-\nHouse of Joustus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 711,
+    "id": "map_battle_clockwork_2",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Clockwork Tower-\npiston furnace",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 712,
+    "id": "map_battle_giga_mirror",
+    "category": "map",
+    "width_budget": null,
+    "eng": "tower of fate-\nmirror chamber",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 713,
+    "id": "map_battle_potionarium",
+    "category": "map",
+    "width_budget": null,
+    "eng": "undervillage-\nPotionarium",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 714,
+    "id": "map_battle_pridemoor_2",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Pridemoor keep-\ncastle tour",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 715,
+    "id": "map_battle_troupple_underground",
+    "category": "map",
+    "width_budget": null,
+    "eng": "troupple grotto-\naxolongl cave",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 716,
+    "id": "map_battle_lost_city_caves",
+    "category": "map",
+    "width_budget": null,
+    "eng": "lost city-\ngoo gorge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 717,
+    "id": "map_battle_tower5",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Tower of Fate-\nspires",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 718,
+    "id": "map_battle_tower3",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Tower of Fate-\nstronghold Tour",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 719,
+    "id": "map_battle_whale",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Iron Whale-\nTreasure Vault",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 720,
+    "id": "map_battle_plains",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Plains-\ngrassy clearing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 721,
+    "id": "map_battle_village",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Village-\nTown Center",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 722,
+    "id": "map_battle_troupple_king",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Troupple grotto-\nroyal pond",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 723,
+    "id": "map_battle_clockwork",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Clockwork Tower-\ngear factory",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 724,
+    "id": "map_battle_ship",
+    "category": "map",
+    "width_budget": null,
+    "eng": "stranded ship-\nwaterlog brig",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 725,
+    "id": "map_battle_flying",
+    "category": "map",
+    "width_budget": null,
+    "eng": "flying machine-\nsky deck",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 726,
+    "id": "map_battle_lich",
+    "category": "map",
+    "width_budget": null,
+    "eng": "lich yard-\nmausoleum",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 727,
+    "id": "map_battle_pridemoor",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Pridemoor keep-\nhall of springs",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 728,
+    "id": "map_battle_lost",
+    "category": "map",
+    "width_budget": null,
+    "eng": "lost city-\nmagma basin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 729,
+    "id": "map_battle_armorer",
+    "category": "map",
+    "width_budget": null,
+    "eng": "village-\narmor outpost",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 730,
+    "id": "map_battle_targets",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Colosseum-\nPercy's Targets",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 731,
+    "id": "map_event_bonus_1",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Bonus - Pridemoor Keep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 732,
+    "id": "map_event_bonus_2",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Bonus - Iron Whale",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 733,
+    "id": "map_event_relic_1",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Forest of Phasing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 734,
+    "id": "map_event_relic_2",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Knuckler's Quarry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 735,
+    "id": "map_event_relic_3",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Frigid Flight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 739,
+    "id": "map_event_bt",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Mysterious Area",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 740,
+    "id": "map_encounter_reize",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Reize",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 741,
+    "id": "map_encounter_baz",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Baz",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 742,
+    "id": "map_encounter_blackknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Black Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 743,
+    "id": "map_encounter_bolt",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Phantom Striker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 744,
+    "id": "map_encounter_plains",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Plains",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 745,
+    "id": "map_encounter_lichyard",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - The Lich Yard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 746,
+    "id": "map_encounter_trk",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Treasure Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 747,
+    "id": "map_encounter_pok",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Polar Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 748,
+    "id": "map_encounter_mlk",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Mole Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 749,
+    "id": "map_encounter_plk",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Plague Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 750,
+    "id": "map_encounter_tik",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Tinker Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 751,
+    "id": "map_encounter_spk",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - Specter Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 752,
+    "id": "map_encounter_cardia",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Encounter - ??????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 753,
+    "id": "map_encounter_bonus",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Bonus!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 754,
+    "id": "map_unknown",
+    "category": "map",
+    "width_budget": null,
+    "eng": "????",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 755,
+    "id": "map_none",
+    "category": "map",
+    "width_budget": null,
+    "eng": "NONE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 756,
+    "id": "map_kingknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of [!KK]",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 757,
+    "id": "map_propellerknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=prk>Propeller Knight</f>",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 758,
+    "id": "map_moleknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=mk>Mole Knight</f>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 759,
+    "id": "map_treasureknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=trk>Treasure Knight</f>",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 760,
+    "id": "map_plagueknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=plk>Plague Knight</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 761,
+    "id": "map_tinkerknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=tik>Tinker Knight</f>",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 762,
+    "id": "map_specterknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 763,
+    "id": "map_polarknight",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Lair of <f cn=pok>Polar Knight</f>",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 764,
+    "id": "map_kingknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=kk>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 765,
+    "id": "map_kingknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "defeat [!KK]",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 766,
+    "id": "map_propellerknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=prk>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 767,
+    "id": "map_propellerknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Defeat <f cn=prk>Propeller Knight</f>",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 768,
+    "id": "map_moleknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=mk>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 769,
+    "id": "map_moleknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Defeat <f cn=mk>Mole Knight</f>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 770,
+    "id": "map_treasureknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=trk>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 771,
+    "id": "map_treasureknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Defeat <f cn=trk>Treasure Knight</f>",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 772,
+    "id": "map_plagueknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=plk>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 773,
+    "id": "map_plagueknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Defeat <f cn=plk>Plague Knight</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 774,
+    "id": "map_tinkerknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=tik>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 775,
+    "id": "map_tinkerknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Defeat <f cn=tik>Tinker Knight</f>",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 776,
+    "id": "map_specterknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=spk>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 777,
+    "id": "map_specterknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "defeat <f cn=spk>Specter Knight</f>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 778,
+    "id": "map_polarknight_lock",
+    "category": "map",
+    "width_budget": null,
+    "eng": "<f cn=pok>LOCKED GATE</f>",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 779,
+    "id": "map_polarknight_lockbeat",
+    "category": "map",
+    "width_budget": null,
+    "eng": "Defeat <f cn=pok>Polar Knight</f>",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1102,
+    "id": "menu_song_play",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Play <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2758,
+    "id": "menu_card_finder_title",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Card Crystal ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2759,
+    "id": "menu_card_finder_desc",
+    "category": "menu",
+    "width_budget": null,
+    "eng": "Gives the location of missing cards! When editing your deck, check the undiscovered card filter to learn a card's location!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 104,
+    "id": "message_nosteam_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Steam Not Found",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 105,
+    "id": "message_nosteam_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Steam is not running. Local save data will be used instead.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 106,
+    "id": "message_steamsave_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Steam Save Error",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 107,
+    "id": "message_steamsave_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Error loading Steam save data. Local save data will be used instead.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 108,
+    "id": "message_savefull_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Save Data Disabled",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 109,
+    "id": "message_savefull_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Save Data could not be created. Game progress will not be saved.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 110,
+    "id": "message_item_totals",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Totals",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 111,
+    "id": "message_info",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Info",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 112,
+    "id": "message_unlockcampaign_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Unlocked: <f cn=plk>Plague of Shadows</f>",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 113,
+    "id": "message_unlockcampaign_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Play a new adventure starring the alchemical mastermind, <f cn=plk>Plague Knight</f>.\n\nCreate a new profile to begin!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 114,
+    "id": "message_unlockcampaigns_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "A New Adventure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 115,
+    "id": "message_unlockcampaigns_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "<f cn=plk>Plague Knight Mode</f>\n<f cn=kk>King Knight Mode</f>\n<f cn=spk>Specter Knight Mode</f>\n\nCreate a new profile to begin!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 116,
+    "id": "message_patch_delete_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Warning!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 117,
+    "id": "message_patch_delete_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "When deleting the update data of this software, or playing on a different system, the save data may not be able to be used. Please refer to the manual for details.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 118,
+    "id": "message_bodyswapwarn_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Swap Detected!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 119,
+    "id": "message_bodyswapwarn_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Note new body swap changes won't appear until the next level!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 120,
+    "id": "message_unlockchallenge_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Unlocked: Challenge Mode",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 121,
+    "id": "message_unlockchallenge_sk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Sharpen thy shovel with new <f cn=sk>Shovel Knight</f> challenges.\n\nSelect Challenge Mode to begin!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 122,
+    "id": "message_unlockchallenge_plk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Prime your potions with new <f cn=plk>Plague Knight</f> challenges.\n\nSelect Challenge Mode to begin!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 123,
+    "id": "message_unlockchallenge_spk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Hone your edge with new <f cn=spk>Specter Knight</f> challenges.\n\nSelect Challenge Mode to begin!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 124,
+    "id": "message_unlockchallenge_kk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Demonstrate your glory with new <f cn=kk>King Knight</f> challenges.\n\nSelect Challenge Mode to begin!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 125,
+    "id": "message_unlocksoundtest_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Unlocked: Sound Test",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 126,
+    "id": "message_unlocksoundtest_sk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Listen and enjoy the music of <f cn=sk>Shovel Knight</f>!\n\n\n\nSelect Sound Test to tune in!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 127,
+    "id": "message_unlocksoundtest_plk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Listen and enjoy the music of <f cn=plk>Plague of Shadows</f>!\n\n\n\nSelect Sound Test to tune in!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 128,
+    "id": "message_unlocksoundtest_spk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Listen and enjoy the music of <f cn=spk>Specter of Torment</f>!\n\n\n\nSelect Sound Test to tune in!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 129,
+    "id": "message_unlocksoundtest_kk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Kick back and enjoy the music of <f cn=kk>King of Cards</f>!\n\n\n\nSelect Sound Test to tune in!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 130,
+    "id": "message_unlocksoundtest_bt_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "Listen and enjoy the music of <f cn=sk>Shovel Knight Showdown</f>!\n\n\n\nSelect Sound Test to tune in!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 131,
+    "id": "message_unlocknewgameplus_title",
+    "category": "message",
+    "width_budget": null,
+    "eng": "New Game Plus Available",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 132,
+    "id": "message_unlocknewgameplus_sk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "A new quest awaits!\n\nSelect a completed\n<f cn=sk>Shovel Knight</f> profile to begin!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 133,
+    "id": "message_unlocknewgameplus_plk_desc",
+    "category": "message",
+    "width_budget": null,
+    "eng": "A new quest awaits!\n\nSelect a completed\n<f cn=plk>Plague Knight</f> profile to begin!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  }
+]

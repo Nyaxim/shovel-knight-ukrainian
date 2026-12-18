@@ -1,0 +1,2945 @@
+[
+  {
+    "index": 1434,
+    "id": "DEF_FairyGodmotherIntro_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_FairyGodmotherIntro_02_1"
+    ],
+    "eng": "oh, hello, my flightless friend! If you have an amiibo, i can transform it...into a fairy companion!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1435,
+    "id": "DEF_FairyGodmotherIntro_02_1",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "DEF_FairyGodmotherIntro_02_2"
+    ],
+    "eng": "Would you like me to summon some <w>fairy fun</w> for you?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1436,
+    "id": "DEF_FairyGodmotherIntro_02_2",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "Question_godmother_scan_3_1",
+    "next_ids": [
+      "DEF_FairyGodmotherIntro_NoFriends",
+      "DEF_FairyGodmotherIntro_Scan",
+      "TriggerFairyDismiss"
+    ],
+    "eng": "<w>boopity boo!</w> What shall we do?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1437,
+    "id": "DEF_FairyGodmotherIntro_NoFriends",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "TriggerFairySummon",
+    "branch": "",
+    "next_ids": [],
+    "eng": "oh, but.. you haven't scanned an amiibo yet! I can't perform magic on nothing!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1438,
+    "id": "DEF_FairyGodmotherIntro_Scan",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "TriggerFairyScan",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Alright, here we go. It's time to show me your finest amiibo...hold it steady, please!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1443,
+    "id": "DEF_FairyGodmotherIntro_Costume",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "DEF_FairyGodmotherIntro_Costume_Yes",
+      "DEF_FairyGodmotherIntro_Costume_No"
+    ],
+    "eng": "Why it looks like this amiibo also has a new costume for you!\n\nWould you like to wear it now?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1444,
+    "id": "DEF_FairyGodmotherIntro_Costume_Yes",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "TriggerCostumeOn",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That's the spirit! Here you go! <w>boopity boo!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1445,
+    "id": "DEF_FairyGodmotherIntro_Costume_No",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well alright then. Don’t forget, you can always change your costume wherever you change your armor!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1446,
+    "id": "DEF_FairyGodmotherIntro_Costume_Remove",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "DEF_FairyGodmotherIntro_Costume_Remove_Yes",
+      "DEF_FairyGodmotherIntro_02_2"
+    ],
+    "eng": "Would you like to change back to your old look?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1447,
+    "id": "DEF_FairyGodmotherIntro_Costume_Remove_Yes",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "TriggerCostumeOff",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Back to the way things were then! <w>boopity boo!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1439,
+    "id": "DEF_FairyGodmotherIntro_Shovelry",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh! It's the <f cn=sk>fairy of shovelry</f>, that greedy little scamp! <w>boopity boo!</w> Have fun, you two!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1440,
+    "id": "DEF_FairyGodmotherIntro_Alchemy",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh! It's the <f cn=plk>fairy of alchemy</f>, how curious! <w>boopity boo!</w> Have fun, you two!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1441,
+    "id": "DEF_FairyGodmotherIntro_Torment",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh! It's the <f cn=spk>fairy of torment</f>, isn't he just so spooky! <w>boopity boo!</w> Have fun, you two!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1442,
+    "id": "DEF_FairyGodmotherIntro_Royalty",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh! It's the <f cn=kk>fairy of royalty</f>, how gloriously gilded! <w>boopity boo!</w> Have fun, you two!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1448,
+    "id": "DEF_FairyGodmother_Costume_Mismatch_PLK",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It looks like this amiibo also has a new costume for <f cn=plk>someone else</f>!\n\nWell, if that <f cn=plk>someone else</f> stopped by to visit me, I'll be sure to let them know.",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>",
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1449,
+    "id": "DEF_FairyGodmother_Costume_Mismatch_SPK",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It looks like this amiibo also has a new costume for <f cn=spk>someone else</f>!\n\nWell, if that <f cn=spk>someone else</f> stopped by to visit me, I'll be sure to let them know.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1450,
+    "id": "DEF_FairyGodmother_Costume_Mismatch_KK",
+    "campaign": "Showdown",
+    "speaker": "NPC_FairyGrandma",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It looks like this amiibo also has a new costume for <f cn=kk>someone else</f>!\n\nWell, if that <f cn=kk>someone else</f> stops by to visit me, I'll be sure to let them know.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2633,
+    "id": "DEF_BattleWin_SK_01",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "ah, the sweet taste of Shovel Justice! I look forward to our next battle.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2634,
+    "id": "DEF_BattleWin_SK_02",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Don't dwell on your defeat. Knights are strongest when they work together!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2635,
+    "id": "DEF_BattleWin_SK_03",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What a <w>groundbreaking</w> battle! that's a joke, friend. ha ha!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2636,
+    "id": "DEF_BattleWin_SK_04",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i hope today has opened your eyes to the true power of shovelry!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2637,
+    "id": "DEF_BattleWin_FH_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_fishHead",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What do you mean, \"Is this your face or a mask?\" What a <s>preposterous</s> question!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2638,
+    "id": "DEF_BattleWin_FH_02",
+    "campaign": "Showdown",
+    "speaker": "NPC_fishHead",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i hope you've finally learned that a Shovel is <s>NOT</s> just a big spoon!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2639,
+    "id": "DEF_BattleWin_FH_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_fishHead",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>wharglebrhgbr!</w> in my language, that means \"you got stomped!\"",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2640,
+    "id": "DEF_BattleWin_FH_04",
+    "campaign": "Showdown",
+    "speaker": "NPC_fishHead",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh hey how's it going? <w>Ahh,</w> it's nice to get that helmet off sometimes!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2641,
+    "id": "DEF_BattleWin_SHK_01",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "halt! Your path to victory has just been blocked.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2642,
+    "id": "DEF_BattleWin_SHK_02",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "let's go adventuring together some time. You can carry all of my treasure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2643,
+    "id": "DEF_BattleWin_SHK_03",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Now now, don't fret. You fought well! Hope I didn't bruise you too badly.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2644,
+    "id": "DEF_BattleWin_SHK_04",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Win or lose, a warrior should eat well! Shall we grab a bite? I'm starving!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2645,
+    "id": "DEF_BattleWin_PLK_01",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Boooom!</s> I was hoping for a flashy finish, but it turns out you're a dud!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2646,
+    "id": "DEF_BattleWin_PLK_02",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I won already?! I didn't even bring my best bombs! <s>Hee hee!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2647,
+    "id": "DEF_BattleWin_PLK_03",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Hee hee hee!</s> Looks like your essence isn't even worth stealing!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2648,
+    "id": "DEF_BattleWin_PLK_04",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I was barely paying attention, and you still lost! How's that make you feel?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2649,
+    "id": "DEF_BattleWin_SPK_01",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I was granted new life... so that I may take yours!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2650,
+    "id": "DEF_BattleWin_SPK_02",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This was naught but a waste of time... no mere mortal can stop me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2651,
+    "id": "DEF_BattleWin_SPK_03",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "your life is forfeit! but perhaps the <f cn=spk>Lich yard</f> has room for one more...",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2652,
+    "id": "DEF_BattleWin_SPK_04",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Begone! The <f cn=onq>Order of No Quarter</f> has no use for weaklings like you.",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2653,
+    "id": "DEF_BattleWin_KK_01",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hear ye, hear ye! <w>royalty</w> is coming through! Scurry away now, or be trodden underfoot!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2654,
+    "id": "DEF_BattleWin_KK_02",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Long live <w>me!</w> None shall ever usurp the throne of <f cn=kk>King Knight</f>!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2655,
+    "id": "DEF_BattleWin_KK_03",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Horrors!</s> Commoners have soiled my cape! Servants, launder this at once!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2656,
+    "id": "DEF_BattleWin_KK_04",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Mother! Did you see me do it? I trounced them! Aren't you <w>proud of me?</w> Mother?!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2657,
+    "id": "DEF_BattleWin_BK_01",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Now that i've beaten you, I'll unravel your scheme! tell me what you know!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2658,
+    "id": "DEF_BattleWin_BK_02",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "take that, evildoer! and Pray we never cross paths again!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2659,
+    "id": "DEF_BattleWin_BK_03",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Fool!</s> You dug your own grave before the battle even began!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2660,
+    "id": "DEF_BattleWin_BK_04",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You showed little in the way of technique. Your lack of discipline was your downfall!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2661,
+    "id": "DEF_BattleWin_PRK_01",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Losing is <w>such</w> a bad look! If you tire of the indignity, you're welcome to join my crew!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2662,
+    "id": "DEF_BattleWin_PRK_02",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ahhh, how <w>invigorating!</w> How <w>uplifting!</w> We should do this more often, no?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2663,
+    "id": "DEF_BattleWin_PRK_03",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh ho ho!</w> All business, no pleasure, such a shame.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2664,
+    "id": "DEF_BattleWin_PRK_04",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you're like a second-rate airship. creaking, weak, and full of hot air!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2665,
+    "id": "DEF_BattleWin_GLDARM_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The boss is gonna be <w>real</w> proud of me! I'll get promoted for sure!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2666,
+    "id": "DEF_BattleWin_GLDARM_02",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "glory to <f cn=kk>Goldarmor</f>! i'm not to be underestimated!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2667,
+    "id": "DEF_BattleWin_GLDARM_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I did it? <s>I did it!</s> Does this mean.. I'm different from the rest?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2668,
+    "id": "DEF_BattleWin_GLDARM_04",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The only way to improve is through hard training. you had better get to work!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2669,
+    "id": "DEF_BattleWin_POK_01",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "begone. The bitter cold claims the weak.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2670,
+    "id": "DEF_BattleWin_POK_02",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hmph. Rookie.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2671,
+    "id": "DEF_BattleWin_POK_03",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Behold... true power.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2672,
+    "id": "DEF_BattleWin_POK_04",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...And stay down.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2673,
+    "id": "DEF_BattleWin_E_01",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "what a weak display! you may kneel and pledge your loyalty now.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2674,
+    "id": "DEF_BattleWin_E_02",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh ho ho ho ho!</w> You hadn't the slightest hope of defeating me.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2675,
+    "id": "DEF_BattleWin_E_03",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "though i snuffed you out... I hope this ordeal has been <w>illuminating.</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2676,
+    "id": "DEF_BattleWin_E_04",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "if not for my mercy, your fate would be sealed! run, before I change my mind!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2677,
+    "id": "DEF_BattleWin_MK_01",
+    "campaign": "Showdown",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That's it? the match is over? Good, I have important work to get back to.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2678,
+    "id": "DEF_BattleWin_MK_02",
+    "campaign": "Showdown",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You'd better stay out of the lost city. as the foreman, i will not be undermined!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2679,
+    "id": "DEF_BattleWin_MK_03",
+    "campaign": "Showdown",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "claws down, i'm the best at digging. <s>ever!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2680,
+    "id": "DEF_BattleWin_MK_04",
+    "campaign": "Showdown",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You're useless in battle, but we can always use help in the mines. Interested?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2681,
+    "id": "DEF_BattleWin_TrK_01",
+    "campaign": "Showdown",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You're little more than deadweight to be jettisoned.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2682,
+    "id": "DEF_BattleWin_TrK_02",
+    "campaign": "Showdown",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>now</w> is when you hand over your valuables. i'll be taking them back to the iron whale.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2683,
+    "id": "DEF_BattleWin_TrK_03",
+    "campaign": "Showdown",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, look at that. There's a scratch on my anchor. I'll send you a bill for the repair.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2684,
+    "id": "DEF_BattleWin_TrK_04",
+    "campaign": "Showdown",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "a poor showing! clearly, you lack professionalism. this is why i work alone.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2685,
+    "id": "DEF_BattleWin_TiK_01",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "which one of my tools did you like the most? gear? wrench? jet?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2686,
+    "id": "DEF_BattleWin_TiK_02",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i <s>meant</s> to trip and fall! did i trick you? <s>ha ha!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2687,
+    "id": "DEF_BattleWin_TiK_03",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i don't need a huge tank to beat you. all i need is my mind!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2688,
+    "id": "DEF_BattleWin_TiK_04",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i knew i'd win as soon as i saw the stats. the truth was in the math!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2689,
+    "id": "DEF_BattleWin_Donovan_01",
+    "campaign": "Showdown",
+    "speaker": "SpecterJ",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "victory was stolen from your grasp. that's what happens when you don't act decisively!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2690,
+    "id": "DEF_BattleWin_Donovan_02",
+    "campaign": "Showdown",
+    "speaker": "SpecterJ",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "slash from every angle. cut your foes to ribbons. <s>have no mercy!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2691,
+    "id": "DEF_BattleWin_Donovan_03",
+    "campaign": "Showdown",
+    "speaker": "SpecterJ",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I haven't the time for pompous busybodies. I take what I want!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2692,
+    "id": "DEF_BattleWin_Donovan_04",
+    "campaign": "Showdown",
+    "speaker": "SpecterJ",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "nobody will ever defeat <f cn=spk>Donovan</f>, legendary treasure-seeker! i'm invincible!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2693,
+    "id": "DEF_BattleWin_dragonKnight_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_ironKnightDragon",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "my raging fire burns from within! <s>rarrgghhh!</s> ",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2694,
+    "id": "DEF_BattleWin_dragonKnight_02",
+    "campaign": "Showdown",
+    "speaker": "NPC_ironKnightDragon",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "look into my eyes, humans! <s>look!</s> do you fear the scaled visage of a dragon?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2695,
+    "id": "DEF_BattleWin_dragonKnight_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_ironKnightDragon",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i've won the duel with a steady claw. verily, my training is paying off!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2696,
+    "id": "DEF_BattleWin_dragonKnight_04",
+    "campaign": "Showdown",
+    "speaker": "NPC_ironKnightDragon",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "if you're challenged, redouble your efforts. and if you're mocked, do not listen!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2697,
+    "id": "DEF_BattleWin_Zubaz_01",
+    "campaign": "Showdown",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "down for the count, huh? <s>yeah,</s> thought so. you're just a bump in the road, pal!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2698,
+    "id": "DEF_BattleWin_Zubaz_02",
+    "campaign": "Showdown",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>woo!</s> had enough of the 'ol rope-a-dope? i whipped ya' good!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2699,
+    "id": "DEF_BattleWin_Zubaz_03",
+    "campaign": "Showdown",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "heh, wiped that smirk off your face! that'll be the <s>last time</s> you giggle at the <f cn=tik>Baz</f>!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2700,
+    "id": "DEF_BattleWin_Zubaz_04",
+    "campaign": "Showdown",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "if you wanna learn my moves, i could train ya. but the tuition's due in advance!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2701,
+    "id": "DEF_BattleWin_Reize_01",
+    "campaign": "Showdown",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm just a kid! How'd you manage to lose to me? Well, don't feel embarrassed, ok?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2702,
+    "id": "DEF_BattleWin_Reize_02",
+    "campaign": "Showdown",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "uncle told me to be humble in victory, but it <w>sure is hard</w> after beating you up so badly!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2703,
+    "id": "DEF_BattleWin_Reize_03",
+    "campaign": "Showdown",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i'm getting better at tossin' my booms! that's short for boomerangs. crystal boomerangs, that is!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2704,
+    "id": "DEF_BattleWin_Reize_04",
+    "campaign": "Showdown",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "ya' know, I don't always win every fight either. but i'll rematch you any time!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2705,
+    "id": "DEF_BattleWin_Bolt_01",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "away with you, ghost! i'll strike at phantoms wherever they lie!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2706,
+    "id": "DEF_BattleWin_Bolt_02",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i sealed a great many wraiths inside the Hall of Champions. watch out, or you'll be next!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2707,
+    "id": "DEF_BattleWin_Bolt_03",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Pathetic! All that effort, and you only managed to hit me @z times!",
+    "tags_signature": [
+      "@z"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2708,
+    "id": "DEF_BattleWin_Bolt_04",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Impressive. The match was mine, but you still landed @z blows. Well done indeed!",
+    "tags_signature": [
+      "@z"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2709,
+    "id": "DEF_BattleWin_Hat_01",
+    "campaign": "Showdown",
+    "speaker": "Hat",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Enough! I know not what came over me! My hunger for hats took control! Your.. beautiful hat..",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2710,
+    "id": "DEF_BattleWin_Hat_02",
+    "campaign": "Showdown",
+    "speaker": "Hat",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>ooh hoo hoo!</w> your hat will make a fine addition to my collection. now give it here!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2711,
+    "id": "DEF_BattleWin_Hat_03",
+    "campaign": "Showdown",
+    "speaker": "Hat",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "is there really nothing in my fancy shop that interests you? you must buy something... i <s>insist!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2712,
+    "id": "DEF_BattleWin_Hat_04",
+    "campaign": "Showdown",
+    "speaker": "Hat",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "battle's all done! time for a soft sit and a hot sip! now... where did i put my coffee bag?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2713,
+    "id": "DEF_BattleWin_liquidSamurai_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_liquidSamuraiSwordsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "your task is futile. even if i fall, another <f cn=purple>Liquid Samurai</f> will replace me. ",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2714,
+    "id": "DEF_BattleWin_liquidSamurai_02",
+    "campaign": "Showdown",
+    "speaker": "NPC_liquidSamuraiSwordsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "this arena now belongs to <f cn=en>The Enchantress</f>. leave immediately or be destroyed.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2715,
+    "id": "DEF_BattleWin_liquidSamurai_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_liquidSamuraiSwordsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you needn't offer congratulations. I serve <f cn=en>The Enchantress</f> with a pure and burning focus.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2716,
+    "id": "DEF_BattleWin_liquidSamurai_04",
+    "campaign": "Showdown",
+    "speaker": "NPC_liquidSamuraiSwordsman",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "my victory! my brethren! <s>my queen!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2717,
+    "id": "DEF_BattleWin_Mona_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i thought up a new transmutation during our last battle. My mind must've been wandering!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2718,
+    "id": "DEF_BattleWin_Mona_02",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i've Been practicing my bomb burst. Do you think it measures up to <f cn=plk>Plague Knight's</f>?",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2719,
+    "id": "DEF_BattleWin_Mona_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "the formula was effective! thanks for being my test subject- i'm sure you'll make a full recovery!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2720,
+    "id": "DEF_BattleWin_Mona_04",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "deciphering an alchemy tome is a challenge. beating you? ...not so much.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2721,
+    "id": "DEF_BattleWin_DarkReize_01",
+    "campaign": "Showdown",
+    "speaker": "DarkReizeBt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "rage... anger... <s>corruption!</s> come on, puppets, <w>drink deep of the darkness!</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2722,
+    "id": "DEF_BattleWin_DarkReize_02",
+    "campaign": "Showdown",
+    "speaker": "DarkReizeBt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "glory to <f cn=en>The Enchantress</f>! did i please you, <w>my queen?</w>",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2723,
+    "id": "DEF_BattleWin_DarkReize_03",
+    "campaign": "Showdown",
+    "speaker": "DarkReizeBt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "pledge your loyalty to <f cn=en>The Enchantress</f>! no? perhaps you'll change your tune after a stint in the <s>dungeon!</s>",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2724,
+    "id": "DEF_BattleWin_DarkReize_04",
+    "campaign": "Showdown",
+    "speaker": "DarkReizeBt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "why are you lying on the ground like that? stand up and face me, coward!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2725,
+    "id": "DEF_BattleRivalIntro_SK_01",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SK_02"
+    ],
+    "eng": "<f cn=sk>Shovel Knight</f>! thank goodness! i knew in my heart that you'd return.. but not like this!",
+    "tags_signature": [
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2726,
+    "id": "DEF_BattleRivalIntro_SK_02",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SK_03"
+    ],
+    "eng": "<s>!!!</s> Must every dream end with this grim spectacle? Will I ever sleep soundly?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2727,
+    "id": "DEF_BattleRivalIntro_SK_03",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SK_04"
+    ],
+    "eng": "but this isn't a dream! we, and all our friends and foes, have been taken here by some great evil force!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2728,
+    "id": "DEF_BattleRivalIntro_SK_04",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SK_05"
+    ],
+    "eng": "the true evil is this deception! <f cn=shk>Shield Knight</f> is gone, and you're a figment of my nightmare.",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2729,
+    "id": "DEF_BattleRivalIntro_SK_05",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "torment me no longer, vile shade! Have at you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2730,
+    "id": "DEF_BattleRivalEnding_SK_01",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SK_02"
+    ],
+    "eng": "<f cn=shk>Shield Knight</f>, forgive me. The way you fight cannot be an illusion. It truly is you.",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2731,
+    "id": "DEF_BattleRivalEnding_SK_02",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SK_03"
+    ],
+    "eng": "I know it's you as well. I've been lost in an unending nightmare since the <f cn=tof>tower of fate</f>!",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2732,
+    "id": "DEF_BattleRivalEnding_SK_03",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SK_04"
+    ],
+    "eng": "then we must free ourselves from this wretched place and be reunited!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2733,
+    "id": "DEF_BattleRivalEnding_SK_04",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SK_05"
+    ],
+    "eng": "From what I've learned, we must fight each other and then shatter the enchanted mirror that brought us here.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2734,
+    "id": "DEF_BattleRivalEnding_SK_05",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SK_06"
+    ],
+    "eng": "we'll smash it to dust! But... what if we don't emerge from the mirror together?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2735,
+    "id": "DEF_BattleRivalEnding_SK_06",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "if we don't, we'll know where to start looking. See you on the other side!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2736,
+    "id": "DEF_BattleRivalIntro_SHK_01",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SHK_02"
+    ],
+    "eng": "stay where you are! Hold on... I've seen you before, I'm sure of it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2737,
+    "id": "DEF_BattleRivalIntro_SHK_02",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SHK_03"
+    ],
+    "eng": "oh, <w>ho ho ho,</w> are you now? what a surprise. it does appear we were separated. ",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2738,
+    "id": "DEF_BattleRivalIntro_SHK_03",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SHK_04"
+    ],
+    "eng": "what's wrong? you look like you've seen a ghost!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2739,
+    "id": "DEF_BattleRivalIntro_SHK_04",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SHK_05"
+    ],
+    "eng": "are you causing all of this? does it have to do with the <f cn=tof>tower of fate</f>? tell me what's going on, now!!",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2740,
+    "id": "DEF_BattleRivalIntro_SHK_05",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SHK_06"
+    ],
+    "eng": "for a mirror image, you lack clarity. but no matter.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2741,
+    "id": "DEF_BattleRivalIntro_SHK_06",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "i've an opportunity to be rid of you for good, and i'll take it!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2742,
+    "id": "DEF_BattleRivalEnding_SHK_01",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SHK_02"
+    ],
+    "eng": "enough. you will go no further, and you will keep well away from my poor malfunctioning mirror.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2743,
+    "id": "DEF_BattleRivalEnding_SHK_02",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SHK_03"
+    ],
+    "eng": "i knew it! it was you all along! you trapped me! free me at once!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2744,
+    "id": "DEF_BattleRivalEnding_SHK_03",
+    "campaign": "Showdown",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SHK_04"
+    ],
+    "eng": "even if the mirror is shattered, you'll have no freedom! but, if you'd like a final dance...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2745,
+    "id": "DEF_BattleRivalEnding_SHK_04",
+    "campaign": "Showdown",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'll go through whoever stands in my way! first you, then the mirror.. and then you again! <s>hyaaaaah!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2746,
+    "id": "DEF_BattleRivalIntro_PLK_01",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PLK_02"
+    ],
+    "eng": "hee hee! <f cn=mona>Mona</f>!? you're here too! great! we can help each other get out of here!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2747,
+    "id": "DEF_BattleRivalIntro_PLK_02",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PLK_03"
+    ],
+    "eng": "this is <f cn=en>The Enchantress'</f> magic, right? but something must've gone wrong.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2748,
+    "id": "DEF_BattleRivalIntro_PLK_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PLK_04"
+    ],
+    "eng": "could be our chance to grab some of her magical stuff. It's probably really powerful!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2749,
+    "id": "DEF_BattleRivalIntro_PLK_04",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PLK_05"
+    ],
+    "eng": "<f cn=mona>Mona</f>, now isn't the time to joke around, hee hee! we've got to escape. we could be trapped forever!",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2750,
+    "id": "DEF_BattleRivalIntro_PLK_05",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PLK_06"
+    ],
+    "eng": "i saw a blobby samurai slink by, and it looks like pure dark energy. do You think I'm just gonna leave it here?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2751,
+    "id": "DEF_BattleRivalIntro_PLK_06",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "c'mon, ya' wet fuse, grab your bombs! let's blow 'em all sky high!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2752,
+    "id": "DEF_BattleRivalEnding_PLK_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PLK_02"
+    ],
+    "eng": "[!PlK]! uh, it's been fruitful, but the <f cn=tof>mirror of fate</f> is going critical!",
+    "tags_signature": [
+      "[!PlK]",
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2753,
+    "id": "DEF_BattleRivalEnding_PLK_02",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PLK_03"
+    ],
+    "eng": "Explosions? Fun! But, maybe it's time we get out of here!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2754,
+    "id": "DEF_BattleRivalEnding_PLK_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PLK_04"
+    ],
+    "eng": "you're right! if We battle, the mirror will show itself. then, we can break it and bust through!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2755,
+    "id": "DEF_BattleRivalEnding_PLK_04",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PLK_05"
+    ],
+    "eng": "sounds like a blast! but <f cn=mona>Mona</f>, i don't want to battle--",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2756,
+    "id": "DEF_BattleRivalEnding_PLK_05",
+    "campaign": "Showdown",
+    "speaker": "NPC_Mona",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PLK_06"
+    ],
+    "eng": "c'mon now, we have to fight each other!! I won't hold back! <s>eat potions, <f cn=plk>plaguey</f>!</s>",
+    "tags_signature": [
+      "<s>",
+      "<f cn=plk>",
+      "</f>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2757,
+    "id": "DEF_BattleRivalEnding_PLK_06",
+    "campaign": "Showdown",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>ahhh!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2758,
+    "id": "DEF_BattleRivalIntro_SPK_01",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SPK_02"
+    ],
+    "eng": "foul wretch! i told you once that I wouldn't join your cause. why have you dragged me here!?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2759,
+    "id": "DEF_BattleRivalIntro_SPK_02",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SPK_03"
+    ],
+    "eng": "i didn't! but i'll drag my scythe through you, if you try to stop me. <s>stand aside.</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2760,
+    "id": "DEF_BattleRivalIntro_SPK_03",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_SPK_04"
+    ],
+    "eng": "you'll not leave here, wraith. i cannot abide your existence! this is magic far darker than you know.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2761,
+    "id": "DEF_BattleRivalIntro_SPK_04",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "All I know is that you impede my revenge!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2762,
+    "id": "DEF_BattleRivalEnding_SPK_01",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SPK_02"
+    ],
+    "eng": "<f cn=blue>Phantom Striker</f>! come no closer. you know how this will end.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2763,
+    "id": "DEF_BattleRivalEnding_SPK_02",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SPK_03"
+    ],
+    "eng": "Let us cross paths soon as mortals, after [!E] restores me to my former self!",
+    "tags_signature": [
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2764,
+    "id": "DEF_BattleRivalEnding_SPK_03",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SPK_04"
+    ],
+    "eng": "naive fool! your curse <s>cannot</s> be undone. you are beyond the help of magic! twisted forever!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2765,
+    "id": "DEF_BattleRivalEnding_SPK_04",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_SPK_05"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2766,
+    "id": "DEF_BattleRivalEnding_SPK_05",
+    "campaign": "Showdown",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...accept it, apparition. you must be laid to rest. let this be your eternal grave!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2767,
+    "id": "DEF_BattleRivalIntro_KK_01",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_KK_02"
+    ],
+    "eng": "no. please! it can't be... oh, anyone but you...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2768,
+    "id": "DEF_BattleRivalIntro_KK_02",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_KK_03"
+    ],
+    "eng": "<s>you! again!</s> i suppose I shouldn't be surprised that you're behind my kingnapping! explain yourself!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2769,
+    "id": "DEF_BattleRivalIntro_KK_03",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_KK_04"
+    ],
+    "eng": "you... absolute fool. i'm trapped here just the same! someone's tampered with the magic mirror!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2770,
+    "id": "DEF_BattleRivalIntro_KK_04",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_KK_05"
+    ],
+    "eng": "hah! don't tell me. you looked at it, and it broke! is that it? did i guess correctly?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2771,
+    "id": "DEF_BattleRivalIntro_KK_05",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>i'm ... going ... to tear you apart!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2772,
+    "id": "DEF_BattleRivalEnding_KK_01",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_KK_02"
+    ],
+    "eng": "<s>Argh!</s> Will this cruel punishment never end? Out of my way, jester!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2773,
+    "id": "DEF_BattleRivalEnding_KK_02",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_KK_03"
+    ],
+    "eng": "you've planned an escape? do tell, skinny! i'm the crown jewel of <f cn=onq>The Order</f>, after all. i deserve to know!",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2774,
+    "id": "DEF_BattleRivalEnding_KK_03",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_KK_04"
+    ],
+    "eng": "naturally. first, i will slash you to ribbons. and then, i will escape <s>by myself.</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2775,
+    "id": "DEF_BattleRivalEnding_KK_04",
+    "campaign": "Showdown",
+    "speaker": "SpK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_KK_05"
+    ],
+    "eng": "and then, no matter the cost, i shall find a way to trap you inside this mirror for eternity!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2776,
+    "id": "DEF_BattleRivalEnding_KK_05",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hah hah! clearly, you're not playing with a full deck. we'll see who leaves whom behind!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2777,
+    "id": "DEF_BattleRivalIntro_BK_01",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_BK_02"
+    ],
+    "eng": "[!BK]. good to see someone familiar, in this unfamiliar place.",
+    "tags_signature": [
+      "[!BK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2778,
+    "id": "DEF_BattleRivalIntro_BK_02",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_BK_03"
+    ],
+    "eng": "[!PoK]! we've got to find [!ShK], and escape! the tower's magic must be responsible!",
+    "tags_signature": [
+      "[!PoK]",
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2779,
+    "id": "DEF_BattleRivalIntro_BK_03",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_BK_04"
+    ],
+    "eng": "<f cn=e>the enchantress'</f> magic. look around you. it's a taste of what's coming.",
+    "tags_signature": [
+      "<f cn=e>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2780,
+    "id": "DEF_BattleRivalIntro_BK_04",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_BK_05"
+    ],
+    "eng": "i'll have none of these fiendish schemes, nor should you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2781,
+    "id": "DEF_BattleRivalIntro_BK_05",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hmph. same old attitude. don't know what she sees in you... what if you show me?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2782,
+    "id": "DEF_BattleRivalEnding_BK_01",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_BK_02"
+    ],
+    "eng": "old friend, hear me! <f cn=e>the enchantress'</f> power has grown vast, but [!ShK] is not lost to us!",
+    "tags_signature": [
+      "<f cn=e>",
+      "</f>",
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2783,
+    "id": "DEF_BattleRivalEnding_BK_02",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_BK_03"
+    ],
+    "eng": "hmph. the world's one big battle, in or out of this mirror. i chose my side.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2784,
+    "id": "DEF_BattleRivalEnding_BK_03",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_BK_04"
+    ],
+    "eng": "and i'm strong enough to actually protect my friends.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2785,
+    "id": "DEF_BattleRivalEnding_BK_04",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_BK_05"
+    ],
+    "eng": "No! But.. That's... <s>i'm simply trying to...</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2786,
+    "id": "DEF_BattleRivalEnding_BK_05",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_BK_06"
+    ],
+    "eng": "<s>...</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2787,
+    "id": "DEF_BattleRivalEnding_BK_06",
+    "campaign": "Showdown",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>steel thy shovel!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2788,
+    "id": "DEF_BattleRivalIntro_PRK_01",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PRK_02"
+    ],
+    "eng": "oh! what? why are you here too? i thought it was just me. are you harmed?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2789,
+    "id": "DEF_BattleRivalIntro_PRK_02",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PRK_03"
+    ],
+    "eng": "only my pride, hah! and only for a moment, until i've found my beautiful flying machine.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2790,
+    "id": "DEF_BattleRivalIntro_PRK_03",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_PRK_04"
+    ],
+    "eng": "hm.. that could be used to get us both home.... i think i'll join you! do you have a plan?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2791,
+    "id": "DEF_BattleRivalIntro_PRK_04",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "worry not! i definitely have a plan! a foolproof one, my petite friend.\nnow don't dally, we've a flight to catch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2792,
+    "id": "DEF_BattleRivalEnding_PRK_01",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PRK_02"
+    ],
+    "eng": "our chance to escape draws close! the flying machine can't be far off! get in gear!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2793,
+    "id": "DEF_BattleRivalEnding_PRK_02",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PRK_03"
+    ],
+    "eng": "wait.. it seems like we are dead lost, and you did not think this through.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2794,
+    "id": "DEF_BattleRivalEnding_PRK_03",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PRK_04"
+    ],
+    "eng": "when you said you had a plan.. did you lie to me?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2795,
+    "id": "DEF_BattleRivalEnding_PRK_04",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PRK_05"
+    ],
+    "eng": "..perhaps i fly by the seat of my pants. but I'm making the best of misfortune, not spinning my wheels!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2796,
+    "id": "DEF_BattleRivalEnding_PRK_05",
+    "campaign": "Showdown",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_PRK_06"
+    ],
+    "eng": "I didn't see <s>you</s> offering any ideas from your hiding place over there!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2797,
+    "id": "DEF_BattleRivalEnding_PRK_06",
+    "campaign": "Showdown",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You did not ask, You just <s>talked.</s> like you still do, right now. But no more from you, <s>I've had it!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2798,
+    "id": "DEF_BattleRivalIntro_GLDARM_01",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_GLDARM_02"
+    ],
+    "eng": "[!KK]? your majesty!",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2799,
+    "id": "DEF_BattleRivalIntro_GLDARM_02",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_GLDARM_03"
+    ],
+    "eng": "oh, it's just another <f cn=kk>Goldarmor</f>! make yourself useful and find us a way out of here, eh?",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2800,
+    "id": "DEF_BattleRivalIntro_GLDARM_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_GLDARM_04"
+    ],
+    "eng": "b-but, i was... going to ask you if you knew a way out! perhaps we can work together?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2801,
+    "id": "DEF_BattleRivalIntro_GLDARM_04",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_GLDARM_05"
+    ],
+    "eng": "work? me? ... with you? oh, that wouldn't do at all. can't be fraternizing with the help, now.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2802,
+    "id": "DEF_BattleRivalIntro_GLDARM_05",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_GLDARM_06"
+    ],
+    "eng": "but you <w>may</w> toil in my service, and get us out of here, like a good minion.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2803,
+    "id": "DEF_BattleRivalIntro_GLDARM_06",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_GLDARM_07"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2804,
+    "id": "DEF_BattleRivalIntro_GLDARM_07",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...yes, sir!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2805,
+    "id": "DEF_BattleRivalEnding_GLDARM_01",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_GLDARM_02"
+    ],
+    "eng": "curses! the infernal mirror lies just round the corner, and we still haven't cracked its secret!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2806,
+    "id": "DEF_BattleRivalEnding_GLDARM_02",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_GLDARM_03"
+    ],
+    "eng": "you there, <f cn=kk>Goldarmor</f>! yes you, you duck-faced dunce! get over here and do something useful for a change!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2807,
+    "id": "DEF_BattleRivalEnding_GLDARM_03",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_GLDARM_04"
+    ],
+    "eng": "......",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2808,
+    "id": "DEF_BattleRivalEnding_GLDARM_04",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_GLDARM_05"
+    ],
+    "eng": "<s>NO!</s> for once, i'm going to stand up to you! your tyrannical reign has come to an end!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2809,
+    "id": "DEF_BattleRivalEnding_GLDARM_05",
+    "campaign": "Showdown",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_GLDARM_06"
+    ],
+    "eng": "<s>treachery!</s> oh! Don't tear my cape! Leave me be!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2810,
+    "id": "DEF_BattleRivalEnding_GLDARM_06",
+    "campaign": "Showdown",
+    "speaker": "NPC_goldarmor",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I am <f cn=kk>Goldarmor</f>, and as of this day, I am lord of my own domain!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2811,
+    "id": "DEF_BattleRivalIntro_POK_01",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_POK_02"
+    ],
+    "eng": "hmph. figures you're here too.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2812,
+    "id": "DEF_BattleRivalIntro_POK_02",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_POK_03"
+    ],
+    "eng": "old friend! you stand before me clear as day.. but i was certain this colosseum was a nightmare.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2813,
+    "id": "DEF_BattleRivalIntro_POK_03",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalIntro_POK_04"
+    ],
+    "eng": "always a dreamer, huh? maybe this is your wake-up call?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2814,
+    "id": "DEF_BattleRivalIntro_POK_04",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "how about i knock your head outta the clouds? for old time's sake.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2815,
+    "id": "DEF_BattleRivalEnding_POK_01",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_POK_02"
+    ],
+    "eng": "it's time your daydreams ended. submit to the power of [!E].",
+    "tags_signature": [
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2816,
+    "id": "DEF_BattleRivalEnding_POK_02",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_POK_03"
+    ],
+    "eng": "[!PoK], you know where being a blind follower gets you! it goes against everything we learned!",
+    "tags_signature": [
+      "[!PoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2817,
+    "id": "DEF_BattleRivalEnding_POK_03",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_POK_04"
+    ],
+    "eng": "hmph. learned a lot since then. and you're standing between me and my way out. move.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2818,
+    "id": "DEF_BattleRivalEnding_POK_04",
+    "campaign": "Showdown",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "DEF_BattleRivalEnding_POK_05"
+    ],
+    "eng": "But...!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2819,
+    "id": "DEF_BattleRivalEnding_POK_05",
+    "campaign": "Showdown",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>i said, move!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  }
+]

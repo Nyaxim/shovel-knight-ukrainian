@@ -1,0 +1,3338 @@
+[
+  {
+    "index": 1231,
+    "id": "SPK_accolyteMirror_intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_accolyteMirror_01"
+    ],
+    "eng": "hail, lord <f cn=spk>Specter Knight</f>! Glory to <f cn=en>The Enchantress</f>! She has entrusted <w>me</w> to operate this dark portal.\nCross through it, and you'll reach your target in a mere moment!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=en>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1232,
+    "id": "SPK_accolyteMirror_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "Question_MirrorYesNo_1",
+    "next_ids": [
+      "TriggerLevelSelect"
+    ],
+    "eng": "Shall I prepare the Magic Mirror for your departure, my lord? ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1237,
+    "id": "SPK_accolyteMirror_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "Question_MirrorChoice_1",
+    "next_ids": [
+      "TriggerLevelSelect"
+    ],
+    "eng": "Time grows short! A signal when ready, if you please.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1233,
+    "id": "SPK_accolyteMirror_intro_noq_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_accolyteMirror_noq_01"
+    ],
+    "eng": "hail, lord <f cn=spk>Specter Knight</f>! Glory to <f cn=en>The Enchantress</f>! She has entrusted <w>me</w> to operate this dark portal.\nCross through it, and you'll reach your target in a mere moment!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=en>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1234,
+    "id": "SPK_accolyteMirror_noq_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "TriggerLevelSelect",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I shall prepare the Magic Mirror for your departure, my lord!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1240,
+    "id": "SPK_reizeMirrorDark_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "Question_MirrorYesNoDark_1",
+    "next_ids": [
+      "TriggerLevelSelect"
+    ],
+    "eng": "Well then, puppet, out with it! Where shall I send you next?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1243,
+    "id": "SPK_acolyteTalk_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_acolyteTalk_02"
+    ],
+    "eng": "My lord, are you leaving already? I've been practicing day and night to aid you in your mission...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1244,
+    "id": "SPK_acolyteTalk_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well... you can press <b action=up></b> to talk to me once you're ready!",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1245,
+    "id": "SPK_towerFall_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My lord! I was afraid we'd lost you for good! Please, you must watch your footing on the tower!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1246,
+    "id": "SPK_towerFall_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Yeah, nice try, but you're not getting out of here that easy! Get back to work!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1247,
+    "id": "SPK_plainsMinion_initial_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh, it's you! I saw you slicing and dicing through the plains earlier. Wow! Round of juice on me!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1248,
+    "id": "SPK_plainsMinion_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I just hope more and more people feel inspired to join <f cn=en>The Enchantress</f>!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1249,
+    "id": "SPK_pridemoorMinion_initial_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Gilding is how you show the world you mean business. You know, can't have a kingdom without flashing some gold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1250,
+    "id": "SPK_explodatoriumMinion_initial_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_plagueMinion",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The Explodatorium is definitely our only headquarters, yup! You can always find <f cn=plk>Plague Knight</f> there. \nHe doesn't ever leave and go anywhere. I really promise!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1251,
+    "id": "SPK_strandedshipMinion_initial_01",
+    "campaign": "Specter of Torment",
+    "speaker": "RailRider",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "wanna be cool like me? when leaping from a rail, try pressing <b action=up></b> or <b action=down></b>  to pull off some slick stunts!",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>",
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1252,
+    "id": "SPK_banterMinionTowerHub_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnightAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Our <f cn=kk>wise King</f> has ordered us to gild the whole of Pridemoor Keep! May he reign for a hundred years!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1253,
+    "id": "SPK_banterMinionTowerHub_02",
+    "campaign": "Specter of Torment",
+    "speaker": "RailRider",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=pok>Polar Knight</f> has gone somber and stormy since his loss. Never has he shoveled snow with such vigor!",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1254,
+    "id": "SPK_banterMinionTowerHub_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Hoppicles",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=mk>Mole Knight's</f> more driven than ever lately, heh. Diggin' to the Lost City and all. total tunnel vision!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1255,
+    "id": "SPK_banterMinionTowerHub_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Hoppicles",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "up here they're always hustling for gold and rocks, but down home, we've got rocks for days!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1256,
+    "id": "SPK_banterMinionTowerHub_05",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_plagueMinion",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The Boss won't say much about our latest project, keeps yelling something about essences. Who knows?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1257,
+    "id": "SPK_banterMinionTowerHub_06",
+    "campaign": "Specter of Torment",
+    "speaker": "GulperMage",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My captain's plans are paying dividends! Our sunken riches make us quite a force to be reckoned with, you know. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1258,
+    "id": "SPK_banterMinionTowerHub_07",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey, aren't you that undead I met earlier? I swear, I can't tell the difference between you guys!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1259,
+    "id": "SPK_banterMinionTowerHub_08",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The Lich Yard is emptying out fast. homes and graves, big and small, everyone's just taking off! Eerie...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1260,
+    "id": "SPK_banterMinionTowerHub_09",
+    "campaign": "Specter of Torment",
+    "speaker": "Hoverhaft",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you can attack quite quickly, my fleet friend. being aggressive must be in your favor!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1261,
+    "id": "SPK_banterMinionTowerHub_10",
+    "campaign": "Specter of Torment",
+    "speaker": "WizzemAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Our valorous captain, <f cn=prk>Propeller Knight</f>, expresses his esteem! ",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1262,
+    "id": "SPK_banterMinionTowerHub_11",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Being immortal sure gets boring! most of us lost souls are just happy to have some direction.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1263,
+    "id": "SPK_banterMinionTowerHub_12",
+    "campaign": "Specter of Torment",
+    "speaker": "Wizzem",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "We've gotta get in gear around the clockwork tower! The worst, though, is when our tools break.\nBecause <w>it takes tools to fix tools.</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1264,
+    "id": "SPK_banterMinionTowerHub_13",
+    "campaign": "Specter of Torment",
+    "speaker": "Cogslotter",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This tower is primitive. Ours is way more mechanical. I wish we could come in here and hook things up properly.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1265,
+    "id": "SPK_banterMinionTowerHub_14",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If i can't get a <f cn=red>red skull</f> without falling in a pit.. then i just get it! Who cares, i still keep the skull!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1266,
+    "id": "SPK_banterMinionTowerHub_15",
+    "campaign": "Specter of Torment",
+    "speaker": "hoverMeanie",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "h-Have you acquired the hover plume <f cn=curioPurple>curio</f>? it's great if you're prone to-<s>eeh</s>! falling in pits! hee hee!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1267,
+    "id": "SPK_banterMinionTowerHub_16",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ghost",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "wow, i sure do love being dead! thanks, <f cn=spk>Specter Knight</f>!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1268,
+    "id": "SPK_banterMinionTowerHub_17",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_tundread",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Walking back and forth is fun, but <w>sliding</w> is better. If only I had the <f cn=spk>rail mail</f>, i could glide on the ground!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1269,
+    "id": "SPK_banterMinionTowerHub_18",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_plagueMinionBag",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "don't lose all your gold chasing your dropped bags! sometimes Ya' gotta hold onto the bags ya' got.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1270,
+    "id": "SPK_banterMinionTowerHub_19",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_liquidSamurai",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Stay grounded and attack as quickly as possible! your foes will fall in no time.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1271,
+    "id": "SPK_banterMinionTowerHub_20",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_liquidSamurai",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "you can't control the direction of the dash slash! it's based on whether you are above or below your enemy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1272,
+    "id": "SPK_banterMinionTowerHub_21",
+    "campaign": "Specter of Torment",
+    "speaker": "Wizzem",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The knights with higher bounties on the magic mirror are probably more difficult to defeat!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1273,
+    "id": "SPK_banterMinionTowerHub_22",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "watch the direction of your dash slash! The gash over your foe shows your path! don't be rash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1274,
+    "id": "SPK_banterMinionTowerHub_23",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If things are looking too grim.. try using <f cn=curioPurple>curios</f>.",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1275,
+    "id": "SPK_banterMinionTowerHub_24",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnightAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "if you fall in battle, some of your gold will spill out in flying bags! Make sure to retrieve them.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1276,
+    "id": "SPK_banterMinionTowerHub_25",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Every stage has a <f cn=purple>wisp chest</f>. Find it to permanently increase your <f cn=will>will</f> or <f cn=curioPurple>darkness</f>!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>",
+      "<f cn=will>",
+      "</f>",
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1277,
+    "id": "SPK_banterMinionTowerHub_26",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnightAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I always spend my gold before going to battle. that way, i won't lose it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1278,
+    "id": "SPK_banterMinionTowerHub_27",
+    "campaign": "Specter of Torment",
+    "speaker": "Wizzem",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=en>The Enchantress</f> is so mysterious. where did she come from? who is she?",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1279,
+    "id": "SPK_banterMinionTowerHub_28",
+    "campaign": "Specter of Torment",
+    "speaker": "Boneclang",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "a strange aura surrounds you, reaper. why do you cling to this mortal coil?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1280,
+    "id": "SPK_banterMinionTowerHub_29",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_liquidSamuraiBlob",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "even <s>I</s> can't climb up some walls.. i suppose it's because they look different.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1281,
+    "id": "SPK_banterMinionTowerHub_30",
+    "campaign": "Specter of Torment",
+    "speaker": "WizzemAlt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Our army is <s>invincible</s>! Even the most <f cn=shk>legendary</f> or <f cn=sk>stalwart</f> knights could never stand a chance!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=shk>",
+      "</f>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1282,
+    "id": "SPK_barBirder_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Birder",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Woo!</s> I'm bouncin' off the walls! I love bein' a <f cn=blue>Birder</f>!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1283,
+    "id": "SPK_mimicChest_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Mimic",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "yip!.. yip... mroaow.. <w>yaaawwnn.</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1284,
+    "id": "SPK_fireKnight_normal_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I can't believe it! I get to serve <f cn=en>The Enchantress</f>! I'm getting fired up just thinking about it!\nMaybe I should come up with a new special move.. something to stand out from all those boring <f cn=kk>Goldarmors</f> in pridemoor.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1285,
+    "id": "SPK_fireKnight_burnRed_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>W-w-w-woah!</s> ...this is <w>awesome</w>. I could perform lots of sword stabs in armor like this!\nI'm going to put in for a transfer to The Lost City immediately! ",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1286,
+    "id": "SPK_fireKnight_red_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ugh, serving <f cn=mk>Mole Knight</f> is the worst. If I'm not on guard, he makes me dig!\nDon't even get me started on the temperature...I wish I could work somewhere cool and wet.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1287,
+    "id": "SPK_fireKnight_burnPurple_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>What's the big idea?!</s> My suit is all rusted... Hey, like this I can pass myself off as a guard of the Iron Whale! I'll need some kind of nautical attack... eh, whatever, I'll just grab an anchor or something.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1288,
+    "id": "SPK_fireKnight_purple_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>*sigh*</w> Oh, hey <f cn=spk>Specter Knight</f>... Y'know, no one ever told me how boring it would be to guard the ocean. It's so dull and empty...just staring into an endless void for hours on end...I wish I could guard somewhere exciting.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1289,
+    "id": "SPK_fireKnight_burnGreen_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>AHHHH!</s> Intense! My adrenaline is pumping! I feel great! Like I could leap high into the air!\nAnd I'm <s><f cn=green>green</f></s>! I've got it! I'm going to burst onto the scene over at the Explodatorium! <s>Ha! Ha! Ha!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "<f cn=green>",
+      "</f>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1290,
+    "id": "SPK_fireKnight_green_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "No... no more science.. Explosions ring constantly in my ear. I see bright flashes when I close my eyes.\nI don't know how his minions can stand it... <s>it's driving me crazy!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1291,
+    "id": "SPK_fireKnight_burnSilver_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Behold my metallic sheen! Maybe I should combine everything I've learned and serve The Clockwork Tower. I've always found machines to be fascinating, and <f cn=tik>Tinker Knight</f> seems like a level-headed leader. yeah!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1292,
+    "id": "SPK_fireKnight_silver_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "hey again, <f cn=spk>Specter Knight</f>! How's your mission going?\n\nMe? Oh, I'm doing great at the Clockwork Tower! Things are busy, but not too busy. I'm learning a lot about engineering too!\nhave I found the right place for me?",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1293,
+    "id": "SPK_fireKnight_burnDragon_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_fireKnight_burnDragon_02"
+    ],
+    "eng": "<s>Raaaarrgh!</s> You destroyed my helmet! I guess the jig is up.. Don't tell anyone I'm really a dragon, OK?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1294,
+    "id": "SPK_fireKnight_burnDragon_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_fireKnight_burnDragon_03"
+    ],
+    "eng": "I can't work as a <f cn=kk>Goldarmor</f> without my helmet... <w>What will I do?</w>",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1295,
+    "id": "SPK_fireKnight_burnDragon_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_fireKnight_burnDragon_04"
+    ],
+    "eng": "...Wait, I think I get it.. You're telling me to be myself! maybe I don't need to change who I am to fit in!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1296,
+    "id": "SPK_fireKnight_burnDragon_04",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Thanks, <f cn=spk>Specter Knight</f>. from now on, I'll be more proud of my true self!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1297,
+    "id": "SPK_fireKnight_dragon_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm sure <f cn=en>The Enchantress</f> will find a prominent place for me in the future!\nIf you see me around, you'll know that I was accepted for who I am!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1298,
+    "id": "SPK_fireKnight_missed_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_ironKnight",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>ahh!</s> I could have really gotten burned! Luckily, us <f cn=kk>Goldarmors</f> are always ready for attacks from above!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1299,
+    "id": "SPK_DarkJuiceMaid_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkJuiceGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "it Sure is drafty in here, but still i carry on. just a joke, ya know. while scavenging for customers.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1300,
+    "id": "SPK_DarkJuiceMaid_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkJuiceGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hey! A bit of business! It was slim pickings before, but now I have some prey to circle.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1301,
+    "id": "SPK_DarkJuiceMaid_03",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkJuiceGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well, I'm all juiced up! Customers are just pouring in! Thanks for sticking your neck out for me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1302,
+    "id": "SPK_DarkJuiceMaid_04",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkJuiceGuy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Everyone's come home to roost. I have a good feeling that this juice bar is going to be around <w>for a long time.</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1303,
+    "id": "SPK_KOD_1",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_kod",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KOD_2"
+    ],
+    "eng": "ah, <f cn=spk>Specter</f>! I'm working on my technique for a killer new move. Brace yourself for...",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1304,
+    "id": "SPK_KOD_2",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_kod",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KOD_3"
+    ],
+    "eng": "<s>The kiss of death!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1305,
+    "id": "SPK_KOD_3",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "interrupt",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What? Wait just a moment before you do anything rash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1306,
+    "id": "SPK_KOD_Post_1",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KOD_Post_2"
+    ],
+    "eng": "<w>....uhh....</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1307,
+    "id": "SPK_KOD_Post_2",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_kod",
+    "trigger": "interrupt2",
+    "branch": "",
+    "next_ids": [],
+    "eng": "It didn't work! I guess I need more training.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1308,
+    "id": "SPK_KOD_PostDie_1",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_kod",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "my victim is supposed to die, not me! <s>now I'm double dead!</s> ah well, practice makes perfect, eh <f cn=spk>Specter</f>?",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1309,
+    "id": "SPK_KOD_PostSDie_1",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_kod",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>yes, It worked!!</s> Sorry about that, <f cn=spk>Specter</f>. I'll find a hero to use it on next time!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1310,
+    "id": "SPK_EdgeFarmer_01",
+    "campaign": "Specter of Torment",
+    "speaker": "EdgeFarmer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oi’m the <f cn=purple>'edge farmer</f>, Oi am! You think yer edgy, ya do? Oi!! Oi’ll be the judge a' that, oi will!",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1311,
+    "id": "SPK_EdgeFarmer_02",
+    "campaign": "Specter of Torment",
+    "speaker": "EdgeFarmer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "All right, <f cn=spk>Spectre Knight</f>. Earned that title fair 'n proper, y'did. Oi know edge when oi see it.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1312,
+    "id": "SPK_EdgeFarmer_03",
+    "campaign": "Specter of Torment",
+    "speaker": "EdgeFarmer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Oi</s>! Yer cuttin' edge, oi reckon! Never been an 'edgier bloke, to my knowl-edge!\nIt's all... rather edge-ucational!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1313,
+    "id": "SPK_pridemoorBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah, look, the sniveling servant, here to wait on me. Hey, you! Servant! Yes, you! More chickens at once!\n<w>HA HA HA! Glamorous!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1314,
+    "id": "SPK_ironwhaleBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I was told there was a banquet hall. This? This is a travesty.\n\nThe only thing fit to order here... is a complete renovation.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1315,
+    "id": "SPK_lostcityBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Are they bringing my bread out? I asked for bread. Everything up here takes <s>forever.</s>\nCould you go ask about the bread?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1316,
+    "id": "SPK_explodatoriumBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This tower sure is seeing a.. heh... <s>burst</s>... of activity lately! Business is.. <s>booming!</s>\nUhhh, I'm having.... <w>hee hee!</w> <s>A BLAST!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1317,
+    "id": "SPK_clockworktowerBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Tools of war can force a kind of peace, but I think our rule should be fair and just.\nNone but fools would break things and not rush to fix them.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1318,
+    "id": "SPK_strandedshipBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This stuffy keep is no place for warriors, but the meat is plentiful. I may sit here a while yet.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1319,
+    "id": "SPK_flyingmachineBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Hoh, with the juice selection here, we'll be right at home among the commoners! How quaint!\nMust I send for my private reserve?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1320,
+    "id": "SPK_lichyardBoss_01",
+    "campaign": "Specter of Torment",
+    "speaker": "SuperSkeleton",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_lichyardBoss_02"
+    ],
+    "eng": "I'm the <f cn=blue>Phantom Striker</f>! <s>NYAHAHA!</s>",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1321,
+    "id": "SPK_lichyardBoss_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_lichyardBoss_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1322,
+    "id": "SPK_lichyardBoss_03",
+    "campaign": "Specter of Torment",
+    "speaker": "SuperSkeleton",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_lichyardBoss_04"
+    ],
+    "eng": "Yeah yeah, I know.. I'm not <w>really</w> <f cn=blue>Phantom Striker</f>. Did I fool you?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1323,
+    "id": "SPK_lichyardBoss_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_lichyardBoss_05"
+    ],
+    "eng": "If you are here, then who guards my hideout?!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1324,
+    "id": "SPK_lichyardBoss_05",
+    "campaign": "Specter of Torment",
+    "speaker": "SuperSkeleton",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>uhhhhhhh!!!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1325,
+    "id": "SPK_minigame_intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_minigame_intro_02"
+    ],
+    "eng": "Ah. Welcome. Few visit the endless parapet, but for the brave I offer a brief diversion of my own design.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1326,
+    "id": "SPK_minigame_intro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_minigame_intro_03"
+    ],
+    "eng": "As if <f cn=en>The Enchantress</f> has the time for diversions!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1327,
+    "id": "SPK_minigame_intro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_minigame_01"
+    ],
+    "eng": "I've been here far longer than she. I merely reward the odd seeker of thrills, and none harm me.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1328,
+    "id": "SPK_minigame_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SPK_minigame_yes_01",
+      "SPK_minigame_no_01"
+    ],
+    "eng": "care to play my game? If you fare well, there may be a reward.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1329,
+    "id": "SPK_minigame_yes_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "TriggerClimbGame",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah. Then we shall begin. Please board the platform.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1330,
+    "id": "SPK_minigame_no_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Ah. I bid you a pleasant journey, then. Here my games and I shall sit.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1333,
+    "id": "SPK_minigameNOTUSED_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "TriggerClimbGame",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SPK_minigame_yes_01",
+      "SPK_minigame_no_01"
+    ],
+    "eng": "For the sum of 100 gold, I would gladly grant you another turn.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1334,
+    "id": "SPK_minigame_startFrom_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "TriggerClimbGame",
+    "branch": "",
+    "next_ids": [],
+    "eng": "How high up should we go to start?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1331,
+    "id": "SPK_minigame_success_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I am impressed, you have bested my challenge. Well done.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1332,
+    "id": "SPK_minigame_over_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Horace",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You performed admirably, but the goal remains elusive. Perhaps you'd like to try again sometime.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1335,
+    "id": "SPK_skullReturn_intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_intro_02"
+    ],
+    "eng": "My beloved, my betrothed! My heart breaks, for her <f cn=red>red skull</f> lies misplaced. <w>Oh, to see her crimson face once more!</w>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1336,
+    "id": "SPK_skullReturn_intro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_intro_03"
+    ],
+    "eng": "If you should happen upon a <f cn=red>red skull</f>, even a hundred of them, then <s>I beg you!</s> <s>Please!</s> Bring them all to me.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1337,
+    "id": "SPK_skullReturn_intro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "introOver",
+    "branch": "",
+    "next_ids": [],
+    "eng": "in a past life i hunted <f cn=curioPurple>curios</f>, but I'd trade them all away just to see my love again. Surely these would interest you?",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1338,
+    "id": "SPK_skullReturn_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "My heart grows cold... I have located new <f cn=curioPurple>curios</f>, but have you found any <f cn=red>red skulls</f>?",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1339,
+    "id": "SPK_skullReturn_out_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Alas, I am still hunting for new <f cn=curioPurple>curios</f> to trade. I suppose you have important work to do, but please.. \ndon't forget us!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1340,
+    "id": "SPK_skullReturn_curio_out_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_curio_out_02"
+    ],
+    "eng": "The <f cn=curioPurple>curios</f> have finally run dry. I... have still not found my love. Am I to suffer forever in solitude?",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1341,
+    "id": "SPK_skullReturn_curio_out_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I am prepared to pay you in coin, 500 gold for any <f cn=mk>red skull</f> you find. I cannot give up now. I mustn't let go of her memory.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1342,
+    "id": "SPK_skullReturn_reunite_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_reunite_02"
+    ],
+    "eng": "O, <s>woe!</s> How I long to become lost in her empty gaze! I cannot stand to see another <f cn=mk>red skull</f>! <w>Not one more!</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=mk>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1343,
+    "id": "SPK_skullReturn_reunite_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_reunite_03"
+    ],
+    "eng": "O, how her delicate mandibles clattered with laughter! ..Her beautiful brow ridge, so arched! Perfect.. um.. eye sockets...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1344,
+    "id": "SPK_skullReturn_reunite_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "skullRevive",
+    "branch": "",
+    "next_ids": [],
+    "eng": "wait a tic... I... I can't believe it...... <s>It's her!</s> we've found her! <s>At last!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1345,
+    "id": "SPK_skullReturn_reunite_04",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_reunite_05"
+    ],
+    "eng": "... <f cn=mk>red</f>? <f cn=mk>red</f>, my love.. is it really you? ",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1346,
+    "id": "SPK_skullReturn_reunite_05",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullReturn_reunite_06"
+    ],
+    "eng": "yes! I've been searching an eternity! my sweet <f cn=mk>scarlet</f>. <s>I'll never let you go again!</s>",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1347,
+    "id": "SPK_skullReturn_reunite_06",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "my heart soars with joy! This calls for a celebration! Join us in the ballroom, <f cn=spk>Specter Knight</f>!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1348,
+    "id": "SPK_skullReturn_gold_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "skullGold",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh!</w> You have found but a single <f cn=mk>red skull</f>! Could it be?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1349,
+    "id": "SPK_skullReturn_gold_multi_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "skullGold",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh!</w> You have @c <f cn=mk>red skulls</f>! I'll pay you 500 gold for each of them! Please! Quickly!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "@c",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1351,
+    "id": "SPK_skullReturnReunited_gold_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "skullGold",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh!</w> You found a <f cn=mk>red skull</f>! Allow me to reward you.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1352,
+    "id": "SPK_skullReturnReunited_gold_multi_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "skullGold",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh!</w> You have @c <f cn=mk>red skulls</f>! I'll pay you 500 gold for each!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "@c",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1350,
+    "id": "SPK_skullReturn_post_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "....still, though, she remains lost. There are yet more <f cn=red>red skulls</f> to be found. Thank you in advance, kind spirit.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1353,
+    "id": "SPK_skullReturnReunited_post_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Excellent! My collection grows! Perhaps soon we'll find every <f cn=mk>red skull</f>!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1354,
+    "id": "SPK_skullChallenge_warpToChallenge",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Ah!</w> This <f cn=curioPurple>curio</f> is well guarded! While I can lead you there, you'll have to battle your way out!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1355,
+    "id": "SPK_skullChallenge_start",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_start_02"
+    ],
+    "eng": "It would seem that a curse has been placed here. I'm afraid your <f cn=spk>scythe</f> will be of no use. Why is that, you ask?",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1356,
+    "id": "SPK_skullChallenge_start_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>sorry</w>, But that's an ancient skeleton secret. We'll regroup ahead. <w>Tread carefully!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1359,
+    "id": "SPK_skullChallenge_start_short",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "This area is cursed as well. Tread carefully!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1357,
+    "id": "SPK_skullChallenge_nocurse_start",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_nocurse_start_02"
+    ],
+    "eng": "<s>Oh!</s> It appears that this room isn't cursed. You might be wondering why that is...",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1358,
+    "id": "SPK_skullChallenge_nocurse_start_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'm sorry, but that's <w>another</w> ancient skeleton secret. Now, <w>make haste!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1360,
+    "id": "SPK_skullChallenge_complete",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "complete",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Excellent! Away we go!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1361,
+    "id": "SPK_skullChallenge_completed",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "complete",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_danceRepeat_02"
+    ],
+    "eng": "Stay safe out there, <f cn=spk>Specter Knight</f>... my friend.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1362,
+    "id": "SPK_skullChallenge_backAtHub",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That <f cn=curioPurple>curio</f> is no mere bauble... use it wisely.",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1363,
+    "id": "SPK_skullChallenge_danceIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Now that we're reunited, the ceremony can finally begin! Maestro, please!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1364,
+    "id": "SPK_skullChallenge_danceOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_danceOutro_02"
+    ],
+    "eng": "you have our deepest thanks, <f cn=spk>Specter Knight</f>. I hope you enjoyed the show!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1365,
+    "id": "SPK_skullChallenge_danceOutro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_danceOutro_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1366,
+    "id": "SPK_skullChallenge_danceOutro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>how joyous!!</s> Let's head back, shall we?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1367,
+    "id": "SPK_skullChallenge_danceReturn_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'll find a way to repay you! Until then, please bring me more <f cn=mk>Red Skulls</f>. Perhaps we could <f cn=mk>collect them all</f>?",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1368,
+    "id": "SPK_skullReturn_armorComplete_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "skullArmor",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Haha</w>, that's the last one! well done! As thanks, I've prepared a little surprise.\nFollow me once more into the Tower depths!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1369,
+    "id": "SPK_skullChallenge_armor_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_armor_02"
+    ],
+    "eng": "Would you look at this rubble! What possibly could have happened here?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1370,
+    "id": "SPK_skullChallenge_armor_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_armor_03"
+    ],
+    "eng": "... who could say...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1371,
+    "id": "SPK_skullChallenge_armor_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "giveArmor",
+    "branch": "",
+    "next_ids": [],
+    "eng": "... indeed. Well, here's what I found. I want you to have it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1372,
+    "id": "SPK_skullChallenge_armor_04",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_armor_05"
+    ],
+    "eng": "Impeccable, isn't it? really, it's like it was made just for you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1373,
+    "id": "SPK_skullChallenge_armor_05",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_armor_06"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1374,
+    "id": "SPK_skullChallenge_armor_06",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "giveCaltrops",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I found these alongside it. Not quite magical enough for my tastes. Hardly worthy of being called a <f cn=curioPurple>curio</f>.",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1375,
+    "id": "SPK_skullChallenge_armor_07",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_armor_08"
+    ],
+    "eng": "...thank you, <f cn=mk>Red</f>.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1376,
+    "id": "SPK_skullChallenge_armor_08",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "walk",
+    "branch": "",
+    "next_ids": [],
+    "eng": "the pleasure is all mine. Both of us might be a touch too sentimental for undead life, <w>ha ha...</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1377,
+    "id": "SPK_skullChallenge_armor_09",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "advise",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I don't know what you're plotting against <f cn=en>The Enchantress</f>, but be careful, <f cn=spk>Specter Knight</f>.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1378,
+    "id": "SPK_skullChallenge_findMore_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Skull",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I'll find a way to repay you! Until then, you can bring me more <f cn=mk>Red Skulls</f>. Perhaps we could <f cn=mk>collect them all</f>?",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>",
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1379,
+    "id": "SPK_skullChallenge_wife_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_wife_02"
+    ],
+    "eng": "...oh? are you the one who made me whole again?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1380,
+    "id": "SPK_skullChallenge_wife_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_skullChallenge_wife_03"
+    ],
+    "eng": "i really can't thank you enough for reuniting us. the power of love reaches beyond the grave!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1381,
+    "id": "SPK_skullChallenge_wife_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "SPK_skullChallenge_danceYes_01",
+      "SPK_skullChallenge_danceNo_01"
+    ],
+    "eng": "Would you like to celebrate with us once more?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1382,
+    "id": "SPK_skullChallenge_danceYes_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "dance",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Wonderful! Follow us!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1383,
+    "id": "SPK_skullChallenge_danceNo_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "perhaps another time, then!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1384,
+    "id": "SPK_skullChallenge_danceRepeatOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Scarlet",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "ah, i love a good dance! Well, I suppose we should return.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1385,
+    "id": "SPK_curioUpgrade_jar_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_curioUpgrade_jar_02"
+    ],
+    "eng": "These creatures are gathering around a vessel marked with <f cn=curioPurple>curios</f>. Perhaps I'll make an offering.",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1386,
+    "id": "SPK_curioUpgrade_jar_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerCurioDonate",
+      "SPK_curioUpgrade_jar_06"
+    ],
+    "eng": "Offer 1000 gold?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1387,
+    "id": "SPK_curioUpgrade_jar_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The vessel can hold far more than this pittance.... but it's a start.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1388,
+    "id": "SPK_curioUpgrade_jar_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The vessel is nearly full. We'll see where this leads.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1389,
+    "id": "SPK_curioUpgrade_jar_06",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "A waste of time, and of coin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1390,
+    "id": "SPK_curioUpgrade_jar_needmore",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "empty pockets...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1391,
+    "id": "SPK_armorUpgrade_jar_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_armorUpgrade_jar_02"
+    ],
+    "eng": "These creatures are gathering around a vessel marked with a <f cn=curioPurple>cloak</f>. Perhaps I'll make an offering.",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1392,
+    "id": "SPK_armorUpgrade_jar_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerArmorDonate",
+      "SPK_armorUpgrade_jar_06"
+    ],
+    "eng": "Offer 800 gold?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1393,
+    "id": "SPK_armorUpgrade_jar_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The vessel can hold far more than this pittance.... but it's a start.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1394,
+    "id": "SPK_armorUpgrade_jar_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The vessel is nearly full. We'll see where this leads.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1395,
+    "id": "SPK_armorUpgrade_jar_06",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "A waste of time, and of coin!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1396,
+    "id": "SPK_curioUpgrade_intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_curioUpgrade_intro_02"
+    ],
+    "eng": "<s>!!!</s> State your business, abomination! Who are you?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1397,
+    "id": "SPK_curioUpgrade_intro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Varry????",
+    "trigger": "TriggerCurioIntro",
+    "branch": "",
+    "next_ids": [
+      "SPK_curioUpgrade_complete_01"
+    ],
+    "eng": "Weeee be <f cn=blue>legion</f>...",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1400,
+    "id": "SPK_curioUpgrade_complete_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Varry",
+    "trigger": "TriggerHasCurio",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Stroooong!</w> Miiighty! You be strong like weee be <f cn=blue>legion</f>!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1398,
+    "id": "SPK_curioUpgrade_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Varry",
+    "trigger": "TriggerRelicUpgrade",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=curioPurple>curios</f>...gold...pay theeee up...poweeeful weee make...",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1399,
+    "id": "SPK_curioUpgrade_out_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Varry",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=curioPurple>curios</f>...no <f cn=curioPurple>curios</f>!!!!... give! Get <f cn=curioPurple>curios</f>! Return!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>",
+      "<f cn=curioPurple>",
+      "</f>",
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1401,
+    "id": "SPK_armor_intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_armor_intro_02"
+    ],
+    "eng": "<s>!!!</s> State your business, abomination! Who are you?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1402,
+    "id": "SPK_armor_intro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Manny????",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_armor_01"
+    ],
+    "eng": "We.... are... <f cn=orange>manny</f>..",
+    "tags_signature": [
+      "<f cn=orange>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1403,
+    "id": "SPK_armor_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Manny",
+    "trigger": "TriggerArmorIntro",
+    "branch": "",
+    "next_ids": [],
+    "eng": "We like... your gold. We like... your <f cn=curioPurple>cloak</f>. Touch it... Nnnnew powers. Yesss. We cloak you.. in darknesss.",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1404,
+    "id": "SPK_mirror_info_plains",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "ah, The Plains. I see you.. ahem.. found the <f cn=bk>Black Knight</f>... but are there other treasures to be won?",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1405,
+    "id": "SPK_mirror_info_pridemoor",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=kk>King Knight</f> looks over Pridemoor from this castle, but his.. ehh.. renovations appear to have stalled.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1406,
+    "id": "SPK_mirror_info_flyingmachine",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I've always dreamt of boarding the Flying Machine! The galas! The night life! The.. air superiority!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1407,
+    "id": "SPK_mirror_info_lostcity",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "An odd fellow, <f cn=mk>Mole Knight</f>. With his excavation skill, we can dig out great vaults, and undermine our foes!",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1408,
+    "id": "SPK_mirror_info_ironwhale",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Who's a wealthier financier than <f cn=trk>Treasure Knight</f>? With his sunken riches, the tides will turn indeed!",
+    "tags_signature": [
+      "<f cn=trk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1409,
+    "id": "SPK_mirror_info_alchemylab",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Can the mad alchemist <f cn=plk>Plague Knight</f> be bent to our cause? His potions would be a boon, if he can be tamed!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1410,
+    "id": "SPK_mirror_info_clockwork",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=tik>Tinker Knight</f> is the finest engineer in the land! Will he agree to build our tools of destruction?",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1411,
+    "id": "SPK_mirror_info_lichyard",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I've heard tell of a phantom who haunts the Lich Yard. You're brave to tread there. Be wary!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1412,
+    "id": "SPK_mirror_info_strandedship",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "A frozen wasteland, a ruined ship, twisted scaffolding... and <f cn=pok>Polar Knight</f>. The very idea gives me chills!",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1413,
+    "id": "SPK_mirror_info_tower1",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "With luck, you can approach stealthily through this ruined floor. Make haste, <f cn=spk>Specter Knight</f>!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1414,
+    "id": "SPK_mirror_info_tower3",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1415,
+    "id": "SPK_mirror_info_tower4",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "go through my former cell... but walk lightly, for the final path is fraught with danger!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1416,
+    "id": "SPK_mirror_info_plainsDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I guess you wanna waste everyone's time, and keep begging <f cn=bk>Black Knight</f> for help. psh.. let me know how that goes.",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1417,
+    "id": "SPK_mirror_info_pridemoorDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "a dirty corpse recruiting a phony king... You both deserve a good thrashing.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1418,
+    "id": "SPK_mirror_info_flyingmachineDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Aren't you a ghost? Can't you just fly up there yourself? Maybe <f cn=prk>Propeller Knight</f> could teach you some manners.",
+    "tags_signature": [
+      "<f cn=prk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1419,
+    "id": "SPK_mirror_info_lostcityDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=mk>Mole Knight</f> is a master digger. maybe If I'm lucky, you'll finally get buried.",
+    "tags_signature": [
+      "<f cn=mk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1420,
+    "id": "SPK_mirror_info_ironwhaleDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well, at least you can't drown. Probably. We need a financier, so make sure to grovel extra hard.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1421,
+    "id": "SPK_mirror_info_alchemylabDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=plk>Plague Knight</f> is a lunatic, so I'm sure you'll hit it off just fine. good luck getting him to focus on anything!",
+    "tags_signature": [
+      "<f cn=plk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1422,
+    "id": "SPK_mirror_info_clockworkDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Maybe you can ask <f cn=tik>Tinker Knight</f> to build you a catapult, so I'm not burdened with sending you everywhere.",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1423,
+    "id": "SPK_mirror_info_lichyardDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "See, <f cn=blue>Phantom Striker</f>, now that's a guy who knows how to rule a graveyard. You? You rule nothing!",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1424,
+    "id": "SPK_mirror_info_strandedshipDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=pok>Polar Knight</f> respects power.. but I guess you'll have to convince him some other way. heh.",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1425,
+    "id": "SPK_mirror_info_tower1Dark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1426,
+    "id": "SPK_mirror_info_tower3Dark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1427,
+    "id": "SPK_mirror_info_tower4Dark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1428,
+    "id": "SPK_mirror_select",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerYes"
+    ],
+    "eng": "My lord, Are you prepared to visit %s?",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1429,
+    "id": "SPK_mirror_selectDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerYes"
+    ],
+    "eng": "You sure you want to go to %s, underling?",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1430,
+    "id": "SPK_mirror_selectthe",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerYes"
+    ],
+    "eng": "My lord, Are you prepared to visit the %s?",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1431,
+    "id": "SPK_mirror_selectentrance",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerYes"
+    ],
+    "eng": "My lord, Are you prepared to visit the %s?",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1432,
+    "id": "SPK_mirror_selecttheDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerYes"
+    ],
+    "eng": "You sure you want to go to the %s, underling?",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1433,
+    "id": "SPK_mirror_selectentranceDark",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerYes"
+    ],
+    "eng": "You sure you want to go to the %s, underling?",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1454,
+    "id": "SPK_banterMissyIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyIntro_02"
+    ],
+    "eng": "Oh hey, <f cn=spk>Specty</f>. Welcome Back! If you ever miss any <f cn=purple>wisp chests</f>, I can summon their contents here!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1455,
+    "id": "SPK_banterMissyIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyShop_01"
+    ],
+    "eng": "but.. you know..  supplies. I need gold! it isn't cheap to summon a wisp, whether it's for <f cn=will>will</f> or <f cn=curioPurple>darkness</f>!",
+    "tags_signature": [
+      "<f cn=will>",
+      "</f>",
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1456,
+    "id": "SPK_banterMissyShop_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "TriggerMissyStock",
+    "branch": "Question_YesNo_1",
+    "next_ids": [
+      "TriggerShop",
+      "SPK_banterMissyShop_Later"
+    ],
+    "eng": "Hey, you missed a <f cn=purple>wisp chest</f>! Want to have a look?",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1457,
+    "id": "SPK_banterMissyShop_Later",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Oh... right! I guess you're okay for now, then. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1458,
+    "id": "SPK_banterMissyNoShop_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_02"
+    ],
+    "eng": "I've got nothing to sell you. You're so meticulous, <f cn=spk>Specty</f>! but...maybe I can still help! Let's see...",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1460,
+    "id": "SPK_banterMissyLocation_02_abc",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "<f cn=curioPurple>Darkness</f> Wisps are in Clockwork Tower, Explodatorium, or The Lich Yard!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1461,
+    "id": "SPK_banterMissyLocation_02_a",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "The last <f cn=curioPurple>Darkness</f> Wisp is in Clockwork Tower!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1462,
+    "id": "SPK_banterMissyLocation_02_b",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "The last <f cn=curioPurple>Darkness</f> Wisp is in Explodatorium!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1463,
+    "id": "SPK_banterMissyLocation_02_c",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "The last <f cn=curioPurple>Darkness</f> Wisp is in The Lich Yard!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1464,
+    "id": "SPK_banterMissyLocation_02_ab",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "<f cn=curioPurple>Darkness</f> Wisps are in the Clockwork Tower and Explodatorium!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1465,
+    "id": "SPK_banterMissyLocation_02_ac",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "<f cn=curioPurple>Darkness</f> Wisps are in Clockwork Tower and The Lich Yard!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1466,
+    "id": "SPK_banterMissyLocation_02_bc",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_banterMissyLocation_03"
+    ],
+    "eng": "<f cn=curioPurple>Darkness</f> Wisps are in Explodatorium and The Lich Yard!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1467,
+    "id": "SPK_banterMissyLocation_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "TriggerMissyLocations",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Well, you've found every <f cn=curioPurple>Darkness</f> Wisp. You'll only find <f cn=will>willful wisps</f> in any new place!",
+    "tags_signature": [
+      "<f cn=curioPurple>",
+      "</f>",
+      "<f cn=will>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1468,
+    "id": "SPK_banterMissyLocation_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "TriggerMissyWill",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Any other new place and you'll find a <f cn=will>willful wisp</f>!",
+    "tags_signature": [
+      "<f cn=will>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1459,
+    "id": "SPK_banterMissyShopDone_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_Missy",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I've got nothing to sell you. You're so meticulous, <f cn=spk>Specty</f>!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1469,
+    "id": "SPK_NPC_statKeeper_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_grandmaSwampMirror",
+    "trigger": "TriggerAnim1",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_statKeeper_02"
+    ],
+    "eng": "Brine, blight, and fires bright. Your feats are laid bare to my all-knowing sight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1470,
+    "id": "SPK_NPC_statKeeper_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_grandmaSwampMirror",
+    "trigger": "TriggerAnim2",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_statKeeper_03"
+    ],
+    "eng": "<s>Parapetio Ascensius</s>! @v is the number of walls you've scaled!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@v"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1471,
+    "id": "SPK_NPC_statKeeper_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_grandmaSwampMirror",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_statKeeper_04"
+    ],
+    "eng": "<s>Morbidum Retrona</s>! The number of times you've fallen in battle is @x!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@x"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1472,
+    "id": "SPK_NPC_statKeeper_04",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_grandmaSwampMirror",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_statKeeper_05"
+    ],
+    "eng": "<s>Chronologico</s>! The total time you've spent adventuring is @t!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@t"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1473,
+    "id": "SPK_NPC_statKeeper_05",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_grandmaSwampMirror",
+    "trigger": "TriggerAnimIdle",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_statKeeper_06"
+    ],
+    "eng": "<s>Incisium Antecedum</s>! The number of dash slashes you've done is @u!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "@u"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1474,
+    "id": "SPK_NPC_statKeeper_06",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_statKeeper_07"
+    ],
+    "eng": "Clearly, this is powerful sorcery... thank you, bewitched mirror.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1475,
+    "id": "SPK_NPC_statKeeper_07",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_grandmaSwampMirror",
+    "trigger": "TriggerAnimIdle",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>I'M NOT A MIRROR!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1476,
+    "id": "SPK_NPC_dancer1_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_dancer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_dancer1_02"
+    ],
+    "eng": "Hello! I saw you dashing through The Lich Yard. You must be <f cn=spk>Specter Knight</f>! I'm so happy to finally meetcha!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1477,
+    "id": "SPK_NPC_dancer1_02",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_dancer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_dancer1_03"
+    ],
+    "eng": "Keeping morale high around here is important, so to welcome you, let me share my greatest treasure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1478,
+    "id": "SPK_NPC_dancer1_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_dancer",
+    "trigger": "Dance",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Dance!!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  }
+]

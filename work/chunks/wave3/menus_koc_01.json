@@ -1,0 +1,2732 @@
+[
+  {
+    "index": 1955,
+    "id": "card_gemsweep",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gem Sweep!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1956,
+    "id": "card_winner",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s\nwins!",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1957,
+    "id": "card_winner_won",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You won!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1958,
+    "id": "card_winner_lost",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You lost!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1959,
+    "id": "card_match",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s\nVS\n%s",
+    "tags_signature": [
+      "%s",
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1960,
+    "id": "card_match_turnlimit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Win game in\n%i turn!",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1961,
+    "id": "card_even",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "DRAW!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1962,
+    "id": "card_outofcards",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Out of Cards!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1963,
+    "id": "card_puzzle_win",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Puzzle Solved!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1964,
+    "id": "card_puzzle_lose",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Wrong Move!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1965,
+    "id": "card_end_gems_locked",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s Gems are locked up.",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1966,
+    "id": "card_end_no_moves",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s Valid move can't be made.",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1967,
+    "id": "card_end_center_full",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s Open squares are full.",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1968,
+    "id": "card_end_no_cards_left",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s No cards left in deck.",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1969,
+    "id": "card_end_forfeit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s Game was forfeit!",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1970,
+    "id": "card_end_turnlimit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "%s Game wasn't won in 1 turn!",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1971,
+    "id": "card_dash",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1972,
+    "id": "card_unknown",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "???",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1976,
+    "id": "card_22_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Beeto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1977,
+    "id": "card_23_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Blitzsteed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1978,
+    "id": "card_24_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Blorb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1979,
+    "id": "card_25_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Boneclang",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1980,
+    "id": "card_26_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Boneclang Honcho",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1981,
+    "id": "card_27_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Divedrake",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1982,
+    "id": "card_28_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Dozedrake",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1983,
+    "id": "card_29_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Flailarmor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1984,
+    "id": "card_30_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Fleeto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1985,
+    "id": "card_31_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Goldarmor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1986,
+    "id": "card_32_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Griffoth",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1987,
+    "id": "card_33_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Invisishade",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1988,
+    "id": "card_34_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Farrels",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1989,
+    "id": "card_35_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Propeller Rat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1990,
+    "id": "card_36_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Super Skeleton",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1991,
+    "id": "card_37_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Tadvolt",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1992,
+    "id": "card_38_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Wizzem",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1993,
+    "id": "card_39_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Zamby",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1994,
+    "id": "card_40_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Rat King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1995,
+    "id": "card_41_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Sumo Goldarmor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1996,
+    "id": "card_42_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Torpeeto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1997,
+    "id": "card_43_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Traitorus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1998,
+    "id": "card_44_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Bard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1999,
+    "id": "card_45_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Baz",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2000,
+    "id": "card_46_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Black Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2001,
+    "id": "card_47_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Chester",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2002,
+    "id": "card_48_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Croaker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2003,
+    "id": "card_49_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Doe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2004,
+    "id": "card_50_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Duelist Di",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2005,
+    "id": "card_51_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gastronomer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2006,
+    "id": "card_52_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Goatician",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2007,
+    "id": "card_53_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Grandma Swamp",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2008,
+    "id": "card_54_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hedge Pupil",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2009,
+    "id": "card_55_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "hengineer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2010,
+    "id": "card_56_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "King Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2011,
+    "id": "card_57_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "King Pridemoor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2012,
+    "id": "card_58_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Magicist",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2013,
+    "id": "card_59_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Mom",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2014,
+    "id": "card_60_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gouache",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2015,
+    "id": "card_61_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Phantom Striker",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2016,
+    "id": "card_62_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Cooper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2017,
+    "id": "card_63_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Shield Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2018,
+    "id": "card_64_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "The Big Creep",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2019,
+    "id": "card_65_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Big Bohto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2020,
+    "id": "card_66_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Birder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2021,
+    "id": "card_67_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Blazorb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2022,
+    "id": "card_68_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Charflounder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2023,
+    "id": "card_69_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Fairy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2024,
+    "id": "card_70_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Grapps",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2025,
+    "id": "card_71_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gulper Mage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2026,
+    "id": "card_72_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hermittack",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2027,
+    "id": "card_73_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hoppicles",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2028,
+    "id": "card_74_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Kettleleg",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2029,
+    "id": "card_75_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Macawbe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2030,
+    "id": "card_76_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Mantar",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2031,
+    "id": "card_77_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Memmec",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2032,
+    "id": "card_78_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Mole Minion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2033,
+    "id": "card_79_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Moler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2034,
+    "id": "card_80_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Plague Minion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2035,
+    "id": "card_81_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Ratsploder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2036,
+    "id": "card_82_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Serprize",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2037,
+    "id": "card_83_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Slimulacra",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2038,
+    "id": "card_84_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Teethalon",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2039,
+    "id": "card_85_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "The Alchemeister",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2040,
+    "id": "card_86_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Troupple",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2041,
+    "id": "card_87_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Troupple Acolyte",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2042,
+    "id": "card_88_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Jumbolorb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2043,
+    "id": "card_89_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Tadfloat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2044,
+    "id": "card_90_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Toadsdrake",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2045,
+    "id": "card_91_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hootstack",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2046,
+    "id": "card_92_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Ratsploder King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2047,
+    "id": "card_93_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Axolongl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2048,
+    "id": "card_94_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Whippicles",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2049,
+    "id": "card_95_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Armorer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2050,
+    "id": "card_96_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Dancer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2051,
+    "id": "card_97_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Skip",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2052,
+    "id": "card_98_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Mole Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2053,
+    "id": "card_99_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Mona",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2054,
+    "id": "card_100_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Percy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2055,
+    "id": "card_101_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Plague Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2056,
+    "id": "card_102_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Shovel Smith",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2057,
+    "id": "card_103_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Toader",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2058,
+    "id": "card_104_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Treasure Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2059,
+    "id": "card_105_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Troupple King",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2060,
+    "id": "card_106_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Blorbsidian",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2061,
+    "id": "card_107_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Clockameleon",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2062,
+    "id": "card_108_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Cogslotter",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2063,
+    "id": "card_109_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Electrodent",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2064,
+    "id": "card_110_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Floatsome",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2065,
+    "id": "card_111_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hover Meanie",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2066,
+    "id": "card_112_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hoverhaft",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2067,
+    "id": "card_113_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hurlsvelgr",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2068,
+    "id": "card_114_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Lunkeroth",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2069,
+    "id": "card_115_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Planto",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2070,
+    "id": "card_116_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Rail Rider",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2071,
+    "id": "card_117_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Rungstrider",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2072,
+    "id": "card_118_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Sine Dagger",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2073,
+    "id": "card_119_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Spinwulf",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2074,
+    "id": "card_120_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "The Dinghy Dropper",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2075,
+    "id": "card_121_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Tundread",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2076,
+    "id": "card_122_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Goldome",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2077,
+    "id": "card_123_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Birder Bearer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2078,
+    "id": "card_124_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Blubber Meanie",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2079,
+    "id": "card_125_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Cinderwulf",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2080,
+    "id": "card_126_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Bladescale",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2081,
+    "id": "card_127_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Tinkerbot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2082,
+    "id": "card_128_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Floundair",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2083,
+    "id": "card_129_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Floatsmall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2084,
+    "id": "card_130_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Cloaked Figure",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2085,
+    "id": "card_131_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Donovan",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2086,
+    "id": "card_132_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "King Birder",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2087,
+    "id": "card_133_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Leo",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2088,
+    "id": "card_134_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Luan",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2089,
+    "id": "card_135_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Mr. Hat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2090,
+    "id": "card_136_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Oolong",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2091,
+    "id": "card_137_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Polar Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2092,
+    "id": "card_138_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Propeller Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2093,
+    "id": "card_139_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Reize",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2094,
+    "id": "card_140_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Specter Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2095,
+    "id": "card_141_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Tinker Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2096,
+    "id": "card_142_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Yoppler",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2097,
+    "id": "card_143_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "liquid samurai archer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2098,
+    "id": "card_144_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "liquid samurai Swordsman",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2099,
+    "id": "card_146_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Flarey",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2100,
+    "id": "card_147_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Liquid Samurai Reaver",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2101,
+    "id": "card_148_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Cardia",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2102,
+    "id": "card_149_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Dark Acolyte",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2103,
+    "id": "card_150_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Dark Reize",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2104,
+    "id": "card_151_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "edge farmer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2105,
+    "id": "card_152_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Fish Head",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2106,
+    "id": "card_153_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2107,
+    "id": "card_154_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Horace",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2108,
+    "id": "card_155_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Manny",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2109,
+    "id": "card_156_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Missy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2110,
+    "id": "card_157_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Red",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2111,
+    "id": "card_158_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Scarlet",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2112,
+    "id": "card_159_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Shovel Knight",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2113,
+    "id": "card_160_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "The Enchantress",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2114,
+    "id": "card_161_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Giga Cardia",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2115,
+    "id": "card_162_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Playing Kid",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2116,
+    "id": "card_163_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Ruffian",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2117,
+    "id": "card_164_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Rookie",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2118,
+    "id": "card_165_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gobcano",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2119,
+    "id": "card_166_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Troupple missionary",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2120,
+    "id": "card_167_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "barton",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2121,
+    "id": "card_168_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Terrorpin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2122,
+    "id": "card_169_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Ledge Farmer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2123,
+    "id": "card_170_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hedge Farmer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2124,
+    "id": "card_171_name",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Hoop Kid",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2125,
+    "id": "card_menu_edit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Edit Deck <b menuaction=select></b>",
+    "tags_signature": [
+      "<b menuaction=select>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2126,
+    "id": "card_menu_quit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Quit <b menuaction=buttonB></b>",
+    "tags_signature": [
+      "<b menuaction=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2127,
+    "id": "card_menu_done",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Done <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2128,
+    "id": "card_menu_next",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Next <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2129,
+    "id": "card_menu_confirm",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Confirm <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2130,
+    "id": "card_menu_refresh",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<b anim=cards/carder.anb seq=refreshButton> <b menuaction=buttonB></b>",
+    "tags_signature": [
+      "<b anim=cards/carder.anb seq=refreshButton>",
+      "<b menuaction=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2133,
+    "id": "card_reward_win",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You Win!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2134,
+    "id": "card_reward_lose_retry",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You Lose!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2135,
+    "id": "card_reward_lose",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You Lose:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2136,
+    "id": "card_reward_choose",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Choose a card to take!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2137,
+    "id": "card_reward_choose_mul",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Gem sweep! Take card %i of %i!",
+    "tags_signature": [
+      "%i",
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2138,
+    "id": "card_reward_choose_replacement_lose",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Choose replacement from your library:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2139,
+    "id": "card_reward_retry",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Try Again?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2140,
+    "id": "card_reward_retry_yes",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Rematch",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2141,
+    "id": "card_reward_retry_edit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Edit Deck & Rematch",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2142,
+    "id": "card_reward_retry_no",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Give up",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2143,
+    "id": "card_reward_sure",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Are you sure?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2144,
+    "id": "card_reward",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You obtained:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2145,
+    "id": "card_get_got",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You got a <f cn=kk>%s</f> card!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2146,
+    "id": "card_get_lost",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "You lost a <f cn=kk>%s</f> card!",
+    "tags_signature": [
+      "<f cn=kk>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2147,
+    "id": "card_left",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "left",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2148,
+    "id": "card_right",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2149,
+    "id": "card_up",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "up",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2150,
+    "id": "card_down",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2151,
+    "id": "card_round",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Turn",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2152,
+    "id": "card_legal_left",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Push Left",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2153,
+    "id": "card_legal_right",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Push Right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2154,
+    "id": "card_legal_up",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Push Up",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2155,
+    "id": "card_legal_down",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Push Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2156,
+    "id": "card_legal_place",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Place card",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2157,
+    "id": "card_legal_placePit",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Place card on Pit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2158,
+    "id": "card_illegal_occupied",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't place: Space occupied</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2159,
+    "id": "card_illegal_invalid",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't place: Invalid placement</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2160,
+    "id": "card_illegal_rock",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't push: blocked by rock</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2161,
+    "id": "card_illegal_gem",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't place: must push card onto gem</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2162,
+    "id": "card_illegal_no_room_row",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't push %s: row is full</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2163,
+    "id": "card_illegal_no_room_column",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't push %s: column is full</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2164,
+    "id": "card_illegal_no_own_arrow",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't push %s: need pushing arrow!</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2165,
+    "id": "card_illegal_blocking_arrow",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't push %s: blocked by opposing arrow!</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2166,
+    "id": "card_illegal_blocking_wall",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<f cn=red>Can't push %s: blocked by a wall!</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "%s",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2167,
+    "id": "card_continue",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Press <b menuaction=buttonA></b> to continue.",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2168,
+    "id": "card_boss_power",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Boss Power: %s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2169,
+    "id": "card_boss_power_transmute",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Transmutation!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2170,
+    "id": "card_boss_power_meteor",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Meteor Smash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2171,
+    "id": "card_boss_power_dogs",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Dire Dig Out!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2172,
+    "id": "card_boss_power_horace",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Chrono Shock!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2173,
+    "id": "card_info_unique",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "<b anim=cards/carder.anb y=0.3 seq=star></b> <f cn=sk>Unique</f>",
+    "tags_signature": [
+      "<b anim=cards/carder.anb y=0.3 seq=star>",
+      "</b>",
+      "<f cn=sk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2174,
+    "id": "card_info_common",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Common",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2175,
+    "id": "card_info_number",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "No. %i",
+    "tags_signature": [
+      "%i"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2176,
+    "id": "card_info_owned",
+    "category": "card",
+    "width_budget": {
+      "eng_p95_px": 272,
+      "eng_max_px": 488
+    },
+    "eng": "Owned: %s",
+    "tags_signature": [
+      "%s"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2177,
+    "id": "deck_library",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "LIBRARY",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2178,
+    "id": "deck_deck",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "DECK",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2179,
+    "id": "deck_replace",
+    "category": "deck",
+    "width_budget": null,
+    "eng": "<b menuaction=buttonA></b>:Replace %s",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>",
+      "%s"
+    ],
+    "ukr": ""
+  }
+]

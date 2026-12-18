@@ -1,0 +1,15 @@
+prefix,entries,eng_lines,eng_p95_px,eng_max_px,eng_p95_chars,eng_max_chars,eng_max_id,rus_lines,rus_p95_px,rus_max_px,rus_p95_chars,rus_max_chars,rus_max_id,rus_vs_eng_max_ratio
+battle_storybook_,100,285,792,1096,99,137,battle_storybook_intro_hat_2,290,728,1152,91,144,battle_storybook_outro_trk_3,1.05
+battle_,636,692,440,1416,55,177,battle_message_unlockalltemp_desc,692,520,1280,65,160,battle_message_unlockalltemp_desc,0.9
+card_,241,245,272,488,34,61,card_mystery_3_lock,245,256,416,32,52,card_mystery_3_lock,0.85
+relic_,96,96,576,800,72,100,relic_bombrat_prompt,96,608,784,76,98,relic_bubble_prompt,0.98
+armor_,57,57,824,872,103,109,armor_spk_risk_desc,57,784,824,98,103,armor_spk_risk_desc,0.94
+alchemy_,70,76,440,488,55,61,alchemy_relicVat_desc,76,432,448,54,56,alchemy_relicVat_desc,0.92
+achievement_,211,211,576,896,72,112,achievement_description_80,211,552,920,69,115,achievement_description_80,1.03
+challenge_,219,228,496,664,62,83,challenge_34_desc,228,552,832,69,104,challenge_49_desc,1.25
+option_,48,48,168,416,21,52,option_cardgame_change,48,184,416,23,52,option_cardgame_change,1.0
+shop_,39,39,400,424,50,53,shop_nofunds_skulls,39,376,392,47,49,shop_nofunds_skulls,0.92
+file_,60,82,784,1216,98,152,file_name_bodyswap_desc,82,792,896,99,112,file_name_bodyswap_desc,0.74
+hud_,16,16,64,64,8,8,hud_darkness,16,64,64,8,8,hud_plk_arcana,1.0
+pause_,17,17,544,544,68,68,pause_confirm_giveup_onecard,17,472,472,59,59,pause_confirm_giveup_onecard,0.87
+controls_,27,27,112,120,14,15,controls_gamepad,27,152,152,19,19,controls_gamepad,1.27

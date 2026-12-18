@@ -1,0 +1,3095 @@
+[
+  {
+    "index": 2880,
+    "id": "battle_moves_pok_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Snow Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2881,
+    "id": "battle_moves_pok_drop",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shovel Slam",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2882,
+    "id": "battle_moves_pok_plow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Polar Plow",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2883,
+    "id": "battle_moves_pok_kick",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Avalanche Kick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2884,
+    "id": "battle_moves_kk_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Rat Bombardier",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2885,
+    "id": "battle_moves_kk_ratDir",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Rat Redirect",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2886,
+    "id": "battle_moves_kk_ratDir_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Tap, While rat is running",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2887,
+    "id": "battle_moves_kk_ratDis",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Rat Dismiss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2888,
+    "id": "battle_moves_kk_ratDis_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "hold, while rat is active",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2889,
+    "id": "battle_moves_kk_bash",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shoulder Bash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2890,
+    "id": "battle_moves_kk_roll",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Roll",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2891,
+    "id": "battle_moves_kk_roll_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While bashing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2892,
+    "id": "battle_moves_kk_spin",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Spin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2893,
+    "id": "battle_moves_kk_spin_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hit with Shoulder Bash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2894,
+    "id": "battle_moves_shk_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shield Toss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2895,
+    "id": "battle_moves_shk_attack_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Aim with Up/Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2896,
+    "id": "battle_moves_shk_shieldrush",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Shield Rush",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2897,
+    "id": "battle_moves_shk_shieldrush_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Aim up/left/right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2898,
+    "id": "battle_moves_shk_rush",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Rush",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2899,
+    "id": "battle_moves_shk_rush_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While shieldless\nAim up/left/right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2900,
+    "id": "battle_moves_shk_attack_alt",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Buckler Blow",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2901,
+    "id": "battle_moves_shk_attack_alt_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While shieldless",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2902,
+    "id": "battle_moves_ga_guard",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Guard Stance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2903,
+    "id": "battle_moves_ga_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Sword Lunge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2904,
+    "id": "battle_moves_ga_attack_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Release during Guard Stance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2905,
+    "id": "battle_moves_ga_longcharge",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Swift Strikes",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2906,
+    "id": "battle_moves_ga_longcharge_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Release during Guard Stance\nwhile fully charged",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2907,
+    "id": "battle_moves_ga_drop",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Down Thrust",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2908,
+    "id": "battle_moves_ga_blockup",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Overhead Block",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2909,
+    "id": "battle_moves_ga_blockup_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While in guard stance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2910,
+    "id": "battle_moves_ga_dir",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Change Direction",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2911,
+    "id": "battle_moves_ga_dir_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Tap during Guard Stance",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2912,
+    "id": "battle_moves_ga_relic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Anchor Toss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2913,
+    "id": "battle_moves_baz_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Whip Lash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2914,
+    "id": "battle_moves_baz_pound",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Elbow Drop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2915,
+    "id": "battle_moves_baz_ballJump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Ball Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2916,
+    "id": "battle_moves_baz_ballJump_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While in ball",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2917,
+    "id": "battle_moves_baz_grapple",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Mighty Swing",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2918,
+    "id": "battle_moves_baz_shock",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Electrify",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2919,
+    "id": "battle_moves_rz_extra_jump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Flip Jump",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2920,
+    "id": "battle_moves_rz_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hedgespin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2921,
+    "id": "battle_moves_rz_throw",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Boomerang Throw",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2922,
+    "id": "battle_moves_rz_throw_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "With boomerangs\nAim with up/down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2923,
+    "id": "battle_moves_rz_attack_alt",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Boomerang Recall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2924,
+    "id": "battle_moves_rz_attack_alt_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Without boomerangs",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2925,
+    "id": "battle_moves_rz_kick",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dive Kick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2926,
+    "id": "battle_moves_hat_fancy_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "With fancy hat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2927,
+    "id": "battle_moves_hat_military_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "With military hat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2928,
+    "id": "battle_moves_hat_tea",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Teacup Toss",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2929,
+    "id": "battle_moves_hat_teaDodge",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dodge",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2930,
+    "id": "battle_moves_hat_saucer",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Flying Saucer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2931,
+    "id": "battle_moves_hat_pogo",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cane hop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2932,
+    "id": "battle_moves_hat_pogo_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "With fancy hat\nHold while in air",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2933,
+    "id": "battle_moves_hat_pogoWall",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cane Wall Hop",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2934,
+    "id": "battle_moves_hat_pogoWall_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "During cane hop near wall",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2935,
+    "id": "battle_moves_hat_slash",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Strong Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2936,
+    "id": "battle_moves_hat_slice",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Sweeping Slice",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2937,
+    "id": "battle_moves_hat_slice_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "With Military Hat\nWhile in air",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2938,
+    "id": "battle_moves_hat_javelin",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Javelin lob",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2939,
+    "id": "battle_moves_hat_javelin_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "With Military Hat\naim with Up/Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2940,
+    "id": "battle_moves_hat_changeHat",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Change Hats",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2941,
+    "id": "battle_moves_bolt_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Foil Thrust",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2942,
+    "id": "battle_moves_bolt_attack_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Repeat up to 3",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2943,
+    "id": "battle_moves_bolt_swipe",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Foil Swipe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2944,
+    "id": "battle_moves_bolt_shockOrb",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Flash Trap",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2945,
+    "id": "battle_moves_bolt_shockOrb_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold, then release. aim with Up/Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2946,
+    "id": "battle_moves_bolt_teleport",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Strike Step",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2947,
+    "id": "battle_moves_bolt_teleport_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "hold and aim with Up/Down",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2948,
+    "id": "battle_moves_bolt_shroud",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Phantom Shroud",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2949,
+    "id": "battle_moves_bolt_shroud_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "after Strike Step",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2950,
+    "id": "battle_moves_mona_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cipher Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2951,
+    "id": "battle_moves_mona_burst",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Burst Bomb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2952,
+    "id": "battle_moves_mona_flask",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Conjure potion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2953,
+    "id": "battle_moves_mona_flask_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Repeat up to 3.\naim with left/right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2954,
+    "id": "battle_moves_mona_flaskMid",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Conjure Cluster potion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2955,
+    "id": "battle_moves_mona_flaskMid_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold briefly, then release.\naim with left/right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2956,
+    "id": "battle_moves_mona_flaskRed",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Conjure Hazardous potion",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2957,
+    "id": "battle_moves_mona_flaskRed_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold.\naim with left/right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2958,
+    "id": "battle_moves_drz_attack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2959,
+    "id": "battle_moves_drz_teleport",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Teleport (Dark)",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2960,
+    "id": "battle_moves_drz_teleport_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold, then release.\naim with Up/Down/Left/Right",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2961,
+    "id": "battle_moves_drz_kick",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Dive Kick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2962,
+    "id": "battle_moves_drz_rise",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Darkness Rising",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2963,
+    "id": "battle_moves_drz_rise_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While on ground after dive kick",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2964,
+    "id": "battle_moves_drz_throw",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Boomerang Throw",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2965,
+    "id": "battle_moves_drz_spike",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Boomerang Spike",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2966,
+    "id": "battle_moves_drz_spike_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While on ground",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2967,
+    "id": "battle_moves_drz_pulse",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Dark Boomerang Pulse",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2968,
+    "id": "battle_moves_drz_pulse_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While boomerang is embedded",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2969,
+    "id": "battle_moves_lis_run",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "samurai sprint",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2970,
+    "id": "battle_moves_lis_run_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold while on ground",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2971,
+    "id": "battle_moves_lis_slash",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Sword Slash",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2972,
+    "id": "battle_moves_lis_slash_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While on ground",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2973,
+    "id": "battle_moves_lis_claw",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Claw Spin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2974,
+    "id": "battle_moves_lis_arrow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Arrow Shot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2975,
+    "id": "battle_moves_lis_leapForward",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Leap Forward",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2976,
+    "id": "battle_moves_lis_leapForward_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Hold, then release while holding forward",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2977,
+    "id": "battle_moves_lis_leapBack",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Leap Backward",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2978,
+    "id": "battle_moves_lis_leapArrow",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Leap Shot",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2979,
+    "id": "battle_moves_lis_leaping_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While leaping",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2980,
+    "id": "battle_moves_lis_blob",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Blob form",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2981,
+    "id": "battle_moves_lis_blobRise",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Blob Rise",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2982,
+    "id": "battle_moves_lis_blobRise_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While in air or on ground",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2983,
+    "id": "battle_moves_lis_blobDive",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Blob Dive",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2984,
+    "id": "battle_moves_lis_blobDive_description",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "While in air or on ceiling",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2985,
+    "id": "battle_practice_playerCharacter",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Player",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2986,
+    "id": "battle_practice_health",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Health",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2987,
+    "id": "battle_practice_health_infinite",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Infinite",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2988,
+    "id": "battle_practice_health_normal",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Normal",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2989,
+    "id": "battle_practice_enemyCharacter",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Enemy",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2990,
+    "id": "battle_practice_enemyControl",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Enemy Control",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2991,
+    "id": "battle_practice_enemyState",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Enemy AI State",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2992,
+    "id": "battle_practice_enemyParry",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Enemy Parry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2993,
+    "id": "battle_practice_enemyState_idle",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Idle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2994,
+    "id": "battle_practice_enemyState_jump",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Jumping",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2995,
+    "id": "battle_practice_enemyState_moving",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Moving",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2996,
+    "id": "battle_practice_enemyState_attacking",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Everything",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2997,
+    "id": "battle_practice_enemyParry_Default",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Default",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2998,
+    "id": "battle_practice_enemyParry_Always",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Always",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2999,
+    "id": "battle_practice_enemyParry_Never",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Never",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3000,
+    "id": "battle_practice_enemyControl_AI",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "AI",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3001,
+    "id": "battle_practice_enemyControl_Player2",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Player 2",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3002,
+    "id": "battle_practice_enemyDifficulty",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Enemy AI Level",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3003,
+    "id": "battle_practice_items",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Spawn Item",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3004,
+    "id": "battle_practice_options_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Practice Options-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3005,
+    "id": "battle_exit_option",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Exit",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3006,
+    "id": "battle_exit_title",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "-Exit-",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3007,
+    "id": "battle_exit_stageSelect",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Exit to Stage Select",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3008,
+    "id": "battle_exit_characterSelect",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Exit to Character Select",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3009,
+    "id": "battle_exit_titleScreen",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Exit to Title Screen",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3010,
+    "id": "battle_arcade_characterUnclear",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Uncleared!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3011,
+    "id": "battle_arcade_characterClear",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Cleared!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3012,
+    "id": "battle_arcade_difficulty",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Difficulty",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3013,
+    "id": "battle_option_stagemusic",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "BGM Type",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3014,
+    "id": "battle_option_music_stage",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Stage",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3015,
+    "id": "battle_option_music_theme",
+    "category": "battle",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 1416
+    },
+    "eng": "Theme Shuffle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3062,
+    "id": "battle_storybook_intro_sk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!ShoK] heard a loud shatter,\nand awoke in ...a colosseum?\nsurely [ShoK]he was at [ShoK]his camp, dreaming.",
+    "tags_signature": [
+      "[!ShoK]",
+      "[ShoK]",
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3063,
+    "id": "battle_storybook_intro_sk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "as [ShoK]he surveyed the grounds, [ShoK]he spied bright flashes. without hesitation,\n[ShoK]he readied [ShoK]his shovel blade for battle!",
+    "tags_signature": [
+      "[ShoK]",
+      "[ShoK]",
+      "[ShoK]",
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3064,
+    "id": "battle_storybook_outro_sk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!ShoK] found [ShoK]himself back\nat [ShoK]his campsite. [ShoK]he had broken\nthe <f cn=tof>mirror of fate's</f> spell.",
+    "tags_signature": [
+      "[!ShoK]",
+      "[ShoK]",
+      "[ShoK]",
+      "[ShoK]",
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3065,
+    "id": "battle_storybook_outro_sk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "but most importantly.. [ShoK]he'd seen\n[!ShK]. she had spoken to [ShoK]him, but as [ShoK]he'd feared,\nshe was nowhere to be found.",
+    "tags_signature": [
+      "[ShoK]",
+      "[!ShK]",
+      "[ShoK]",
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3066,
+    "id": "battle_storybook_outro_sk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "vowing to find her again,\n[ShoK]he picked up [ShoK]his shovel blade.\nafter all this, hope was not lost.",
+    "tags_signature": [
+      "[ShoK]",
+      "[ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3067,
+    "id": "battle_storybook_intro_shk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!ShK] was suddenly standing\nin a colosseum. was this finally a chance to escape her imprisonment?",
+    "tags_signature": [
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3068,
+    "id": "battle_storybook_intro_shk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "underfoot, An ambush! her questions multiplied, but It became clear that her only escape would be through battle.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3069,
+    "id": "battle_storybook_outro_shk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the mirror had been shattered!\nbut [!ShK] suddenly found herself\nin familiar, murky darkness. ",
+    "tags_signature": [
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3070,
+    "id": "battle_storybook_outro_shk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "she looked with dread through\nthe eyes of [!E].\nshe was trapped again!",
+    "tags_signature": [
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3071,
+    "id": "battle_storybook_outro_shk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!ShK] grit her teeth.\n[!ShoK] wouldn't give up,\nand neither would she.\nshe vowed to fight to the bitter end!",
+    "tags_signature": [
+      "[!ShK]",
+      "[!ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3072,
+    "id": "battle_storybook_intro_plk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "\"whoa, hee hee, did i just feel\nlocalized time distortion?\nsomething big must've happened.\"\n[!PlK] looked around giddily.",
+    "tags_signature": [
+      "[!PlK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3073,
+    "id": "battle_storybook_intro_plk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "He noticed two targets\nlined up on an outcropping,\nand silently opened his bomb satchel,\ngrinning beneath his mask.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3074,
+    "id": "battle_storybook_outro_plk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=mona>Mona</f> diverted the dynamo's energy\nas [!PlK] ignited the reactor.\n\"yes, it's working! hee hee hee!\"",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>",
+      "[!PlK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3075,
+    "id": "battle_storybook_outro_plk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "after the mirror incident, their Essence research had taken off, and their teamwork led to daily breakthroughs.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3076,
+    "id": "battle_storybook_outro_plk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "together, [!PlK] and <f cn=mona>Mona</f> could accomplish anything. maybe one day, \nhe'd have the courage\nto tell her how he felt.",
+    "tags_signature": [
+      "[!PlK]",
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3077,
+    "id": "battle_storybook_intro_spk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!SpK] jumped up and froze in his tracks. the magic mirror had summoned him involuntarily!\nhad [!E] found him out?",
+    "tags_signature": [
+      "[!SpK]",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3078,
+    "id": "battle_storybook_intro_spk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "his rage seethed as two adversaries\ncaught his eye. none would impede his rampage toward [!ShK]!",
+    "tags_signature": [
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3079,
+    "id": "battle_storybook_outro_spk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!SpK] was again at the tower.\nhis patience wore thin, but\nno time seemed to have passed.\nhe readied his scythe.",
+    "tags_signature": [
+      "[!SpK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3080,
+    "id": "battle_storybook_outro_spk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=blue>Phantom Striker's</f> words echoed.\nthat fool had no idea.\nof course he didn't... did he?\n...",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3081,
+    "id": "battle_storybook_outro_spk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "snarling, he hurried toward \n[!E]. toward [!ShK].\nit was time they all\nconfronted their fate.",
+    "tags_signature": [
+      "[!E]",
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3082,
+    "id": "battle_storybook_intro_kk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!KK] was no longer on his throne!\nwas someone trying to usurp him?\n\"whose treachery is this!\nReveal yourself at once!\" ",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3083,
+    "id": "battle_storybook_intro_kk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "ever since he'd taken pridemoor keep, the world was trying to rob him blind!\nbut [!KK] wasn't about\nto simply let that happen...",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3084,
+    "id": "battle_storybook_outro_kk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!KK] snapped to attention.\nhe must've been snoozing on his throne.\nwhew! things were as they should be!",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3085,
+    "id": "battle_storybook_outro_kk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "\"what horrific dreams! mirrors,\nghostly miscreants.. i must stop\neating those double-helpings of turkey!\"\nhe glanced around at all the leftovers.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3086,
+    "id": "battle_storybook_outro_kk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "another gala unattended.\nhad no one received their invitations?\n[!KK] resolved\nto discipline his mail carriers.",
+    "tags_signature": [
+      "[!KK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3087,
+    "id": "battle_storybook_intro_bk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!BK] barely noticed he'd awakened in a battle arena.\nhis only thoughts were of\nhis fallen friend, <f cn=bk>terrorpin</f>.",
+    "tags_signature": [
+      "[!BK]",
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3088,
+    "id": "battle_storybook_intro_bk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "his sorrow turned to shock\nas intruders approached!\nhe brandished his shovel blade at whomever was lurking nearby...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3089,
+    "id": "battle_storybook_outro_bk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!BK] tromped moodily through\nthe plains. justice would prevail,\nin the end. at least he'd escaped\nthe <f cn=tof>mirror of fate</f>.",
+    "tags_signature": [
+      "[!BK]",
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3090,
+    "id": "battle_storybook_outro_bk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "but his friend [!PoK]...\nhe was lost to [!E].\ncould no one see what she truly was?",
+    "tags_signature": [
+      "[!PoK]",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3091,
+    "id": "battle_storybook_outro_bk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "he resolved to protect [!ShK].\nhe'd make a plan and save everyone!\nhe just needed a little more time...",
+    "tags_signature": [
+      "[!ShK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3092,
+    "id": "battle_storybook_intro_prk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!PrK] staggered as he awoke. \"oh... where am i? my head is spinning!\"\nhis precious flying machine\nwas nowhere to be found.",
+    "tags_signature": [
+      "[!PrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3093,
+    "id": "battle_storybook_intro_prk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "he'd no memory how he'd gotten here.\nmust have been a wild night!\nand it looked to get even wilder!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3094,
+    "id": "battle_storybook_outro_prk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!PrK] stood by \nand awaited his test flight.\n A highly experimental frame,\nbut [!TiK] triple-checked it.",
+    "tags_signature": [
+      "[!PrK]",
+      "[!TiK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3095,
+    "id": "battle_storybook_outro_prk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "as he fired up the engines,\n[!PrK] realized\nhaving solid plans wasn't a bad idea...\nbut still, no reward is without risk.",
+    "tags_signature": [
+      "[!PrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3096,
+    "id": "battle_storybook_outro_prk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!PrK] smirked toward the skies. The <f cn=onq>Order of No Quarter</f> was surely headed onward and upward!",
+    "tags_signature": [
+      "[!PrK]",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3097,
+    "id": "battle_storybook_intro_mk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!MK] paused for a moment,\nbrushing off the dirt.\nhad he tunneled in the wrong direction?",
+    "tags_signature": [
+      "[!MK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3098,
+    "id": "battle_storybook_intro_mk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "either way, the ruins around him\nglinted with opportunity!\n[!MK] stretched his claws.\ntime to get to work!",
+    "tags_signature": [
+      "[!MK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3099,
+    "id": "battle_storybook_outro_mk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!MK] was happily back at work.\ndespite feeling a bit soaked, he'd settled accounts with [!TrK].",
+    "tags_signature": [
+      "[!MK]",
+      "[!TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3100,
+    "id": "battle_storybook_outro_mk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!MK] would remain on land,\nand [!TrK] would stay\nsubmerged beneath the waves.",
+    "tags_signature": [
+      "[!MK]",
+      "[!TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3101,
+    "id": "battle_storybook_outro_mk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "each fiend laid claim to a great bounty.\nit made sense to leave one another\nalone... at least for now.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3102,
+    "id": "battle_storybook_intro_trk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!TrK] awoke in a shallow pool, his head pounding. had he been marooned here in a mutiny? had the ship capsized?",
+    "tags_signature": [
+      "[!TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3103,
+    "id": "battle_storybook_intro_trk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "it seemed he'd find no safe harbor here.\n[!TrK] anchored himself\nin a battle stance.",
+    "tags_signature": [
+      "[!TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3104,
+    "id": "battle_storybook_outro_trk_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the iron whale cut a jagged wake\nthrough the swells. [!TrK] \nwould stay here only as long\nas needed to collect his bounty.",
+    "tags_signature": [
+      "[!TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3105,
+    "id": "battle_storybook_outro_trk_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "to his surprise, the sky pirate\nhonored their bargain in full.\n[!PrK] had proven more valuable than he thought.",
+    "tags_signature": [
+      "[!PrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3106,
+    "id": "battle_storybook_outro_trk_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "still, no one was to be trusted. [!TrK] sunk beneath the waves. he wouldn't rest until he'd counted every last coin.",
+    "tags_signature": [
+      "[!TrK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3107,
+    "id": "battle_storybook_intro_pok_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the shovel-wielding warrior\nwas no longer ankle deep in snow.\nbut if [!PoK] were surprised,\nhis face bore no indication.",
+    "tags_signature": [
+      "[!PoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3108,
+    "id": "battle_storybook_intro_pok_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=en>The Enchantress'</f> powers were\ngreat indeed. [!PoK] simply readied himself for whatever\ntest was before him.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>",
+      "[!PoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3109,
+    "id": "battle_storybook_outro_pok_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!PoK] knew he had to train\nharder than ever, and lost no time getting started.",
+    "tags_signature": [
+      "[!PoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3110,
+    "id": "battle_storybook_outro_pok_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "like the <f cn=pok>spinwulves</f> at his side,\nhe respected his role,\nno matter how demanding it was.",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3111,
+    "id": "battle_storybook_outro_pok_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "he'd run into [!ShoK] again,\nand next time he'd make him join.\nif not, it would be their final battle.",
+    "tags_signature": [
+      "[!ShoK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3112,
+    "id": "battle_storybook_intro_tik_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!TiK] awoke. had he passed out on his blueprints again?\nworking overtime for [!E]\nwas taking its toll.",
+    "tags_signature": [
+      "[!TiK]",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3113,
+    "id": "battle_storybook_intro_tik_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "wait, where was he? and who were these people? [!TiK] began to panic. something was very wrong!",
+    "tags_signature": [
+      "[!TiK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3114,
+    "id": "battle_storybook_outro_tik_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!TiK] adjusted his invention.\nexcellent! the magma furnace was operating within its safety parameters.",
+    "tags_signature": [
+      "[!TiK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3115,
+    "id": "battle_storybook_outro_tik_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "though he and [!MK]\nwere like oil and water,\n<f cn=onq>The Order's</f> plans were solid\nand depended on cooperation.",
+    "tags_signature": [
+      "[!MK]",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3116,
+    "id": "battle_storybook_outro_tik_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "Once again, [!TiK] dismissed his reservations, hoping that <f cn=onq>The Order</f> wouldn't be a force for evil.",
+    "tags_signature": [
+      "[!TiK]",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3117,
+    "id": "battle_storybook_intro_e_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "[!E] awoke, and furrowed\nher brow. her minions had tampered\nwith her mirror. she had a suitable punishment in mind already.",
+    "tags_signature": [
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3118,
+    "id": "battle_storybook_intro_e_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "unfortunately, that would have to wait. she'd first shatter this magic prison\nby cutting down everything in her way.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3119,
+    "id": "battle_storybook_outro_e_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the mirror had been dealt with.\n<f cn=onq>The Order</f> was finally assembled.\neverything was going according to plan.",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3120,
+    "id": "battle_storybook_outro_e_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "yet, as [!E]\nlooked out over her vast empire,\nit was still not enough.",
+    "tags_signature": [
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3121,
+    "id": "battle_storybook_outro_e_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "she felt a strange\nconflict from within...\nbut no matter. she wouldn't rest\nuntil the [!BK] joined her ranks. ",
+    "tags_signature": [
+      "[!BK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3122,
+    "id": "battle_storybook_intro_zubaz_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "The <f cn=tik>Baz</f> stared blankly at the landscape.\n he swore he wasn't here a minute ago.\nIt felt like a wizard was\npoking him in the brain!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3123,
+    "id": "battle_storybook_intro_zubaz_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "It had to be a setup.\n<f cn=tik>Baz</f> cracked his knuckles.\nhe knew a rumble when he saw one.",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3124,
+    "id": "battle_storybook_outro_zubaz_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "\"sweepin' is tougher than it looks!\"\n<f cn=tik>Baz</f> mopped the sweat from his brow.\n<f cn=yellow>Mr. Hat</f> had not forgotten the debt,\nbut at least now it was finally repaid.",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>",
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3125,
+    "id": "battle_storybook_outro_zubaz_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the fancy shop sparkled and gleamed.\n<f cn=tik>Baz</f> high-fived his cleanup crew.\nit was nice to be a part of something!",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3126,
+    "id": "battle_storybook_outro_zubaz_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "\"good time to be a free agent,\" <f cn=tik>Baz</f> mused. he had no need for <f cn=onq>The Order</f>!\nwhoever needed him...\nthat would be his team.",
+    "tags_signature": [
+      "<f cn=tik>",
+      "</f>",
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3127,
+    "id": "battle_storybook_intro_reize_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=red>Reize's</f> hair stood on end.\nsomething bad was happening.\n\"ok, <f cn=red>Reize</f>, just calm down and think!\"",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3128,
+    "id": "battle_storybook_intro_reize_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "he vaguely recalled a sensation\nof fighting in a body that wasn't his. this thought was cut short, though, as hostile forces set upon him!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3129,
+    "id": "battle_storybook_outro_reize_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=red>Reize</f> had broken the mirror.\nhe'd done it! was he free?\nand where was the <f cn=tik>Baz</f>?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=tik>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3130,
+    "id": "battle_storybook_outro_reize_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "his delight turned to horror as darkness surrounded him. oh no, not again! <f cn=red>Reize's</f> thoughts turned to\nhis friends and family.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3131,
+    "id": "battle_storybook_outro_reize_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "in that moment, <f cn=red>Reize</f> cried out for someone, anyone, to save him! but he was trapped again within an evil shell.\n<f cn=purple>Dark Reize</f> had returned.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3132,
+    "id": "battle_storybook_intro_hat_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=yellow>Mr. Hat</f> planned his acquisition\nof new stock with a gleam in his eye.\nit was a fine day, indeed, and nothing too out of the ordinary!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3133,
+    "id": "battle_storybook_intro_hat_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the world around him was brimming with hats, just waiting to be discovered. moreover, Were those two potential customers in the distance?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3134,
+    "id": "battle_storybook_outro_hat_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "all was quiet, and the fancy shop was well stocked. but could <f cn=yellow>Mr. Hat's</f> collection ever be truly complete?",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3135,
+    "id": "battle_storybook_outro_hat_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=kk>Goldarmor</f> may have gotten away, but the haberdasher had won his prize.\nwith glee, he donned his new helmet.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3136,
+    "id": "battle_storybook_outro_hat_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "parry! riposte! <f cn=yellow>Mr. Hat</f> was enthralled!\neach hat told a different story,\ncontained a different power.\nhe simply had to find more!",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3137,
+    "id": "battle_storybook_intro_bolt_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=blue>Phantom Striker</f> felt a chill\nrun up his spine. After his defeat\nat the lich yard, he wasn't eager\nto attract attention.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3138,
+    "id": "battle_storybook_intro_bolt_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "but it found him anyway.\nhe surveyed the ambush ahead.\n<f cn=blue>Phantom Striker</f> raised his foil,\nsensing evil magic.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3139,
+    "id": "battle_storybook_outro_bolt_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=blue>Phantom Striker</f> paced, clenching his fists. he simply wasn't strong enough.\nthe costs of his failures were heavy, and he was far past his prime.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3140,
+    "id": "battle_storybook_outro_bolt_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "but the time for reflection\nwas over. defeating <f cn=en>The source</f>\nof this darkness would require\na champion greater than he.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3141,
+    "id": "battle_storybook_outro_bolt_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=blue>Phantom Striker</f> knew he'd have to\nfind and test an uncorrupted warrior.\nit was his final hope.",
+    "tags_signature": [
+      "<f cn=blue>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3142,
+    "id": "battle_storybook_intro_mona_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "had <f cn=mona>Mona</f> dozed off during her day job? she'd awakened in some kind of unfamiliar battlefield.",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3143,
+    "id": "battle_storybook_intro_mona_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "\"ugh! is this someone's idea\nof a magical prank?\"\n<f cn=mona>Mona</f> squinted toward the hills.\n\"welp, time for some field research!\" ",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3144,
+    "id": "battle_storybook_outro_mona_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "\"200 points.. Good job, i guess.\"\n<f cn=mona>Mona</f> struggled to contain her boredom.\nluckily, her shift was about to end.",
+    "tags_signature": [
+      "<f cn=mona>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3145,
+    "id": "battle_storybook_outro_mona_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "since returning from that weird mirror, she'd been counting the hours until she could finally test her hypothesis.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3146,
+    "id": "battle_storybook_outro_mona_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "her curiosity had led her to acquire\na pure sample of dark liquid energy.\nit was only a matter of time until\nher next big breakthrough!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3147,
+    "id": "battle_storybook_intro_darkreize_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "a dark wave pulsed through <f cn=purple>Reize</f> as he regained conciousness. had that foolish puppet [!SpK] warped him here!?",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>",
+      "[!SpK]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3148,
+    "id": "battle_storybook_intro_darkreize_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "he felt <f cn=e>the enchantress'</f> magic nearby.\nthis would be his chance to please her! <f cn=purple>Reize</f> drew his energy boomerang,\ngleeful at the prospect of havoc. ",
+    "tags_signature": [
+      "<f cn=e>",
+      "</f>",
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3149,
+    "id": "battle_storybook_outro_darkreize_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=purple>Reize</f> sparked the rails as he hurtled through the void. he'd won easily! a hideous grin crept across his face.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3150,
+    "id": "battle_storybook_outro_darkreize_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "with his good self gone, he was finally free to drink deep of the darkness.\n<f cn=en>his queen</f> would surely be proud.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3151,
+    "id": "battle_storybook_outro_darkreize_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "suddenly, <f cn=purple>Reize</f> sensed\n[!E] calling for his aid.\nthis would finally be his chance\nto cement his position at her side.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3152,
+    "id": "battle_storybook_intro_goldarmor_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "one foot in front of the other, <f cn=kk>Goldarmor</f> marched. but... \nhad the cobbles of pridemoor\nvanished beneath him?",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3153,
+    "id": "battle_storybook_intro_goldarmor_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=kk>Goldarmor</f> gazed around and, admiring the large arena, remembered his training.\nhe raised his shield,\nspying threats on the horizon.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3154,
+    "id": "battle_storybook_outro_goldarmor_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=kk>Goldarmor</f> dreamed of his triumph,\neven as <f cn=kk>King Knight's</f> boots\nechoed through the halls. ",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>",
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3155,
+    "id": "battle_storybook_outro_goldarmor_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "suddenly, he awoke with a start, as the gauntlet of his squadmate bopped him.\noh.. it was only a dream after all.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3156,
+    "id": "battle_storybook_outro_goldarmor_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "<f cn=kk>Goldarmor</f> sighed, realizing he'd never\nrise up to challenge his king.\nit wasn't his place...\nand he had pledged an oath to the crown.",
+    "tags_signature": [
+      "<f cn=kk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3157,
+    "id": "battle_storybook_intro_liquid_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "The <f cn=purple>Liquid Samurai</f> rose,\nawash in the mirror's magic.\n it was in a strange new place,\nwithout its brethren, or its queen.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3158,
+    "id": "battle_storybook_intro_liquid_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "without its eternal master,\nit was lost and disoriented.\nthe queen had to be found, and none would stand in its way.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3159,
+    "id": "battle_storybook_outro_liquid_1",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the <f cn=purple>Liquid Samurai</f> had freed itself\nfrom the mirror. [!E] would arrive soon, and all would be known.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>",
+      "[!E]"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 3160,
+    "id": "battle_storybook_outro_liquid_2",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "by delivering this information,\nit would ensure the alchemists' rebellion would be short-lived.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 3161,
+    "id": "battle_storybook_outro_liquid_3",
+    "category": "battle_storybook",
+    "width_budget": {
+      "eng_p95_px": 792,
+      "eng_max_px": 1096
+    },
+    "eng": "the <f cn=purple>Liquid Samurai</f> rejoined\nits brethren, ready always\nto serve its queen.",
+    "tags_signature": [
+      "<f cn=purple>",
+      "</f>"
+    ],
+    "ukr": ""
+  }
+]

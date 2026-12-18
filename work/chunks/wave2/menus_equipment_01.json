@@ -1,0 +1,2737 @@
+[
+  {
+    "index": 329,
+    "id": "armor_normal_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Stalwart Plate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 330,
+    "id": "armor_normal_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Your original armor. Simple, but sturdy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 331,
+    "id": "armor_mage_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Conjurer's Coat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 332,
+    "id": "armor_mage_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Sacrifice some protection for a higher magic limit, and harvest magic from defeated foes!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 333,
+    "id": "armor_bounder_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Dynamo Mail",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 334,
+    "id": "armor_bounder_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Perform two consecutive Shovel drops to unleash a powerful Charge Slash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 335,
+    "id": "armor_heavy_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Mail of Momentum",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 336,
+    "id": "armor_heavy_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Heavily plated. Keep your footing when struck by enemies, but stopping may be a problem!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 337,
+    "id": "armor_ornate_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Ornate Plate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 338,
+    "id": "armor_ornate_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Flashy! Acrobatic! Useless!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 339,
+    "id": "armor_retrieval_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Final Guard",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 340,
+    "id": "armor_retrieval_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Drop half as much gold when you fall in battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 341,
+    "id": "armor_toad_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Toad Gear",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 342,
+    "id": "armor_toad_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Brawl and use smash hits! Double tap <b action=left> or <b action=right> to run!",
+    "tags_signature": [
+      "<b action=left>",
+      "<b action=right>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 343,
+    "id": "armor_chaos_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Armor of Chaos",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 344,
+    "id": "armor_chaos_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "A Plate of Fiery Fury. Collect orbs to fuel your rage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 367,
+    "id": "relic_wand_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Flare Wand",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 368,
+    "id": "relic_wand_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "conjure fiery blasts!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 369,
+    "id": "relic_wand_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "It's a wand that shoots fireballs! Watch your magic meter!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 370,
+    "id": "relic_propeller_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Propeller Dagger",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 371,
+    "id": "relic_propeller_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Soar through the sky blade first!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 372,
+    "id": "relic_propeller_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Soar through the sky blade first! Now you can reach all sorts of places!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 373,
+    "id": "relic_knuckles_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Dust Knuckles",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 374,
+    "id": "relic_knuckles_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Dash through dirt and foes alike!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 375,
+    "id": "relic_knuckles_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Dash through dirt and foes alike! Propels with each punch!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 376,
+    "id": "relic_fishing_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Fishing Rod",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 377,
+    "id": "relic_fishing_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Cast into a pit, and wait for a bite!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 378,
+    "id": "relic_fishing_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Cast into a pit, and wait for a bite!! Keep an eye out for sparkly fishing spots!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 379,
+    "id": "relic_coin_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Alchemy Coin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 380,
+    "id": "relic_coin_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Toss a coin for a chance at riches.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 381,
+    "id": "relic_coin_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Toss a coin for a chance at riches. If you're lucky, you can win big!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 382,
+    "id": "relic_gear_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Mobile Gear",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 383,
+    "id": "relic_gear_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Ride over hazards and reach higher places!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 384,
+    "id": "relic_gear_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Ride over hazards and reach higher places! Hop on and hold on!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 385,
+    "id": "relic_phase_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Phase Locket",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 386,
+    "id": "relic_phase_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Escape from all harm... briefly.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 387,
+    "id": "relic_phase_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Escape from all harm... briefly. You can even walk on spikes!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 388,
+    "id": "relic_ball_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Chaos Sphere",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 389,
+    "id": "relic_ball_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "An orb of boundless combat potential.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 390,
+    "id": "relic_ball_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "An orb of boundless combat potential. Give it a good throw!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 391,
+    "id": "relic_horn_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "War Horn",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 392,
+    "id": "relic_horn_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Clear space around you with a powerful blow!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 393,
+    "id": "relic_horn_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Clear space around you with a powerful blow! A costly cacophony!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 394,
+    "id": "relic_anchor_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Throwing Anchor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 395,
+    "id": "relic_anchor_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "An unstoppable arc of destruction.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 396,
+    "id": "relic_anchor_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "An unstoppable arc of destruction. Crush foes above and below!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 397,
+    "id": "relic_chalice_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Troupple Chalice",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 398,
+    "id": "relic_chalice_empty_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "A vessel for storing mythical Ichor.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 399,
+    "id": "relic_chalice_empty_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "A vessel for storing mythical Ichor. But where to find it?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1379,
+    "id": "alchemy_caseBounce_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BOUNCE CASING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1380,
+    "id": "alchemy_caseBounce_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Bounces along the ground before exploding.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1381,
+    "id": "alchemy_caseFloat_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "FLOAT CASING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1382,
+    "id": "alchemy_caseFloat_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Floats up and away when thrown.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1383,
+    "id": "alchemy_caseLob_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "LOB CASING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1384,
+    "id": "alchemy_caseLob_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "arcs into the air before it comes crashing down.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1385,
+    "id": "alchemy_caseOrbit_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "ORBIT CASING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1386,
+    "id": "alchemy_caseOrbit_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "spins around you and even pierces through walls!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1387,
+    "id": "alchemy_caseDrop_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "DROP CASING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1388,
+    "id": "alchemy_caseDrop_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Drops bounding bombs at your feet.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1389,
+    "id": "alchemy_caseWire_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "WHIRL CASING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1390,
+    "id": "alchemy_caseWire_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Boomerangs back and forth!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1391,
+    "id": "alchemy_fuseImpact_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "IMPACT FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1392,
+    "id": "alchemy_fuseImpact_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Explodes on contact.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1393,
+    "id": "alchemy_fuseLong_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "LONG FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1394,
+    "id": "alchemy_fuseLong_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Blows up a long time after throwing.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1395,
+    "id": "alchemy_fuseQuick_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "QUICK FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1396,
+    "id": "alchemy_fuseQuick_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Blows up almost immediately when thrown.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1397,
+    "id": "alchemy_fuseRemote_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "REMOTE FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1398,
+    "id": "alchemy_fuseRemote_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Set bombs and then detonate!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1399,
+    "id": "alchemy_fuseStandard_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "STANDARD FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1400,
+    "id": "alchemy_fuseStandard_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Blows up after a few moments.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1401,
+    "id": "alchemy_fuseSticky_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "SENTRY FUSE",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1402,
+    "id": "alchemy_fuseSticky_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Hovers in place before seeking out targets.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1403,
+    "id": "alchemy_powderBlack_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BLACK POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1404,
+    "id": "alchemy_powderBlack_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "causes a powerful explosion.\n<f cn=red>3 bomb max</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1405,
+    "id": "alchemy_powderBlack_desc_sh",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "causes a powerful explosion.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1406,
+    "id": "alchemy_powderCascade_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "CASCADE POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1407,
+    "id": "alchemy_powderCascade_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Produces waves of fire in both directions.\n<f cn=red>1 bomb max</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1408,
+    "id": "alchemy_powderCascade_desc_sh",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Produces waves of fire in both directions.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1409,
+    "id": "alchemy_powderCluster_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "CLUSTER POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1410,
+    "id": "alchemy_powderCluster_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Rapidly forms several explosions.\n<f cn=red>1 bomb max</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1411,
+    "id": "alchemy_powderCluster_desc_sh",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Rapidly forms several explosions.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1412,
+    "id": "alchemy_powderComponent_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "COMPONENT POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1413,
+    "id": "alchemy_powderComponent_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Keep throwing in bombs to make a bigger boom!\n<f cn=red>3 bomb max</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1414,
+    "id": "alchemy_powderComponent_desc_sh",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Keep throwing in bombs to make a bigger boom!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1415,
+    "id": "alchemy_powderSparkler_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "SPARKLER POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1416,
+    "id": "alchemy_powderSparkler_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Pulses damaging sparks, but the case is harmless.\n<f cn=red>2 bomb max</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1417,
+    "id": "alchemy_powderSparkler_desc_sh",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Pulses damaging sparks, but the case is harmless.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1418,
+    "id": "alchemy_powderTracer_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "TRACER POWDER",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1419,
+    "id": "alchemy_powderTracer_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Produces wall-climbing flames.\n<f cn=red>2 bomb max</f>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1420,
+    "id": "alchemy_powderTracer_desc_sh",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Produces wall-climbing flames.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1421,
+    "id": "alchemy_detonateStandard_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BASIC BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1422,
+    "id": "alchemy_detonateStandard_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Explode all around you and launch through the air!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1423,
+    "id": "alchemy_detonateAttack_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "SPIN BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1424,
+    "id": "alchemy_detonateAttack_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Cannonball through enemies and cut them all down!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1425,
+    "id": "alchemy_detonateSparkler_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "FROST BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1426,
+    "id": "alchemy_detonateSparkler_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Launch through the air while dropping ice shards below.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1427,
+    "id": "alchemy_detonateFloat_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "FLOAT BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1428,
+    "id": "alchemy_detonateFloat_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Float slowly to the ground. Press <b action=down></b> to fall again. ",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1429,
+    "id": "alchemy_detonateCloud_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BULLET BURST",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1430,
+    "id": "alchemy_detonateCloud_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "fires a blast in front of you when launching.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1431,
+    "id": "alchemy_relicBigBomb_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BIG BOOM",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1432,
+    "id": "alchemy_relicBigBomb_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "A potent explosion with a far-reaching radius.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1433,
+    "id": "alchemy_relicSmokeBomb_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "SMOKE BOMB",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1434,
+    "id": "alchemy_relicSmokeBomb_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "stand in the cloud to become invulnerable, even on spikes!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1435,
+    "id": "alchemy_relicFishBomb_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BAIT BOMB",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1436,
+    "id": "alchemy_relicFishBomb_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Toss into a sparkling pit and see what flies up!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1437,
+    "id": "alchemy_relicVat_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "VAT",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1438,
+    "id": "alchemy_relicVat_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "An explosive platform that you can even create when airborne!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1439,
+    "id": "alchemy_relicShine_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "FLEET FLASK",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1440,
+    "id": "alchemy_relicShine_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "explode into a frenzied dash!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1441,
+    "id": "alchemy_relicBerserker_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "BERSERKER'S BREW",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1442,
+    "id": "alchemy_relicBerserker_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Damage enemies on contact without getting knocked back!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1443,
+    "id": "alchemy_relicLeech_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "LEECH LIQUID",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1444,
+    "id": "alchemy_relicLeech_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Replenish your energy by damaging enemies.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1445,
+    "id": "alchemy_relicSurgingStaff_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "STAFF OF SURGING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1446,
+    "id": "alchemy_relicSurgingStaff_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Rise into the air with a surging attack!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1447,
+    "id": "alchemy_relicBladedStaff_name",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "STAFF OF STRIKING",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1448,
+    "id": "alchemy_relicBladedStaff_desc",
+    "category": "alchemy",
+    "width_budget": {
+      "eng_p95_px": 440,
+      "eng_max_px": 488
+    },
+    "eng": "Attack in succession with quick staff swipes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1451,
+    "id": "relic_plk_trash_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "A worthless <f cn=yellow>relic</f>! Maybe someone else would want this rubbish.",
+    "tags_signature": [
+      "<f cn=yellow>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1452,
+    "id": "armor_pandemoniumchalice_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Pandemonium Chalice",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1453,
+    "id": "armor_pandemoniumchalice_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "A bizarre chalice. could anyone know more about it?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1454,
+    "id": "armor_pandemonium_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Pandemonium Cloak",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1455,
+    "id": "armor_pandemonium_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "A mercurial, unstable, and ever changing garment.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1456,
+    "id": "armor_plaguenormal_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Chemical Coated Cloak",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1457,
+    "id": "armor_plaguenormal_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Your original armor.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1458,
+    "id": "armor_plague1_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Crystallized Cloak",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1459,
+    "id": "armor_plagueHeavy_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Ward Robe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1460,
+    "id": "armor_plagueOrnate_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Dandy Duds",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1461,
+    "id": "armor_plagueRetrieval_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Treasure Trappings",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1462,
+    "id": "armor_plagueRetrieval_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "magnetizes treasure when you charge! drop half as much gold when you fall in battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1463,
+    "id": "armor_plagueGoo_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Goo Garment",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1464,
+    "id": "armor_plagueGoo_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Bounce off walls when bomb jumping. May be tough to control!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1465,
+    "id": "armor_plagueOrnate_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Flashy armor that increases jubilance by 200%!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2537,
+    "id": "relic_spk_sickle_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Throwing Sickle",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2538,
+    "id": "relic_spk_sickle_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "launch a boomeranging blade.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2539,
+    "id": "relic_spk_sickle_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "passes through obstacles and recovers gold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2540,
+    "id": "relic_spk_wheel_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Spider Scythe",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2541,
+    "id": "relic_spk_wheel_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Throw a scythe which climbs over obstacles.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2542,
+    "id": "relic_spk_wheel_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "increases in size and recovers gold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2543,
+    "id": "relic_spk_claw_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Dread Talon",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2544,
+    "id": "relic_spk_claw_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Unleash a powerful close range strike.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2545,
+    "id": "relic_spk_claw_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Resists interruptions and increases attack range.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2546,
+    "id": "relic_spk_rebound_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Bounding Soul",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2547,
+    "id": "relic_spk_rebound_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Free a lost soul which reflects off of surfaces.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2548,
+    "id": "relic_spk_rebound_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "cuts through enemies and recovers gold.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2549,
+    "id": "relic_spk_mirror_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Shadow Mirror",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2550,
+    "id": "relic_spk_mirror_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Cast a reflection and attack from a distance.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2551,
+    "id": "relic_spk_mirror_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Reflection extends farther and can pick up items.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2552,
+    "id": "relic_spk_healing_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Will Skull",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2553,
+    "id": "relic_spk_healing_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Clutch this skull to regain <f cn=will>will</f>.",
+    "tags_signature": [
+      "<f cn=will>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2554,
+    "id": "relic_spk_healing_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Yields even more <f cn=will>will</f>.",
+    "tags_signature": [
+      "<f cn=will>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2555,
+    "id": "relic_spk_lantern_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Barrier Lantern",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2556,
+    "id": "relic_spk_lantern_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Create a shield which blocks projectiles to charge up.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2557,
+    "id": "relic_spk_lantern_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Becomes more powerful when fully charged.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2558,
+    "id": "relic_spk_feather_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Hover Plume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2559,
+    "id": "relic_spk_feather_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Float for a short time.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2560,
+    "id": "relic_spk_feather_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Grants invincibility while floating.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2561,
+    "id": "relic_spk_blink_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Judgment Rush",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2562,
+    "id": "relic_spk_blink_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Grasp this jewel to rush at the nearest enemy and strike.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2563,
+    "id": "relic_spk_blink_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Grants invincibility and activates rush faster.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2564,
+    "id": "relic_spk_time_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Chronos Coin",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2565,
+    "id": "relic_spk_time_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Slows down everything around you.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2566,
+    "id": "relic_spk_time_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Slows for even longer.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2567,
+    "id": "relic_spk_skeleton_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Skeletal Sentry",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2568,
+    "id": "relic_spk_skeleton_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "summon a skeleton sniper and detonate with <b action=buttonC></b>.",
+    "tags_signature": [
+      "<b action=buttonC>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2569,
+    "id": "relic_spk_skeleton_desc_lvl1_alt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "summon a skeleton sniper and detonate with <b action=up></b> + <b action=buttonB></b>.",
+    "tags_signature": [
+      "<b action=up>",
+      "</b>",
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2570,
+    "id": "relic_spk_skeleton_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Fires even more projectiles and has more health.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2571,
+    "id": "relic_spk_caltrops_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Caltrops",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2572,
+    "id": "relic_spk_caltrops_desc_lvl1",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Scatter spikes in front of unsuspecting foes.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2573,
+    "id": "relic_spk_caltrops_desc_lvl2",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2582,
+    "id": "relic_spk_upgrade_label",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Upgrade:",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2583,
+    "id": "relic_spk_upgrade",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Upgrade: <b menuaction=buttonA></b>",
+    "tags_signature": [
+      "<b menuaction=buttonA>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2589,
+    "id": "armor_spk_normal_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Crimson Cloak",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2590,
+    "id": "armor_spk_normal_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "A tattered garment tinged with remnants of the past.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2591,
+    "id": "armor_spk_striker_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Striker's Shawl",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2592,
+    "id": "armor_spk_striker_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Hold <b action=buttonB></b> to charge, then release a superior scythe swing.",
+    "tags_signature": [
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2593,
+    "id": "armor_spk_rail_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Rail Mail",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2594,
+    "id": "armor_spk_rail_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "An advanced cloak. Hold <b action=down></b> when landing to grind quickly along surfaces and spikes as if they were rails!",
+    "tags_signature": [
+      "<b action=down>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2595,
+    "id": "armor_spk_risk_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Raiment of Risk",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2596,
+    "id": "armor_spk_risk_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Break checkpoints to lower your max will, but boost attacks and regenerate darkness until you fall in battle!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2597,
+    "id": "armor_spk_clemency_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Cloak of Clemency",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2598,
+    "id": "armor_spk_clemency_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Lose will and darkness instead of perishing in pits and spikes! Drop less gold when you fall in battle.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2599,
+    "id": "armor_spk_garish_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Ghostly Garb",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2600,
+    "id": "armor_spk_garish_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Look more imposing and fearsome than ever before... but to no effect.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2601,
+    "id": "armor_spk_donovan_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Donovan Set",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2602,
+    "id": "armor_spk_donovan_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Adopt the visage of your former self.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2691,
+    "id": "relic_duelingglove_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Dueling Glove",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2692,
+    "id": "relic_duelingglove_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Attack in succession with quick slaps.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2693,
+    "id": "relic_bombrat_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "rat bombardier",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2694,
+    "id": "relic_bombrat_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "release a rat with a safety bomb attached.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2695,
+    "id": "relic_bombrat_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "release a rat with a safety bomb attached. while it's running, press again to reverse its direction.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2696,
+    "id": "relic_samuraislash_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "scepter of swiftness",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2697,
+    "id": "relic_samuraislash_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "slash over great distances and even run across water!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2698,
+    "id": "relic_flamesword_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "scorching saber",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2699,
+    "id": "relic_flamesword_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "spin through the air in a vortex of flames.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2700,
+    "id": "relic_trumpets_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "horns of heralding",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2701,
+    "id": "relic_trumpets_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Reclaim gold and shred enemies with confetti.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2702,
+    "id": "relic_topsyturvy_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "gyro Boots",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2703,
+    "id": "relic_topsyturvy_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Become a damaging tornado that climbs walls!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2704,
+    "id": "relic_topsyturvy_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Become a damaging tornado that climbs walls! spin again when your color fades!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2705,
+    "id": "relic_cape_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Turn Coat",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2706,
+    "id": "relic_cape_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Turn damage back onto your enemies.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2707,
+    "id": "relic_dagger_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "propeller blitzsteed",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2708,
+    "id": "relic_dagger_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "send forth a flying lance.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2709,
+    "id": "relic_bubble_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Bubble Frog",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2710,
+    "id": "relic_bubble_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "hide in a bubble and float to safety or secrets.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2711,
+    "id": "relic_bubble_prompt",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "hide in a bubble and float to safety or secrets. you can even shoulder bash out of the bubble!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2712,
+    "id": "relic_hearthammer_name",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Healing Hammer",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2713,
+    "id": "relic_hearthammer_desc",
+    "category": "relic",
+    "width_budget": {
+      "eng_p95_px": 576,
+      "eng_max_px": 800
+    },
+    "eng": "Pound <f cn=red>health hearts</f> out of your enemies.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2723,
+    "id": "armor_kk_normal_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "King's Costume",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2724,
+    "id": "armor_kk_normal_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "A cape fit for a king! stitched lovingly by your mother.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2725,
+    "id": "armor_kk_run_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "lightweight plate",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2726,
+    "id": "armor_kk_run_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Hold <b action=buttonB></b> while moving to run like the wind!",
+    "tags_signature": [
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2727,
+    "id": "armor_kk_magic_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Vestments of Vigor",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2728,
+    "id": "armor_kk_magic_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "damage enemies to release vigor, allowing for more heirloom usage!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2729,
+    "id": "armor_kk_magic_desc_ngplus",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Reduces gold cost of heirlooms.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2730,
+    "id": "armor_kk_charge_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "battery Brigandine",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2731,
+    "id": "armor_kk_charge_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "hold <b action=buttonB></b> to charge, then release to bash in any direction- even up and down!",
+    "tags_signature": [
+      "<b action=buttonB>",
+      "</b>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 2732,
+    "id": "armor_kk_coward_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "rodent regalia",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2733,
+    "id": "armor_kk_coward_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "rats to the rescue! survive pits and spikes, at the cost of some health. drop less gold on death, too!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2734,
+    "id": "armor_kk_fancy_name",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "Resplendent Cape",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 2735,
+    "id": "armor_kk_fancy_desc",
+    "category": "armor",
+    "width_budget": {
+      "eng_p95_px": 824,
+      "eng_max_px": 872
+    },
+    "eng": "display your decadence! useful only to impress.",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]

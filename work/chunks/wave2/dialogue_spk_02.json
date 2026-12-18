@@ -1,0 +1,3073 @@
+[
+  {
+    "index": 1479,
+    "id": "SPK_NPC_danceDone_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_dancer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_danceDone_02"
+    ],
+    "eng": "<s>*huff*</s> Well? <s>*huff*</s> Gets your blood pumping, huh?",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1480,
+    "id": "SPK_NPC_danceDone_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_danceDone_03"
+    ],
+    "eng": "It makes me ill! This is no place for your foolish mirth! Begone!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1481,
+    "id": "SPK_NPC_danceDone_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_dancer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_danceDone_04"
+    ],
+    "eng": "But.. but... w-what the... I just wanted to.. <s>to....</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1482,
+    "id": "SPK_NPC_danceDone_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_NPC_danceDone_05"
+    ],
+    "eng": "Must you be escorted?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1483,
+    "id": "SPK_NPC_danceDone_05",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_dancer",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "How could you... You know, I studied that dance just for you! You... <s>monster! I'll have my revenge!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1484,
+    "id": "SPK_ChallengeNPC_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_A",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Curse these foul pits! If only I could <f cn=red>juggle an enemy</f>, I could get right up there!!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1485,
+    "id": "SPK_SuperSkeletonSpecter_01",
+    "campaign": "Specter of Torment",
+    "speaker": "????",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_SuperSkeletonSpecter_02"
+    ],
+    "eng": "<s>I'm <f cn=spk>Specter Knight</f>!!</s>",
+    "tags_signature": [
+      "<s>",
+      "<f cn=spk>",
+      "</f>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1486,
+    "id": "SPK_SuperSkeletonSpecter_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_SuperSkeletonSpecter_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1487,
+    "id": "SPK_SuperSkeletonSpecter_03",
+    "campaign": "Specter of Torment",
+    "speaker": "SuperSkeleton",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_SuperSkeletonSpecter_04"
+    ],
+    "eng": "Oh wait, <w>you're</w> <f cn=spk>Specter Knight</f>. <s>nya ha ha!</s> Did I scare you? Jumped up and everything, just like you said.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=spk>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1488,
+    "id": "SPK_SuperSkeletonSpecter_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_SuperSkeletonSpecter_05"
+    ],
+    "eng": "... Indeed.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1489,
+    "id": "SPK_SuperSkeletonSpecter_05",
+    "campaign": "Specter of Torment",
+    "speaker": "SuperSkeleton",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I kept your hideout safe and sound. Only <f cn=spk>Specter Knight</f> gets in here. Nobody else, not a soul.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1490,
+    "id": "SPK_SuperSkeletonSpecterOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "SuperSkeleton",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I promise, I'll keep an eye out... both of 'em, in fact! <s>nya ha ha ha!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1491,
+    "id": "SPK_Tower_Enchantress_intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Tower_Enchantress_intro_02"
+    ],
+    "eng": "So. You've returned. I assume <f cn=bk>Black Knight</f> has joined our ranks?",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1492,
+    "id": "SPK_Tower_Enchantress_intro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Tower_Enchantress_intro_03"
+    ],
+    "eng": "Neither words nor scythe had any effect. The fool persists in some fruitless quest.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1493,
+    "id": "SPK_Tower_Enchantress_intro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Tower_Enchantress_intro_04"
+    ],
+    "eng": "Indeed, it seems I am dealing only with fools here! Was I a fool to trust you?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1494,
+    "id": "SPK_Tower_Enchantress_intro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Tarry here no longer, and for your sake pray that the others are less obstinate. Bring the knights immediately!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1495,
+    "id": "SPK_Luan_Intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_Intro_02"
+    ],
+    "eng": "We're almost there. I can feel it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1496,
+    "id": "SPK_Luan_Intro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Indeed. And a long journey it's been. Onward!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1497,
+    "id": "SPK_Luan_Intro_Rest_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What say we stop here for the night?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1498,
+    "id": "SPK_Luan_Intro_Camp_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_Intro_Camp_02"
+    ],
+    "eng": "<w>*sigh*</w> <f cn=red>Donovan</f>... as a father, I'm worried about him. Do you think the amulet will truly protect him from all harm?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1499,
+    "id": "SPK_Luan_Intro_Camp_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_Intro_Camp_03"
+    ],
+    "eng": "Your boy has much to learn about the world, certainly, but.. if this trinket is as powerful as they say...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1500,
+    "id": "SPK_Luan_Intro_Camp_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_Intro_Camp_04"
+    ],
+    "eng": "I... I can only hope the legends hold true.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1501,
+    "id": "SPK_Luan_Intro_Camp_04",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_Intro_Camp_05"
+    ],
+    "eng": "Don't worry. We won't be leaving empty handed.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1502,
+    "id": "SPK_Luan_Intro_Camp_05",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Come now, let's rest, and tomorrow we will find out for ourselves. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1503,
+    "id": "SPK_Luan_Shield_Camp_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_Shield_Camp_02"
+    ],
+    "eng": "Let's break camp. We can reach the pinnacle by day's end!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1504,
+    "id": "SPK_Luan_Shield_Camp_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I can already sense its power... over life and death. It shall be ours soon.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1505,
+    "id": "SPK_Luan_MissedCaltrops_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Luan_MissedCaltrops_02"
+    ],
+    "eng": "These <f cn=red>caltrops</f>.. a fine weapon, perhaps they'd be useful in our escape.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1506,
+    "id": "SPK_Luan_MissedCaltrops_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "caltrops",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I am scarcely interested in scavenged scrap metal, but if you think they have a use, then so be it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1507,
+    "id": "SPK_shieldBattle_Intro1",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Intro2"
+    ],
+    "eng": "Is... is that the <s>amulet</s>?",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1508,
+    "id": "SPK_shieldBattle_Intro2",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Intro3"
+    ],
+    "eng": "It's ours! Finally!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1509,
+    "id": "SPK_shieldBattle_Intro3",
+    "campaign": "Specter of Torment",
+    "speaker": "ShK",
+    "trigger": "JumpIn",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Intro4"
+    ],
+    "eng": "Stay where you are!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1510,
+    "id": "SPK_shieldBattle_Intro4",
+    "campaign": "Specter of Torment",
+    "speaker": "ShK",
+    "trigger": "idle",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Intro5"
+    ],
+    "eng": "That amulet has powers far beyond your control! I am here to destroy it, once and for all!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1511,
+    "id": "SPK_shieldBattle_Intro5",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Intro6"
+    ],
+    "eng": "But... I seek only to protect my son! My intentions are pure!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1512,
+    "id": "SPK_shieldBattle_Intro6",
+    "campaign": "Specter of Torment",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Intro7"
+    ],
+    "eng": "Protect him, then, by fleeing this place and never looking back!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1513,
+    "id": "SPK_shieldBattle_Intro7",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "angry",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...Heh. You want it for yourself. You can't fool me. <f cn=red>Luan</f>, would you do the honors?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1544,
+    "id": "SPK_DReize_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossIntro_02"
+    ],
+    "eng": "Stop right there! <f cn=red>Reize</f> is here to save the day!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1545,
+    "id": "SPK_DReize_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossIntro_03"
+    ],
+    "eng": "........ <f cn=red>Reize</f>?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1546,
+    "id": "SPK_DReize_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Reize",
+    "trigger": "idle",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossIntro_04"
+    ],
+    "eng": "The one and only! Uncle said there's evil stuff going on in here. And when evil's afoot, <f cn=red>Reize</f> is on the rise!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1547,
+    "id": "SPK_DReize_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Childish...you don't belong in this place... run along, before you get hurt!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1566,
+    "id": "SPK_BK_Hub_Enchantress_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "shock",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enchantress_02"
+    ],
+    "eng": "Oh, <w>ho ho ho</w>, that can certainly be arranged.",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1567,
+    "id": "SPK_BK_Hub_Enchantress_02",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "normal",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enchantress_03"
+    ],
+    "eng": "<s><f cn=shk>Shield Knight</f>!?</s> At last, I've found you! Come, let's leave this place! I will bring you to safety!",
+    "tags_signature": [
+      "<s>",
+      "<f cn=shk>",
+      "</f>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1568,
+    "id": "SPK_BK_Hub_Enchantress_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "surprise",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enchantress_04"
+    ],
+    "eng": ".... <f cn=shk>Shield Knight</f>?",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1569,
+    "id": "SPK_BK_Hub_Enchantress_04",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "idle",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enchantress_05"
+    ],
+    "eng": "Pledge your loyalty to me, <f cn=bk>Black Knight</f>, as my final knight.",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1570,
+    "id": "SPK_BK_Hub_Enchantress_05",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "cross",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enchantress_06"
+    ],
+    "eng": "W-What's happened to you? Come to your senses at once!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1571,
+    "id": "SPK_BK_Hub_Enchantress_06",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...very well, then. <f cn=spk>Specter Knight</f>, dispose of this intruder!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1572,
+    "id": "SPK_BK_Hub_Truth_01",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Truth_02"
+    ],
+    "eng": "<f cn=spk>Donovan</f>, this is madness! We have to find a way to reach <f cn=shk>Shield Knight</f>!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1573,
+    "id": "SPK_BK_Hub_Truth_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Truth_03"
+    ],
+    "eng": "it was <s><f cn=shk>Shield Knight</f></s> all along!! She took <s>everything</s>! The amulet! <f cn=red>Luan</f>! She stole my very life away!",
+    "tags_signature": [
+      "<s>",
+      "<f cn=shk>",
+      "</f>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1574,
+    "id": "SPK_BK_Hub_Truth_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "angry",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Truth_04"
+    ],
+    "eng": "This ends tonight!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1575,
+    "id": "SPK_BK_Hub_Truth_04",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>NO!</s> I must save her! I have to find her before it's too late!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1514,
+    "id": "SPK_shieldBattle_Worry1",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Worry2"
+    ],
+    "eng": "Just a moment! If what she's saying is true, then... Might we be a bit more cautious?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1515,
+    "id": "SPK_shieldBattle_Worry2",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "putaway",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Worry3"
+    ],
+    "eng": "You would let some pompous knight tell us what we can and can't take? Who is this busybody anyway?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1516,
+    "id": "SPK_shieldBattle_Worry3",
+    "campaign": "Specter of Torment",
+    "speaker": "ShK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I am <f cn=shk>Shield Knight</f>, and I will not let you pass!",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1517,
+    "id": "SPK_shieldBattle_Outro1",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Outro2"
+    ],
+    "eng": "<f cn=red>Donovan</f>! The tower crumbles around us! We must leave at once!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1518,
+    "id": "SPK_shieldBattle_Outro2",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "threaten",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Outro3"
+    ],
+    "eng": "I never knew you as a coward, <f cn=red>Luan</f>! We'll leave once we have our prize.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1519,
+    "id": "SPK_shieldBattle_Outro3",
+    "campaign": "Specter of Torment",
+    "speaker": "ShK",
+    "trigger": "shield",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Outro4"
+    ],
+    "eng": "<s>Stay away!</s> You meddle with forces you do not understand!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1520,
+    "id": "SPK_shieldBattle_Outro4",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "plead",
+    "branch": "",
+    "next_ids": [
+      "SPK_shieldBattle_Outro5"
+    ],
+    "eng": "Please, <f cn=red>Donovan</f>, <s>I'm begging you!</s> Leave the amulet, it's not worth it!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1521,
+    "id": "SPK_shieldBattle_Outro5",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "attack",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>Never! Out of my way!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1522,
+    "id": "SPK_shieldBattle_Break1",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "And you! You won't stop me either! Have at you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1523,
+    "id": "SPK_enchantressConvert_Luan01",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=red>Luan</f>... I'm.... ",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1524,
+    "id": "SPK_enchantressConvert_Intro01",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro02"
+    ],
+    "eng": "<s>H-halt!</s> <s>*cough*</s> Who goes there?",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1525,
+    "id": "SPK_enchantressConvert_Intro02",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro03"
+    ],
+    "eng": "You have sealed your fate. Your friend has fallen, and your own life is forfeit!\n....<w>Hmmmm</w>...unless....",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1526,
+    "id": "SPK_enchantressConvert_Intro03",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro04"
+    ],
+    "eng": "Unless?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1527,
+    "id": "SPK_enchantressConvert_Intro04",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro05"
+    ],
+    "eng": "Unless you do as I command. I shall grant you a reprieve from certain death.. and give you great power.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1528,
+    "id": "SPK_enchantressConvert_Intro05",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro06"
+    ],
+    "eng": "I gather I don't have a choice, then? <s>*cough*</s> Fine, I'm listening.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1529,
+    "id": "SPK_enchantressConvert_Intro06",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro07"
+    ],
+    "eng": "<w>ho ho ho...</w> You will gather me a grand army!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1530,
+    "id": "SPK_enchantressConvert_Intro07",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Intro08"
+    ],
+    "eng": "The Knights of this land will bow before me. You will bring them here, and I will have a fearsome Order.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1531,
+    "id": "SPK_enchantressConvert_Intro08",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "If... if that is your price, then..... so be it.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1532,
+    "id": "SPK_enchantressConvert_Outro01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Outro02"
+    ],
+    "eng": "I bind you with this enchanted locket!\n\nWhen eight Knights kneel before me, it will gain the power to restore life.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1533,
+    "id": "SPK_enchantressConvert_Outro02",
+    "campaign": "Specter of Torment",
+    "speaker": "SpecterSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_enchantressConvert_Outro03"
+    ],
+    "eng": "I will.. do as you wish.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1534,
+    "id": "SPK_enchantressConvert_Outro03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Ha ha ha ha!</w> Yes! Go now, my <f cn=red>Specter Knight</f>, and sow fear throughout my empire!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1535,
+    "id": "SPK_BK_Plains_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Plains_BossIntro_02"
+    ],
+    "eng": "Halt! These foul lands are no place for commoners. Turn back, whoever you are!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1536,
+    "id": "SPK_BK_Plains_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Plains_BossIntro_03"
+    ],
+    "eng": "<s>Fool!</s> I've come here for you. You will kneel before me, bow before <f cn=en>The Enchantress</f>, and join her Order!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1537,
+    "id": "SPK_BK_Plains_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Your cutting words are no match for my cutting blows! I'll teach you a lesson in humility!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1538,
+    "id": "SPK_BK_Plains_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Come, <f cn=bk>terrorpin</f>, my shelled steed!",
+    "tags_signature": [
+      "<f cn=bk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1539,
+    "id": "SPK_BK_Plains_BossIntro2_01",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Plains_BossIntro2_02"
+    ],
+    "eng": "<s>*pant* *pant*</s>... That fighting style... could it be? <f cn=spk>Donovan</f>!? But you were claimed by <f cn=tof>the Tower</f>!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=tof>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1540,
+    "id": "SPK_BK_Plains_BossIntro2_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Plains_BossIntro2_03"
+    ],
+    "eng": "<f cn=tof>the Tower</f> grows in power each moment. <f cn=en>The Enchantress</f> has plans for you, and will grant you what you desire.",
+    "tags_signature": [
+      "<f cn=tof>",
+      "</f>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1541,
+    "id": "SPK_BK_Plains_BossIntro2_03",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Plains_BossIntro2_04"
+    ],
+    "eng": "I won't be led astray. you standing before me means there's hope for <f cn=shk>the one</f> I seek...",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1542,
+    "id": "SPK_BK_Plains_BossIntro2_04",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Plains_BossIntro2_05"
+    ],
+    "eng": "I'm glad you are safe, <f cn=spk>Donovan</f>, but keep your distance.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1543,
+    "id": "SPK_BK_Plains_BossIntro2_05",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "The <f cn=spk>Donovan</f> I knew would surely know better than to pursue me further.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1548,
+    "id": "SPK_DReize_BossE_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossE_02"
+    ],
+    "eng": "Who dares to intrude on my tower?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1549,
+    "id": "SPK_DReize_BossE_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossE_03"
+    ],
+    "eng": "Hey lady! My name's <f cn=red>Reize</f>. Are you here to help me beat these guys up?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1550,
+    "id": "SPK_DReize_BossE_03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossE_04"
+    ],
+    "eng": "Oh.. <w>ho ho ho ho</w>. Looking for an apprentice of your own, <f cn=spk>Specter Knight</f>?",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1551,
+    "id": "SPK_DReize_BossE_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossE_05"
+    ],
+    "eng": "He's nobody! Just a naive kid. Let him be... I'll escort him out myself.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1552,
+    "id": "SPK_DReize_BossE_05",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "A <w>nobody</w>, you say? Well, that just won't do. Let's make something of him, shall we?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1553,
+    "id": "SPK_DReize_BossExcited_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Reize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "What? What are you doing to me?! the darkness... <s>it hurts</s>!! Stop! <w>Arrrghhhhh!</w>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1554,
+    "id": "SPK_DReize_BossFightIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossFightIntro_02"
+    ],
+    "eng": "so.. potent... ha ha ha!! now <w>this</w> is the kind of feeling I could get used to!",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1555,
+    "id": "SPK_DReize_BossFightIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Put 'em up, skinny. why don't we take my new powers for a spin?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1556,
+    "id": "SPK_DReize_BossOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossOutro_02"
+    ],
+    "eng": "Oh, how delightful! I am impressed, <f cn=red>Reize</f>. Perhaps i can find a use for you around here!",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1557,
+    "id": "SPK_DReize_BossOutro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossOutro_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1558,
+    "id": "SPK_DReize_BossOutro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossOutro_04"
+    ],
+    "eng": "Let's see... that nervous acolyte is certainly unfit to guard this mirror. Take his place, if you would!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1559,
+    "id": "SPK_DReize_BossOutro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossOutro_05"
+    ],
+    "eng": "Of course, my master. Can I destroy him?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1560,
+    "id": "SPK_DReize_BossOutro_05",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_DReize_BossOutro_06"
+    ],
+    "eng": "Not too hasty, my child. He can ponder his fate in the dungeon.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1561,
+    "id": "SPK_DReize_BossOutro_06",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "And <f cn=spk>you</f>.. stop wasting time! Return to the task at hand, and do not fail me again!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1562,
+    "id": "SPK_BK_Hub_Intro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<f cn=red>Reize</f>? Where have you gone off to now?",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1563,
+    "id": "SPK_BK_Hub_Enter_01",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enter_02"
+    ],
+    "eng": "<f cn=spk>Donovan</f>! This has gone too far! Your meddling across the valley has impeded my search for long enough.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1564,
+    "id": "SPK_BK_Hub_Enter_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Enter_03"
+    ],
+    "eng": "You cannot stop <f cn=en>The Enchantress</f>, but as her eighth knight, you could roam the valley as you wish...\neven find the one you seek.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1565,
+    "id": "SPK_BK_Hub_Enter_03",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Never! I would sooner die than join <f cn=en>The Enchantress</f>!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1576,
+    "id": "SPK_BK_Hub_Acolyte_01",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Acolyte_02"
+    ],
+    "eng": "<f cn=spk>Specter Knight</f>! A sight for sore eyes! I might have starved in that cell!\n<f cn=en>The Enchantress</f> is... treacherous! Villainous! <s>Irredeemable!</s>",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>",
+      "<f cn=en>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1577,
+    "id": "SPK_BK_Hub_Acolyte_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Hub_Acolyte_03"
+    ],
+    "eng": "<f cn=green>Acolyte</f>! Indeed, she has gone mad with power, and must be defeated. Can you help me reach her?",
+    "tags_signature": [
+      "<f cn=green>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1578,
+    "id": "SPK_BK_Hub_Acolyte_03",
+    "campaign": "Specter of Torment",
+    "speaker": "NPC_darkAcolyte",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Yes! A path from the dungeon to her lair now lies open to us!\n\nI can operate the mirror, too.. just like old times, eh? We haven't a moment to lose!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1579,
+    "id": "SPK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BossIntro_02"
+    ],
+    "eng": "Oh hoh hoh! Such tattered robes! Are you here to join the galley crew, then? <w>Magnificent!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1580,
+    "id": "SPK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BossIntro_03"
+    ],
+    "eng": "On the contrary, you shall join us. An alliance of elite knights will surely complement your carefree crew.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1581,
+    "id": "SPK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BossIntro_04"
+    ],
+    "eng": "As the captain of <f cn=en>The Enchantress</f>' flagship, the skies will belong to your rivals no more.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1582,
+    "id": "SPK_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "PrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Rivals? Me?! <s>Never</s>! I'll cast you overboard! Hope that your blade is better honed than your <w>sense of style</w>. <s>EN GARDE!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1583,
+    "id": "SPK_KK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KK_BossIntro_02"
+    ],
+    "eng": "Oh, look, it's the loyal lapdog. Here to do your master's bidding, <w>hmmm</w>?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1584,
+    "id": "SPK_KK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KK_BossIntro_03"
+    ],
+    "eng": "Chasing your tail around the valley must be tiring. In fact, you look like death! <w>ha ha!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1585,
+    "id": "SPK_KK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KK_BossIntro_04"
+    ],
+    "eng": "as <f cn=en>our leader</f> suspected, you dawdle and play at nobility. I've been tasked with setting you back on schedule.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1586,
+    "id": "SPK_KK_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_KK_BossIntro_05"
+    ],
+    "eng": "what should I do, grab a shovel and start digging? just thinking about it makes my flawless face flush!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1587,
+    "id": "SPK_KK_BossIntro_05",
+    "campaign": "Specter of Torment",
+    "speaker": "KK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "working is for commoners! But i'm not afraid to get my hands dirty. <s>watch!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1588,
+    "id": "SPK_MK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_MK_BossIntro_02"
+    ],
+    "eng": "Break time is over. Are you in the right place? ready to continue the dig?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1589,
+    "id": "SPK_MK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_MK_BossIntro_03"
+    ],
+    "eng": "Very much so.. in fact, I'm here with a business proposal.\n\n<f cn=en>The Enchantress</f> has need of excavators and wishes to employ the best.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1590,
+    "id": "SPK_MK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_MK_BossIntro_04"
+    ],
+    "eng": "What? Who? Well, you've found the best... <s>The best</s> at digging! My claws are sharp! My technique is flawless!",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1591,
+    "id": "SPK_MK_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_MK_BossIntro_05"
+    ],
+    "eng": "Excellent, then you'll only need--",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1592,
+    "id": "SPK_MK_BossIntro_05",
+    "campaign": "Specter of Torment",
+    "speaker": "MK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "But I'm absolutely <s>not</s> looking for new work. <s>And break time is over!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1593,
+    "id": "SPK_TrK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_TrK_BossIntro_02"
+    ],
+    "eng": "<s>*sigh*</s> I just brought my ship to the surface...and already I find a beggar on board.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1594,
+    "id": "SPK_TrK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_TrK_BossIntro_03"
+    ],
+    "eng": "I'm not here for a hand out. Instead I bring a proposition...\n\nUnrestricted salvage rights and a place as <f cn=en>The Enchantress</f>' financier.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1595,
+    "id": "SPK_TrK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "TrK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_TrK_BossIntro_04"
+    ],
+    "eng": "Oh, I'll <w>gladly</w> spend gold to make gold. But how can I take your word that my investment would be secure?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1596,
+    "id": "SPK_TrK_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Our deals go far beyond words. behold a glimpse of the power she commands!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1597,
+    "id": "SPK_TIK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_TIK_BossIntro_02"
+    ],
+    "eng": "What are you, some kind of ghost? Get out of my shop, I have work to do.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1598,
+    "id": "SPK_TIK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_TIK_BossIntro_03"
+    ],
+    "eng": "<f cn=en>The Enchantress</f> would like a word. We have an army to raise, and talented engineers are in short supply.",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1599,
+    "id": "SPK_TIK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "TiK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "ha! you may be a tool, but i am not. time to make short work of you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1600,
+    "id": "SPK_PLK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_PLK_BossIntro_02"
+    ],
+    "eng": "What? <s>Hee hee</s>, <w>wow</w>, someone call the embalmer, this one's past its prime! What are you even doing here?!",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1601,
+    "id": "SPK_PLK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_PLK_BossIntro_03"
+    ],
+    "eng": "Show yourself! I've come to offer you the position of court alchemist...to <f cn=en>The Enchantress</f>.\nJoin us, and her army of invincible knights!",
+    "tags_signature": [
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1602,
+    "id": "SPK_PLK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "PlK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_PLK_BossIntro_04"
+    ],
+    "eng": "Oh, you don't say? <w>Sounds important</w>. Invisible knights? <w>Tell me more</w>. Hee hee hee ha ha hah! <s>BOOM!</s>",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1603,
+    "id": "SPK_PLK_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "Yes",
+    "branch": "",
+    "next_ids": [],
+    "eng": "You are clearly not paying attention.. perhaps my scythe will get through to you!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1604,
+    "id": "SPK_Bolt_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Bolt_BossIntro_02"
+    ],
+    "eng": "A surprise attack...? hardly befitting the honorable warrior I had hoped to meet.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1605,
+    "id": "SPK_Bolt_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Bolt_BossIntro_03"
+    ],
+    "eng": "Ah, the wraith yet speaks of honor, having surrendered his own.. to serve as an errand boy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1606,
+    "id": "SPK_Bolt_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Bolt_BossIntro_04"
+    ],
+    "eng": "<w>hss..</w> I merely invite you to continue your trials, at the behest of <f cn=en>The Enchantress</f>. Her power is unmatched!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1607,
+    "id": "SPK_Bolt_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "And she expects this empty, broken husk to intimidate me?\n\nYour power is untrue, but mine comes from within. Let me demonstrate!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1608,
+    "id": "SPK_Bolt_BossOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Bolt_BossOutro_02"
+    ],
+    "eng": "<s>*pant*</s> You may match me in battle, but you and your cohorts are unfit to rule this land.",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1609,
+    "id": "SPK_Bolt_BossOutro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Bolt",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "Your days are numbered, wretch; I will roam free and see your kind vanquished to the last.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1610,
+    "id": "SPK_PoK_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_PoK_BossIntro_02"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1611,
+    "id": "SPK_PoK_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "FaceP",
+    "branch": "",
+    "next_ids": [
+      "SPK_PoK_BossIntro_03"
+    ],
+    "eng": "Your reputation precedes you, <f cn=pok>Polar Knight</f>! The glory of battle awaits you in <f cn=en>The Enchantress</f>' new Order!",
+    "tags_signature": [
+      "<f cn=pok>",
+      "</f>",
+      "<f cn=en>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1612,
+    "id": "SPK_PoK_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_PoK_BossIntro_04"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1613,
+    "id": "SPK_PoK_BossIntro_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_PoK_BossIntro_05"
+    ],
+    "eng": "Not much for words? Is there nothing you desire? My master is willing to make it worth your time.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1614,
+    "id": "SPK_PoK_BossIntro_05",
+    "campaign": "Specter of Torment",
+    "speaker": "PoK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...... Hmph.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1615,
+    "id": "SPK_Baz_BossIntro1_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro1_02"
+    ],
+    "eng": "<s>YEAAHHH!!!</s> Am I late? Is this the knight meeting? Do we get to pick our awesome powers? I want... <s>LIGHTNING!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1616,
+    "id": "SPK_Baz_BossIntro1_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro1_03"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1617,
+    "id": "SPK_Baz_BossIntro1_03",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1618,
+    "id": "SPK_Baz_BossIntro2_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>OH, COME ON!!!</s> WAIT! Did you see my righteous whip? <s>CAN I HAVE A helmet?</s> I'm a size... ha ha... <s>LAAAARGE!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1619,
+    "id": "SPK_Baz_BossIntro3_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1620,
+    "id": "SPK_Baz_BossIntro4_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro4_02"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1621,
+    "id": "SPK_Baz_BossIntro4_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro4_03"
+    ],
+    "eng": "Out. Now!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1622,
+    "id": "SPK_Baz_BossIntro4_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro4_04"
+    ],
+    "eng": "But...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1623,
+    "id": "SPK_Baz_BossIntro4_04",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro4_05"
+    ],
+    "eng": "<s>YEAH, GET LOST!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1624,
+    "id": "SPK_Baz_BossIntro4_05",
+    "campaign": "Specter of Torment",
+    "speaker": "Zubaz",
+    "trigger": "down",
+    "branch": "",
+    "next_ids": [],
+    "eng": "But... but.... <w>BUT...</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1625,
+    "id": "SPK_Baz_BossIntro5_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Baz_BossIntro5_02"
+    ],
+    "eng": "<w>I had my entrance moves planned, and everything. It was so <s>coool</s>!</w>",
+    "tags_signature": [
+      "<w>",
+      "<s>",
+      "</s>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1626,
+    "id": "SPK_Baz_BossIntro5_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Zubaz",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...ya' know, for an order of evil knights, you guys are <s>really mean!</s> I just wanted to be <s>THE MAIN EVENT!</s>\nYou haven't seen the last of <f cn=tik><s>THE BAZ</s></f><s>!!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<s>",
+      "</s>",
+      "<f cn=tik>",
+      "<s>",
+      "</s>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1627,
+    "id": "SPK_Baz_BossIntro6_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "We should really get some bars for the windows.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1628,
+    "id": "SPK_BK_Tower_BossIntro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Tower_BossIntro_02"
+    ],
+    "eng": "Turn back, <f cn=spk>Donovan</f>! I won't let you harm her!",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1629,
+    "id": "SPK_BK_Tower_BossIntro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_BK_Tower_BossIntro_03"
+    ],
+    "eng": "the time for words is over. her fate is sealed, as was mine. but the boy... he may yet have a chance!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1630,
+    "id": "SPK_BK_Tower_BossIntro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>steel thy shovel!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1631,
+    "id": "SPK_BK_Tower_BossOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s><f cn=bk>terrorpin</f></s><s>!!!</s>",
+    "tags_signature": [
+      "<s>",
+      "<f cn=bk>",
+      "</f>",
+      "</s>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1632,
+    "id": "SPK_BK_Tower_BossOutro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...forgive me, but I will be stalled no longer.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1633,
+    "id": "SPK_Enc_BossIntro1_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "look",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_BossIntro1_02"
+    ],
+    "eng": "oh, it's you. have you come all this way to report your progress? Where is my eighth knight?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1634,
+    "id": "SPK_Enc_BossIntro1_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_BossIntro1_03"
+    ],
+    "eng": "None of that matters anymore! Prepare to face your demise, <f cn=shk>Shield Knight</f>! Your treachery ends here!",
+    "tags_signature": [
+      "<f cn=shk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1635,
+    "id": "SPK_Enc_BossIntro1_03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "blow",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>my</w> treachery? i granted you new life.. but now you intend to take mine?",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1636,
+    "id": "SPK_Enc_BossIntro2_02",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "perhaps showing you mercy was a mistake... one I will not repeat!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1637,
+    "id": "SPK_Enc_Defeat1_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<w>Oh ho ho ho!</w> Weakling! ..... <f cn=red>Reize</f>, my child! Come to me!",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1638,
+    "id": "SPK_Enc_Defeat2_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_Defeat2_02"
+    ],
+    "eng": "<w>Yes, my queen?</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1639,
+    "id": "SPK_Enc_Defeat2_02",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_Defeat2_03"
+    ],
+    "eng": "<f cn=spk>Specter Knight</f> has lost faith in our power. Let us show him your perfect self.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1640,
+    "id": "SPK_Enc_Defeat2_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "EFaceLeft",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_Defeat2_04"
+    ],
+    "eng": "Release <f cn=red>Reize</f>! <s>haven't you done enough!?</s>",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1641,
+    "id": "SPK_Enc_Defeat2_04",
+    "campaign": "Specter of Torment",
+    "speaker": "DarkReize",
+    "trigger": "EFaceRight",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_Defeat2_05"
+    ],
+    "eng": "I'd give anything to serve you! do with me what you will!!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1642,
+    "id": "SPK_Enc_Defeat3_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "my child! <w>drink deep of the darkness!</w> reveal your <s>full potential!</s>",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1643,
+    "id": "SPK_Enc_GigaOutro_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaOutro_02"
+    ],
+    "eng": "stay back! You've taken all that I have.. I will not serve you a moment longer!",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1644,
+    "id": "SPK_Enc_GigaOutro_02",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaOutro_03"
+    ],
+    "eng": "Fair enough. <f cn=red>Reize</f> has proven a loyal servant...",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1645,
+    "id": "SPK_Enc_GigaOutro_03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "locketGlow",
+    "branch": "",
+    "next_ids": [],
+    "eng": "He'll be the perfect final knight of the\n<s><f cn=onq>Order of No Quarter</f></s>!",
+    "tags_signature": [
+      "<s>",
+      "<f cn=onq>",
+      "</f>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1646,
+    "id": "SPK_Enc_GigaOutro2_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>NO! LEAVE HIM!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1647,
+    "id": "SPK_Enc_GigaGiveUp_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaGiveUp_02"
+    ],
+    "eng": "<s>I will serve as your eighth Knight! Take me instead.</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1648,
+    "id": "SPK_Enc_GigaGiveUp_02",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaGiveUp_03"
+    ],
+    "eng": "<s>Oh? <w>now</w> you are ready to bow before my might?</s>",
+    "tags_signature": [
+      "<s>",
+      "<w>",
+      "</w>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1649,
+    "id": "SPK_Enc_GigaGiveUp_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "<s>I.... I am yours to command. but first, the final act of my own volition!</s>",
+    "tags_signature": [
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1650,
+    "id": "SPK_Enc_GigaOver_01",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaOver_02"
+    ],
+    "eng": "<w>ha!</w> <f cn=red>Reize</f> has played his part well.\n\nWith the power of the locket squandered on this whelp, your life is forfeit... <w>now, you belong to me!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<f cn=red>",
+      "</f>",
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1651,
+    "id": "SPK_Enc_GigaOver_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Reize",
+    "trigger": "situp",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaOver_03"
+    ],
+    "eng": "<s>*cough*</s> ...D-D-<f cn=spk>Donovan</f>?",
+    "tags_signature": [
+      "<s>",
+      "</s>",
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1652,
+    "id": "SPK_Enc_GigaOver_03",
+    "campaign": "Specter of Torment",
+    "speaker": "E",
+    "trigger": "sitdown",
+    "branch": "",
+    "next_ids": [
+      "SPK_Enc_GigaOver_04"
+    ],
+    "eng": "Henceforth and forever you will serve me in the Lich Yard! A fitting post, don't you think? <w>Ha Ha Ha!</w>",
+    "tags_signature": [
+      "<w>",
+      "</w>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1653,
+    "id": "SPK_Enc_GigaOver_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1654,
+    "id": "SPK_Ending_BK_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_BK_02"
+    ],
+    "eng": "There's no hope of stopping her. the <f cn=onq>Order of No Quarter</f> will sweep through the land without mercy.\nshe's too strong...",
+    "tags_signature": [
+      "<f cn=onq>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1655,
+    "id": "SPK_Ending_BK_02",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_BK_03"
+    ],
+    "eng": "the strength of her former self gives me hope she can be reached.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1656,
+    "id": "SPK_Ending_BK_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_BK_04"
+    ],
+    "eng": "A fool's errand. She will destroy you, as she did me, and show no remorse. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1657,
+    "id": "SPK_Ending_BK_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_BK_05"
+    ],
+    "eng": "i have no choice but to serve. I am now bound to her, perhaps forever.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1658,
+    "id": "SPK_Ending_BK_05",
+    "campaign": "Specter of Torment",
+    "speaker": "BK",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "then maybe we shall cross paths again. Keep her safe, <f cn=spk>Donovan</f>... Dark times await us all.",
+    "tags_signature": [
+      "<f cn=spk>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1659,
+    "id": "SPK_Ending_Last1_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Last1_02"
+    ],
+    "eng": "Your boy is a handful, <f cn=red>Luan</f>. But... he will be safe.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1660,
+    "id": "SPK_Ending_Last1_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "That's a promise I can now keep.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1661,
+    "id": "SPK_Ending_Last2_01",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Last2_02"
+    ],
+    "eng": "Well....",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1662,
+    "id": "SPK_Ending_Last2_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Player",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "One last reverie...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1663,
+    "id": "SPK_Ending_Luan1_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan1_02"
+    ],
+    "eng": "<w>Ha ha ha!</w> And you simply made off with his boots? <s>Incredible!</s> That's one way to make a grand escape.",
+    "tags_signature": [
+      "<w>",
+      "</w>",
+      "<s>",
+      "</s>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1664,
+    "id": "SPK_Ending_Luan1_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan1_03"
+    ],
+    "eng": "I was reckless in my youth. Much like my own son.... brash, naive.. it's a wonder I've lived to tell such tales. ",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1665,
+    "id": "SPK_Ending_Luan1_03",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan1_04"
+    ],
+    "eng": "Nonsense! We two shall prosper for a hundred years! And your boy takes after his father.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1666,
+    "id": "SPK_Ending_Luan1_04",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "He.. he does. <f cn=red>Donovan</f>... I've been meaning to give you something.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1667,
+    "id": "SPK_Ending_Luan2_01",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan2_02"
+    ],
+    "eng": "Is this a locket?",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1668,
+    "id": "SPK_Ending_Luan2_02",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan2_03"
+    ],
+    "eng": "I worry about him, <f cn=red>Donovan</f>. He's grown so fast... ",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1669,
+    "id": "SPK_Ending_Luan2_03",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan2_04"
+    ],
+    "eng": "If fate should claim me before my time, he'll have no one to protect him from his own flights of fancy.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1670,
+    "id": "SPK_Ending_Luan2_04",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan2_05"
+    ],
+    "eng": "...",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1671,
+    "id": "SPK_Ending_Luan2_05",
+    "campaign": "Specter of Torment",
+    "speaker": "Luan",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan2_06"
+    ],
+    "eng": "This is an old family keepsake. You are family to me, and... I would hope you'd be family to <f cn=red>Reize</f>.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1672,
+    "id": "SPK_Ending_Luan2_06",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "SPK_Ending_Luan2_07"
+    ],
+    "eng": "<f cn=red>Luan</f>... I would lay down my life to save his.",
+    "tags_signature": [
+      "<f cn=red>",
+      "</f>"
+    ],
+    "ukr": ""
+  },
+  {
+    "index": 1673,
+    "id": "SPK_Ending_Luan2_07",
+    "campaign": "Specter of Torment",
+    "speaker": "DonovanSepia",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "I promise.",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1898,
+    "id": "Missy_YesNoMaybe_1",
+    "campaign": "Shared Missy",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Missy_YesNoMaybe_2"
+    ],
+    "eng": "joustus",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1899,
+    "id": "Missy_YesNoMaybe_2",
+    "campaign": "Shared Missy",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [
+      "Missy_YesNoMaybe_3"
+    ],
+    "eng": "Wisp",
+    "tags_signature": [],
+    "ukr": ""
+  },
+  {
+    "index": 1900,
+    "id": "Missy_YesNoMaybe_3",
+    "campaign": "Shared Missy",
+    "speaker": "",
+    "trigger": "",
+    "branch": "",
+    "next_ids": [],
+    "eng": "nothing",
+    "tags_signature": [],
+    "ukr": ""
+  }
+]
