@@ -11,14 +11,24 @@ from pathlib import Path
 
 DEFAULT_GAME_DIR = r"D:\SteamLibrary\steamapps\common\Shovel Knight\data"
 DEFAULT_BACKUP_DIR = "backup_pak"
-DEFAULT_SRC_DIR = "work/smoke_dist"
+DEFAULT_SRC_DIR = "work/dist"
 TARGET_PAK_FILES = (
     "loctext_deu.pak",
     "global_free.pak",
     "credits_roll.pak",
     "global_vram.pak",
 )
-OPTIONAL_PAK_FILES = ("loctext_eng.pak",)
+OPTIONAL_PAK_FILES = (
+    "loctext_eng.pak",
+    "global.pak",
+    "plaguePlayerObj.pak",
+    "specterPlayerCampaign.pak",
+    "kingPlayerCampaign.pak",
+    "battle_gameover.pak",
+    "dream_sequence_end.pak",
+    "dream_sequence_end_specter.pak",
+    "credits_pridemoorPost_king.pak",
+)
 
 
 def sha256_file(path: Path) -> str:

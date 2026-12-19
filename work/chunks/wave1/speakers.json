@@ -5,7 +5,7 @@
     "speaker": "Player",
     "gender": "M",
     "eng": "<f cn=sk>Shovel Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>Лицар Лопати</f>"
   },
   {
     "row": 2,
@@ -13,7 +13,7 @@
     "speaker": "Player",
     "gender": "F",
     "eng": "<f cn=sk>Shovel Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>Лицар Лопати</f>"
   },
   {
     "row": 3,
@@ -21,7 +21,7 @@
     "speaker": "Player",
     "gender": "M",
     "eng": "<f cn=prk>Propeller Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=prk>Пропелерний Лицар</f>"
   },
   {
     "row": 4,
@@ -29,7 +29,7 @@
     "speaker": "PrK",
     "gender": "M",
     "eng": "<f cn=prk>Propeller Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=prk>Пропелерний Лицар</f>"
   },
   {
     "row": 5,
@@ -37,7 +37,7 @@
     "speaker": "BK",
     "gender": "?",
     "eng": "<f cn=bk>Black Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=bk>Чорний Лицар</f>"
   },
   {
     "row": 6,
@@ -45,7 +45,7 @@
     "speaker": "TiK",
     "gender": "M",
     "eng": "<f cn=tik>Tinker Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>Лицар-Механік</f>"
   },
   {
     "row": 7,
@@ -53,7 +53,7 @@
     "speaker": "KK",
     "gender": "M",
     "eng": "<f cn=kk>King Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Король-Лицар</f>"
   },
   {
     "row": 8,
@@ -61,7 +61,7 @@
     "speaker": "PoK",
     "gender": "M",
     "eng": "<f cn=pok>Polar Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=pok>Полярний Лицар</f>"
   },
   {
     "row": 9,
@@ -69,7 +69,7 @@
     "speaker": "TrK",
     "gender": "M",
     "eng": "<f cn=trk>Treasure Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=trk>Лицар Скарбів</f>"
   },
   {
     "row": 10,
@@ -77,7 +77,7 @@
     "speaker": "MK",
     "gender": "M",
     "eng": "<f cn=mk>Mole Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=mk>Лицар-Кріт</f>"
   },
   {
     "row": 11,
@@ -85,7 +85,7 @@
     "speaker": "PlK",
     "gender": "M",
     "eng": "<f cn=plk>Plague Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=plk>Чумний Лицар</f>"
   },
   {
     "row": 12,
@@ -93,7 +93,7 @@
     "speaker": "SpK",
     "gender": "M",
     "eng": "<f cn=spk>Specter Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=spk>Примарний Лицар</f>"
   },
   {
     "row": 13,
@@ -101,7 +101,7 @@
     "speaker": "E",
     "gender": "F",
     "eng": "<f cn=en>The Enchantress</f>",
-    "ukr": ""
+    "ukr": "<f cn=en>Чаклунка</f>"
   },
   {
     "row": 14,
@@ -109,7 +109,7 @@
     "speaker": "ShK",
     "gender": "F",
     "eng": "<f cn=shk>Shield Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=shk>Лицарка Щита</f>"
   },
   {
     "row": 15,
@@ -117,7 +117,7 @@
     "speaker": "NPC_A",
     "gender": "M",
     "eng": "Adventurer",
-    "ukr": ""
+    "ukr": "Пригодник"
   },
   {
     "row": 16,
@@ -125,7 +125,7 @@
     "speaker": "NPC_S",
     "gender": "M",
     "eng": "Scholar",
-    "ukr": ""
+    "ukr": "Учений"
   },
   {
     "row": 17,
@@ -133,7 +133,7 @@
     "speaker": "NPC_M",
     "gender": "F",
     "eng": "Maiden",
-    "ukr": ""
+    "ukr": "Панна"
   },
   {
     "row": 18,
@@ -141,7 +141,7 @@
     "speaker": "NPC_BF",
     "gender": "M",
     "eng": "Bag Fellow",
-    "ukr": ""
+    "ukr": "Мішконос"
   },
   {
     "row": 19,
@@ -149,7 +149,7 @@
     "speaker": "NPC_PL",
     "gender": "F",
     "eng": "Peasant Lady",
-    "ukr": ""
+    "ukr": "Селянка"
   },
   {
     "row": 20,
@@ -157,7 +157,7 @@
     "speaker": "NPC_P",
     "gender": "F",
     "eng": "Princess",
-    "ukr": ""
+    "ukr": "Принцеса"
   },
   {
     "row": 21,
@@ -165,7 +165,7 @@
     "speaker": "NPC_FISH",
     "gender": "M",
     "eng": "Troupple",
-    "ukr": ""
+    "ukr": "Яблориб"
   },
   {
     "row": 22,
@@ -173,7 +173,7 @@
     "speaker": "Zubaz",
     "gender": "M",
     "eng": "<f cn=tik>Baz</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>Баз</f>"
   },
   {
     "row": 23,
@@ -181,7 +181,7 @@
     "speaker": "Bolt",
     "gender": "M",
     "eng": "<f cn=blue>Phantom Striker</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Фантомний Нападник</f>"
   },
   {
     "row": 24,
@@ -189,7 +189,7 @@
     "speaker": "Reize",
     "gender": "M",
     "eng": "<f cn=red>Reize</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Райз</f>"
   },
   {
     "row": 25,
@@ -197,7 +197,7 @@
     "speaker": "Hat",
     "gender": "M",
     "eng": "<f cn=yellow>Mr. Hat</f>",
-    "ukr": ""
+    "ukr": "<f cn=yellow>Пан Капелюх</f>"
   },
   {
     "row": 26,
@@ -205,7 +205,7 @@
     "speaker": "Passmaster",
     "gender": "M",
     "eng": "Passmaster",
-    "ukr": ""
+    "ukr": "Пасмайстер"
   },
   {
     "row": 27,
@@ -213,7 +213,7 @@
     "speaker": "NPC_barrelGuy",
     "gender": "M",
     "eng": "Barrel Carrier",
-    "ukr": ""
+    "ukr": "Бочконос"
   },
   {
     "row": 28,
@@ -221,7 +221,7 @@
     "speaker": "NPC_peacock",
     "gender": "M",
     "eng": "Peacock Gent",
-    "ukr": ""
+    "ukr": "Пан Павич"
   },
   {
     "row": 29,
@@ -229,7 +229,7 @@
     "speaker": "NPC_king",
     "gender": "M",
     "eng": "Deposed King",
-    "ukr": ""
+    "ukr": "Скинутий король"
   },
   {
     "row": 30,
@@ -237,7 +237,7 @@
     "speaker": "NPC_hoopKid",
     "gender": "F",
     "eng": "Hoop Kid",
-    "ukr": ""
+    "ukr": "Дівчинка з обручем"
   },
   {
     "row": 31,
@@ -245,7 +245,7 @@
     "speaker": "NPC_hedgeFarmer",
     "gender": "M",
     "eng": "Hedge Farmer",
-    "ukr": ""
+    "ukr": "Їжак-фермер"
   },
   {
     "row": 32,
@@ -253,7 +253,7 @@
     "speaker": "NPC_playKid",
     "gender": "M",
     "eng": "Playing Kid",
-    "ukr": ""
+    "ukr": "Бігунець"
   },
   {
     "row": 33,
@@ -261,7 +261,7 @@
     "speaker": "NPC_deerLady",
     "gender": "F",
     "eng": "Deer Lady",
-    "ukr": ""
+    "ukr": "Пані Олениця"
   },
   {
     "row": 34,
@@ -269,7 +269,7 @@
     "speaker": "NPC_ladyKnight",
     "gender": "F",
     "eng": "Lady Knight",
-    "ukr": ""
+    "ukr": "Лицарка"
   },
   {
     "row": 35,
@@ -277,7 +277,7 @@
     "speaker": "NPC_pippin",
     "gender": "M",
     "eng": "Villager",
-    "ukr": ""
+    "ukr": "Селянин"
   },
   {
     "row": 36,
@@ -285,7 +285,7 @@
     "speaker": "NPC_hank",
     "gender": "M",
     "eng": "Villager",
-    "ukr": ""
+    "ukr": "Селянин"
   },
   {
     "row": 37,
@@ -293,7 +293,7 @@
     "speaker": "NPC_horseGuy",
     "gender": "M",
     "eng": "Horse Adventurer",
-    "ukr": ""
+    "ukr": "Кінь-пригодник"
   },
   {
     "row": 38,
@@ -301,7 +301,7 @@
     "speaker": "NPC_mushroom",
     "gender": "F",
     "eng": "Gatherer",
-    "ukr": ""
+    "ukr": "Збирачка"
   },
   {
     "row": 39,
@@ -309,7 +309,7 @@
     "speaker": "NPC_clergy",
     "gender": "F",
     "eng": "<f cn=mona>Mona</f>",
-    "ukr": ""
+    "ukr": "<f cn=mona>Мона</f>"
   },
   {
     "row": 40,
@@ -317,7 +317,7 @@
     "speaker": "NPC_axol",
     "gender": "M",
     "eng": "Axol",
-    "ukr": ""
+    "ukr": "Аксол"
   },
   {
     "row": 41,
@@ -325,7 +325,7 @@
     "speaker": "NPC_shoresman",
     "gender": "M",
     "eng": "Fisherman",
-    "ukr": ""
+    "ukr": "Рибалка"
   },
   {
     "row": 42,
@@ -333,7 +333,7 @@
     "speaker": "NPC_dancer",
     "gender": "F",
     "eng": "Dancer",
-    "ukr": ""
+    "ukr": "Танцівниця"
   },
   {
     "row": 43,
@@ -341,7 +341,7 @@
     "speaker": "NPC_goatician",
     "gender": "M",
     "eng": "<f cn=tik>Goatician</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>Козотактик</f>"
   },
   {
     "row": 44,
@@ -349,7 +349,7 @@
     "speaker": "NPC_healthGuy",
     "gender": "M",
     "eng": "<f cn=red>Gastronomer</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Кухарчук</f>"
   },
   {
     "row": 45,
@@ -357,7 +357,7 @@
     "speaker": "NPC_magicGuy",
     "gender": "F",
     "eng": "<f cn=blue>Magicist</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Магічка</f>"
   },
   {
     "row": 46,
@@ -365,7 +365,7 @@
     "speaker": "NPC_grandmaSwamp",
     "gender": "F",
     "eng": "Grandma Swamp",
-    "ukr": ""
+    "ukr": "Бабця Трясовина"
   },
   {
     "row": 47,
@@ -373,7 +373,7 @@
     "speaker": "NPC_punGuy",
     "gender": "M",
     "eng": "Croaker",
-    "ukr": ""
+    "ukr": "Квакало"
   },
   {
     "row": 48,
@@ -381,7 +381,7 @@
     "speaker": "NPC_miner",
     "gender": "M",
     "eng": "Miner",
-    "ukr": ""
+    "ukr": "Шахтар"
   },
   {
     "row": 49,
@@ -389,7 +389,7 @@
     "speaker": "NPC_trouppleGuy",
     "gender": "M",
     "eng": "<f cn=red>Troupple Acolyte</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Аколіт Яблориба</f>"
   },
   {
     "row": 50,
@@ -397,7 +397,7 @@
     "speaker": "NPC_norseman",
     "gender": "M",
     "eng": "Leo",
-    "ukr": ""
+    "ukr": "Лео"
   },
   {
     "row": 51,
@@ -405,7 +405,7 @@
     "speaker": "NPC_roosterGent",
     "gender": "M",
     "eng": "Rooster Gent",
-    "ukr": ""
+    "ukr": "Пан Півень"
   },
   {
     "row": 52,
@@ -413,7 +413,7 @@
     "speaker": "NPC_marySweets",
     "gender": "F",
     "eng": "Mary Sweets",
-    "ukr": ""
+    "ukr": "Мері Світс"
   },
   {
     "row": 53,
@@ -421,7 +421,7 @@
     "speaker": "NPC_yoppler",
     "gender": "M",
     "eng": "Yoppler",
-    "ukr": ""
+    "ukr": "Йоплер"
   },
   {
     "row": 54,
@@ -429,7 +429,7 @@
     "speaker": "NPC_robot",
     "gender": "?",
     "eng": "automaton",
-    "ukr": ""
+    "ukr": "автоматон"
   },
   {
     "row": 55,
@@ -437,7 +437,7 @@
     "speaker": "NPC_barkeep",
     "gender": "F",
     "eng": "juice maid",
-    "ukr": ""
+    "ukr": "сокарка"
   },
   {
     "row": 56,
@@ -445,7 +445,7 @@
     "speaker": "NPC_molly",
     "gender": "F",
     "eng": "Molly",
-    "ukr": ""
+    "ukr": "Моллі"
   },
   {
     "row": 57,
@@ -453,7 +453,7 @@
     "speaker": "NPC_farrells",
     "gender": "M",
     "eng": "Farrels",
-    "ukr": ""
+    "ukr": "Фаррелз"
   },
   {
     "row": 58,
@@ -461,7 +461,7 @@
     "speaker": "NPC_tim",
     "gender": "M",
     "eng": "Grizzled Seer",
-    "ukr": ""
+    "ukr": "Сивий провидець"
   },
   {
     "row": 59,
@@ -469,7 +469,7 @@
     "speaker": "NPC_waterGal",
     "gender": "F",
     "eng": "water carrier",
-    "ukr": ""
+    "ukr": "водоноска"
   },
   {
     "row": 60,
@@ -477,7 +477,7 @@
     "speaker": "NPC_bard",
     "gender": "M",
     "eng": "<f cn=orange>Bard</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Бард</f>"
   },
   {
     "row": 61,
@@ -485,7 +485,7 @@
     "speaker": "NPC_ballooner",
     "gender": "M",
     "eng": "airship Enthusiast",
-    "ukr": ""
+    "ukr": "аматор дирижаблів"
   },
   {
     "row": 62,
@@ -493,7 +493,7 @@
     "speaker": "NPC_armorer",
     "gender": "M",
     "eng": "<f cn=red>Armorer</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Бронник</f>"
   },
   {
     "row": 63,
@@ -501,7 +501,7 @@
     "speaker": "NPC_shovelSmith",
     "gender": "M",
     "eng": "<f cn=green>Shovel Smith</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Лопатний коваль</f>"
   },
   {
     "row": 64,
@@ -509,7 +509,7 @@
     "speaker": "NPC_relicGuy",
     "gender": "M",
     "eng": "<f cn=blue>Chester</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Крамар</f>"
   },
   {
     "row": 65,
@@ -517,7 +517,7 @@
     "speaker": "NPC_flowerDolly",
     "gender": "F",
     "eng": "Dolly",
-    "ukr": ""
+    "ukr": "Доллі"
   },
   {
     "row": 66,
@@ -525,7 +525,7 @@
     "speaker": "NPC_genericKnight",
     "gender": "M",
     "eng": "Knight",
-    "ukr": ""
+    "ukr": "Лицар"
   },
   {
     "row": 67,
@@ -533,7 +533,7 @@
     "speaker": "NPC_museumPatron",
     "gender": "M",
     "eng": "Patron",
-    "ukr": ""
+    "ukr": "Відвідувач"
   },
   {
     "row": 68,
@@ -541,7 +541,7 @@
     "speaker": "NPC_culturedPerson",
     "gender": "M",
     "eng": "Cultured Fellow",
-    "ukr": ""
+    "ukr": "Поціновувач мистецтва"
   },
   {
     "row": 69,
@@ -549,7 +549,7 @@
     "speaker": "NPC_museumGuard",
     "gender": "M",
     "eng": "Ticketer",
-    "ukr": ""
+    "ukr": "Білетер"
   },
   {
     "row": 70,
@@ -557,7 +557,7 @@
     "speaker": "NPC_trouppleKing",
     "gender": "M",
     "eng": "<f cn=red>Troupple King</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Король Яблориб</f>"
   },
   {
     "row": 71,
@@ -565,7 +565,7 @@
     "speaker": "NPC_toader",
     "gender": "M",
     "eng": "<f cn=green>Toader</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Ропух</f>"
   },
   {
     "row": 72,
@@ -573,7 +573,7 @@
     "speaker": "NPC_armorGoat",
     "gender": "M",
     "eng": "<f cn=orange>Goatarmorer</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Козобронник</f>"
   },
   {
     "row": 73,
@@ -581,7 +581,7 @@
     "speaker": "NPC_fishHead",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 74,
@@ -589,7 +589,7 @@
     "speaker": "NPC_wallace",
     "gender": "M",
     "eng": "Wallace",
-    "ukr": ""
+    "ukr": "Воллес"
   },
   {
     "row": 75,
@@ -597,7 +597,7 @@
     "speaker": "Player",
     "gender": "M",
     "eng": "<f cn=plk>Plague Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=plk>Чумний Лицар</f>"
   },
   {
     "row": 76,
@@ -605,7 +605,7 @@
     "speaker": "Player",
     "gender": "M",
     "eng": "<f cn=spk>Specter Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=spk>Примарний Лицар</f>"
   },
   {
     "row": 77,
@@ -613,7 +613,7 @@
     "speaker": "Player",
     "gender": "M",
     "eng": "<f cn=kk>King Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Король-Лицар</f>"
   },
   {
     "row": 78,
@@ -621,7 +621,7 @@
     "speaker": "ShoK",
     "gender": "M",
     "eng": "<f cn=sk>Shovel Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>Лицар Лопати</f>"
   },
   {
     "row": 79,
@@ -629,7 +629,7 @@
     "speaker": "NPC_Mona",
     "gender": "F",
     "eng": "<f cn=mona>Mona</f>",
-    "ukr": ""
+    "ukr": "<f cn=mona>Мона</f>"
   },
   {
     "row": 80,
@@ -637,7 +637,7 @@
     "speaker": "NPC_plagueMinion",
     "gender": "M",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 81,
@@ -645,7 +645,7 @@
     "speaker": "NPC_plagueMinionAlt",
     "gender": "M",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 82,
@@ -653,7 +653,7 @@
     "speaker": "NPC_plagueMinionBook",
     "gender": "M",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 83,
@@ -661,7 +661,7 @@
     "speaker": "NPC_plagueMinionGirl",
     "gender": "F",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 84,
@@ -669,7 +669,7 @@
     "speaker": "NPC_plagueMinionFat",
     "gender": "M",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 85,
@@ -677,7 +677,7 @@
     "speaker": "NPC_plagueMinionMail",
     "gender": "M",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 86,
@@ -685,7 +685,7 @@
     "speaker": "NPC_plagueMinionBag",
     "gender": "M",
     "eng": "Minion",
-    "ukr": ""
+    "ukr": "Посіпака"
   },
   {
     "row": 87,
@@ -693,7 +693,7 @@
     "speaker": "NPC_magicist",
     "gender": "F",
     "eng": "<f cn=blue>Magicist</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Магічка</f>"
   },
   {
     "row": 88,
@@ -701,7 +701,7 @@
     "speaker": "NPC_Kratos",
     "gender": "M",
     "eng": "<f cn=red>Kratos</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Кратос</f>"
   },
   {
     "row": 89,
@@ -709,7 +709,7 @@
     "speaker": "Kratos",
     "gender": "M",
     "eng": "<f cn=red>Kratos</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Кратос</f>"
   },
   {
     "row": 90,
@@ -717,7 +717,7 @@
     "speaker": "KratosMystery",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 91,
@@ -725,7 +725,7 @@
     "speaker": "Pimple",
     "gender": "M",
     "eng": "<f cn=pimple>Pimple</f>",
-    "ukr": ""
+    "ukr": "<f cn=pimple>Пімпл</f>"
   },
   {
     "row": 92,
@@ -733,7 +733,7 @@
     "speaker": "Zitz",
     "gender": "M",
     "eng": "<f cn=green>Zitz</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Зітц</f>"
   },
   {
     "row": 93,
@@ -741,7 +741,7 @@
     "speaker": "Rash",
     "gender": "M",
     "eng": "<f cn=green>Rash</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Реш</f>"
   },
   {
     "row": 94,
@@ -749,7 +749,7 @@
     "speaker": "ProfBird",
     "gender": "M",
     "eng": "<f cn=orange>Professor T. Bird</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Професор Т. Берд</f>"
   },
   {
     "row": 95,
@@ -757,7 +757,7 @@
     "speaker": "NPC_hedgePupil",
     "gender": "M",
     "eng": "Hedge Pupil",
-    "ukr": ""
+    "ukr": "Їжак-учень"
   },
   {
     "row": 96,
@@ -765,7 +765,7 @@
     "speaker": "Percy",
     "gender": "M",
     "eng": "<f cn=blue>Percy</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Персі</f>"
   },
   {
     "row": 97,
@@ -773,7 +773,7 @@
     "speaker": "NPC_guard",
     "gender": "M",
     "eng": "Head Guard",
-    "ukr": ""
+    "ukr": "Начальник варти"
   },
   {
     "row": 98,
@@ -781,7 +781,7 @@
     "speaker": "NPC_oolong",
     "gender": "?",
     "eng": "<f cn=migreen>Oolong</f>",
-    "ukr": ""
+    "ukr": "<f cn=migreen>Улун</f>"
   },
   {
     "row": 99,
@@ -789,7 +789,7 @@
     "speaker": "GigaPlague",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 101,
@@ -797,7 +797,7 @@
     "speaker": "NPC_ironKnight",
     "gender": "M",
     "eng": "<f cn=kk>Goldarmor</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Золотолат</f>"
   },
   {
     "row": 102,
@@ -805,7 +805,7 @@
     "speaker": "NPC_ironKnightAlt",
     "gender": "M",
     "eng": "<f cn=kk>Goldarmor</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Золотолат</f>"
   },
   {
     "row": 103,
@@ -813,7 +813,7 @@
     "speaker": "NPC_ironKnightDragon",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 104,
@@ -821,7 +821,7 @@
     "speaker": "NPC_cardBard",
     "gender": "M",
     "eng": "<f cn=orange>card Bard</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Бард-картяр</f>"
   },
   {
     "row": 105,
@@ -829,7 +829,7 @@
     "speaker": "DarkReize",
     "gender": "M",
     "eng": "<f cn=purple>Reize</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Райз</f>"
   },
   {
     "row": 106,
@@ -837,7 +837,7 @@
     "speaker": "SpecterJ",
     "gender": "M",
     "eng": "<f cn=spk>Donovan</f>",
-    "ukr": ""
+    "ukr": "<f cn=spk>Донован</f>"
   },
   {
     "row": 107,
@@ -845,7 +845,7 @@
     "speaker": "DonovanSepia",
     "gender": "M",
     "eng": "<f cn=red>Donovan</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Донован</f>"
   },
   {
     "row": 108,
@@ -853,7 +853,7 @@
     "speaker": "SpecterSepia",
     "gender": "M",
     "eng": "<f cn=red>Specter Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Примарний Лицар</f>"
   },
   {
     "row": 109,
@@ -861,7 +861,7 @@
     "speaker": "Luan",
     "gender": "M",
     "eng": "<f cn=red>Luan</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Луан</f>"
   },
   {
     "row": 110,
@@ -869,7 +869,7 @@
     "speaker": "Manny",
     "gender": "M",
     "eng": "<f cn=orange>Manny</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Багатько</f>"
   },
   {
     "row": 111,
@@ -877,7 +877,7 @@
     "speaker": "Manny????",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 112,
@@ -885,7 +885,7 @@
     "speaker": "RailRider",
     "gender": "M",
     "eng": "<f cn=green>Rail Rider</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Рейкохід</f>"
   },
   {
     "row": 113,
@@ -893,7 +893,7 @@
     "speaker": "GulperMage",
     "gender": "M",
     "eng": "<f cn=purple>Gulper Mage</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Маг-ковтун</f>"
   },
   {
     "row": 114,
@@ -901,7 +901,7 @@
     "speaker": "Cogslotter",
     "gender": "M",
     "eng": "<f cn=tik>Cogslotter</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>Шестерняр</f>"
   },
   {
     "row": 115,
@@ -909,7 +909,7 @@
     "speaker": "Hoppicles",
     "gender": "M",
     "eng": "<f cn=red>Hoppicles</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Стрибуль</f>"
   },
   {
     "row": 116,
@@ -917,7 +917,7 @@
     "speaker": "Boneclang",
     "gender": "M",
     "eng": "<f cn=spk>Boneclang</f>",
-    "ukr": ""
+    "ukr": "<f cn=spk>Кістобряз</f>"
   },
   {
     "row": 117,
@@ -925,7 +925,7 @@
     "speaker": "Hoverhaft",
     "gender": "M",
     "eng": "<f cn=tik>Hoverhaft</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>Летодрюк</f>"
   },
   {
     "row": 118,
@@ -933,7 +933,7 @@
     "speaker": "SuperSkeleton",
     "gender": "M",
     "eng": "<f cn=red>Super Skeleton</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Суперскелет</f>"
   },
   {
     "row": 119,
@@ -941,7 +941,7 @@
     "speaker": "????",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 120,
@@ -949,7 +949,7 @@
     "speaker": "DarkJuiceGuy",
     "gender": "M",
     "eng": "<f cn=purple>Creech</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Кріч</f>"
   },
   {
     "row": 121,
@@ -957,7 +957,7 @@
     "speaker": "Birder",
     "gender": "M",
     "eng": "<f cn=blue>Birder</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Птахун</f>"
   },
   {
     "row": 122,
@@ -965,7 +965,7 @@
     "speaker": "Wizzem",
     "gender": "M",
     "eng": "<f cn=red>Wizzem</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Візем</f>"
   },
   {
     "row": 123,
@@ -973,7 +973,7 @@
     "speaker": "WizzemAlt",
     "gender": "M",
     "eng": "<f cn=red>Wizzem</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Візем</f>"
   },
   {
     "row": 124,
@@ -981,7 +981,7 @@
     "speaker": "hoverMeanie",
     "gender": "M",
     "eng": "<f cn=prk>Hover Meanie</f>",
-    "ukr": ""
+    "ukr": "<f cn=prk>Злюка-літун</f>"
   },
   {
     "row": 125,
@@ -989,7 +989,7 @@
     "speaker": "KingPridemoor",
     "gender": "M",
     "eng": "<f cn=mk>King Pridemoor</f>",
-    "ukr": ""
+    "ukr": "<f cn=mk>Король Прайдмур</f>"
   },
   {
     "row": 126,
@@ -997,7 +997,7 @@
     "speaker": "NPC_darkAcolyte",
     "gender": "M",
     "eng": "<f cn=green>Dark Acolyte</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Темний аколіт</f>"
   },
   {
     "row": 127,
@@ -1005,7 +1005,7 @@
     "speaker": "NPC_Missy",
     "gender": "F",
     "eng": "<f cn=green>Missy</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>Міссі</f>"
   },
   {
     "row": 128,
@@ -1013,7 +1013,7 @@
     "speaker": "Varry",
     "gender": "M",
     "eng": "<f cn=blue>Legion</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Легіон</f>"
   },
   {
     "row": 129,
@@ -1021,7 +1021,7 @@
     "speaker": "Varry????",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 130,
@@ -1029,7 +1029,7 @@
     "speaker": "NPC_Skull",
     "gender": "M",
     "eng": "<f cn=red>Red</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Ред</f>"
   },
   {
     "row": 131,
@@ -1037,7 +1037,7 @@
     "speaker": "EdgeFarmer",
     "gender": "M",
     "eng": "<f cn=purple>'edge farmer</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Їжак-фермер</f>"
   },
   {
     "row": 132,
@@ -1045,7 +1045,7 @@
     "speaker": "Mimic",
     "gender": "M",
     "eng": "<f cn=orange>Memmec</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Мімік</f>"
   },
   {
     "row": 133,
@@ -1053,7 +1053,7 @@
     "speaker": "Horace",
     "gender": "M",
     "eng": "<f cn=orange>Horace</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Горацій</f>"
   },
   {
     "row": 134,
@@ -1061,7 +1061,7 @@
     "speaker": "NPC_ghost",
     "gender": "M",
     "eng": "<f cn=tik>ghost</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>привид</f>"
   },
   {
     "row": 135,
@@ -1069,7 +1069,7 @@
     "speaker": "NPC_tundread",
     "gender": "M",
     "eng": "<f cn=pok>Tundread</f>",
-    "ukr": ""
+    "ukr": "<f cn=pok>Тундражах</f>"
   },
   {
     "row": 136,
@@ -1077,7 +1077,7 @@
     "speaker": "NPC_liquidSamurai",
     "gender": "M",
     "eng": "<f cn=purple>Liquid Samurai</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Рідкий самурай</f>"
   },
   {
     "row": 137,
@@ -1085,7 +1085,7 @@
     "speaker": "NPC_liquidSamuraiBlob",
     "gender": "M",
     "eng": "<f cn=purple>Liquid Samurai</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Рідкий самурай</f>"
   },
   {
     "row": 138,
@@ -1093,7 +1093,7 @@
     "speaker": "NPC_goldarmor",
     "gender": "M",
     "eng": "<f cn=kk>Goldarmor</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Золотолат</f>"
   },
   {
     "row": 139,
@@ -1101,7 +1101,7 @@
     "speaker": "NPC_wizzem",
     "gender": "M",
     "eng": "<f cn=en>Wizzem</f>",
-    "ukr": ""
+    "ukr": "<f cn=en>Візем</f>"
   },
   {
     "row": 140,
@@ -1109,7 +1109,7 @@
     "speaker": "NPC_hoverMeanie",
     "gender": "M",
     "eng": "<f cn=prk>Hover Meanie</f>",
-    "ukr": ""
+    "ukr": "<f cn=prk>Злюка-літун</f>"
   },
   {
     "row": 141,
@@ -1117,7 +1117,7 @@
     "speaker": "NPC_birder",
     "gender": "M",
     "eng": "<f cn=blue>Birder</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Птахун</f>"
   },
   {
     "row": 142,
@@ -1125,7 +1125,7 @@
     "speaker": "battle_random",
     "gender": "M",
     "eng": "<f cn=white>Random</f>",
-    "ukr": ""
+    "ukr": "<f cn=white>Випадковий</f>"
   },
   {
     "row": 143,
@@ -1133,7 +1133,7 @@
     "speaker": "NPC_grandmaSwampMirror",
     "gender": "F",
     "eng": "Scrying Glass",
-    "ukr": ""
+    "ukr": "Віщувальне дзеркало"
   },
   {
     "row": 144,
@@ -1141,7 +1141,7 @@
     "speaker": "NPC_FairyGrandma",
     "gender": "F",
     "eng": "<f cn=pink>Madam Meeber</f>",
-    "ukr": ""
+    "ukr": "<f cn=pink>Мадам Мібер</f>"
   },
   {
     "row": 145,
@@ -1149,7 +1149,7 @@
     "speaker": "NPC_kod",
     "gender": "M",
     "eng": "<f cn=blue>Gall</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Галл</f>"
   },
   {
     "row": 146,
@@ -1157,7 +1157,7 @@
     "speaker": "NPC_Scarlet",
     "gender": "F",
     "eng": "<f cn=red>Scarlet</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Скарлет</f>"
   },
   {
     "row": 148,
@@ -1165,7 +1165,7 @@
     "speaker": "NPC_kingKnightMom",
     "gender": "F",
     "eng": "<f cn=kk>Mom</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Мама</f>"
   },
   {
     "row": 149,
@@ -1173,7 +1173,7 @@
     "speaker": "NPC_kk_hedge",
     "gender": "M",
     "eng": "Hedge Pupil",
-    "ukr": ""
+    "ukr": "Їжак-учень"
   },
   {
     "row": 150,
@@ -1181,7 +1181,7 @@
     "speaker": "NPC_kk_duelist",
     "gender": "M",
     "eng": "<f cn=tik>Duelist Di</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>Дуелянт Ді</f>"
   },
   {
     "row": 151,
@@ -1189,7 +1189,7 @@
     "speaker": "NPC_kk_wormTongue",
     "gender": "M",
     "eng": "<f cn=purple>Traitorus</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Зрадус</f>"
   },
   {
     "row": 152,
@@ -1197,7 +1197,7 @@
     "speaker": "NPC_kk_trouppleGuy",
     "gender": "M",
     "eng": "<f cn=red>Troupple Acolyte</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Аколіт Яблориба</f>"
   },
   {
     "row": 153,
@@ -1205,7 +1205,7 @@
     "speaker": "NPC_kk_A",
     "gender": "M",
     "eng": "<f cn=orange>Barton</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Бартон</f>"
   },
   {
     "row": 154,
@@ -1213,7 +1213,7 @@
     "speaker": "NPC_kk_shoresman",
     "gender": "M",
     "eng": "<f cn=blue>Skip</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Скіп</f>"
   },
   {
     "row": 155,
@@ -1221,7 +1221,7 @@
     "speaker": "NPC_kk_yoppler",
     "gender": "M",
     "eng": "Yoppler",
-    "ukr": ""
+    "ukr": "Йоплер"
   },
   {
     "row": 156,
@@ -1229,7 +1229,7 @@
     "speaker": "NPC_kk_robot_gold",
     "gender": "?",
     "eng": "<f cn=yellow>TMK-500</f>",
-    "ukr": ""
+    "ukr": "<f cn=yellow>TMK-500</f>"
   },
   {
     "row": 157,
@@ -1237,7 +1237,7 @@
     "speaker": "NPC_kk_cardRival",
     "gender": "F",
     "eng": "<f cn=purple>Cardia</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Кардія</f>"
   },
   {
     "row": 158,
@@ -1245,7 +1245,7 @@
     "speaker": "NPC_kk_cardRivalEsper",
     "gender": "F",
     "eng": "<f cn=purple>Cardia</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Кардія</f>"
   },
   {
     "row": 159,
@@ -1253,7 +1253,7 @@
     "speaker": "NPC_kk_painter",
     "gender": "M",
     "eng": "<f cn=orange>Gouache</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>Гуаш</f>"
   },
   {
     "row": 160,
@@ -1261,7 +1261,7 @@
     "speaker": "NPC_kk_hengineer",
     "gender": "F",
     "eng": "<f cn=red>hengineer</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Курженерка</f>"
   },
   {
     "row": 161,
@@ -1269,7 +1269,7 @@
     "speaker": "King_Birder_Q",
     "gender": "M",
     "eng": "????",
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "row": 162,
@@ -1277,7 +1277,7 @@
     "speaker": "King_Birder",
     "gender": "M",
     "eng": "<f cn=blue>King Birder</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Король Птахун</f>"
   },
   {
     "row": 163,
@@ -1285,7 +1285,7 @@
     "speaker": "E_Q",
     "gender": "F",
     "eng": "<f cn=blue>Cloaked Figure</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>Постать у плащі</f>"
   },
   {
     "row": 164,
@@ -1293,7 +1293,7 @@
     "speaker": "NPC_airshipHelmsman",
     "gender": "M",
     "eng": "<f cn=doe>doe</f>",
-    "ukr": ""
+    "ukr": "<f cn=doe>Доу</f>"
   },
   {
     "row": 165,
@@ -1301,7 +1301,7 @@
     "speaker": "NPC_horseRogue",
     "gender": "M",
     "eng": "<f cn=green>ruffian</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>шибеник</f>"
   },
   {
     "row": 166,
@@ -1309,7 +1309,7 @@
     "speaker": "NPC_moleMinion",
     "gender": "M",
     "eng": "<f cn=red>mole minion</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>кротячий посіпака</f>"
   },
   {
     "row": 167,
@@ -1317,7 +1317,7 @@
     "speaker": "NPC_blorb",
     "gender": "?",
     "eng": "<f cn=green>blorb</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>слиз</f>"
   },
   {
     "row": 168,
@@ -1325,7 +1325,7 @@
     "speaker": "NPC_fireBlorb",
     "gender": "?",
     "eng": "<f cn=red>blazorb</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>вогнослиз</f>"
   },
   {
     "row": 169,
@@ -1333,7 +1333,7 @@
     "speaker": "NPC_pippinAlt",
     "gender": "M",
     "eng": "<f cn=red>card player</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>картяр</f>"
   },
   {
     "row": 170,
@@ -1341,7 +1341,7 @@
     "speaker": "NPC_AdventurerPurple",
     "gender": "M",
     "eng": "Adventurer",
-    "ukr": ""
+    "ukr": "Пригодник"
   },
   {
     "row": 171,
@@ -1349,7 +1349,7 @@
     "speaker": "NPC_dogs",
     "gender": "?",
     "eng": "<f cn=pok>spinwulves</f>",
-    "ukr": ""
+    "ukr": "<f cn=pok>крутововки</f>"
   },
   {
     "row": 172,
@@ -1357,7 +1357,7 @@
     "speaker": "NPC_strongMan",
     "gender": "M",
     "eng": "Lunk",
-    "ukr": ""
+    "ukr": "Здоровань"
   },
   {
     "row": 173,
@@ -1365,7 +1365,7 @@
     "speaker": "NPC_youngMan",
     "gender": "M",
     "eng": "Rookie",
-    "ukr": ""
+    "ukr": "Новачок"
   },
   {
     "row": 174,
@@ -1373,7 +1373,7 @@
     "speaker": "NPC_cardMaster",
     "gender": "M",
     "eng": "Gambler",
-    "ukr": ""
+    "ukr": "Гравець"
   },
   {
     "row": 175,
@@ -1381,7 +1381,7 @@
     "speaker": "NPC_chokerLady",
     "gender": "F",
     "eng": "Visitor",
-    "ukr": ""
+    "ukr": "Відвідувачка"
   },
   {
     "row": 176,
@@ -1389,7 +1389,7 @@
     "speaker": "NPC_granny",
     "gender": "F",
     "eng": "old lady",
-    "ukr": ""
+    "ukr": "бабуся"
   },
   {
     "row": 177,
@@ -1397,7 +1397,7 @@
     "speaker": "NPC_ledgeHog",
     "gender": "M",
     "eng": "Ledge farmer",
-    "ukr": ""
+    "ukr": "Фермер із кручі"
   },
   {
     "row": 178,
@@ -1405,7 +1405,7 @@
     "speaker": "NPC_kk_trouppleGuyAlt",
     "gender": "F",
     "eng": "<f cn=red>Troupple Acolyte</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>Аколітка Яблориба</f>"
   },
   {
     "row": 179,
@@ -1413,7 +1413,7 @@
     "speaker": "NPC_PropellerRat",
     "gender": "M",
     "eng": "Propeller Rat",
-    "ukr": ""
+    "ukr": "Пропелерний щур"
   },
   {
     "row": 180,
@@ -1421,7 +1421,7 @@
     "speaker": "NPC_Enchroacher",
     "gender": "M",
     "eng": "Enchroacher",
-    "ukr": ""
+    "ukr": "Чарган"
   },
   {
     "row": 181,
@@ -1429,7 +1429,7 @@
     "speaker": "NPC_Beeto",
     "gender": "M",
     "eng": "Beeto",
-    "ukr": ""
+    "ukr": "Кусь"
   },
   {
     "row": 182,
@@ -1437,7 +1437,7 @@
     "speaker": "Fairy_ShoK",
     "gender": "M",
     "eng": "<f cn=sk>fairy of shovelry</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>фея лопатства</f>"
   },
   {
     "row": 183,
@@ -1445,7 +1445,7 @@
     "speaker": "Fairy_PlK",
     "gender": "M",
     "eng": "<f cn=plk>fairy of alchemy</f>",
-    "ukr": ""
+    "ukr": "<f cn=plk>фея алхімії</f>"
   },
   {
     "row": 184,
@@ -1453,7 +1453,7 @@
     "speaker": "Fairy_SpK",
     "gender": "M",
     "eng": "<f cn=spk>fairy of torment</f>",
-    "ukr": ""
+    "ukr": "<f cn=spk>фея мук</f>"
   },
   {
     "row": 185,
@@ -1461,7 +1461,7 @@
     "speaker": "Fairy_KK",
     "gender": "M",
     "eng": "<f cn=kk>fairy of royalty</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>фея королівськості</f>"
   },
   {
     "row": 186,
@@ -1469,7 +1469,7 @@
     "speaker": "Fairy_E",
     "gender": "M",
     "eng": "<f cn=en>fairy of fate</f>",
-    "ukr": ""
+    "ukr": "<f cn=en>фея долі</f>"
   },
   {
     "row": 187,
@@ -1477,7 +1477,7 @@
     "speaker": "Fairy_ShK",
     "gender": "M",
     "eng": "<f cn=shk>fairy of protection</f>",
-    "ukr": ""
+    "ukr": "<f cn=shk>фея захисту</f>"
   },
   {
     "row": 188,
@@ -1485,7 +1485,7 @@
     "speaker": "Fairy_BK",
     "gender": "M",
     "eng": "<f cn=bk>fairy of vigilance</f>",
-    "ukr": ""
+    "ukr": "<f cn=bk>фея пильності</f>"
   },
   {
     "row": 189,
@@ -1493,7 +1493,7 @@
     "speaker": "Fairy_PoK",
     "gender": "M",
     "eng": "<f cn=pok>fairy of power</f>",
-    "ukr": ""
+    "ukr": "<f cn=pok>фея сили</f>"
   },
   {
     "row": 190,
@@ -1501,7 +1501,7 @@
     "speaker": "Fairy_MK",
     "gender": "M",
     "eng": "<f cn=mk>fairy of toil</f>",
-    "ukr": ""
+    "ukr": "<f cn=mk>фея трудів</f>"
   },
   {
     "row": 191,
@@ -1509,7 +1509,7 @@
     "speaker": "Fairy_PrK",
     "gender": "M",
     "eng": "<f cn=prk>fairy of fancy</f>",
-    "ukr": ""
+    "ukr": "<f cn=prk>фея вишуканості</f>"
   },
   {
     "row": 192,
@@ -1517,7 +1517,7 @@
     "speaker": "Fairy_TiK",
     "gender": "M",
     "eng": "<f cn=tik>fairy of invention</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>фея винахідливості</f>"
   },
   {
     "row": 193,
@@ -1525,7 +1525,7 @@
     "speaker": "Fairy_TrK",
     "gender": "M",
     "eng": "<f cn=trk>fairy of fortune</f>",
-    "ukr": ""
+    "ukr": "<f cn=trk>фея статків</f>"
   },
   {
     "row": 194,
@@ -1533,7 +1533,7 @@
     "speaker": "Fairy_Zubaz",
     "gender": "M",
     "eng": "<f cn=tik>fairy of rejection</f>",
-    "ukr": ""
+    "ukr": "<f cn=tik>фея відмов</f>"
   },
   {
     "row": 195,
@@ -1541,7 +1541,7 @@
     "speaker": "Fairy_Reize",
     "gender": "M",
     "eng": "<f cn=red>fairy of naiveté</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>фея наївності</f>"
   },
   {
     "row": 196,
@@ -1549,7 +1549,7 @@
     "speaker": "Fairy_Hat",
     "gender": "M",
     "eng": "<f cn=yellow>fairy of hats</f>",
-    "ukr": ""
+    "ukr": "<f cn=yellow>фея капелюхів</f>"
   },
   {
     "row": 197,
@@ -1557,7 +1557,7 @@
     "speaker": "Fairy_Bolt",
     "gender": "M",
     "eng": "<f cn=blue>fairy of phantoms</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>фея фантомів</f>"
   },
   {
     "row": 198,
@@ -1565,7 +1565,7 @@
     "speaker": "Fairy_FairyGrandma",
     "gender": "M",
     "eng": "<f cn=pink>fairy of fairies</f>",
-    "ukr": ""
+    "ukr": "<f cn=pink>фея фей</f>"
   },
   {
     "row": 199,
@@ -1573,7 +1573,7 @@
     "speaker": "Fairy_toader",
     "gender": "M",
     "eng": "<f cn=green>fairy of grumpiness</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>фея буркотливості</f>"
   },
   {
     "row": 200,
@@ -1581,7 +1581,7 @@
     "speaker": "Fairy_punGuy",
     "gender": "M",
     "eng": "<f cn=green>fairy of wordplay</f>",
-    "ukr": ""
+    "ukr": "<f cn=green>фея каламбурів</f>"
   },
   {
     "row": 201,
@@ -1589,7 +1589,7 @@
     "speaker": "Fairy_trouppleKing",
     "gender": "M",
     "eng": "<f cn=red>fairy of troupples</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>фея яблорибів</f>"
   },
   {
     "row": 202,
@@ -1597,7 +1597,7 @@
     "speaker": "Fairy_trouppleGuy",
     "gender": "M",
     "eng": "<f cn=red>fairy of following</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>фея відданості</f>"
   },
   {
     "row": 203,
@@ -1605,7 +1605,7 @@
     "speaker": "Fairy_Percy",
     "gender": "M",
     "eng": "<f cn=blue>fairy of physics</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>фея фізики</f>"
   },
   {
     "row": 204,
@@ -1613,7 +1613,7 @@
     "speaker": "Fairy_clergy",
     "gender": "M",
     "eng": "<f cn=mona>fairy of research</f>",
-    "ukr": ""
+    "ukr": "<f cn=mona>фея досліджень</f>"
   },
   {
     "row": 205,
@@ -1621,7 +1621,7 @@
     "speaker": "Fairy_Luan",
     "gender": "M",
     "eng": "<f cn=red>fairy of guardians</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>фея опікунів</f>"
   },
   {
     "row": 206,
@@ -1629,7 +1629,7 @@
     "speaker": "Fairy_kingKnightMom",
     "gender": "M",
     "eng": "<f cn=kk>fairy of doting</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>фея турботи</f>"
   },
   {
     "row": 207,
@@ -1637,7 +1637,7 @@
     "speaker": "Fairy_KingPridemoor",
     "gender": "M",
     "eng": "<f cn=mk>fairy of kingship</f>",
-    "ukr": ""
+    "ukr": "<f cn=mk>фея володарювання</f>"
   },
   {
     "row": 208,
@@ -1645,7 +1645,7 @@
     "speaker": "Fairy_airshipHelmsman",
     "gender": "M",
     "eng": "<f cn=mk>fairy of voyaging</f>",
-    "ukr": ""
+    "ukr": "<f cn=mk>фея мандрів</f>"
   },
   {
     "row": 209,
@@ -1653,7 +1653,7 @@
     "speaker": "Fairy_bard",
     "gender": "M",
     "eng": "<f cn=orange>fairy of song</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>фея пісні</f>"
   },
   {
     "row": 210,
@@ -1661,7 +1661,7 @@
     "speaker": "Fairy_fishHead",
     "gender": "M",
     "eng": "<f cn=sk>fairy of ????</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>фея ????</f>"
   },
   {
     "row": 211,
@@ -1669,7 +1669,7 @@
     "speaker": "Fairy_kk_A",
     "gender": "M",
     "eng": "<f cn=orange>fairy of exploration</f>",
-    "ukr": ""
+    "ukr": "<f cn=orange>фея відкриттів</f>"
   },
   {
     "row": 212,
@@ -1677,7 +1677,7 @@
     "speaker": "Fairy_PropellerRat",
     "gender": "M",
     "eng": "<f cn=yellow>fairy of spinning</f>",
-    "ukr": ""
+    "ukr": "<f cn=yellow>фея обертання</f>"
   },
   {
     "row": 213,
@@ -1685,7 +1685,7 @@
     "speaker": "Fairy_Enchroacher",
     "gender": "M",
     "eng": "<f cn=gray>fairy of encroachment</f>",
-    "ukr": ""
+    "ukr": "<f cn=gray>фея вторгнення</f>"
   },
   {
     "row": 214,
@@ -1693,7 +1693,7 @@
     "speaker": "Fairy_Beeto",
     "gender": "M",
     "eng": "<f cn=red>fairy of patrolling</f>",
-    "ukr": ""
+    "ukr": "<f cn=red>фея патрулювання</f>"
   },
   {
     "row": 215,
@@ -1701,7 +1701,7 @@
     "speaker": "Fairy_Birder",
     "gender": "M",
     "eng": "<f cn=blue>fairy of angles</f>",
-    "ukr": ""
+    "ukr": "<f cn=blue>фея кутів</f>"
   },
   {
     "row": 216,
@@ -1709,7 +1709,7 @@
     "speaker": "Fairy_goldarmor",
     "gender": "M",
     "eng": "<f cn=kk>fairy of heft</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>фея ваговитості</f>"
   },
   {
     "row": 217,
@@ -1717,7 +1717,7 @@
     "speaker": "NPC_cooper",
     "gender": "M",
     "eng": "<f cn=mk>cooper</f>",
-    "ukr": ""
+    "ukr": "<f cn=mk>Купер</f>"
   },
   {
     "row": 218,
@@ -1725,7 +1725,7 @@
     "speaker": "NPC_liquidSamuraiSwordsman",
     "gender": "M",
     "eng": "<f cn=purple>Liquid Samurai</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Рідкий самурай</f>"
   },
   {
     "row": 219,
@@ -1733,7 +1733,7 @@
     "speaker": "NPC_kk_assassin",
     "gender": "M",
     "eng": "<f cn=purple>Horzio</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Горціо</f>"
   },
   {
     "row": 220,
@@ -1741,7 +1741,7 @@
     "speaker": "NPC_vicarOfVigor",
     "gender": "M",
     "eng": "<f cn=vgr>vicar of vigor</f>",
-    "ukr": ""
+    "ukr": "<f cn=vgr>вікарій Снаги</f>"
   },
   {
     "row": 221,
@@ -1749,7 +1749,7 @@
     "speaker": "NPC_grannyWolf",
     "gender": "F",
     "eng": "old lady",
-    "ukr": ""
+    "ukr": "бабуся"
   },
   {
     "row": 222,
@@ -1757,7 +1757,7 @@
     "speaker": "NPC_liquidSamuraiClaw",
     "gender": "M",
     "eng": "<f cn=purple>Liquid Samurai</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Рідкий самурай</f>"
   },
   {
     "row": 223,
@@ -1765,7 +1765,7 @@
     "speaker": "DarkReizeBt",
     "gender": "M",
     "eng": "<f cn=purple>Dark Reize</f>",
-    "ukr": ""
+    "ukr": "<f cn=purple>Темний Райз</f>"
   },
   {
     "row": 225,
@@ -1773,6 +1773,6 @@
     "speaker": "NPC_HorseMaidenShawl",
     "gender": "F",
     "eng": "Snow Maiden",
-    "ukr": ""
+    "ukr": "Снігова панна"
   }
 ]

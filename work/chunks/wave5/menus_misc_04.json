@@ -6,7 +6,7 @@
     "width_budget": null,
     "eng": "Complete!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Готово!"
   },
   {
     "index": 1499,
@@ -18,7 +18,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=green>Хмара</f>"
   },
   {
     "index": 1500,
@@ -30,7 +30,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=sk>Локально</f>"
   },
   {
     "index": 1501,
@@ -39,7 +39,7 @@
     "width_budget": null,
     "eng": "Obtaining Cloud Information",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Отримання даних із хмари"
   },
   {
     "index": 1502,
@@ -48,7 +48,7 @@
     "width_budget": null,
     "eng": "Failed",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Помилка"
   },
   {
     "index": 1503,
@@ -57,7 +57,7 @@
     "width_budget": null,
     "eng": "Version",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Версія"
   },
   {
     "index": 1504,
@@ -66,7 +66,7 @@
     "width_budget": null,
     "eng": "An error occurred when downloading game data from the cloud.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Під час завантаження даних гри з хмари сталася помилка."
   },
   {
     "index": 1505,
@@ -78,7 +78,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "У <f cn=green>хмарі</f> немає збережених даних."
   },
   {
     "index": 1948,
@@ -91,7 +91,7 @@
       "%i",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Потрібен <f cn=p%i>Гравець %i</f>!"
   },
   {
     "index": 1949,
@@ -104,7 +104,7 @@
       "%i",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Утримуйте будь-яку кнопку на геймпаді, щоб приєднатися як <f cn=p%i>Гравець %i</f>!"
   },
   {
     "index": 1950,
@@ -121,7 +121,7 @@
       "%i",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Утримуйте <b button=YCINPUT_L1></b> і <b button=YCINPUT_R1></b> на геймпаді, щоб приєднатися як <f cn=p%i>Гравець %i</f>!"
   },
   {
     "index": 357,
@@ -130,7 +130,7 @@
     "width_budget": null,
     "eng": "Health Capacity",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Запас здоров’я"
   },
   {
     "index": 358,
@@ -141,7 +141,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Удосконалень здоров’я: %i"
   },
   {
     "index": 359,
@@ -150,7 +150,7 @@
     "width_budget": null,
     "eng": "Magic Capacity",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Запас магії"
   },
   {
     "index": 360,
@@ -163,7 +163,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Удосконалень магії: %i\n\n\nЗавітайте до <f cn=blue>Магічки</f>, щоб посилити магію!"
   },
   {
     "index": 361,
@@ -172,7 +172,7 @@
     "width_budget": null,
     "eng": "Music Sheets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нотні аркуші"
   },
   {
     "index": 362,
@@ -189,7 +189,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Повернуто: %i/%i\nДо повернення: %i\n\nЗавітайте до <f cn=orange>Барда</f>, щоб повернути <f cn=yellow>нотні аркуші</f>!"
   },
   {
     "index": 363,
@@ -198,7 +198,7 @@
     "width_budget": null,
     "eng": "Meal Tickets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Талони на харчі"
   },
   {
     "index": 364,
@@ -211,7 +211,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "До обміну: %i\n\n\nЗавітайте до <f cn=red>Кухарчука</f>, щоб посилити здоров’я!"
   },
   {
     "index": 1466,
@@ -220,7 +220,7 @@
     "width_budget": null,
     "eng": "Scrap Sheet",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Клапоть паперу"
   },
   {
     "index": 1467,
@@ -235,7 +235,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Повернуто: %i/%i\nДо повернення: %i\n\nВіддайте їх <f cn=blue>Персі</f> за винагороду..."
   },
   {
     "index": 1468,
@@ -247,7 +247,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=green>Шифрова монета</f>"
   },
   {
     "index": 1469,
@@ -263,7 +263,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Усього: %i/%i\nРівень: %i/%i\n\nВіддайте їх <f cn=mona>Моні</f>, щоб відкрити нові предмети!"
   },
   {
     "index": 1470,
@@ -272,7 +272,7 @@
     "width_budget": null,
     "eng": "Relic Heap",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купа реліквій"
   },
   {
     "index": 1471,
@@ -284,7 +284,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Непотрібний антикваріат. Обміняйте його в <f cn=blue>Крамаря</f>."
   },
   {
     "index": 1472,
@@ -293,7 +293,7 @@
     "width_budget": null,
     "eng": "Health & Alchemy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здоров’я й алхімія"
   },
   {
     "index": 1473,
@@ -306,7 +306,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Удосконалень здоров’я: %i\nУдосконалень алхімії: %i\nМакс. тоніків: %i"
   },
   {
     "index": 2574,
@@ -315,7 +315,7 @@
     "width_budget": null,
     "eng": "Will Capacity",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Запас волі"
   },
   {
     "index": 2575,
@@ -327,7 +327,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Вогників волі: %i\nМакс. воля: %i"
   },
   {
     "index": 2576,
@@ -336,7 +336,7 @@
     "width_budget": null,
     "eng": "Darkness Capacity",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Запас темряви"
   },
   {
     "index": 2577,
@@ -348,7 +348,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Вогників темряви: %i\nТемрява загалом: %i"
   },
   {
     "index": 2578,
@@ -360,7 +360,7 @@
       "<f cn=spkp>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=spkp>Червоні черепи</f>"
   },
   {
     "index": 2579,
@@ -374,7 +374,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Усього: %i/%i\nРівень: %i/%i\n\nОбмінюйте їх на нові дивовижі!"
   },
   {
     "index": 2580,
@@ -383,7 +383,7 @@
     "width_budget": null,
     "eng": "Keepsake Locket",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пам’ятний медальйон"
   },
   {
     "index": 2581,
@@ -395,7 +395,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Завербовано лицарів: %i/%i\n\nБудить спогади про минуле й постійно нагадує про майбутнє."
   },
   {
     "index": 2717,
@@ -407,7 +407,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=kk>Медаль за заслуги</f>"
   },
   {
     "index": 2718,
@@ -421,7 +421,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Усього: %i/%i\nЗона: %i/%i\n\n"
   },
   {
     "index": 2721,
@@ -430,7 +430,7 @@
     "width_budget": null,
     "eng": "Health & Vigor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здоров’я і снага"
   },
   {
     "index": 2722,
@@ -442,7 +442,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Ситних м’ясних пирогів: %i\nКремових пирогів снаги: %i"
   },
   {
     "index": 1363,
@@ -456,7 +456,7 @@
       "<b action=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Повна торба тоніків, щоб збільшити <f cn=red>макс. здоров’я</f>. Просто відкрийте меню кнопкою <b action=select></b> і випийте їх до дна!"
   },
   {
     "index": 2603,
@@ -465,7 +465,7 @@
     "width_budget": null,
     "eng": "Cold Shoulder",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Крижана зневага"
   },
   {
     "index": 2604,
@@ -477,7 +477,7 @@
       "<b action=down>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Ви загартували волю й лишилися холоднокровним серед загальних веселощів. Цю здібність можна викликати будь-коли, утримуючи <b action=down></b>."
   },
   {
     "index": 2605,
@@ -489,7 +489,7 @@
       "<b action=down>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Утримуйте <b action=down></b>, щоб стати в зухвалу позу."
   },
   {
     "index": 1110,
@@ -501,7 +501,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Інфо: <b menuaction=buttonA></b>"
   },
   {
     "index": 1516,
@@ -512,7 +512,7 @@
     "tags_signature": [
       "%d"
     ],
-    "ukr": ""
+    "ukr": "Недостатньо вільного місця. Вийдіть із гри та звільніть щонайменше %d КБ."
   },
   {
     "index": 1528,
@@ -521,7 +521,7 @@
     "width_budget": null,
     "eng": "Insufficient free space, the game will continue without saving.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Недостатньо вільного місця. Гра продовжиться без збереження."
   },
   {
     "index": 2131,
@@ -533,7 +533,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Закрити <b menuaction=select></b>"
   },
   {
     "index": 2132,
@@ -545,7 +545,7 @@
       "<b menuaction=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Далі <b menuaction=buttonB></b>"
   },
   {
     "index": 365,
@@ -554,7 +554,7 @@
     "width_budget": null,
     "eng": "Meal Ticket",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Талон на харчі"
   },
   {
     "index": 366,
@@ -566,7 +566,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Завітайте до <f cn=red>Кухарчука</f>, щоб посилити здоров’я!"
   },
   {
     "index": 321,
@@ -580,7 +580,7 @@
       "<b action=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "(Утримуйте <b action=up></b> + натисніть <b action=buttonB></b>)"
   },
   {
     "index": 322,
@@ -592,7 +592,7 @@
       "<b action=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "(Натисніть <b action=buttonC></b>)"
   },
   {
     "index": 323,
@@ -606,7 +606,7 @@
       "<b action=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=up></b> + натисніть <b action=buttonB></b>"
   },
   {
     "index": 324,
@@ -618,7 +618,7 @@
       "<b action=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Натисніть <b action=buttonC></b>"
   },
   {
     "index": 3018,
@@ -627,7 +627,7 @@
     "width_budget": null,
     "eng": "King's Chair",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Королівське крісло"
   },
   {
     "index": 3019,
@@ -639,7 +639,7 @@
       "<b action=up>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Ви приписали собі авторство шедевра! Розвалюйтеся, як справжній король, утримуючи <b action=up></b> будь-коли."
   },
   {
     "index": 3020,
@@ -651,7 +651,7 @@
       "<b action=up>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Розвалюйтеся, як справжній король, утримуючи <b action=up></b> будь-коли."
   },
   {
     "index": 3021,
@@ -660,7 +660,7 @@
     "width_budget": null,
     "eng": "True Love's Rose",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Троянда справжнього кохання"
   },
   {
     "index": 3022,
@@ -669,7 +669,7 @@
     "width_budget": null,
     "eng": "Who locks up a rose? Must be meaningful to someone...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хто ж замикає троянду під замок? Певно, для когось вона багато важить..."
   },
   {
     "index": 2783,
@@ -678,7 +678,7 @@
     "width_budget": null,
     "eng": "Pridemoor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Прайдмур"
   },
   {
     "index": 2784,
@@ -687,7 +687,7 @@
     "width_budget": null,
     "eng": "Conquer the keep and duel King Pridemoor!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підкоріть твердиню й зійдіться в двобої з Королем Прайдмуром!"
   },
   {
     "index": 2785,
@@ -696,7 +696,7 @@
     "width_budget": null,
     "eng": "Troupple",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яблориб"
   },
   {
     "index": 2786,
@@ -705,7 +705,7 @@
     "width_budget": null,
     "eng": "Jump and bash through this tricky stage!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибайте й тараньте на цьому підступному рівні!"
   },
   {
     "index": 2787,
@@ -714,7 +714,7 @@
     "width_budget": null,
     "eng": "Card",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Карти"
   },
   {
     "index": 2788,
@@ -723,7 +723,7 @@
     "width_budget": null,
     "eng": "Show your strategic mastery, with cards!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Покажіть свою стратегічну майстерність - у картах!"
   },
   {
     "index": 2789,
@@ -732,7 +732,7 @@
     "width_budget": null,
     "eng": "-Choose Your Stage-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Виберіть рівень-"
   },
   {
     "index": 409,
@@ -741,7 +741,7 @@
     "width_budget": null,
     "eng": "-READY-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ГОТУЙСЯ-"
   },
   {
     "index": 410,
@@ -750,7 +750,7 @@
     "width_budget": null,
     "eng": "-IT'S SHOVELING TIME-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЧАС КОПАТИ-"
   },
   {
     "index": 411,
@@ -759,7 +759,7 @@
     "width_budget": null,
     "eng": "-GET DIGGING-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-КОПАЙ-"
   },
   {
     "index": 412,
@@ -768,7 +768,7 @@
     "width_budget": null,
     "eng": "-DIG IN-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ВГРИЗАЙСЯ-"
   },
   {
     "index": 413,
@@ -777,7 +777,7 @@
     "width_budget": null,
     "eng": "-LET'S GET SHOVELING-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗА ЛОПАТУ-"
   },
   {
     "index": 414,
@@ -786,7 +786,7 @@
     "width_budget": null,
     "eng": "-JUSTICE IN SPADES-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЛОПАТНА СПРАВЕДЛИВІСТЬ-"
   },
   {
     "index": 415,
@@ -795,7 +795,7 @@
     "width_budget": null,
     "eng": "-STRIKE THE EARTH-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ВДАР ПО ЗЕМЛІ-"
   },
   {
     "index": 416,
@@ -804,7 +804,7 @@
     "width_budget": null,
     "eng": "-SHARPEN THY SHOVEL-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ГОСТРИ ЛОПАТУ-"
   },
   {
     "index": 417,
@@ -813,7 +813,7 @@
     "width_budget": null,
     "eng": "-FOR SHOVELRY-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗА ЛОПАТСТВО-"
   },
   {
     "index": 418,
@@ -826,7 +826,7 @@
       "[ShK]",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "<w>-ЛОВИ ЇЇ-</w>"
   },
   {
     "index": 419,
@@ -839,7 +839,7 @@
       "[ShK]",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "<w>-РЯТУЙ ЇЇ-</w>"
   },
   {
     "index": 420,
@@ -848,7 +848,7 @@
     "width_budget": null,
     "eng": "-RECORD YOUR GHOST-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗАПИШИ СВОГО ПРИВИДА-"
   },
   {
     "index": 421,
@@ -859,7 +859,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "РАУНД %i"
   },
   {
     "index": 422,
@@ -868,7 +868,7 @@
     "width_budget": null,
     "eng": "-WIN TWO GAMES FOR VICTORY!-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ДВІ ПЕРЕМОГИ ДО ТРІУМФУ!-"
   },
   {
     "index": 423,
@@ -877,7 +877,7 @@
     "width_budget": null,
     "eng": "-VIEW YOUR GHOST-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ПЕРЕГЛЯНЬ СВОГО ПРИВИДА-"
   },
   {
     "index": 424,
@@ -886,7 +886,7 @@
     "width_budget": null,
     "eng": "-READY?!-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ГОТОВИЙ?!-"
   },
   {
     "index": 425,
@@ -895,7 +895,7 @@
     "width_budget": null,
     "eng": "-LET'S GET VOLATILE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-БУДЕ ВИБУХОВО-"
   },
   {
     "index": 426,
@@ -904,7 +904,7 @@
     "width_budget": null,
     "eng": "-BOOM!-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-БУМ!-"
   },
   {
     "index": 427,
@@ -913,7 +913,7 @@
     "width_budget": null,
     "eng": "-HEE HEE HEE!-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ХІ-ХІ-ХІ!-"
   },
   {
     "index": 428,
@@ -922,7 +922,7 @@
     "width_budget": null,
     "eng": "-TIME FOR RESEARCH-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЧАС ДОСЛІДЖЕНЬ-"
   },
   {
     "index": 429,
@@ -931,7 +931,7 @@
     "width_budget": null,
     "eng": "-FOR SCIENCE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗАРАДИ НАУКИ-"
   },
   {
     "index": 430,
@@ -940,7 +940,7 @@
     "width_budget": null,
     "eng": "-BOMBS AWAY-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-СКИДАЙ БОМБИ-"
   },
   {
     "index": 431,
@@ -949,7 +949,7 @@
     "width_budget": null,
     "eng": "-PRIME YOUR POTIONS-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ГОТУЙ ЗІЛЛЯ-"
   },
   {
     "index": 432,
@@ -958,7 +958,7 @@
     "width_budget": null,
     "eng": "-LET'S EXPERIMENT-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЕКСПЕРИМЕНТУЙМО-"
   },
   {
     "index": 433,
@@ -967,7 +967,7 @@
     "width_budget": null,
     "eng": "-PRESS ONWARD!-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-УПЕРЕД!-"
   },
   {
     "index": 434,
@@ -976,7 +976,7 @@
     "width_budget": null,
     "eng": "-REAP YOUR REWARDS-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗБИРАЙ ЖНИВА-"
   },
   {
     "index": 435,
@@ -985,7 +985,7 @@
     "width_budget": null,
     "eng": "-INTO THE SHADOWS-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-У ТІНІ-"
   },
   {
     "index": 436,
@@ -994,7 +994,7 @@
     "width_budget": null,
     "eng": "-HONE YOUR EDGE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ГОСТРИ ЛЕЗО-"
   },
   {
     "index": 437,
@@ -1003,7 +1003,7 @@
     "width_budget": null,
     "eng": "-DASH AND SLASH-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-РИВОК І УДАР-"
   },
   {
     "index": 438,
@@ -1012,7 +1012,7 @@
     "width_budget": null,
     "eng": "-FROM THE SHADOWS-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-З ТІНЕЙ-"
   },
   {
     "index": 439,
@@ -1021,7 +1021,7 @@
     "width_budget": null,
     "eng": "-DARKNESS LOOMS-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ТЕМРЯВА НАСУВАЄТЬСЯ-"
   },
   {
     "index": 440,
@@ -1030,7 +1030,7 @@
     "width_budget": null,
     "eng": "-THE REAPER COMETH-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЖНЕЦЬ ГРЯДЕ-"
   },
   {
     "index": 441,
@@ -1039,7 +1039,7 @@
     "width_budget": null,
     "eng": "-BLIGHT THE EARTH-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗАТРУЙ ЗЕМЛЮ-"
   },
   {
     "index": 442,
@@ -1048,7 +1048,7 @@
     "width_budget": null,
     "eng": "-INTO OBLIVION-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-У НЕБУТТЯ-"
   },
   {
     "index": 443,
@@ -1057,7 +1057,7 @@
     "width_budget": null,
     "eng": "-SUMMON THY SCYTHE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ПРИКЛИЧ СВОЮ КОСУ-"
   },
   {
     "index": 444,
@@ -1066,7 +1066,7 @@
     "width_budget": null,
     "eng": "-DARKNESS!-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ТЕМРЯВА!-"
   },
   {
     "index": 446,
@@ -1075,7 +1075,7 @@
     "width_budget": null,
     "eng": "-READY?-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ГОТОВИЙ?-"
   },
   {
     "index": 447,
@@ -1084,7 +1084,7 @@
     "width_budget": null,
     "eng": "-LET'S GET ROYAL-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ПО-КОРОЛІВСЬКИ-"
   },
   {
     "index": 448,
@@ -1093,7 +1093,7 @@
     "width_budget": null,
     "eng": "-A BATTLE ROYALE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-КОРОЛІВСЬКА БИТВА-"
   },
   {
     "index": 449,
@@ -1102,7 +1102,7 @@
     "width_budget": null,
     "eng": "-REIGN OF DECADENCE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ПИШНЕ ПРАВЛІННЯ-"
   },
   {
     "index": 450,
@@ -1111,7 +1111,7 @@
     "width_budget": null,
     "eng": "-GOLD AND GLORY-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-СЛАВА Й СКАРБИ-"
   },
   {
     "index": 451,
@@ -1120,7 +1120,7 @@
     "width_budget": null,
     "eng": "-FOR ROYALTY-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ЗА КОРОЛІВСЬКІСТЬ-"
   },
   {
     "index": 452,
@@ -1129,7 +1129,7 @@
     "width_budget": null,
     "eng": "-MAKE WAY-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-ДАЙТЕ ДОРОГУ-"
   },
   {
     "index": 453,
@@ -1138,7 +1138,7 @@
     "width_budget": null,
     "eng": "-SHINE YOUR CROWN-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-НАЧИСТЬ КОРОНУ-"
   },
   {
     "index": 454,
@@ -1147,7 +1147,7 @@
     "width_budget": null,
     "eng": "-HEAR YE, HEAR YE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-СЛУХАЙТЕ, СЛУХАЙТЕ-"
   },
   {
     "index": 1359,
@@ -1156,7 +1156,7 @@
     "width_budget": null,
     "eng": "Health Tonic",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тонік здоров’я"
   },
   {
     "index": 1360,
@@ -1168,7 +1168,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Отримайте <f cn=red>бульбашку здоров’я</f>, що діє, доки ви не впадете в бою!"
   },
   {
     "index": 1361,
@@ -1177,7 +1177,7 @@
     "width_budget": null,
     "eng": "Health Tonic Max",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тонік здоров’я (макс.)"
   },
   {
     "index": 1362,
@@ -1186,7 +1186,7 @@
     "width_budget": null,
     "eng": "Buy the max number of health tonics you can hold.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купіть стільки тоніків здоров’я, скільки можете нести."
   },
   {
     "index": 1364,
@@ -1195,7 +1195,7 @@
     "width_budget": null,
     "eng": "Alchemy Power Upgrade",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підсилення алхімічної енергії"
   },
   {
     "index": 1365,
@@ -1204,7 +1204,7 @@
     "width_budget": null,
     "eng": "Increase your alchemy power bar for more arcana use!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Збільшує шкалу алхімічної енергії, щоб частіше застосовувати аркану!"
   },
   {
     "index": 672,
@@ -1213,7 +1213,7 @@
     "width_budget": null,
     "eng": "STAGE",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "РІВЕНЬ"
   },
   {
     "index": 673,
@@ -1222,7 +1222,7 @@
     "width_budget": null,
     "eng": "BOSS",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "БОС"
   },
   {
     "index": 674,
@@ -1231,7 +1231,7 @@
     "width_budget": null,
     "eng": "Plains",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рівнини"
   },
   {
     "index": 675,
@@ -1240,7 +1240,7 @@
     "width_budget": null,
     "eng": "Pridemoor Keep",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Твердиня Прайдмур"
   },
   {
     "index": 676,
@@ -1249,7 +1249,7 @@
     "width_budget": null,
     "eng": "Flying Machine",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Літальна машина"
   },
   {
     "index": 677,
@@ -1258,7 +1258,7 @@
     "width_budget": null,
     "eng": "Lost City",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Загублене місто"
   },
   {
     "index": 678,
@@ -1267,7 +1267,7 @@
     "width_budget": null,
     "eng": "Iron Whale",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Залізний Кит"
   },
   {
     "index": 679,
@@ -1276,7 +1276,7 @@
     "width_budget": null,
     "eng": "Explodatorium",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вибухаторій"
   },
   {
     "index": 680,
@@ -1285,7 +1285,7 @@
     "width_budget": null,
     "eng": "Clockwork Tower",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Годинникова вежа"
   },
   {
     "index": 681,
@@ -1294,7 +1294,7 @@
     "width_budget": null,
     "eng": "The Lich Yard",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліч-цвинтар"
   },
   {
     "index": 682,
@@ -1303,7 +1303,7 @@
     "width_budget": null,
     "eng": "Stranded Ship",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Застряглий корабель"
   },
   {
     "index": 683,
@@ -1312,7 +1312,7 @@
     "width_budget": null,
     "eng": "Tower of Fate: Entrance",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі: Вхід"
   },
   {
     "index": 684,
@@ -1321,7 +1321,7 @@
     "width_budget": null,
     "eng": "Tower of Fate II",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі II"
   },
   {
     "index": 685,
@@ -1330,7 +1330,7 @@
     "width_budget": null,
     "eng": "Tower of Fate: Ascent",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі: Підйом"
   },
   {
     "index": 686,
@@ -1339,7 +1339,7 @@
     "width_budget": null,
     "eng": "Tower of Fate: ????",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі: ????"
   },
   {
     "index": 687,
@@ -1348,7 +1348,7 @@
     "width_budget": null,
     "eng": "Random!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Випадково!"
   },
   {
     "index": 688,
@@ -1357,7 +1357,7 @@
     "width_budget": null,
     "eng": "Clear!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдено!"
   },
   {
     "index": 689,
@@ -1366,7 +1366,7 @@
     "width_budget": null,
     "eng": "Fort Klop",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Форт Клоп"
   },
   {
     "index": 690,
@@ -1375,7 +1375,7 @@
     "width_budget": null,
     "eng": "Reliquary",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Релікварій"
   },
   {
     "index": 691,
@@ -1384,7 +1384,7 @@
     "width_budget": null,
     "eng": "Shovelsmith",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лопатна кузня"
   },
   {
     "index": 692,
@@ -1393,7 +1393,7 @@
     "width_budget": null,
     "eng": "Troupple Pond",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яблорибний ставок"
   },
   {
     "index": 693,
@@ -1402,7 +1402,7 @@
     "width_budget": null,
     "eng": "Village",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Село"
   },
   {
     "index": 694,
@@ -1411,7 +1411,7 @@
     "width_budget": null,
     "eng": "Armor Outpost",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Застава обладунків"
   },
   {
     "index": 695,
@@ -1420,7 +1420,7 @@
     "width_budget": null,
     "eng": "Streetpass Arena",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Арена StreetPass"
   },
   {
     "index": 696,
@@ -1429,7 +1429,7 @@
     "width_budget": null,
     "eng": "A NEW CHALLENGER AWAITS!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "НОВИЙ СУПЕРНИК ЧЕКАЄ!"
   },
   {
     "index": 697,
@@ -1440,7 +1440,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "СУПЕРНИКІВ ЧЕКАЄ: %i!"
   },
   {
     "index": 698,
@@ -1449,7 +1449,7 @@
     "width_budget": null,
     "eng": "shortcut?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Короткий шлях?"
   },
   {
     "index": 699,
@@ -1458,7 +1458,7 @@
     "width_budget": null,
     "eng": "Hall of Champions",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зала чемпіонів"
   },
   {
     "index": 700,
@@ -1469,7 +1469,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "-%s"
   },
   {
     "index": 701,
@@ -1478,7 +1478,7 @@
     "width_budget": null,
     "eng": "Explodatorium-\npotion drains",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вибухаторій-\nзіллєві стоки"
   },
   {
     "index": 702,
@@ -1487,7 +1487,7 @@
     "width_budget": null,
     "eng": "Flying machine-\nfleet tour",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Літальна машина-\nоглядини флоту"
   },
   {
     "index": 703,
@@ -1496,7 +1496,7 @@
     "width_budget": null,
     "eng": "stranded ship-\ngrinding glaciers",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Застряглий корабель-\nскреготливі льодовики"
   },
   {
     "index": 704,
@@ -1505,7 +1505,7 @@
     "width_budget": null,
     "eng": "Colosseum-\nmorningstar arena",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колізей-\nарена ранкової зорі"
   },
   {
     "index": 705,
@@ -1514,7 +1514,7 @@
     "width_budget": null,
     "eng": "event horizon-\ncelestial plane",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Горизонт подій-\nнебесна площина"
   },
   {
     "index": 706,
@@ -1523,7 +1523,7 @@
     "width_budget": null,
     "eng": "campsite-\ndream",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Табір-\nсон"
   },
   {
     "index": 707,
@@ -1532,7 +1532,7 @@
     "width_budget": null,
     "eng": "Colosseum-\ntriad hill",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колізей-\nпагорб тріади"
   },
   {
     "index": 708,
@@ -1541,7 +1541,7 @@
     "width_budget": null,
     "eng": "wilderness-\nProving Grounds",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дикі землі-\nвипробувальний полігон"
   },
   {
     "index": 709,
@@ -1550,7 +1550,7 @@
     "width_budget": null,
     "eng": "Birder Bluffs-\nshifting balcony",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Птахунові Скелі-\nрухомий балкон"
   },
   {
     "index": 710,
@@ -1559,7 +1559,7 @@
     "width_budget": null,
     "eng": "village-\nHouse of Joustus",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Село-\nДім Джаустусу"
   },
   {
     "index": 711,
@@ -1568,7 +1568,7 @@
     "width_budget": null,
     "eng": "Clockwork Tower-\npiston furnace",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Годинникова вежа-\nпоршнева піч"
   },
   {
     "index": 712,
@@ -1577,7 +1577,7 @@
     "width_budget": null,
     "eng": "tower of fate-\nmirror chamber",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі-\nдзеркальна зала"
   },
   {
     "index": 713,
@@ -1586,7 +1586,7 @@
     "width_budget": null,
     "eng": "undervillage-\nPotionarium",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підсілля-\nЗіллярій"
   },
   {
     "index": 714,
@@ -1595,7 +1595,7 @@
     "width_budget": null,
     "eng": "Pridemoor keep-\ncastle tour",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Твердиня Прайдмур-\nоглядини замку"
   },
   {
     "index": 715,
@@ -1604,7 +1604,7 @@
     "width_budget": null,
     "eng": "troupple grotto-\naxolongl cave",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яблорибний грот-\nпечера аксолонгів"
   },
   {
     "index": 716,
@@ -1613,7 +1613,7 @@
     "width_budget": null,
     "eng": "lost city-\ngoo gorge",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Загублене місто-\nслизова ущелина"
   },
   {
     "index": 717,
@@ -1622,7 +1622,7 @@
     "width_budget": null,
     "eng": "Tower of Fate-\nspires",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі-\nшпилі"
   },
   {
     "index": 718,
@@ -1631,7 +1631,7 @@
     "width_budget": null,
     "eng": "Tower of Fate-\nstronghold Tour",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі-\nоглядини твердині"
   },
   {
     "index": 719,
@@ -1640,7 +1640,7 @@
     "width_budget": null,
     "eng": "Iron Whale-\nTreasure Vault",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Залізний Кит-\nскарбниця"
   },
   {
     "index": 720,
@@ -1649,7 +1649,7 @@
     "width_budget": null,
     "eng": "Plains-\ngrassy clearing",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рівнини-\nтрав’яна галявина"
   },
   {
     "index": 721,
@@ -1658,7 +1658,7 @@
     "width_budget": null,
     "eng": "Village-\nTown Center",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Село-\nцентр"
   },
   {
     "index": 722,
@@ -1667,7 +1667,7 @@
     "width_budget": null,
     "eng": "Troupple grotto-\nroyal pond",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яблорибний грот-\nкоролівський ставок"
   },
   {
     "index": 723,
@@ -1676,7 +1676,7 @@
     "width_budget": null,
     "eng": "Clockwork Tower-\ngear factory",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Годинникова вежа-\nшестернева фабрика"
   },
   {
     "index": 724,
@@ -1685,7 +1685,7 @@
     "width_budget": null,
     "eng": "stranded ship-\nwaterlog brig",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Застряглий корабель-\nзатоплений карцер"
   },
   {
     "index": 725,
@@ -1694,7 +1694,7 @@
     "width_budget": null,
     "eng": "flying machine-\nsky deck",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Літальна машина-\nнебесна палуба"
   },
   {
     "index": 726,
@@ -1703,7 +1703,7 @@
     "width_budget": null,
     "eng": "lich yard-\nmausoleum",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліч-цвинтар-\nмавзолей"
   },
   {
     "index": 727,
@@ -1712,7 +1712,7 @@
     "width_budget": null,
     "eng": "Pridemoor keep-\nhall of springs",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Твердиня Прайдмур-\nзала пружин"
   },
   {
     "index": 728,
@@ -1721,7 +1721,7 @@
     "width_budget": null,
     "eng": "lost city-\nmagma basin",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Загублене місто-\nмагмовий басейн"
   },
   {
     "index": 729,
@@ -1730,7 +1730,7 @@
     "width_budget": null,
     "eng": "village-\narmor outpost",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Село-\nзастава обладунків"
   },
   {
     "index": 730,
@@ -1739,7 +1739,7 @@
     "width_budget": null,
     "eng": "Colosseum-\nPercy's Targets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колізей-\nмішені Персі"
   },
   {
     "index": 731,
@@ -1748,7 +1748,7 @@
     "width_budget": null,
     "eng": "Bonus - Pridemoor Keep",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бонус - Твердиня Прайдмур"
   },
   {
     "index": 732,
@@ -1757,7 +1757,7 @@
     "width_budget": null,
     "eng": "Bonus - Iron Whale",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бонус - Залізний Кит"
   },
   {
     "index": 733,
@@ -1766,7 +1766,7 @@
     "width_budget": null,
     "eng": "Forest of Phasing",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліс фазування"
   },
   {
     "index": 734,
@@ -1775,7 +1775,7 @@
     "width_budget": null,
     "eng": "Knuckler's Quarry",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кастетний кар’єр"
   },
   {
     "index": 735,
@@ -1784,7 +1784,7 @@
     "width_budget": null,
     "eng": "Frigid Flight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Морозний політ"
   },
   {
     "index": 739,
@@ -1793,7 +1793,7 @@
     "width_budget": null,
     "eng": "Mysterious Area",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Загадкова місцина"
   },
   {
     "index": 740,
@@ -1802,7 +1802,7 @@
     "width_budget": null,
     "eng": "Encounter - Reize",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Райз"
   },
   {
     "index": 741,
@@ -1811,7 +1811,7 @@
     "width_budget": null,
     "eng": "Encounter - Baz",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Баз"
   },
   {
     "index": 742,
@@ -1820,7 +1820,7 @@
     "width_budget": null,
     "eng": "Encounter - Black Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Чорний Лицар"
   },
   {
     "index": 743,
@@ -1829,7 +1829,7 @@
     "width_budget": null,
     "eng": "Encounter - Phantom Striker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Фантомний Нападник"
   },
   {
     "index": 744,
@@ -1838,7 +1838,7 @@
     "width_budget": null,
     "eng": "Encounter - Plains",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Рівнини"
   },
   {
     "index": 745,
@@ -1847,7 +1847,7 @@
     "width_budget": null,
     "eng": "Encounter - The Lich Yard",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Ліч-цвинтар"
   },
   {
     "index": 746,
@@ -1856,7 +1856,7 @@
     "width_budget": null,
     "eng": "Encounter - Treasure Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Лицар Скарбів"
   },
   {
     "index": 747,
@@ -1865,7 +1865,7 @@
     "width_budget": null,
     "eng": "Encounter - Polar Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Полярний Лицар"
   },
   {
     "index": 748,
@@ -1874,7 +1874,7 @@
     "width_budget": null,
     "eng": "Encounter - Mole Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Лицар-Кріт"
   },
   {
     "index": 749,
@@ -1883,7 +1883,7 @@
     "width_budget": null,
     "eng": "Encounter - Plague Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Чумний Лицар"
   },
   {
     "index": 750,
@@ -1892,7 +1892,7 @@
     "width_budget": null,
     "eng": "Encounter - Tinker Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Лицар-Механік"
   },
   {
     "index": 751,
@@ -1901,7 +1901,7 @@
     "width_budget": null,
     "eng": "Encounter - Specter Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - Примарний Лицар"
   },
   {
     "index": 752,
@@ -1910,7 +1910,7 @@
     "width_budget": null,
     "eng": "Encounter - ??????",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустріч - ??????"
   },
   {
     "index": 753,
@@ -1919,7 +1919,7 @@
     "width_budget": null,
     "eng": "Bonus!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бонус!"
   },
   {
     "index": 754,
@@ -1928,7 +1928,7 @@
     "width_budget": null,
     "eng": "????",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "????"
   },
   {
     "index": 755,
@@ -1937,7 +1937,7 @@
     "width_budget": null,
     "eng": "NONE",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "НЕМАЄ"
   },
   {
     "index": 756,
@@ -1948,7 +1948,7 @@
     "tags_signature": [
       "[!KK]"
     ],
-    "ukr": ""
+    "ukr": "Лігво: [!KK]"
   },
   {
     "index": 757,
@@ -1960,7 +1960,7 @@
       "<f cn=prk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=prk>Пропелерний Лицар</f>"
   },
   {
     "index": 758,
@@ -1972,7 +1972,7 @@
       "<f cn=mk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=mk>Лицар-Кріт</f>"
   },
   {
     "index": 759,
@@ -1984,7 +1984,7 @@
       "<f cn=trk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=trk>Лицар Скарбів</f>"
   },
   {
     "index": 760,
@@ -1996,7 +1996,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=plk>Чумний Лицар</f>"
   },
   {
     "index": 761,
@@ -2008,7 +2008,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=tik>Лицар-Механік</f>"
   },
   {
     "index": 762,
@@ -2020,7 +2020,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=spk>Примарний Лицар</f>"
   },
   {
     "index": 763,
@@ -2032,7 +2032,7 @@
       "<f cn=pok>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лігво: <f cn=pok>Полярний Лицар</f>"
   },
   {
     "index": 764,
@@ -2044,7 +2044,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=kk>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 765,
@@ -2055,7 +2055,7 @@
     "tags_signature": [
       "[!KK]"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: [!KK]"
   },
   {
     "index": 766,
@@ -2067,7 +2067,7 @@
       "<f cn=prk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=prk>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 767,
@@ -2079,7 +2079,7 @@
       "<f cn=prk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=prk>Пропелерний Лицар</f>"
   },
   {
     "index": 768,
@@ -2091,7 +2091,7 @@
       "<f cn=mk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=mk>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 769,
@@ -2103,7 +2103,7 @@
       "<f cn=mk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=mk>Лицар-Кріт</f>"
   },
   {
     "index": 770,
@@ -2115,7 +2115,7 @@
       "<f cn=trk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=trk>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 771,
@@ -2127,7 +2127,7 @@
       "<f cn=trk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=trk>Лицар Скарбів</f>"
   },
   {
     "index": 772,
@@ -2139,7 +2139,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=plk>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 773,
@@ -2151,7 +2151,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=plk>Чумний Лицар</f>"
   },
   {
     "index": 774,
@@ -2163,7 +2163,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=tik>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 775,
@@ -2175,7 +2175,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=tik>Лицар-Механік</f>"
   },
   {
     "index": 776,
@@ -2187,7 +2187,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=spk>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 777,
@@ -2199,7 +2199,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=spk>Примарний Лицар</f>"
   },
   {
     "index": 778,
@@ -2211,7 +2211,7 @@
       "<f cn=pok>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=pok>ЗАМКНЕНА БРАМА</f>"
   },
   {
     "index": 779,
@@ -2223,7 +2223,7 @@
       "<f cn=pok>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте: <f cn=pok>Полярний Лицар</f>"
   },
   {
     "index": 1102,
@@ -2235,7 +2235,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Грати <b menuaction=buttonA></b>"
   },
   {
     "index": 2758,
@@ -2244,7 +2244,7 @@
     "width_budget": null,
     "eng": "Card Crystal ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Картковий кристал "
   },
   {
     "index": 2759,
@@ -2253,7 +2253,7 @@
     "width_budget": null,
     "eng": "Gives the location of missing cards! When editing your deck, check the undiscovered card filter to learn a card's location!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Показує, де шукати відсутні карти! Під час редагування колоди ввімкніть фільтр невідкритих карт, щоб дізнатися, де лежить карта!"
   },
   {
     "index": 104,
@@ -2262,7 +2262,7 @@
     "width_budget": null,
     "eng": "Steam Not Found",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Steam не знайдено"
   },
   {
     "index": 105,
@@ -2271,7 +2271,7 @@
     "width_budget": null,
     "eng": "Steam is not running. Local save data will be used instead.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Steam не запущено. Буде використано локальні збереження."
   },
   {
     "index": 106,
@@ -2280,7 +2280,7 @@
     "width_budget": null,
     "eng": "Steam Save Error",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Помилка збереження Steam"
   },
   {
     "index": 107,
@@ -2289,7 +2289,7 @@
     "width_budget": null,
     "eng": "Error loading Steam save data. Local save data will be used instead.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Не вдалося завантажити збереження Steam. Буде використано локальні збереження."
   },
   {
     "index": 108,
@@ -2298,7 +2298,7 @@
     "width_budget": null,
     "eng": "Save Data Disabled",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Збереження вимкнено"
   },
   {
     "index": 109,
@@ -2307,7 +2307,7 @@
     "width_budget": null,
     "eng": "Save Data could not be created. Game progress will not be saved.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Не вдалося створити дані збереження. Прогрес гри не зберігатиметься."
   },
   {
     "index": 110,
@@ -2316,7 +2316,7 @@
     "width_budget": null,
     "eng": "Totals",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Загалом"
   },
   {
     "index": 111,
@@ -2325,7 +2325,7 @@
     "width_budget": null,
     "eng": "Info",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Інфо"
   },
   {
     "index": 112,
@@ -2337,7 +2337,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Відкрито: <f cn=plk>Чума тіней</f>"
   },
   {
     "index": 113,
@@ -2349,7 +2349,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Нова пригода, де головний герой - алхімічний геній <f cn=plk>Чумний Лицар</f>.\n\nСтворіть новий профіль, щоб почати!"
   },
   {
     "index": 114,
@@ -2358,7 +2358,7 @@
     "width_budget": null,
     "eng": "A New Adventure!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нова пригода!"
   },
   {
     "index": 115,
@@ -2374,7 +2374,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=plk>Режим Чумного Лицаря</f>\n<f cn=kk>Режим Короля-Лицаря</f>\n<f cn=spk>Режим Примарного Лицаря</f>\n\nСтворіть новий профіль, щоб почати!"
   },
   {
     "index": 116,
@@ -2383,7 +2383,7 @@
     "width_budget": null,
     "eng": "Warning!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Увага!"
   },
   {
     "index": 117,
@@ -2392,7 +2392,7 @@
     "width_budget": null,
     "eng": "When deleting the update data of this software, or playing on a different system, the save data may not be able to be used. Please refer to the manual for details.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Якщо видалити дані оновлення цієї програми або грати на іншій системі, збережені дані можуть стати непридатними. Докладніше див. в інструкції."
   },
   {
     "index": 118,
@@ -2401,7 +2401,7 @@
     "width_budget": null,
     "eng": "Swap Detected!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виявлено обмін!"
   },
   {
     "index": 119,
@@ -2410,7 +2410,7 @@
     "width_budget": null,
     "eng": "Note new body swap changes won't appear until the next level!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зверніть увагу: нові зміни обміну тілами з’являться лише з наступного рівня!"
   },
   {
     "index": 120,
@@ -2419,7 +2419,7 @@
     "width_budget": null,
     "eng": "Unlocked: Challenge Mode",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито: Режим випробувань"
   },
   {
     "index": 121,
@@ -2431,7 +2431,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Гостріть лопату в нових випробуваннях <f cn=sk>Лицаря Лопати</f>.\n\nЩоб почати, виберіть Режим випробувань!"
   },
   {
     "index": 122,
@@ -2443,7 +2443,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Готуйте зілля в нових випробуваннях <f cn=plk>Чумного Лицаря</f>.\n\nЩоб почати, виберіть Режим випробувань!"
   },
   {
     "index": 123,
@@ -2455,7 +2455,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Гостріть лезо в нових випробуваннях <f cn=spk>Примарного Лицаря</f>.\n\nЩоб почати, виберіть Режим випробувань!"
   },
   {
     "index": 124,
@@ -2467,7 +2467,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Явіть свою велич у нових випробуваннях <f cn=kk>Короля-Лицаря</f>.\n\nЩоб почати, виберіть Режим випробувань!"
   },
   {
     "index": 125,
@@ -2476,7 +2476,7 @@
     "width_budget": null,
     "eng": "Unlocked: Sound Test",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито: Тест звуку"
   },
   {
     "index": 126,
@@ -2488,7 +2488,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Слухайте й насолоджуйтеся музикою <f cn=sk>Shovel Knight</f>!\n\n\n\nВиберіть Тест звуку, щоб послухати!"
   },
   {
     "index": 127,
@@ -2500,7 +2500,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Слухайте й насолоджуйтеся музикою <f cn=plk>Чуми тіней</f>!\n\n\n\nВиберіть Тест звуку, щоб послухати!"
   },
   {
     "index": 128,
@@ -2512,7 +2512,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Слухайте й насолоджуйтеся музикою <f cn=spk>Примари мук</f>!\n\n\n\nВиберіть Тест звуку, щоб послухати!"
   },
   {
     "index": 129,
@@ -2524,7 +2524,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Влаштуйтеся зручніше й насолоджуйтеся музикою <f cn=kk>Короля карт</f>!\n\n\n\nВиберіть Тест звуку, щоб послухати!"
   },
   {
     "index": 130,
@@ -2536,7 +2536,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Слухайте й насолоджуйтеся музикою <f cn=sk>Shovel Knight Showdown</f>!\n\n\n\nВиберіть Тест звуку, щоб послухати!"
   },
   {
     "index": 131,
@@ -2545,7 +2545,7 @@
     "width_budget": null,
     "eng": "New Game Plus Available",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Доступна Нова гра+"
   },
   {
     "index": 132,
@@ -2557,7 +2557,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Нова пригода чекає!\n\nВиберіть пройдений\nпрофіль <f cn=sk>Лицаря Лопати</f>, щоб почати!"
   },
   {
     "index": 133,
@@ -2569,6 +2569,6 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Нова пригода чекає!\n\nВиберіть пройдений\nпрофіль <f cn=plk>Чумного Лицаря</f>, щоб почати!"
   }
 ]

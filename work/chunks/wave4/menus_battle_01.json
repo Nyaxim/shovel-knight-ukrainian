@@ -9,7 +9,7 @@
     },
     "eng": "Game Type",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тип гри"
   },
   {
     "index": 1541,
@@ -21,7 +21,7 @@
     },
     "eng": "Showdown",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сутичка"
   },
   {
     "index": 1542,
@@ -33,7 +33,7 @@
     },
     "eng": "Targets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мішені"
   },
   {
     "index": 1543,
@@ -45,7 +45,7 @@
     },
     "eng": "Timed Match",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій на час"
   },
   {
     "index": 1544,
@@ -57,7 +57,7 @@
     },
     "eng": "Treasure Clash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Битва за скарби"
   },
   {
     "index": 1545,
@@ -69,7 +69,7 @@
     },
     "eng": "Chester's Choice",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вибір Крамаря"
   },
   {
     "index": 1546,
@@ -81,7 +81,7 @@
     },
     "eng": "Time Limit",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліміт часу"
   },
   {
     "index": 1547,
@@ -93,7 +93,7 @@
     },
     "eng": "Stock",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Запас"
   },
   {
     "index": 1548,
@@ -105,7 +105,7 @@
     },
     "eng": "Hazards",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Небезпеки"
   },
   {
     "index": 1549,
@@ -117,7 +117,7 @@
     },
     "eng": "Stage Choice",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вибір арени"
   },
   {
     "index": 1550,
@@ -129,7 +129,7 @@
     },
     "eng": "Default",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стандартно"
   },
   {
     "index": 1551,
@@ -141,7 +141,7 @@
     },
     "eng": "Loser picks",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Обирає переможений"
   },
   {
     "index": 1552,
@@ -153,7 +153,7 @@
     },
     "eng": "Winner picks",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Обирає переможець"
   },
   {
     "index": 1553,
@@ -165,7 +165,7 @@
     },
     "eng": "Random",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Випадково"
   },
   {
     "index": 1554,
@@ -177,7 +177,7 @@
     },
     "eng": "take Turns",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "По черзі"
   },
   {
     "index": 1555,
@@ -189,7 +189,7 @@
     },
     "eng": "Auto-Balance",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Автобаланс"
   },
   {
     "index": 1556,
@@ -201,7 +201,7 @@
     },
     "eng": "Items",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Предмети"
   },
   {
     "index": 1557,
@@ -213,7 +213,7 @@
     },
     "eng": "Sudden Death",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Раптова смерть"
   },
   {
     "index": 1558,
@@ -227,7 +227,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i с"
   },
   {
     "index": 1559,
@@ -241,7 +241,7 @@
     "tags_signature": [
       "%.1f"
     ],
-    "ukr": ""
+    "ukr": "%.1f хв"
   },
   {
     "index": 1560,
@@ -255,7 +255,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i хв"
   },
   {
     "index": 1561,
@@ -269,7 +269,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i хв"
   },
   {
     "index": 1562,
@@ -283,7 +283,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i"
   },
   {
     "index": 1563,
@@ -295,7 +295,7 @@
     },
     "eng": "Gem Goal",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мета: самоцвіти"
   },
   {
     "index": 1564,
@@ -309,7 +309,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i"
   },
   {
     "index": 1565,
@@ -323,7 +323,7 @@
     "tags_signature": [
       "%.1f"
     ],
-    "ukr": ""
+    "ukr": "%.1fX"
   },
   {
     "index": 1566,
@@ -337,7 +337,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%iX"
   },
   {
     "index": 1567,
@@ -349,7 +349,7 @@
     },
     "eng": "Stage Default",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Як на арені"
   },
   {
     "index": 1568,
@@ -361,7 +361,7 @@
     },
     "eng": "Shuffle",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемішати"
   },
   {
     "index": 1569,
@@ -373,7 +373,7 @@
     },
     "eng": "None",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Немає"
   },
   {
     "index": 1570,
@@ -385,7 +385,7 @@
     },
     "eng": "Unlimited",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без обмежень"
   },
   {
     "index": 1571,
@@ -397,7 +397,7 @@
     },
     "eng": "-Stage Select-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Вибір арени-"
   },
   {
     "index": 1572,
@@ -409,7 +409,7 @@
     },
     "eng": "-chester's choice-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Вибір Крамаря-"
   },
   {
     "index": 1573,
@@ -421,7 +421,7 @@
     },
     "eng": "BATTLE MODE",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "РЕЖИМ БОЮ"
   },
   {
     "index": 1574,
@@ -433,7 +433,7 @@
     },
     "eng": "-BATTLE MODE-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-РЕЖИМ БОЮ-"
   },
   {
     "index": 1575,
@@ -445,7 +445,7 @@
     },
     "eng": "- Difficulty -",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "- Складність -"
   },
   {
     "index": 1576,
@@ -457,7 +457,7 @@
     },
     "eng": "Difficulty Level?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рівень складності?"
   },
   {
     "index": 1577,
@@ -472,7 +472,7 @@
       "<b menuaction=start>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "НАТИСНІТЬ\n<b menuaction=start></b>"
   },
   {
     "index": 1578,
@@ -484,7 +484,7 @@
     },
     "eng": "Winner!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Переможець!!"
   },
   {
     "index": 1579,
@@ -496,7 +496,7 @@
     },
     "eng": "Time Up!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Час вийшов!!"
   },
   {
     "index": 1580,
@@ -508,7 +508,7 @@
     },
     "eng": "Finish!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Фініш!"
   },
   {
     "index": 1581,
@@ -524,7 +524,7 @@
       "</b>",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Мета <b anim=HUD/HUD_battle.anb seq=gemIcon x=-0.1 y=0.3></b>%i "
   },
   {
     "index": 1582,
@@ -540,7 +540,7 @@
       "</b>",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Мета <b anim=HUD/HUD_battle.anb seq=gemIcon x=-0.1 y=0.3></b>%i "
   },
   {
     "index": 1583,
@@ -552,7 +552,7 @@
     },
     "eng": "Time",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Час"
   },
   {
     "index": 1584,
@@ -564,7 +564,7 @@
     },
     "eng": "Overtime!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Додатковий час!"
   },
   {
     "index": 1585,
@@ -576,7 +576,7 @@
     },
     "eng": "Ready?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Готові?"
   },
   {
     "index": 1586,
@@ -588,7 +588,7 @@
     },
     "eng": "Defeat the boss!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте боса!"
   },
   {
     "index": 1587,
@@ -600,7 +600,7 @@
     },
     "eng": "Player Damage Ignored",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без шкоди від гравців"
   },
   {
     "index": 1588,
@@ -614,7 +614,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Самоцвітів для перемоги: %i!"
   },
   {
     "index": 1589,
@@ -626,7 +626,7 @@
     },
     "eng": "Break The Targets!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розбийте мішені!"
   },
   {
     "index": 1590,
@@ -640,7 +640,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Розбийте мішені!\nОчок для перемоги: %i!"
   },
   {
     "index": 1591,
@@ -656,7 +656,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%ix Серія: %i\n +%i с"
   },
   {
     "index": 1592,
@@ -670,7 +670,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "+ %i с"
   },
   {
     "index": 1593,
@@ -684,7 +684,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "- %i с"
   },
   {
     "index": 1594,
@@ -696,7 +696,7 @@
     },
     "eng": "Treasure Clash!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Битва за скарби!"
   },
   {
     "index": 1595,
@@ -708,7 +708,7 @@
     },
     "eng": "Showdown!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сутичка!"
   },
   {
     "index": 1596,
@@ -720,7 +720,7 @@
     },
     "eng": "Targets!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мішені!"
   },
   {
     "index": 1597,
@@ -732,7 +732,7 @@
     },
     "eng": "Battle!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "До бою!"
   },
   {
     "index": 1598,
@@ -744,7 +744,7 @@
     },
     "eng": "Score",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Очки"
   },
   {
     "index": 1599,
@@ -756,7 +756,7 @@
     },
     "eng": "Best Time",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Найкращий час"
   },
   {
     "index": 1600,
@@ -768,7 +768,7 @@
     },
     "eng": "Goal",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мета"
   },
   {
     "index": 1601,
@@ -780,7 +780,7 @@
     },
     "eng": "High Score",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рекорд"
   },
   {
     "index": 1602,
@@ -792,7 +792,7 @@
     },
     "eng": "Total High Score",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Загальний рекорд"
   },
   {
     "index": 1603,
@@ -804,7 +804,7 @@
     },
     "eng": "Round",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Раунд"
   },
   {
     "index": 1604,
@@ -818,7 +818,7 @@
     "tags_signature": [
       "%.1f"
     ],
-    "ukr": ""
+    "ukr": "%.1fx"
   },
   {
     "index": 1605,
@@ -830,7 +830,7 @@
     },
     "eng": "Cooperative",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кооператив"
   },
   {
     "index": 1606,
@@ -845,7 +845,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>Раптова смерть!</s>"
   },
   {
     "index": 1607,
@@ -857,7 +857,7 @@
     },
     "eng": "Victory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемога!"
   },
   {
     "index": 1608,
@@ -869,7 +869,7 @@
     },
     "eng": "Defeat!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поразка!"
   },
   {
     "index": 1609,
@@ -881,7 +881,7 @@
     },
     "eng": "Press",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Натисніть"
   },
   {
     "index": 1610,
@@ -893,7 +893,7 @@
     },
     "eng": "Exit?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вийти?"
   },
   {
     "index": 1611,
@@ -905,7 +905,7 @@
     },
     "eng": "Name\nConfig",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Назва\nсхеми"
   },
   {
     "index": 1612,
@@ -917,7 +917,7 @@
     },
     "eng": "Input Mismatch",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Невідповідний пристрій"
   },
   {
     "index": 1613,
@@ -929,7 +929,7 @@
     },
     "eng": "Config In use",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Схема використовується"
   },
   {
     "index": 1614,
@@ -941,7 +941,7 @@
     },
     "eng": "Name\nTaken",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Назва\nзайнята"
   },
   {
     "index": 1615,
@@ -953,7 +953,7 @@
     },
     "eng": "Choose Config",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Оберіть схему"
   },
   {
     "index": 1616,
@@ -965,7 +965,7 @@
     },
     "eng": "Remove Config",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Видалити схему"
   },
   {
     "index": 1617,
@@ -977,7 +977,7 @@
     },
     "eng": "New",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нова"
   },
   {
     "index": 1618,
@@ -989,7 +989,7 @@
     },
     "eng": "Delete",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Видалити"
   },
   {
     "index": 1619,
@@ -1004,7 +1004,7 @@
       "<b menuaction=buttonL>",
       "<b menuaction=buttonL>"
     ],
-    "ukr": ""
+    "ukr": "Підтвердити <b menuaction=buttonL>\nСкасувати <b menuaction=buttonL>"
   },
   {
     "index": 1620,
@@ -1018,7 +1018,7 @@
     "tags_signature": [
       "<b menuaction=buttonL>"
     ],
-    "ukr": ""
+    "ukr": "Підтвердити <b menuaction=buttonL>"
   },
   {
     "index": 1621,
@@ -1032,7 +1032,7 @@
     "tags_signature": [
       "<b menuaction=buttonL>"
     ],
-    "ukr": ""
+    "ukr": "Скасувати <b menuaction=buttonL>"
   },
   {
     "index": 1622,
@@ -1046,7 +1046,7 @@
     "tags_signature": [
       "<b menuaction=start>"
     ],
-    "ukr": ""
+    "ukr": "Підтвердити <b menuaction=start>"
   },
   {
     "index": 1623,
@@ -1058,7 +1058,7 @@
     },
     "eng": "Bind Controls?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Призначити керування?"
   },
   {
     "index": 1624,
@@ -1070,7 +1070,7 @@
     },
     "eng": "Join In!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Приєднуйтеся!"
   },
   {
     "index": 1625,
@@ -1082,7 +1082,7 @@
     },
     "eng": "Press any button!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Натисніть будь-яку кнопку!"
   },
   {
     "index": 1626,
@@ -1097,7 +1097,7 @@
       "<b menuaction=buttonL>",
       "<b menuaction=buttonR>"
     ],
-    "ukr": ""
+    "ukr": "Натисніть <b menuaction=buttonL>+<b menuaction=buttonR>"
   },
   {
     "index": 1627,
@@ -1112,7 +1112,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Натисніть <b menuaction=buttonA></b>, щоб додати ШІ"
   },
   {
     "index": 1628,
@@ -1126,7 +1126,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Гравець %i приєднався!!"
   },
   {
     "index": 1629,
@@ -1140,7 +1140,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "ШІ %i додано!!"
   },
   {
     "index": 1630,
@@ -1152,7 +1152,7 @@
     },
     "eng": "CPU Difficulty Level?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рівень складності ШІ?"
   },
   {
     "index": 1631,
@@ -1164,7 +1164,7 @@
     },
     "eng": "Easy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Легко"
   },
   {
     "index": 1632,
@@ -1176,7 +1176,7 @@
     },
     "eng": "Medium",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Середньо"
   },
   {
     "index": 1633,
@@ -1188,7 +1188,7 @@
     },
     "eng": "Hard",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Складно"
   },
   {
     "index": 1634,
@@ -1200,7 +1200,7 @@
     },
     "eng": "Controls bound!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Керування призначено!"
   },
   {
     "index": 1635,
@@ -1214,7 +1214,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "Схему %s видалено!"
   },
   {
     "index": 1636,
@@ -1229,7 +1229,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Змінити: <b menuaction=buttonA></b>"
   },
   {
     "index": 1637,
@@ -1244,7 +1244,7 @@
       "<b menuaction=buttonR>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Прибрати: <b menuaction=buttonR></b>"
   },
   {
     "index": 1638,
@@ -1259,7 +1259,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Налаштування: <b menuaction=select></b>"
   },
   {
     "index": 1639,
@@ -1274,7 +1274,7 @@
       "<b menuaction=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Костюм: <b menuaction=buttonC></b>"
   },
   {
     "index": 1640,
@@ -1289,7 +1289,7 @@
       "<b menuaction=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Костюм: <b menuaction=buttonB></b>"
   },
   {
     "index": 1641,
@@ -1304,7 +1304,7 @@
       "<b menuaction=buttonR>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "ШІ: <b menuaction=buttonR></b>"
   },
   {
     "index": 1642,
@@ -1318,7 +1318,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "P%i обирає ШІ..."
   },
   {
     "index": 1643,
@@ -1332,7 +1332,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "P%i: ШІ налаштовано"
   },
   {
     "index": 1644,
@@ -1347,7 +1347,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Вибір арени: <b menuaction=select></b>"
   },
   {
     "index": 1645,
@@ -1362,7 +1362,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Підтвердити: <b menuaction=buttonA></b>"
   },
   {
     "index": 1646,
@@ -1377,7 +1377,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Грати!: <b menuaction=buttonA></b>"
   },
   {
     "index": 1647,
@@ -1389,7 +1389,7 @@
     },
     "eng": "Battle",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій"
   },
   {
     "index": 1648,
@@ -1403,7 +1403,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "#%i"
   },
   {
     "index": 1649,
@@ -1415,7 +1415,7 @@
     },
     "eng": "Retry?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ще раз?"
   },
   {
     "index": 1650,
@@ -1429,7 +1429,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Продовжень: %i"
   },
   {
     "index": 1651,
@@ -1443,7 +1443,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "x%i"
   },
   {
     "index": 1652,
@@ -1458,7 +1458,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Уперед: <b menuaction=buttonA></b>"
   },
   {
     "index": 1653,
@@ -1473,7 +1473,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Інфо: <b menuaction=select></b>"
   },
   {
     "index": 1654,
@@ -1487,7 +1487,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Лідер: P%i"
   },
   {
     "index": 1655,
@@ -1502,7 +1502,7 @@
       "<b menuaction=buttonR>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Скинути: <b menuaction=buttonR></b>"
   },
   {
     "index": 1656,
@@ -1514,7 +1514,7 @@
     },
     "eng": "Teams",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Команди"
   },
   {
     "index": 1657,
@@ -1526,7 +1526,7 @@
     },
     "eng": "Teams:on",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Команди:увімк."
   },
   {
     "index": 1658,
@@ -1538,7 +1538,7 @@
     },
     "eng": "Teams:off",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Команди:вимк."
   },
   {
     "index": 1659,
@@ -1555,7 +1555,7 @@
       "<b x=-0.3 menuaction=down>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "ШІ:<b menuaction=up></b> <b x=-0.3 menuaction=down></b>"
   },
   {
     "index": 1660,
@@ -1571,7 +1571,7 @@
       "</b>",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.5 y=0.35></b>%i"
   },
   {
     "index": 1661,
@@ -1588,7 +1588,7 @@
       "<b anim=HUD/infinity.anb seq=infiniteSmall x=0.0 y=0.0>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.5 y=0.35></b><b anim=HUD/infinity.anb seq=infiniteSmall x=0.0 y=0.0></b>"
   },
   {
     "index": 1662,
@@ -1602,7 +1602,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "-P%i-"
   },
   {
     "index": 1663,
@@ -1616,7 +1616,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "-C%i-"
   },
   {
     "index": 1664,
@@ -1628,7 +1628,7 @@
     },
     "eng": "-BOSS-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-БОС-"
   },
   {
     "index": 1665,
@@ -1643,7 +1643,7 @@
       "<b anim=HUD/HUD_battle.anb ignoretint=true seq=respawnIcon x=0.5 y=0.35>",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "<b anim=HUD/HUD_battle.anb ignoretint=true seq=respawnIcon x=0.5 y=0.35>(%i)"
   },
   {
     "index": 1666,
@@ -1660,7 +1660,7 @@
       "<b action=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b anim=HUD/HUD_battle.anb seq=heartIcon x=0.3 y=0.35></b><b action=buttonA></b>"
   },
   {
     "index": 1667,
@@ -1674,7 +1674,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Команда %i"
   },
   {
     "index": 1668,
@@ -1686,7 +1686,7 @@
     },
     "eng": "-Choose a Team-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Оберіть команду-"
   },
   {
     "index": 1669,
@@ -1698,7 +1698,7 @@
     },
     "eng": "Cheats",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чити"
   },
   {
     "index": 1670,
@@ -1710,7 +1710,7 @@
     },
     "eng": "-Cheats-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Чити-"
   },
   {
     "index": 1671,
@@ -1722,7 +1722,7 @@
     },
     "eng": "-Items-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Предмети-"
   },
   {
     "index": 1672,
@@ -1734,7 +1734,7 @@
     },
     "eng": "High Jump",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Високий стрибок"
   },
   {
     "index": 1673,
@@ -1746,7 +1746,7 @@
     },
     "eng": "fast run",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "швидкий біг"
   },
   {
     "index": 1674,
@@ -1758,7 +1758,7 @@
     },
     "eng": "giant characters",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "велетенські персонажі"
   },
   {
     "index": 1675,
@@ -1770,7 +1770,7 @@
     },
     "eng": "slow motion",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "сповільнення"
   },
   {
     "index": 1676,
@@ -1782,7 +1782,7 @@
     },
     "eng": "fast motion",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "прискорення"
   },
   {
     "index": 1677,
@@ -1794,7 +1794,7 @@
     },
     "eng": "4X Damage",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шкода x4"
   },
   {
     "index": 1678,
@@ -1806,7 +1806,7 @@
     },
     "eng": "Ignore Player Damage",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без шкоди від гравців"
   },
   {
     "index": 1679,
@@ -1818,7 +1818,7 @@
     },
     "eng": "Beeto breach",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Навала Кусів"
   },
   {
     "index": 1680,
@@ -1830,7 +1830,7 @@
     },
     "eng": "forever fairies",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "вічні феї"
   },
   {
     "index": 1681,
@@ -1842,7 +1842,7 @@
     },
     "eng": "Strong knockback",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сильне відкидання"
   },
   {
     "index": 1682,
@@ -1854,7 +1854,7 @@
     },
     "eng": "2 Health Max ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Макс. 2 серця "
   },
   {
     "index": 1683,
@@ -1866,7 +1866,7 @@
     },
     "eng": "hurricane",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "ураган"
   },
   {
     "index": 1684,
@@ -1878,7 +1878,7 @@
     },
     "eng": "KO drops all gems ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нокаут - втрата всіх самоцвітів "
   },
   {
     "index": 1685,
@@ -1890,7 +1890,7 @@
     },
     "eng": "Appear rate",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Частота появи"
   },
   {
     "index": 1686,
@@ -1902,7 +1902,7 @@
     },
     "eng": "None",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Немає"
   },
   {
     "index": 1687,
@@ -1914,7 +1914,7 @@
     },
     "eng": "Low",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Низька"
   },
   {
     "index": 1688,
@@ -1926,7 +1926,7 @@
     },
     "eng": "Medium",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Середня"
   },
   {
     "index": 1689,
@@ -1938,7 +1938,7 @@
     },
     "eng": "High",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Висока"
   },
   {
     "index": 1690,
@@ -1950,7 +1950,7 @@
     },
     "eng": "Powerups",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підсилення"
   },
   {
     "index": 1691,
@@ -1962,7 +1962,7 @@
     },
     "eng": "item Bubbles",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "бульбашки з предметами"
   },
   {
     "index": 1692,
@@ -1974,7 +1974,7 @@
     },
     "eng": "item Platters",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "таці з предметами"
   },
   {
     "index": 1693,
@@ -1986,7 +1986,7 @@
     },
     "eng": "Repeller",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відштовхувач"
   },
   {
     "index": 1694,
@@ -1998,7 +1998,7 @@
     },
     "eng": "berserker bee",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "бджола-берсерк"
   },
   {
     "index": 1695,
@@ -2010,7 +2010,7 @@
     },
     "eng": "ichor of fortitude",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "іхор стійкості"
   },
   {
     "index": 1696,
@@ -2022,7 +2022,7 @@
     },
     "eng": "Griffoth egg",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яйце грифота"
   },
   {
     "index": 1697,
@@ -2034,7 +2034,7 @@
     },
     "eng": "Bubble",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бульбашка"
   },
   {
     "index": 1698,
@@ -2046,7 +2046,7 @@
     },
     "eng": "fairy egg",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "яйце феї"
   },
   {
     "index": 1699,
@@ -2058,7 +2058,7 @@
     },
     "eng": "Witherbolt",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гнилоблискавка"
   },
   {
     "index": 1700,
@@ -2070,7 +2070,7 @@
     },
     "eng": "Fairy Wand",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Паличка феї"
   },
   {
     "index": 1701,
@@ -2082,7 +2082,7 @@
     },
     "eng": "Chronos Coin",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Монета Хроноса"
   },
   {
     "index": 1702,
@@ -2094,7 +2094,7 @@
     },
     "eng": "bomb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "бомба"
   },
   {
     "index": 1703,
@@ -2106,7 +2106,7 @@
     },
     "eng": "bubble bomb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "бульбашкова бомба"
   },
   {
     "index": 1704,
@@ -2118,7 +2118,7 @@
     },
     "eng": "platter bomb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "бомба на таці"
   },
   {
     "index": 1705,
@@ -2130,7 +2130,7 @@
     },
     "eng": "Chicken Wings",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Курячі крильця"
   },
   {
     "index": 1706,
@@ -2142,7 +2142,7 @@
     },
     "eng": "warping glass",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "скло перенесення"
   },
   {
     "index": 1707,
@@ -2154,7 +2154,7 @@
     },
     "eng": "Cube of Zorix",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Куб Зорікса"
   },
   {
     "index": 1708,
@@ -2166,7 +2166,7 @@
     },
     "eng": "boom basket",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "бабах-кошик"
   },
   {
     "index": 1709,
@@ -2178,7 +2178,7 @@
     },
     "eng": "Propeller Pack",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пропелерний ранець"
   },
   {
     "index": 1710,
@@ -2190,7 +2190,7 @@
     },
     "eng": "Joustus Card",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Карта Джаустусу"
   },
   {
     "index": 1711,
@@ -2202,7 +2202,7 @@
     },
     "eng": "Siege Bomb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Облогова бомба"
   },
   {
     "index": 1712,
@@ -2214,7 +2214,7 @@
     },
     "eng": "Birder egg",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яйце птахуна"
   },
   {
     "index": 1713,
@@ -2226,7 +2226,7 @@
     },
     "eng": "Slamvil",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гупковадло"
   },
   {
     "index": 1714,
@@ -2238,7 +2238,7 @@
     },
     "eng": "Remnant Spiral",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спіраль Залишку"
   },
   {
     "index": 1715,
@@ -2250,7 +2250,7 @@
     },
     "eng": "Draw!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нічия!"
   },
   {
     "index": 1716,
@@ -2262,7 +2262,7 @@
     },
     "eng": "Draw:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нічия:"
   },
   {
     "index": 1717,
@@ -2274,7 +2274,7 @@
     },
     "eng": "1st",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "1-ше"
   },
   {
     "index": 1718,
@@ -2286,7 +2286,7 @@
     },
     "eng": "2nd",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "2-ге"
   },
   {
     "index": 1719,
@@ -2298,7 +2298,7 @@
     },
     "eng": "3rd",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "3-тє"
   },
   {
     "index": 1720,
@@ -2310,7 +2310,7 @@
     },
     "eng": "4th",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "4-те"
   },
   {
     "index": 1721,
@@ -2322,7 +2322,7 @@
     },
     "eng": "Hit",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Влуч."
   },
   {
     "index": 1722,
@@ -2334,7 +2334,7 @@
     },
     "eng": "Time",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Час"
   },
   {
     "index": 1723,
@@ -2346,7 +2346,7 @@
     },
     "eng": "Score",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Очки"
   },
   {
     "index": 1724,
@@ -2358,7 +2358,7 @@
     },
     "eng": "Acc.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Точн."
   },
   {
     "index": 1725,
@@ -2370,7 +2370,7 @@
     },
     "eng": "Chain",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Серія"
   },
   {
     "index": 1726,
@@ -2382,7 +2382,7 @@
     },
     "eng": "K.O.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "НОК."
   },
   {
     "index": 1727,
@@ -2394,7 +2394,7 @@
     },
     "eng": "Down",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Падінь"
   },
   {
     "index": 1728,
@@ -2406,7 +2406,7 @@
     },
     "eng": "DMG.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шкода"
   },
   {
     "index": 1729,
@@ -2418,7 +2418,7 @@
     },
     "eng": "Gems",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Самоцв."
   },
   {
     "index": 1730,
@@ -2430,7 +2430,7 @@
     },
     "eng": "Food",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Їжа"
   },
   {
     "index": 1731,
@@ -2442,7 +2442,7 @@
     },
     "eng": "Item",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Предмет"
   },
   {
     "index": 1732,
@@ -2454,7 +2454,7 @@
     },
     "eng": "treasure Clash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Битва за скарби"
   },
   {
     "index": 1733,
@@ -2466,7 +2466,7 @@
     },
     "eng": "showdown",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сутичка"
   },
   {
     "index": 1734,
@@ -2478,7 +2478,7 @@
     },
     "eng": "Targets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мішені"
   },
   {
     "index": 1735,
@@ -2492,7 +2492,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Гравець %i готовий"
   },
   {
     "index": 1736,
@@ -2504,7 +2504,7 @@
     },
     "eng": "Sudden Death",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Раптова смерть"
   },
   {
     "index": 1737,
@@ -2516,7 +2516,7 @@
     },
     "eng": "match begins in Sudden Death. Be the last one standing.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій починається з раптової смерті. Залишіться останнім бійцем."
   },
   {
     "index": 1738,
@@ -2528,7 +2528,7 @@
     },
     "eng": "giants",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Велетні"
   },
   {
     "index": 1739,
@@ -2540,7 +2540,7 @@
     },
     "eng": "Everyone is huge. throw your weight around!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі величезні. Покажіть, хто тут важковаговик!"
   },
   {
     "index": 1740,
@@ -2552,7 +2552,7 @@
     },
     "eng": "Hyper Brawl",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гіпербійка"
   },
   {
     "index": 1741,
@@ -2564,7 +2564,7 @@
     },
     "eng": "Everyone runs fast and jumps high!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі швидко бігають і високо стрибають!"
   },
   {
     "index": 1742,
@@ -2576,7 +2576,7 @@
     },
     "eng": "Field of Honor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поле честі"
   },
   {
     "index": 1743,
@@ -2588,7 +2588,7 @@
     },
     "eng": "No Items. No hazards. A showdown with No holds barred.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без предметів. Без небезпек. Сутичка без жодних поблажок."
   },
   {
     "index": 1744,
@@ -2600,7 +2600,7 @@
     },
     "eng": "Single Stock",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Одне життя"
   },
   {
     "index": 1745,
@@ -2612,7 +2612,7 @@
     },
     "eng": "Each player has one stock. Make the most of it!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кожен гравець має одне життя. Використайте його мудро!"
   },
   {
     "index": 1746,
@@ -2624,7 +2624,7 @@
     },
     "eng": "Bombs away",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бомбопад"
   },
   {
     "index": 1747,
@@ -2636,7 +2636,7 @@
     },
     "eng": "Bomb items are set to high. Don't explode!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Частота бомб - висока. Не вибухніть!"
   },
   {
     "index": 1748,
@@ -2648,7 +2648,7 @@
     },
     "eng": "Treasure Clash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Битва за скарби"
   },
   {
     "index": 1749,
@@ -2660,7 +2660,7 @@
     },
     "eng": "battle over gems with standard rules.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій за самоцвіти за стандартними правилами."
   },
   {
     "index": 1750,
@@ -2672,7 +2672,7 @@
     },
     "eng": "Showdown",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сутичка"
   },
   {
     "index": 1751,
@@ -2684,7 +2684,7 @@
     },
     "eng": "battle to be the last one standing with standard rules.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій до останнього бійця за стандартними правилами."
   },
   {
     "index": 1752,
@@ -2696,7 +2696,7 @@
     },
     "eng": "Timeless Battle",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нескінченна битва"
   },
   {
     "index": 1753,
@@ -2708,7 +2708,7 @@
     },
     "eng": "Battle without a time limit! it could go on forever!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій без обмеження часу! Він може тривати вічно!"
   },
   {
     "index": 1754,
@@ -2720,7 +2720,7 @@
     },
     "eng": "Just Gems",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лише самоцвіти"
   },
   {
     "index": 1755,
@@ -2732,7 +2732,7 @@
     },
     "eng": "Treasure clash with No items and No Hazards. just gems!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Битва за скарби без предметів і небезпек. Лише самоцвіти!"
   },
   {
     "index": 1756,
@@ -2744,7 +2744,7 @@
     },
     "eng": "Bubble Bonanza",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бульбашкове буйство"
   },
   {
     "index": 1757,
@@ -2756,7 +2756,7 @@
     },
     "eng": "Fight among endless empty bubbles!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бийтеся серед нескінченних порожніх бульбашок!"
   },
   {
     "index": 1758,
@@ -2768,7 +2768,7 @@
     },
     "eng": "Fairy Frenzy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Феєрія фей"
   },
   {
     "index": 1759,
@@ -2780,7 +2780,7 @@
     },
     "eng": "everyone is fairies. flutter to victory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі стали феями. Пурхайте до перемоги!"
   },
   {
     "index": 1760,
@@ -2792,7 +2792,7 @@
     },
     "eng": "Repeller rally",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Велика штовханина"
   },
   {
     "index": 1761,
@@ -2804,7 +2804,7 @@
     },
     "eng": "repellers are set to high. don't get pushed around!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Частота відштовхувачів - висока. Не дайте себе штовхати!"
   },
   {
     "index": 1762,
@@ -2816,7 +2816,7 @@
     },
     "eng": "Big Hits",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Важкі удари"
   },
   {
     "index": 1763,
@@ -2828,7 +2828,7 @@
     },
     "eng": "attacks have strong knockback. Hold your footing!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Атаки сильно відкидають. Тримайтеся на ногах!"
   },
   {
     "index": 1764,
@@ -2840,7 +2840,7 @@
     },
     "eng": "Hurricane",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ураган"
   },
   {
     "index": 1765,
@@ -2852,7 +2852,7 @@
     },
     "eng": "a hurricane has landed! watch for the ever-changing winds.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Налетів ураган! Стежте за мінливим вітром."
   },
   {
     "index": 1766,
@@ -2864,7 +2864,7 @@
     },
     "eng": "Beeto Breach",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Навала Кусів"
   },
   {
     "index": 1767,
@@ -2876,7 +2876,7 @@
     },
     "eng": "Beetos rain from the sky. take cover!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З неба падають Кусі. Ховайтеся!"
   },
   {
     "index": 1768,
@@ -2888,7 +2888,7 @@
     },
     "eng": "Winner takes all",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Переможець забирає все"
   },
   {
     "index": 1769,
@@ -2900,7 +2900,7 @@
     },
     "eng": "When a player is knocked out, they drop all of their gems!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нокаутований гравець втрачає всі свої самоцвіти!"
   },
   {
     "index": 1770,
@@ -2912,7 +2912,7 @@
     },
     "eng": "One hit KO",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Один удар - нокаут"
   },
   {
     "index": 1771,
@@ -2924,7 +2924,7 @@
     },
     "eng": "all attacks are 4x more powerful. All items are turned off.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі атаки вчетверо сильніші. Усі предмети вимкнено."
   },
   {
     "index": 1772,
@@ -2936,7 +2936,7 @@
     },
     "eng": "Duel of Zorix",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дуель Зорікса"
   },
   {
     "index": 1773,
@@ -2948,7 +2948,7 @@
     },
     "eng": "players cannot hit one another. use propeller packs and the cube of zorix to battle!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гравці не можуть бити одне одного. Бийтеся пропелерними ранцями й кубом Зорікса!"
   },
   {
     "index": 1774,
@@ -2960,7 +2960,7 @@
     },
     "eng": "Duel of Bombs",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дуель бомб"
   },
   {
     "index": 1775,
@@ -2972,7 +2972,7 @@
     },
     "eng": "players cannot damage one another. use the boom basket instead!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гравці не можуть шкодити одне одному. Користуйтеся бабах-кошиком!"
   },
   {
     "index": 1776,
@@ -2984,7 +2984,7 @@
     },
     "eng": "Birder Paradise",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рай птахунів"
   },
   {
     "index": 1777,
@@ -2996,7 +2996,7 @@
     },
     "eng": "birder eggs are everywhere. hatch a plan!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яйця птахунів усюди. Висидіть хитрий план!"
   },
   {
     "index": 1778,
@@ -3008,7 +3008,7 @@
     },
     "eng": "Fight of Fate",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій долі"
   },
   {
     "index": 1779,
@@ -3020,7 +3020,7 @@
     },
     "eng": "battle using the Warping glass and remnant spiral! Don't lose yourself in the shuffle!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бийтеся склом перенесення та спіраллю Залишку! Не загубіться в цій плутанині!"
   },
   {
     "index": 1780,
@@ -3032,7 +3032,7 @@
     },
     "eng": "Covert Combat",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій наосліп"
   },
   {
     "index": 1781,
@@ -3044,7 +3044,7 @@
     },
     "eng": "battle without any HUD to guide you!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій без інтерфейсу на екрані!"
   },
   {
     "index": 1782,
@@ -3056,7 +3056,7 @@
     },
     "eng": "Eggstravaganza",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яйцеманія"
   },
   {
     "index": 1783,
@@ -3068,7 +3068,7 @@
     },
     "eng": "Griffoth, Birder, and Fairy eggs are set to high. recruit some friends!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Частота яєць грифота, птахуна й феї - висока. Наберіть собі союзників!"
   },
   {
     "index": 1784,
@@ -3080,7 +3080,7 @@
     },
     "eng": "Targets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мішені"
   },
   {
     "index": 1785,
@@ -3092,7 +3092,7 @@
     },
     "eng": "Destroy targets, avoid bombs, and rack up a huge combo!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Руйнуйте мішені, уникайте бомб і набивайте величезне комбо!"
   },
   {
     "index": 1786,
@@ -3104,7 +3104,7 @@
     },
     "eng": "Big Fighter Brawl",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій із велетнем"
   },
   {
     "index": 1787,
@@ -3116,7 +3116,7 @@
     },
     "eng": "one of your opponents is huge and has more health!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Один із суперників величезний і має більше здоров’я!"
   },
   {
     "index": 1788,
@@ -3128,7 +3128,7 @@
     },
     "eng": "Order of No Quarter",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Орден без жалю"
   },
   {
     "index": 1789,
@@ -3140,6 +3140,6 @@
     },
     "eng": "Face the whole order of no quarter in one match!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зійдіться з усім Орденом без жалю в одному бою!"
   }
 ]

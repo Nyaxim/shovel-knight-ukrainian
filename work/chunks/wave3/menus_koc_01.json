@@ -9,7 +9,7 @@
     },
     "eng": "Gem Sweep!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Самоцвітна зачистка!"
   },
   {
     "index": 1956,
@@ -23,7 +23,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s\nперемагає!"
   },
   {
     "index": 1957,
@@ -35,7 +35,7 @@
     },
     "eng": "You won!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви перемогли!"
   },
   {
     "index": 1958,
@@ -47,7 +47,7 @@
     },
     "eng": "You lost!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви програли!"
   },
   {
     "index": 1959,
@@ -62,7 +62,7 @@
       "%s",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s\nПРОТИ\n%s"
   },
   {
     "index": 1960,
@@ -76,7 +76,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Виграйте гру\nза %i хід!"
   },
   {
     "index": 1961,
@@ -88,7 +88,7 @@
     },
     "eng": "DRAW!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "НІЧИЯ!"
   },
   {
     "index": 1962,
@@ -100,7 +100,7 @@
     },
     "eng": "Out of Cards!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Карти скінчилися!"
   },
   {
     "index": 1963,
@@ -112,7 +112,7 @@
     },
     "eng": "Puzzle Solved!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Головоломку розв’язано!"
   },
   {
     "index": 1964,
@@ -124,7 +124,7 @@
     },
     "eng": "Wrong Move!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хибний хід!"
   },
   {
     "index": 1965,
@@ -138,7 +138,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s Самоцвіти заблоковано."
   },
   {
     "index": 1966,
@@ -152,7 +152,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s Немає допустимих ходів."
   },
   {
     "index": 1967,
@@ -166,7 +166,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s Вільні клітинки заповнено."
   },
   {
     "index": 1968,
@@ -180,7 +180,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s У колоді не лишилося карт."
   },
   {
     "index": 1969,
@@ -194,7 +194,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s Гру здано!"
   },
   {
     "index": 1970,
@@ -208,7 +208,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s Гру не виграно за 1 хід!"
   },
   {
     "index": 1971,
@@ -220,7 +220,7 @@
     },
     "eng": "-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-"
   },
   {
     "index": 1972,
@@ -232,7 +232,7 @@
     },
     "eng": "???",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "???"
   },
   {
     "index": 1976,
@@ -244,7 +244,7 @@
     },
     "eng": "Beeto",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кусь"
   },
   {
     "index": 1977,
@@ -256,7 +256,7 @@
     },
     "eng": "Blitzsteed",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бліцкінь"
   },
   {
     "index": 1978,
@@ -268,7 +268,7 @@
     },
     "eng": "Blorb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Слиз"
   },
   {
     "index": 1979,
@@ -280,7 +280,7 @@
     },
     "eng": "Boneclang",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кістобряз"
   },
   {
     "index": 1980,
@@ -292,7 +292,7 @@
     },
     "eng": "Boneclang Honcho",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кістобряз-ватажок"
   },
   {
     "index": 1981,
@@ -304,7 +304,7 @@
     },
     "eng": "Divedrake",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пірнодракон"
   },
   {
     "index": 1982,
@@ -316,7 +316,7 @@
     },
     "eng": "Dozedrake",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дрімодракон"
   },
   {
     "index": 1983,
@@ -328,7 +328,7 @@
     },
     "eng": "Flailarmor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ціполат"
   },
   {
     "index": 1984,
@@ -340,7 +340,7 @@
     },
     "eng": "Fleeto",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Прудкусь"
   },
   {
     "index": 1985,
@@ -352,7 +352,7 @@
     },
     "eng": "Goldarmor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Золотолат"
   },
   {
     "index": 1986,
@@ -364,7 +364,7 @@
     },
     "eng": "Griffoth",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Грифот"
   },
   {
     "index": 1987,
@@ -376,7 +376,7 @@
     },
     "eng": "Invisishade",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Невидимара"
   },
   {
     "index": 1988,
@@ -388,7 +388,7 @@
     },
     "eng": "Farrels",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Фаррелз"
   },
   {
     "index": 1989,
@@ -400,7 +400,7 @@
     },
     "eng": "Propeller Rat",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пропелерний щур"
   },
   {
     "index": 1990,
@@ -412,7 +412,7 @@
     },
     "eng": "Super Skeleton",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Суперскелет"
   },
   {
     "index": 1991,
@@ -424,7 +424,7 @@
     },
     "eng": "Tadvolt",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пуголовольт"
   },
   {
     "index": 1992,
@@ -436,7 +436,7 @@
     },
     "eng": "Wizzem",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Візем"
   },
   {
     "index": 1993,
@@ -448,7 +448,7 @@
     },
     "eng": "Zamby",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Замбі"
   },
   {
     "index": 1994,
@@ -460,7 +460,7 @@
     },
     "eng": "Rat King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Щурячий король"
   },
   {
     "index": 1995,
@@ -472,7 +472,7 @@
     },
     "eng": "Sumo Goldarmor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сумо-Золотолат"
   },
   {
     "index": 1996,
@@ -484,7 +484,7 @@
     },
     "eng": "Torpeeto",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Торпекусь"
   },
   {
     "index": 1997,
@@ -496,7 +496,7 @@
     },
     "eng": "Traitorus",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зрадус"
   },
   {
     "index": 1998,
@@ -508,7 +508,7 @@
     },
     "eng": "Bard",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бард"
   },
   {
     "index": 1999,
@@ -520,7 +520,7 @@
     },
     "eng": "Baz",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Баз"
   },
   {
     "index": 2000,
@@ -532,7 +532,7 @@
     },
     "eng": "Black Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чорний Лицар"
   },
   {
     "index": 2001,
@@ -544,7 +544,7 @@
     },
     "eng": "Chester",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Крамар"
   },
   {
     "index": 2002,
@@ -556,7 +556,7 @@
     },
     "eng": "Croaker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Квакало"
   },
   {
     "index": 2003,
@@ -568,7 +568,7 @@
     },
     "eng": "Doe",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Доу"
   },
   {
     "index": 2004,
@@ -580,7 +580,7 @@
     },
     "eng": "Duelist Di",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дуелянт Ді"
   },
   {
     "index": 2005,
@@ -592,7 +592,7 @@
     },
     "eng": "Gastronomer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кухарчук"
   },
   {
     "index": 2006,
@@ -604,7 +604,7 @@
     },
     "eng": "Goatician",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Козотактик"
   },
   {
     "index": 2007,
@@ -616,7 +616,7 @@
     },
     "eng": "Grandma Swamp",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бабця Трясовина"
   },
   {
     "index": 2008,
@@ -628,7 +628,7 @@
     },
     "eng": "Hedge Pupil",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Їжак-учень"
   },
   {
     "index": 2009,
@@ -640,7 +640,7 @@
     },
     "eng": "hengineer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Курженерка"
   },
   {
     "index": 2010,
@@ -652,7 +652,7 @@
     },
     "eng": "King Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король-Лицар"
   },
   {
     "index": 2011,
@@ -664,7 +664,7 @@
     },
     "eng": "King Pridemoor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король Прайдмур"
   },
   {
     "index": 2012,
@@ -676,7 +676,7 @@
     },
     "eng": "Magicist",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Магічка"
   },
   {
     "index": 2013,
@@ -688,7 +688,7 @@
     },
     "eng": "Mom",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мама"
   },
   {
     "index": 2014,
@@ -700,7 +700,7 @@
     },
     "eng": "Gouache",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гуаш"
   },
   {
     "index": 2015,
@@ -712,7 +712,7 @@
     },
     "eng": "Phantom Striker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Фантомний Нападник"
   },
   {
     "index": 2016,
@@ -724,7 +724,7 @@
     },
     "eng": "Cooper",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купер"
   },
   {
     "index": 2017,
@@ -736,7 +736,7 @@
     },
     "eng": "Shield Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицарка Щита"
   },
   {
     "index": 2018,
@@ -748,7 +748,7 @@
     },
     "eng": "The Big Creep",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Великий Страшко"
   },
   {
     "index": 2019,
@@ -760,7 +760,7 @@
     },
     "eng": "Big Bohto",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Великий Бохто"
   },
   {
     "index": 2020,
@@ -772,7 +772,7 @@
     },
     "eng": "Birder",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Птахун"
   },
   {
     "index": 2021,
@@ -784,7 +784,7 @@
     },
     "eng": "Blazorb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вогнослиз"
   },
   {
     "index": 2022,
@@ -796,7 +796,7 @@
     },
     "eng": "Charflounder",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вогнекамбала"
   },
   {
     "index": 2023,
@@ -808,7 +808,7 @@
     },
     "eng": "Fairy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Фея"
   },
   {
     "index": 2024,
@@ -820,7 +820,7 @@
     },
     "eng": "Grapps",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граппс"
   },
   {
     "index": 2025,
@@ -832,7 +832,7 @@
     },
     "eng": "Gulper Mage",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Маг-ковтун"
   },
   {
     "index": 2026,
@@ -844,7 +844,7 @@
     },
     "eng": "Hermittack",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Самітнорак"
   },
   {
     "index": 2027,
@@ -856,7 +856,7 @@
     },
     "eng": "Hoppicles",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибуль"
   },
   {
     "index": 2028,
@@ -868,7 +868,7 @@
     },
     "eng": "Kettleleg",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чайнохід"
   },
   {
     "index": 2029,
@@ -880,7 +880,7 @@
     },
     "eng": "Macawbe",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Макавб"
   },
   {
     "index": 2030,
@@ -892,7 +892,7 @@
     },
     "eng": "Mantar",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мантар"
   },
   {
     "index": 2031,
@@ -904,7 +904,7 @@
     },
     "eng": "Memmec",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мімік"
   },
   {
     "index": 2032,
@@ -916,7 +916,7 @@
     },
     "eng": "Mole Minion",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кротячий посіпака"
   },
   {
     "index": 2033,
@@ -928,7 +928,7 @@
     },
     "eng": "Moler",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кротар"
   },
   {
     "index": 2034,
@@ -940,7 +940,7 @@
     },
     "eng": "Plague Minion",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чумний посіпака"
   },
   {
     "index": 2035,
@@ -952,7 +952,7 @@
     },
     "eng": "Ratsploder",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Щуровибух"
   },
   {
     "index": 2036,
@@ -964,7 +964,7 @@
     },
     "eng": "Serprize",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сссюрприз"
   },
   {
     "index": 2037,
@@ -976,7 +976,7 @@
     },
     "eng": "Slimulacra",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Слизимулякр"
   },
   {
     "index": 2038,
@@ -988,7 +988,7 @@
     },
     "eng": "Teethalon",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зубокіготь"
   },
   {
     "index": 2039,
@@ -1000,7 +1000,7 @@
     },
     "eng": "The Alchemeister",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Алхімайстер"
   },
   {
     "index": 2040,
@@ -1012,7 +1012,7 @@
     },
     "eng": "Troupple",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яблориб"
   },
   {
     "index": 2041,
@@ -1024,7 +1024,7 @@
     },
     "eng": "Troupple Acolyte",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Аколіт Яблориба"
   },
   {
     "index": 2042,
@@ -1036,7 +1036,7 @@
     },
     "eng": "Jumbolorb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Велетослиз"
   },
   {
     "index": 2043,
@@ -1048,7 +1048,7 @@
     },
     "eng": "Tadfloat",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пуголоплав"
   },
   {
     "index": 2044,
@@ -1060,7 +1060,7 @@
     },
     "eng": "Toadsdrake",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Жабодракон"
   },
   {
     "index": 2045,
@@ -1072,7 +1072,7 @@
     },
     "eng": "Hootstack",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Совостос"
   },
   {
     "index": 2046,
@@ -1084,7 +1084,7 @@
     },
     "eng": "Ratsploder King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король щуровибухів"
   },
   {
     "index": 2047,
@@ -1096,7 +1096,7 @@
     },
     "eng": "Axolongl",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Аксолонг"
   },
   {
     "index": 2048,
@@ -1108,7 +1108,7 @@
     },
     "eng": "Whippicles",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кригобатіг"
   },
   {
     "index": 2049,
@@ -1120,7 +1120,7 @@
     },
     "eng": "Armorer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бронник"
   },
   {
     "index": 2050,
@@ -1132,7 +1132,7 @@
     },
     "eng": "Dancer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Танцівниця"
   },
   {
     "index": 2051,
@@ -1144,7 +1144,7 @@
     },
     "eng": "Skip",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скіп"
   },
   {
     "index": 2052,
@@ -1156,7 +1156,7 @@
     },
     "eng": "Mole Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицар-Кріт"
   },
   {
     "index": 2053,
@@ -1168,7 +1168,7 @@
     },
     "eng": "Mona",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мона"
   },
   {
     "index": 2054,
@@ -1180,7 +1180,7 @@
     },
     "eng": "Percy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Персі"
   },
   {
     "index": 2055,
@@ -1192,7 +1192,7 @@
     },
     "eng": "Plague Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чумний Лицар"
   },
   {
     "index": 2056,
@@ -1204,7 +1204,7 @@
     },
     "eng": "Shovel Smith",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лопатний коваль"
   },
   {
     "index": 2057,
@@ -1216,7 +1216,7 @@
     },
     "eng": "Toader",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ропух"
   },
   {
     "index": 2058,
@@ -1228,7 +1228,7 @@
     },
     "eng": "Treasure Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицар Скарбів"
   },
   {
     "index": 2059,
@@ -1240,7 +1240,7 @@
     },
     "eng": "Troupple King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король Яблориб"
   },
   {
     "index": 2060,
@@ -1252,7 +1252,7 @@
     },
     "eng": "Blorbsidian",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Слизидіан"
   },
   {
     "index": 2061,
@@ -1264,7 +1264,7 @@
     },
     "eng": "Clockameleon",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Годинникамелеон"
   },
   {
     "index": 2062,
@@ -1276,7 +1276,7 @@
     },
     "eng": "Cogslotter",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шестерняр"
   },
   {
     "index": 2063,
@@ -1288,7 +1288,7 @@
     },
     "eng": "Electrodent",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Електрогризун"
   },
   {
     "index": 2064,
@@ -1300,7 +1300,7 @@
     },
     "eng": "Floatsome",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Плавидло"
   },
   {
     "index": 2065,
@@ -1312,7 +1312,7 @@
     },
     "eng": "Hover Meanie",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Злюка-літун"
   },
   {
     "index": 2066,
@@ -1324,7 +1324,7 @@
     },
     "eng": "Hoverhaft",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Летодрюк"
   },
   {
     "index": 2067,
@@ -1336,7 +1336,7 @@
     },
     "eng": "Hurlsvelgr",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гурлсвельгр"
   },
   {
     "index": 2068,
@@ -1348,7 +1348,7 @@
     },
     "eng": "Lunkeroth",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ланкерот"
   },
   {
     "index": 2069,
@@ -1360,7 +1360,7 @@
     },
     "eng": "Planto",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Планто"
   },
   {
     "index": 2070,
@@ -1372,7 +1372,7 @@
     },
     "eng": "Rail Rider",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рейкохід"
   },
   {
     "index": 2071,
@@ -1384,7 +1384,7 @@
     },
     "eng": "Rungstrider",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Щаблехід"
   },
   {
     "index": 2072,
@@ -1396,7 +1396,7 @@
     },
     "eng": "Sine Dagger",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Синусоїдний кинджал"
   },
   {
     "index": 2073,
@@ -1408,7 +1408,7 @@
     },
     "eng": "Spinwulf",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Крутововк"
   },
   {
     "index": 2074,
@@ -1420,7 +1420,7 @@
     },
     "eng": "The Dinghy Dropper",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шлюпкоскид"
   },
   {
     "index": 2075,
@@ -1432,7 +1432,7 @@
     },
     "eng": "Tundread",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тундражах"
   },
   {
     "index": 2076,
@@ -1444,7 +1444,7 @@
     },
     "eng": "Goldome",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Золотокупол"
   },
   {
     "index": 2077,
@@ -1456,7 +1456,7 @@
     },
     "eng": "Birder Bearer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Птахуноносець"
   },
   {
     "index": 2078,
@@ -1468,7 +1468,7 @@
     },
     "eng": "Blubber Meanie",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Злюка-товстун"
   },
   {
     "index": 2079,
@@ -1480,7 +1480,7 @@
     },
     "eng": "Cinderwulf",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сірововк"
   },
   {
     "index": 2080,
@@ -1492,7 +1492,7 @@
     },
     "eng": "Bladescale",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лезолуска"
   },
   {
     "index": 2081,
@@ -1504,7 +1504,7 @@
     },
     "eng": "Tinkerbot",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Механобот"
   },
   {
     "index": 2082,
@@ -1516,7 +1516,7 @@
     },
     "eng": "Floundair",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Летокамбала"
   },
   {
     "index": 2083,
@@ -1528,7 +1528,7 @@
     },
     "eng": "Floatsmall",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Плавидлик"
   },
   {
     "index": 2084,
@@ -1540,7 +1540,7 @@
     },
     "eng": "Cloaked Figure",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Постать у плащі"
   },
   {
     "index": 2085,
@@ -1552,7 +1552,7 @@
     },
     "eng": "Donovan",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Донован"
   },
   {
     "index": 2086,
@@ -1564,7 +1564,7 @@
     },
     "eng": "King Birder",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король Птахун"
   },
   {
     "index": 2087,
@@ -1576,7 +1576,7 @@
     },
     "eng": "Leo",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лео"
   },
   {
     "index": 2088,
@@ -1588,7 +1588,7 @@
     },
     "eng": "Luan",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Луан"
   },
   {
     "index": 2089,
@@ -1600,7 +1600,7 @@
     },
     "eng": "Mr. Hat",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пан Капелюх"
   },
   {
     "index": 2090,
@@ -1612,7 +1612,7 @@
     },
     "eng": "Oolong",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Улун"
   },
   {
     "index": 2091,
@@ -1624,7 +1624,7 @@
     },
     "eng": "Polar Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Полярний Лицар"
   },
   {
     "index": 2092,
@@ -1636,7 +1636,7 @@
     },
     "eng": "Propeller Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пропелерний Лицар"
   },
   {
     "index": 2093,
@@ -1648,7 +1648,7 @@
     },
     "eng": "Reize",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Райз"
   },
   {
     "index": 2094,
@@ -1660,7 +1660,7 @@
     },
     "eng": "Specter Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Примарний Лицар"
   },
   {
     "index": 2095,
@@ -1672,7 +1672,7 @@
     },
     "eng": "Tinker Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицар-Механік"
   },
   {
     "index": 2096,
@@ -1684,7 +1684,7 @@
     },
     "eng": "Yoppler",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Йоплер"
   },
   {
     "index": 2097,
@@ -1696,7 +1696,7 @@
     },
     "eng": "liquid samurai archer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рідкий самурай-лучник"
   },
   {
     "index": 2098,
@@ -1708,7 +1708,7 @@
     },
     "eng": "liquid samurai Swordsman",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рідкий самурай-мечник"
   },
   {
     "index": 2099,
@@ -1720,7 +1720,7 @@
     },
     "eng": "Flarey",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спалахчик"
   },
   {
     "index": 2100,
@@ -1732,7 +1732,7 @@
     },
     "eng": "Liquid Samurai Reaver",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рідкий самурай-жнець"
   },
   {
     "index": 2101,
@@ -1744,7 +1744,7 @@
     },
     "eng": "Cardia",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кардія"
   },
   {
     "index": 2102,
@@ -1756,7 +1756,7 @@
     },
     "eng": "Dark Acolyte",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темний аколіт"
   },
   {
     "index": 2103,
@@ -1768,7 +1768,7 @@
     },
     "eng": "Dark Reize",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темний Райз"
   },
   {
     "index": 2104,
@@ -1780,7 +1780,7 @@
     },
     "eng": "edge farmer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Їжак-фермер"
   },
   {
     "index": 2105,
@@ -1792,7 +1792,7 @@
     },
     "eng": "Fish Head",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Риб’яча Голова"
   },
   {
     "index": 2106,
@@ -1804,7 +1804,7 @@
     },
     "eng": "Gall",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Галл"
   },
   {
     "index": 2107,
@@ -1816,7 +1816,7 @@
     },
     "eng": "Horace",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Горацій"
   },
   {
     "index": 2108,
@@ -1828,7 +1828,7 @@
     },
     "eng": "Manny",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Багатько"
   },
   {
     "index": 2109,
@@ -1840,7 +1840,7 @@
     },
     "eng": "Missy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Міссі"
   },
   {
     "index": 2110,
@@ -1852,7 +1852,7 @@
     },
     "eng": "Red",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ред"
   },
   {
     "index": 2111,
@@ -1864,7 +1864,7 @@
     },
     "eng": "Scarlet",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скарлет"
   },
   {
     "index": 2112,
@@ -1876,7 +1876,7 @@
     },
     "eng": "Shovel Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицар Лопати"
   },
   {
     "index": 2113,
@@ -1888,7 +1888,7 @@
     },
     "eng": "The Enchantress",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чаклунка"
   },
   {
     "index": 2114,
@@ -1900,7 +1900,7 @@
     },
     "eng": "Giga Cardia",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гіга-Кардія"
   },
   {
     "index": 2115,
@@ -1912,7 +1912,7 @@
     },
     "eng": "Playing Kid",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бігунець"
   },
   {
     "index": 2116,
@@ -1924,7 +1924,7 @@
     },
     "eng": "Ruffian",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шибеник"
   },
   {
     "index": 2117,
@@ -1936,7 +1936,7 @@
     },
     "eng": "Rookie",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Новачок"
   },
   {
     "index": 2118,
@@ -1948,7 +1948,7 @@
     },
     "eng": "Gobcano",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вулкогоб"
   },
   {
     "index": 2119,
@@ -1960,7 +1960,7 @@
     },
     "eng": "Troupple missionary",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Місіонерка Яблориба"
   },
   {
     "index": 2120,
@@ -1972,7 +1972,7 @@
     },
     "eng": "barton",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бартон"
   },
   {
     "index": 2121,
@@ -1984,7 +1984,7 @@
     },
     "eng": "Terrorpin",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Жахерепаха"
   },
   {
     "index": 2122,
@@ -1996,7 +1996,7 @@
     },
     "eng": "Ledge Farmer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Фермер із кручі"
   },
   {
     "index": 2123,
@@ -2008,7 +2008,7 @@
     },
     "eng": "Hedge Farmer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Їжак-фермер"
   },
   {
     "index": 2124,
@@ -2020,7 +2020,7 @@
     },
     "eng": "Hoop Kid",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дівчинка з обручем"
   },
   {
     "index": 2125,
@@ -2035,7 +2035,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Редагувати колоду <b menuaction=select></b>"
   },
   {
     "index": 2126,
@@ -2050,7 +2050,7 @@
       "<b menuaction=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Вийти <b menuaction=buttonB></b>"
   },
   {
     "index": 2127,
@@ -2065,7 +2065,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Готово <b menuaction=buttonA></b>"
   },
   {
     "index": 2128,
@@ -2080,7 +2080,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Далі <b menuaction=buttonA></b>"
   },
   {
     "index": 2129,
@@ -2095,7 +2095,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Підтвердити <b menuaction=buttonA></b>"
   },
   {
     "index": 2130,
@@ -2111,7 +2111,7 @@
       "<b menuaction=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b anim=cards/carder.anb seq=refreshButton> <b menuaction=buttonB></b>"
   },
   {
     "index": 2133,
@@ -2123,7 +2123,7 @@
     },
     "eng": "You Win!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемога!!"
   },
   {
     "index": 2134,
@@ -2135,7 +2135,7 @@
     },
     "eng": "You Lose!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поразка!!"
   },
   {
     "index": 2135,
@@ -2147,7 +2147,7 @@
     },
     "eng": "You Lose:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поразка:"
   },
   {
     "index": 2136,
@@ -2159,7 +2159,7 @@
     },
     "eng": "Choose a card to take!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виберіть карту-трофей!"
   },
   {
     "index": 2137,
@@ -2174,7 +2174,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Самоцвітна зачистка! Карта %i з %i!"
   },
   {
     "index": 2138,
@@ -2186,7 +2186,7 @@
     },
     "eng": "Choose replacement from your library:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виберіть заміну з бібліотеки:"
   },
   {
     "index": 2139,
@@ -2198,7 +2198,7 @@
     },
     "eng": "Try Again?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спробувати ще?"
   },
   {
     "index": 2140,
@@ -2210,7 +2210,7 @@
     },
     "eng": "Rematch",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Реванш"
   },
   {
     "index": 2141,
@@ -2222,7 +2222,7 @@
     },
     "eng": "Edit Deck & Rematch",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колода й реванш"
   },
   {
     "index": 2142,
@@ -2234,7 +2234,7 @@
     },
     "eng": "Give up",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здатися"
   },
   {
     "index": 2143,
@@ -2246,7 +2246,7 @@
     },
     "eng": "Are you sure?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви впевнені?"
   },
   {
     "index": 2144,
@@ -2258,7 +2258,7 @@
     },
     "eng": "You obtained:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви отримали:"
   },
   {
     "index": 2145,
@@ -2274,7 +2274,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ви отримали карту <f cn=kk>%s</f>!"
   },
   {
     "index": 2146,
@@ -2290,7 +2290,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ви втратили карту <f cn=kk>%s</f>!"
   },
   {
     "index": 2147,
@@ -2302,7 +2302,7 @@
     },
     "eng": "left",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "ліворуч"
   },
   {
     "index": 2148,
@@ -2314,7 +2314,7 @@
     },
     "eng": "right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "праворуч"
   },
   {
     "index": 2149,
@@ -2326,7 +2326,7 @@
     },
     "eng": "up",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "вгору"
   },
   {
     "index": 2150,
@@ -2338,7 +2338,7 @@
     },
     "eng": "down",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "вниз"
   },
   {
     "index": 2151,
@@ -2350,7 +2350,7 @@
     },
     "eng": "Turn",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хід"
   },
   {
     "index": 2152,
@@ -2362,7 +2362,7 @@
     },
     "eng": "Push Left",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поштовх ліворуч"
   },
   {
     "index": 2153,
@@ -2374,7 +2374,7 @@
     },
     "eng": "Push Right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поштовх праворуч"
   },
   {
     "index": 2154,
@@ -2386,7 +2386,7 @@
     },
     "eng": "Push Up",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поштовх угору"
   },
   {
     "index": 2155,
@@ -2398,7 +2398,7 @@
     },
     "eng": "Push Down",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поштовх униз"
   },
   {
     "index": 2156,
@@ -2410,7 +2410,7 @@
     },
     "eng": "Place card",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Покласти карту"
   },
   {
     "index": 2157,
@@ -2422,7 +2422,7 @@
     },
     "eng": "Place card on Pit",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Покласти карту в яму"
   },
   {
     "index": 2158,
@@ -2437,7 +2437,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна покласти: клітинку зайнято</f>"
   },
   {
     "index": 2159,
@@ -2452,7 +2452,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна покласти: недопустиме місце</f>"
   },
   {
     "index": 2160,
@@ -2467,7 +2467,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна штовхнути: заважає камінь</f>"
   },
   {
     "index": 2161,
@@ -2482,7 +2482,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна покласти: заштовхніть карту на самоцвіт</f>"
   },
   {
     "index": 2162,
@@ -2498,7 +2498,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна штовхнути %s: рядок заповнено</f>"
   },
   {
     "index": 2163,
@@ -2514,7 +2514,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна штовхнути %s: стовпець заповнено</f>"
   },
   {
     "index": 2164,
@@ -2530,7 +2530,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна штовхнути %s: немає штовхальної стрілки!</f>"
   },
   {
     "index": 2165,
@@ -2546,7 +2546,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна штовхнути %s: блокує зустрічна стрілка!</f>"
   },
   {
     "index": 2166,
@@ -2562,7 +2562,7 @@
       "%s",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Не можна штовхнути %s: заважає стіна!</f>"
   },
   {
     "index": 2167,
@@ -2577,7 +2577,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Натисніть <b menuaction=buttonA></b>, щоб продовжити."
   },
   {
     "index": 2168,
@@ -2591,7 +2591,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "Сила боса: %s"
   },
   {
     "index": 2169,
@@ -2603,7 +2603,7 @@
     },
     "eng": "Transmutation!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Трансмутація!"
   },
   {
     "index": 2170,
@@ -2615,7 +2615,7 @@
     },
     "eng": "Meteor Smash!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Метеорний удар!"
   },
   {
     "index": 2171,
@@ -2627,7 +2627,7 @@
     },
     "eng": "Dire Dig Out!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Жахливий підкоп!"
   },
   {
     "index": 2172,
@@ -2639,7 +2639,7 @@
     },
     "eng": "Chrono Shock!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хроношок!"
   },
   {
     "index": 2173,
@@ -2656,7 +2656,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<b anim=cards/carder.anb y=0.3 seq=star></b> <f cn=sk>Унікальна</f>"
   },
   {
     "index": 2174,
@@ -2668,7 +2668,7 @@
     },
     "eng": "Common",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Звичайна"
   },
   {
     "index": 2175,
@@ -2682,7 +2682,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "#%i"
   },
   {
     "index": 2176,
@@ -2696,7 +2696,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "У наявності: %s"
   },
   {
     "index": 2177,
@@ -2705,7 +2705,7 @@
     "width_budget": null,
     "eng": "LIBRARY",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "БІБЛІОТЕКА"
   },
   {
     "index": 2178,
@@ -2714,7 +2714,7 @@
     "width_budget": null,
     "eng": "DECK",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "КОЛОДА"
   },
   {
     "index": 2179,
@@ -2727,6 +2727,6 @@
       "</b>",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "<b menuaction=buttonA></b>:Замінити %s"
   }
 ]

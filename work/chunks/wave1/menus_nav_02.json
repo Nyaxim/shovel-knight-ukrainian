@@ -6,7 +6,7 @@
     "width_budget": null,
     "eng": "Help & Options",
     "tags_signature": [],
-    "ukr": "Довідка й опції"
+    "ukr": "Довідка й налаштування"
   },
   {
     "index": 1512,
@@ -450,7 +450,7 @@
     },
     "eng": "Power",
     "tags_signature": [],
-    "ukr": "Енергія"
+    "ukr": "ЕНЕРГІЯ"
   },
   {
     "index": 2615,
@@ -462,7 +462,7 @@
     },
     "eng": "Darkness",
     "tags_signature": [],
-    "ukr": "Темрява"
+    "ukr": "ТЕМРЯВА"
   },
   {
     "index": 2616,
@@ -474,7 +474,7 @@
     },
     "eng": "Will",
     "tags_signature": [],
-    "ukr": "Воля"
+    "ukr": "ВОЛЯ"
   },
   {
     "index": 2617,

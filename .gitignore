@@ -1,3 +1,4 @@
+# Clean game files and binary archives (do not commit copyrighted assets)
 backup_pak/
 *.pak
 *.stl
@@ -6,21 +7,36 @@ backup_pak/
 *.anb
 *.fsb
 *.fev
+*.sub
 *.zip
+*.7z
+*.rar
 
+# Generated bundles and temporary working directories
+*.bundle.txt
 work/unpacked/
+work/extra_paks/
+work/patched_anbs/
+work/_anb_stage/
 work/test_repack/
 work/smoke_build/
 work/smoke_dist/
 work/smoke_verify/
+work/release_build/
+work/release_verify/
+work/release/
 work/dist/
 work/preview/
 work/export/
+work/audit/
+work/smoke_menu_draft.json
 work/pak_inventory.csv
 work/pak_contents_scan.json
 
+# External third-party tools
 tools/
 
+# Python / OS artifacts
 __pycache__/
 *.py[cod]
 .venv/

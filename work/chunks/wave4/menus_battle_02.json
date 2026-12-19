@@ -9,7 +9,7 @@
     },
     "eng": "Multitudes",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сила числа"
   },
   {
     "index": 1791,
@@ -21,7 +21,7 @@
     },
     "eng": "Face 20 of the same foe! luckily, they are weaker.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте 20 однакових суперників! На щастя, вони слабші."
   },
   {
     "index": 1792,
@@ -33,7 +33,7 @@
     },
     "eng": "8 Fighters",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "8 бійців"
   },
   {
     "index": 1793,
@@ -45,7 +45,7 @@
     },
     "eng": "this battle is crowded! find some room to manuever.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тут тіснувато! Знайдіть собі місце для маневру."
   },
   {
     "index": 1794,
@@ -57,7 +57,7 @@
     },
     "eng": "Mirror Clone Mayhem",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хаос дзеркальних клонів"
   },
   {
     "index": 1795,
@@ -69,7 +69,7 @@
     },
     "eng": "Fight against your evil mirror images!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бийтеся проти своїх лихих дзеркальних відображень!"
   },
   {
     "index": 1796,
@@ -81,7 +81,7 @@
     },
     "eng": "Mirror of Fate",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дзеркало Долі"
   },
   {
     "index": 1797,
@@ -93,7 +93,7 @@
     },
     "eng": "-Unlockables-",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "-Відкриваний вміст-"
   },
   {
     "index": 1798,
@@ -109,7 +109,7 @@
       "%s",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%i- %s- %s"
   },
   {
     "index": 1799,
@@ -124,7 +124,7 @@
       "%i",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%i- %s- ????"
   },
   {
     "index": 1800,
@@ -138,7 +138,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i- ????- ????"
   },
   {
     "index": 1801,
@@ -153,7 +153,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i/%i"
   },
   {
     "index": 1802,
@@ -165,7 +165,7 @@
     },
     "eng": "No hint available...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підказки немає..."
   },
   {
     "index": 1803,
@@ -182,7 +182,7 @@
       "%i",
       "%%"
     ],
-    "ukr": ""
+    "ukr": "Відкрито загалом: %i з %i (%i%%)"
   },
   {
     "index": 1804,
@@ -199,7 +199,7 @@
       "%i",
       "%%"
     ],
-    "ukr": ""
+    "ukr": "Подвиги: %i з %i (%i%%)"
   },
   {
     "index": 1805,
@@ -216,7 +216,7 @@
       "%i",
       "%%"
     ],
-    "ukr": ""
+    "ukr": "На час: %i з %i (%i%%)"
   },
   {
     "index": 1806,
@@ -231,7 +231,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b menuaction=select></b> перемкнути"
   },
   {
     "index": 1807,
@@ -243,7 +243,7 @@
     },
     "eng": "Timed",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На час"
   },
   {
     "index": 1808,
@@ -255,7 +255,7 @@
     },
     "eng": "Feats",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Подвиги"
   },
   {
     "index": 1809,
@@ -267,7 +267,7 @@
     },
     "eng": "Character",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Персонаж"
   },
   {
     "index": 1810,
@@ -279,7 +279,7 @@
     },
     "eng": "Costume",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Костюм"
   },
   {
     "index": 1811,
@@ -291,7 +291,7 @@
     },
     "eng": "Stage",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Арена"
   },
   {
     "index": 1812,
@@ -303,7 +303,7 @@
     },
     "eng": "Palette Set",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Набір палітр"
   },
   {
     "index": 1813,
@@ -315,7 +315,7 @@
     },
     "eng": "Unlock!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито!!"
   },
   {
     "index": 1814,
@@ -327,7 +327,7 @@
     },
     "eng": "Unlock!! (Already obtained)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито!! (Вже отримано)"
   },
   {
     "index": 1815,
@@ -339,7 +339,7 @@
     },
     "eng": "Fish Head Shovel Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицар Лопати з риб’ячою головою"
   },
   {
     "index": 1816,
@@ -351,7 +351,7 @@
     },
     "eng": "Baron Set Shovel Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лицар Лопати в баронському комплекті"
   },
   {
     "index": 1817,
@@ -363,7 +363,7 @@
     },
     "eng": "Lich Lord Specter Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Примарний Лицар Ліч-володар"
   },
   {
     "index": 1818,
@@ -375,7 +375,7 @@
     },
     "eng": "boomtech plague knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чумний Лицар \"Вибухотех\""
   },
   {
     "index": 1819,
@@ -387,7 +387,7 @@
     },
     "eng": "ultimate supreme king knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Надпотужний верховний Король-Лицар"
   },
   {
     "index": 1820,
@@ -399,7 +399,7 @@
     },
     "eng": "Donovan Set specter knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Примарний Лицар у комплекті Донована"
   },
   {
     "index": 1821,
@@ -411,7 +411,7 @@
     },
     "eng": "Dragon goldarmor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дракон-Золотолат"
   },
   {
     "index": 1822,
@@ -423,7 +423,7 @@
     },
     "eng": "Temporary Unlock Cheat Activated",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тимчасовий чит відкриття активовано"
   },
   {
     "index": 1823,
@@ -435,7 +435,7 @@
     },
     "eng": "All Shovel Knight Showdown content will now be unlocked. No progress will be saved during this time. this cheat will only last for this play session. Would you like to continue?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Увесь вміст Shovel Knight Showdown буде відкрито. Поки чит діє, прогрес не зберігатиметься. Чит працює лише до кінця цього ігрового сеансу. Продовжити?"
   },
   {
     "index": 1824,
@@ -447,7 +447,7 @@
     },
     "eng": "Unlock Cheat Activated",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чит відкриття активовано"
   },
   {
     "index": 1825,
@@ -459,7 +459,7 @@
     },
     "eng": "All Shovel Knight Showdown content will now be unlocked permanently. This is only recommended for players who have completed the game. Would you like to continue?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Увесь вміст Shovel Knight Showdown буде відкрито назавжди. Це рекомендовано лише гравцям, які вже пройшли гру. Продовжити?"
   },
   {
     "index": 1826,
@@ -471,7 +471,7 @@
     },
     "eng": "New Stage Unlocked!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито нову арену!"
   },
   {
     "index": 1827,
@@ -483,7 +483,7 @@
     },
     "eng": "New Palette Set Unlocked!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито новий набір палітр!"
   },
   {
     "index": 1828,
@@ -495,7 +495,7 @@
     },
     "eng": "New Costume Unlocked!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито новий костюм!"
   },
   {
     "index": 1829,
@@ -510,7 +510,7 @@
       "<b menuaction=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Утримуйте <b menuaction=buttonC></b> на екрані вибору персонажа, щоб змінити костюм!"
   },
   {
     "index": 1830,
@@ -525,7 +525,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Готово <b menuaction=buttonA></b>"
   },
   {
     "index": 1831,
@@ -540,7 +540,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "OK <b menuaction=buttonA></b>"
   },
   {
     "index": 1832,
@@ -557,7 +557,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Порада</f>: більше музики\nна цій арені - оберіть\nтип музики <f cn=red>Мікс тем</f>\nу налаштуваннях звуку!"
   },
   {
     "index": 1833,
@@ -574,7 +574,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Порада</f>: щоб арена була\nменш хаотичною, вимкніть\n<f cn=red>небезпеки</f>\nу налаштуваннях гри!"
   },
   {
     "index": 1834,
@@ -591,7 +591,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=red>Порада</f>: для шалених варіацій\nцієї арени оберіть\nтип гри <f cn=red>Вибір Крамаря</f>\nв налаштуваннях гри!"
   },
   {
     "index": 1835,
@@ -603,7 +603,7 @@
     },
     "eng": "Special Message!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Особливе повідомлення!"
   },
   {
     "index": 1836,
@@ -615,7 +615,7 @@
     },
     "eng": "you've unlocked all characters!\n\nwho will emerge victorious?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви відкрили всіх персонажів!\n\nХто ж вийде переможцем?"
   },
   {
     "index": 1837,
@@ -627,7 +627,7 @@
     },
     "eng": "you've unlocked all stages!\n\nThe world is your battlefield!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви відкрили всі арени!\n\nУвесь світ - ваше поле бою!"
   },
   {
     "index": 1838,
@@ -639,7 +639,7 @@
     },
     "eng": "you've unlocked all content!\n\nnow the true showdown can commence!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви відкрили весь вміст!\n\nТепер почнеться справжня Сутичка!"
   },
   {
     "index": 1839,
@@ -651,7 +651,7 @@
     },
     "eng": "you've played 20 hours!\n\nwow, that really flew by!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви зіграли 20 годин!\n\nОго, як швидко час злетів!"
   },
   {
     "index": 1840,
@@ -663,7 +663,7 @@
     },
     "eng": "you've played 50 hours!\n\nyou must really like playing this game!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви зіграли 50 годин!\n\nВам, мабуть, дуже подобається ця гра!"
   },
   {
     "index": 1841,
@@ -675,7 +675,7 @@
     },
     "eng": "you've played 100 hours!\n\nincredible! that's real staying power!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ви зіграли 100 годин!\n\nНеймовірно! Оце витримка!"
   },
   {
     "index": 1842,
@@ -690,7 +690,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ви зіграли 500 годин!\n\nОфіційно:\nви - почесний\n<f cn=sk>лицар Сутички</f>!"
   },
   {
     "index": 1843,
@@ -704,7 +704,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Зіграйте %i хв у мультиплеєрі."
   },
   {
     "index": 1844,
@@ -719,7 +719,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=plk>Чумного Лицаря</f>."
   },
   {
     "index": 1845,
@@ -734,7 +734,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Час для досліджень!\nВідкрито: <f cn=mona>Мона</f>!"
   },
   {
     "index": 1846,
@@ -746,7 +746,7 @@
     },
     "eng": "Done In One",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З першого разу"
   },
   {
     "index": 1847,
@@ -758,7 +758,7 @@
     },
     "eng": "Finish Story Mode without using a continue.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет без жодного продовження."
   },
   {
     "index": 1848,
@@ -775,7 +775,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Буря вже тут! <s>Відчуваєте!?</s>\nВідкрито: <f cn=tik>Баз</f>!"
   },
   {
     "index": 1849,
@@ -790,7 +790,7 @@
       "<f cn=purple>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=purple>Темного Райза</f>."
   },
   {
     "index": 1850,
@@ -805,7 +805,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Скрізь лиходії, стережіться!\nВідкрито: <f cn=red>Райз</f>!"
   },
   {
     "index": 1851,
@@ -820,7 +820,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=spk>Примарного Лицаря</f>."
   },
   {
     "index": 1852,
@@ -835,7 +835,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "З тіні постає ваше нове випробування.\nВідкрито: <f cn=blue>Фантомний Нападник</f>!"
   },
   {
     "index": 1853,
@@ -850,7 +850,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=tik>База</f>."
   },
   {
     "index": 1854,
@@ -865,7 +865,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Тримайте свої капелюхи!\nВідкрито: <f cn=yellow>Пан Капелюх</f>!"
   },
   {
     "index": 1855,
@@ -880,7 +880,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=mona>Мону</f>."
   },
   {
     "index": 1856,
@@ -895,7 +895,7 @@
       "<f cn=purple>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Безформні й безмежні вони.\nВідкрито: <f cn=purple>Рідкий самурай</f>!"
   },
   {
     "index": 1857,
@@ -910,7 +910,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=yellow>Пана Капелюха</f>."
   },
   {
     "index": 1858,
@@ -925,7 +925,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Готовий заступити на службу!\nВідкрито: <f cn=kk>Золотолат</f>!"
   },
   {
     "index": 1859,
@@ -940,7 +940,7 @@
       "<f cn=shk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=shk>Лицарку Щита</f>."
   },
   {
     "index": 1860,
@@ -957,7 +957,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ваша помилка - як у <f cn=shk>Лицарки Щита</f>!\nВідкрито: <f cn=en>Чаклунка</f>!"
   },
   {
     "index": 1861,
@@ -972,7 +972,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=blue>Фантомного Нападника</f>."
   },
   {
     "index": 1862,
@@ -987,7 +987,7 @@
       "<f cn=purple>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Із каламутних глибин темряви постає він!\nВідкрито: <f cn=purple>Темний Райз</f>!"
   },
   {
     "index": 1863,
@@ -1002,7 +1002,7 @@
       "<f cn=prk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=prk>Пропелерного Лицаря</f>."
   },
   {
     "index": 1864,
@@ -1017,7 +1017,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Усі ці креслення треба добряче випробувати!\nВідкрито: <f cn=tik>Лицар-Механік</f>!"
   },
   {
     "index": 1865,
@@ -1032,7 +1032,7 @@
       "<f cn=mk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=mk>Лицаря-Крота</f>."
   },
   {
     "index": 1866,
@@ -1047,7 +1047,7 @@
       "<f cn=trk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Спливає рибалка-пройдисвіт!\nВідкрито: <f cn=trk>Лицар Скарбів</f>!"
   },
   {
     "index": 1867,
@@ -1062,7 +1062,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=tik>Лицаря-Механіка</f>."
   },
   {
     "index": 1868,
@@ -1077,7 +1077,7 @@
       "<f cn=mk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ніколи відпочивати, роботи повно!\nВідкрито: <f cn=mk>Лицар-Кріт</f>!"
   },
   {
     "index": 1869,
@@ -1089,7 +1089,7 @@
     },
     "eng": "Unlock all other feats and win a match!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрийте всі інші подвиги й виграйте бій!"
   },
   {
     "index": 1870,
@@ -1101,7 +1101,7 @@
     },
     "eng": "as specter knight, sit still and reminisce at the tower of fate: spires for 10 seconds.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Примарного Лицаря, посидьте нерухомо й пориньте в спогади на арені Вежа Долі: шпилі протягом 10 секунд."
   },
   {
     "index": 1871,
@@ -1116,7 +1116,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=kk>Золотолата</f>."
   },
   {
     "index": 1872,
@@ -1128,7 +1128,7 @@
     },
     "eng": "Smack Back",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Удар у відповідь"
   },
   {
     "index": 1873,
@@ -1140,7 +1140,7 @@
     },
     "eng": "As Shovel Knight, win the match with a reflected projectile.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Лицаря Лопати, виграйте бій відбитим снарядом."
   },
   {
     "index": 1874,
@@ -1152,7 +1152,7 @@
     },
     "eng": "Destruction Dominoes",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Руйнівне доміно"
   },
   {
     "index": 1875,
@@ -1164,7 +1164,7 @@
     },
     "eng": "As Plague Knight, defeat multiple foes by hurtling through them with a single Spin Burst.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Чумного Лицаря, здолайте кількох суперників, пролетівши крізь них одним обертовим ривком."
   },
   {
     "index": 1876,
@@ -1176,7 +1176,7 @@
     },
     "eng": "Dark Dunk",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темний данк"
   },
   {
     "index": 1877,
@@ -1188,7 +1188,7 @@
     },
     "eng": "As Specter Knight, use a Dash Slash to win by dunking a foe into lava or a pit that you would've fallen into.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Примарного Лицаря, виграйте, скинувши суперника ривковим ударом у лаву чи прірву, куди впали б ви самі."
   },
   {
     "index": 1878,
@@ -1200,7 +1200,7 @@
     },
     "eng": "Fancy Feet",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спритні ноги"
   },
   {
     "index": 1879,
@@ -1212,7 +1212,7 @@
     },
     "eng": "As King Knight, reach the winning gem while still spinning after bashing into a foe.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Короля-Лицаря, дістаньтеся переможного самоцвіта, ще обертаючись після тарану суперника."
   },
   {
     "index": 1880,
@@ -1224,7 +1224,7 @@
     },
     "eng": "Stay Where You Are!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стій, де стоїш!"
   },
   {
     "index": 1881,
@@ -1236,7 +1236,7 @@
     },
     "eng": "As Shield Knight, use a single Shield Rush to both block a projectile and win the match.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Лицарку Щита, одним щитовим ривком заблокуйте снаряд і виграйте бій."
   },
   {
     "index": 1882,
@@ -1248,7 +1248,7 @@
     },
     "eng": "From Shadow!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З тіні!"
   },
   {
     "index": 1883,
@@ -1260,7 +1260,7 @@
     },
     "eng": "As Black Knight, win the match by dodging a player and hitting them with a Dark Wave.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Чорного Лицаря, виграйте бій, ухилившись від гравця й уразивши його темною хвилею."
   },
   {
     "index": 1884,
@@ -1272,7 +1272,7 @@
     },
     "eng": "Aerial Ace",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повітряний ас"
   },
   {
     "index": 1885,
@@ -1284,7 +1284,7 @@
     },
     "eng": "As Propeller Knight, defeat 2 or more foes without touching the ground. ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Пропелерного Лицаря, здолайте 2 або більше суперників, не торкаючись землі. "
   },
   {
     "index": 1886,
@@ -1296,7 +1296,7 @@
     },
     "eng": "Undermined",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підкопано"
   },
   {
     "index": 1887,
@@ -1308,7 +1308,7 @@
     },
     "eng": "As Mole Knight, absorb 10 hits while submerged in a single match.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Лицаря-Крота, витримайте 10 ударів під землею за один бій."
   },
   {
     "index": 1888,
@@ -1320,7 +1320,7 @@
     },
     "eng": "Chain Reaction",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ланцюгова реакція"
   },
   {
     "index": 1889,
@@ -1332,7 +1332,7 @@
     },
     "eng": "As Treasure Knight, win the match by defeating a foe with a bouncing diamond that you popped.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Лицаря Скарбів, виграйте бій, здолавши суперника відскочним діамантом, який ви вибили."
   },
   {
     "index": 1890,
@@ -1344,7 +1344,7 @@
     },
     "eng": "Plower Power",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Плугова потуга"
   },
   {
     "index": 1891,
@@ -1356,7 +1356,7 @@
     },
     "eng": "As Polar Knight, defeat multiple foes with a single use of the Polar Plow.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Полярного Лицаря, здолайте кількох суперників одним ударом полярного плуга."
   },
   {
     "index": 1892,
@@ -1368,7 +1368,7 @@
     },
     "eng": "Whoops!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ой-ой!"
   },
   {
     "index": 1893,
@@ -1380,7 +1380,7 @@
     },
     "eng": "As Tinker Knight, win the match by knocking an enemy into lava or a pit with the Definitely Intentional Trip.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Лицаря-Механіка, виграйте бій, скинувши ворога в лаву чи прірву Цілком навмисним спотиканням."
   },
   {
     "index": 1894,
@@ -1392,7 +1392,7 @@
     },
     "eng": "Hover Queenie",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Королева ширяння"
   },
   {
     "index": 1895,
@@ -1404,7 +1404,7 @@
     },
     "eng": "As The Enchantress, remain in the air for 30 seconds without touching the ground.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Чаклунку, протримайтеся в повітрі 30 секунд, не торкаючись землі."
   },
   {
     "index": 1896,
@@ -1416,7 +1416,7 @@
     },
     "eng": "The Storm Is Coming!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Буря наближається!"
   },
   {
     "index": 1897,
@@ -1428,7 +1428,7 @@
     },
     "eng": "As Baz, stun multiple foes using one use of Electrify, then hit them before they recover.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за База, приголомшіть кількох суперників одним електрошоком і вдарте їх, поки вони не оговталися."
   },
   {
     "index": 1898,
@@ -1440,7 +1440,7 @@
     },
     "eng": "Reize for the Sky",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Райз понад хмари"
   },
   {
     "index": 1899,
@@ -1452,7 +1452,7 @@
     },
     "eng": "As Reize, win the match by Dive Kicking an enemy to propel yourself to the winning gem.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Райза, виграйте бій, відштовхнувшись від ворога ударом у пікіруванні до переможного самоцвіта."
   },
   {
     "index": 1900,
@@ -1464,7 +1464,7 @@
     },
     "eng": "Hat Trick",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Капелюшний хет-трик"
   },
   {
     "index": 1901,
@@ -1476,7 +1476,7 @@
     },
     "eng": "As Mr. Hat, get a KO with each of your 3 hats in a single match.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Пана Капелюха, нокаутуйте суперника кожним із 3 капелюхів за один бій."
   },
   {
     "index": 1902,
@@ -1488,7 +1488,7 @@
     },
     "eng": "Shrouded Strike",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Удар із-під савана"
   },
   {
     "index": 1903,
@@ -1500,7 +1500,7 @@
     },
     "eng": "As Phantom Striker, use the Strike Step to reach the winning gem while donning the Phantom Shroud.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Фантомного Нападника, дістаньтеся переможного самоцвіта крок-ударом, вдягнувши Фантомний Саван."
   },
   {
     "index": 1904,
@@ -1512,7 +1512,7 @@
     },
     "eng": "Elementary!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Елементарно!"
   },
   {
     "index": 1905,
@@ -1524,7 +1524,7 @@
     },
     "eng": "As Mona, win a match by knocking a charged hazardous potion at a foe.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Мону, виграйте бій, відбивши заряджене небезпечне зілля в суперника."
   },
   {
     "index": 1906,
@@ -1536,7 +1536,7 @@
     },
     "eng": "From Nowhere",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нізвідки"
   },
   {
     "index": 1907,
@@ -1548,7 +1548,7 @@
     },
     "eng": "As Dark Reize, defeat 3 foes as you exit your teleport in a single match.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Темного Райза, здолайте 3 суперників, виходячи з телепорту, за один бій."
   },
   {
     "index": 1908,
@@ -1560,7 +1560,7 @@
     },
     "eng": "Hops and Dreams",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибки і мрії"
   },
   {
     "index": 1909,
@@ -1572,7 +1572,7 @@
     },
     "eng": "As Goldarmor, win the match by down thrusting off of the Throwing Anchor to reach the winning gem.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Золотолата, виграйте бій, відштовхнувшись ударом униз від метального якоря до переможного самоцвіта."
   },
   {
     "index": 1910,
@@ -1584,7 +1584,7 @@
     },
     "eng": "Liquid Assets",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліквідні активи"
   },
   {
     "index": 1911,
@@ -1596,7 +1596,7 @@
     },
     "eng": "As Liquid Samurai, win a match by collecting 3 gems without breaking your run stride.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Граючи за Рідкого самурая, виграйте бій, зібравши 3 самоцвіти на повному бігу."
   },
   {
     "index": 1912,
@@ -1608,7 +1608,7 @@
     },
     "eng": "complete a match on every stage.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Завершіть бій на кожній арені."
   },
   {
     "index": 1913,
@@ -1623,7 +1623,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=sk>Лицаря Лопати</f>."
   },
   {
     "index": 1914,
@@ -1638,7 +1638,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=red>Райза</f>."
   },
   {
     "index": 1915,
@@ -1653,7 +1653,7 @@
       "<f cn=trk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=trk>Лицаря Скарбів</f>."
   },
   {
     "index": 1916,
@@ -1665,7 +1665,7 @@
     },
     "eng": "Percy's Pal",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Друг Персі"
   },
   {
     "index": 1917,
@@ -1677,7 +1677,7 @@
     },
     "eng": "Attain a score of 100,000 in Targets.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Наберіть 100 000 очок у Мішенях."
   },
   {
     "index": 1918,
@@ -1689,7 +1689,7 @@
     },
     "eng": "Sure-Footed",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Твердий крок"
   },
   {
     "index": 1919,
@@ -1701,7 +1701,7 @@
     },
     "eng": "Finish 10 matches in any stage with lava or a pit without falling in.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Завершіть 10 боїв на аренах із лавою чи прірвою, жодного разу не впавши."
   },
   {
     "index": 1920,
@@ -1716,7 +1716,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=en>Чаклунку</f>."
   },
   {
     "index": 1921,
@@ -1728,7 +1728,7 @@
     },
     "eng": "Item Lord",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Володар предметів"
   },
   {
     "index": 1922,
@@ -1740,7 +1740,7 @@
     },
     "eng": "Use each of the items once.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Використайте кожен предмет хоча б раз."
   },
   {
     "index": 1923,
@@ -1752,7 +1752,7 @@
     },
     "eng": "Order of Thwarters",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Орден без проходу"
   },
   {
     "index": 1924,
@@ -1764,7 +1764,7 @@
     },
     "eng": "Successfully parry 10 times during one match.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Успішно парируйте 10 разів за один бій."
   },
   {
     "index": 1925,
@@ -1779,7 +1779,7 @@
       "<f cn=bk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=bk>Чорного Лицаря</f>."
   },
   {
     "index": 1926,
@@ -1791,7 +1791,7 @@
     },
     "eng": "Warp Walker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мандрівник переносів"
   },
   {
     "index": 1927,
@@ -1803,7 +1803,7 @@
     },
     "eng": "Fall through the warp floor 50 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Провальтеся крізь підлогу перенесення 50 разів."
   },
   {
     "index": 1928,
@@ -1815,7 +1815,7 @@
     },
     "eng": "Shatterer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розтрощувач"
   },
   {
     "index": 1929,
@@ -1827,7 +1827,7 @@
     },
     "eng": "Complete Story Mode on Hard difficulty.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет на складному рівні."
   },
   {
     "index": 1930,
@@ -1839,7 +1839,7 @@
     },
     "eng": "Magma Day",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Магмовий день"
   },
   {
     "index": 1931,
@@ -1851,7 +1851,7 @@
     },
     "eng": "Knock opponents into lava 50 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скиньте суперників у лаву 50 разів."
   },
   {
     "index": 1932,
@@ -1866,7 +1866,7 @@
       "<f cn=purple>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=purple>Рідкого самурая</f>."
   },
   {
     "index": 1933,
@@ -1881,7 +1881,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=kk>Короля-Лицаря</f>."
   },
   {
     "index": 1934,
@@ -1893,7 +1893,7 @@
     },
     "eng": "Troupple Tango",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Танго з Яблорибами"
   },
   {
     "index": 1935,
@@ -1908,7 +1908,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здолайте 50 Яблорибів під час зустрічі з <f cn=red>Королем Яблорибом</f>."
   },
   {
     "index": 1936,
@@ -1920,7 +1920,7 @@
     },
     "eng": "Eliminator",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліквідатор"
   },
   {
     "index": 1937,
@@ -1932,7 +1932,7 @@
     },
     "eng": "KO 100 total opponents.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нокаутуйте загалом 100 суперників."
   },
   {
     "index": 1938,
@@ -1944,7 +1944,7 @@
     },
     "eng": "Stomped!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розчавлено!"
   },
   {
     "index": 1939,
@@ -1956,7 +1956,7 @@
     },
     "eng": "Win a stock match of 3 or more without losing a single stock.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виграйте бій на запас від 3 життів, не втративши жодного."
   },
   {
     "index": 1940,
@@ -1968,7 +1968,7 @@
     },
     "eng": "Clutch!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На волосині!"
   },
   {
     "index": 1941,
@@ -1980,7 +1980,7 @@
     },
     "eng": "Win Sudden Death 5 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виграйте Раптову смерть 5 разів."
   },
   {
     "index": 1942,
@@ -1992,7 +1992,7 @@
     },
     "eng": "Chester's Chum",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Приятель Крамаря"
   },
   {
     "index": 1943,
@@ -2004,7 +2004,7 @@
     },
     "eng": "See 20 different modes in Chester's Choice.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Побачте 20 різних режимів у Виборі Крамаря."
   },
   {
     "index": 1944,
@@ -2019,7 +2019,7 @@
       "<f cn=pok>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пройдіть Сюжет за <f cn=pok>Полярного Лицаря</f>."
   },
   {
     "index": 1945,
@@ -2035,7 +2035,7 @@
       "%i",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Потрібен <f cn=bp%i>Гравець %i</f>!"
   },
   {
     "index": 1946,
@@ -2051,7 +2051,7 @@
       "%i",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Утримуйте будь-яку кнопку на геймпаді, щоб приєднатися як <f cn=bp%i>Гравець %i</f>!"
   },
   {
     "index": 1947,
@@ -2071,7 +2071,7 @@
       "%i",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Утримуйте <b button=YCINPUT_L1></b> і <b button=YCINPUT_R1></b> на геймпаді, щоб приєднатися як <f cn=bp%i>Гравець %i</f>!"
   },
   {
     "index": 1951,
@@ -2083,7 +2083,7 @@
     },
     "eng": "World Champion",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чемпіон світу"
   },
   {
     "index": 2470,
@@ -2098,7 +2098,7 @@
       "%s",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s - %s"
   },
   {
     "index": 2471,
@@ -2112,7 +2112,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s"
   },
   {
     "index": 2791,
@@ -2124,7 +2124,7 @@
     },
     "eng": "Parry",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Парирування"
   },
   {
     "index": 2792,
@@ -2141,7 +2141,7 @@
       "<b action=buttonR>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=buttonL></b>,<b action=buttonR></b>"
   },
   {
     "index": 2793,
@@ -2153,7 +2153,7 @@
     },
     "eng": "Jump",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибок"
   },
   {
     "index": 2794,
@@ -2168,7 +2168,7 @@
       "<b action=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=buttonA></b>"
   },
   {
     "index": 2795,
@@ -2180,7 +2180,7 @@
     },
     "eng": "Double Jump",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Подвійний стрибок"
   },
   {
     "index": 2796,
@@ -2192,7 +2192,7 @@
     },
     "eng": "While in air",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У повітрі"
   },
   {
     "index": 2797,
@@ -2204,7 +2204,7 @@
     },
     "eng": "Hold",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте"
   },
   {
     "index": 2798,
@@ -2216,7 +2216,7 @@
     },
     "eng": "Hold, then release",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте, потім відпустіть"
   },
   {
     "index": 2799,
@@ -2228,7 +2228,7 @@
     },
     "eng": "Hold while in air",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте в повітрі"
   },
   {
     "index": 2800,
@@ -2243,7 +2243,7 @@
       "<b action=down>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=down></b>"
   },
   {
     "index": 2801,
@@ -2258,7 +2258,7 @@
       "<b action=up>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=up></b>"
   },
   {
     "index": 2802,
@@ -2273,7 +2273,7 @@
       "<b action=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=buttonB></b>"
   },
   {
     "index": 2803,
@@ -2288,7 +2288,7 @@
       "<b action=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=buttonC></b>"
   },
   {
     "index": 2804,
@@ -2305,7 +2305,7 @@
       "<b action=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=up></b>+<b action=buttonC></b>"
   },
   {
     "index": 2805,
@@ -2322,7 +2322,7 @@
       "<b action=buttonC>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=down></b>+<b action=buttonC></b>"
   },
   {
     "index": 2806,
@@ -2339,7 +2339,7 @@
       "<b action=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=up></b>+<b action=buttonB></b>"
   },
   {
     "index": 2807,
@@ -2356,7 +2356,7 @@
       "<b action=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=down></b>+<b action=buttonB></b>"
   },
   {
     "index": 2808,
@@ -2373,7 +2373,7 @@
       "<b action=right>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b action=left></b>,<b action=right></b>"
   },
   {
     "index": 2809,
@@ -2385,7 +2385,7 @@
     },
     "eng": "Dig Slash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Копальний удар"
   },
   {
     "index": 2810,
@@ -2397,7 +2397,7 @@
     },
     "eng": "Charge Slash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Заряджений удар"
   },
   {
     "index": 2811,
@@ -2409,7 +2409,7 @@
     },
     "eng": "Shovel Drop",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лопатне піке"
   },
   {
     "index": 2812,
@@ -2421,7 +2421,7 @@
     },
     "eng": "Flare Wand",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вогняна паличка"
   },
   {
     "index": 2813,
@@ -2433,7 +2433,7 @@
     },
     "eng": "Dig Slash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Копальний удар"
   },
   {
     "index": 2814,
@@ -2445,7 +2445,7 @@
     },
     "eng": "Shovel Dive",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лопатне пірнання"
   },
   {
     "index": 2815,
@@ -2457,7 +2457,7 @@
     },
     "eng": "Stone Strike",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кам’яний удар"
   },
   {
     "index": 2816,
@@ -2469,7 +2469,7 @@
     },
     "eng": "aim with Left/Right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ціліться вліво/вправо"
   },
   {
     "index": 2817,
@@ -2481,7 +2481,7 @@
     },
     "eng": "Dark Wave",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темна хвиля"
   },
   {
     "index": 2818,
@@ -2493,7 +2493,7 @@
     },
     "eng": "Dark Wave Dodge",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темна хвиля з ухилом"
   },
   {
     "index": 2819,
@@ -2505,7 +2505,7 @@
     },
     "eng": "Hold, then release",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте, потім відпустіть"
   },
   {
     "index": 2820,
@@ -2517,7 +2517,7 @@
     },
     "eng": "Dodge Forward",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ухил уперед"
   },
   {
     "index": 2821,
@@ -2529,7 +2529,7 @@
     },
     "eng": "hold, then release while holding forward",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте, потім відпустіть, тиснучи вперед"
   },
   {
     "index": 2822,
@@ -2541,7 +2541,7 @@
     },
     "eng": "magic shot",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Магічний постріл"
   },
   {
     "index": 2823,
@@ -2553,7 +2553,7 @@
     },
     "eng": "aim with Up/Down/Left/Right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ціліться вгору/вниз/вліво/вправо"
   },
   {
     "index": 2824,
@@ -2565,7 +2565,7 @@
     },
     "eng": "hover",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ширяння"
   },
   {
     "index": 2825,
@@ -2577,7 +2577,7 @@
     },
     "eng": "Scream Dash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ривок крику"
   },
   {
     "index": 2826,
@@ -2589,7 +2589,7 @@
     },
     "eng": "Aim with up/down",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ціліться вгору/вниз"
   },
   {
     "index": 2827,
@@ -2601,7 +2601,7 @@
     },
     "eng": "Dark Strafe",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темний обстріл"
   },
   {
     "index": 2828,
@@ -2613,7 +2613,7 @@
     },
     "eng": "Hold, then release.\naim with Up/Down/Left/Right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте й відпустіть.\nЦіліться вгору/вниз/вліво/вправо"
   },
   {
     "index": 2829,
@@ -2625,7 +2625,7 @@
     },
     "eng": "Hover Plume",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ширяльне перо"
   },
   {
     "index": 2830,
@@ -2637,7 +2637,7 @@
     },
     "eng": "Wall Climb",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лазіння стіною"
   },
   {
     "index": 2831,
@@ -2649,7 +2649,7 @@
     },
     "eng": "Touch wall while falling",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Торкніться стіни в падінні"
   },
   {
     "index": 2832,
@@ -2661,7 +2661,7 @@
     },
     "eng": "Wall Jump",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибок від стіни"
   },
   {
     "index": 2833,
@@ -2673,7 +2673,7 @@
     },
     "eng": "while climbing wall",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дряпаючись стіною"
   },
   {
     "index": 2834,
@@ -2685,7 +2685,7 @@
     },
     "eng": "Scythe Slash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Удар косою"
   },
   {
     "index": 2835,
@@ -2697,7 +2697,7 @@
     },
     "eng": "Dash Slash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ривковий удар"
   },
   {
     "index": 2836,
@@ -2709,7 +2709,7 @@
     },
     "eng": "while in air near target",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У повітрі біля цілі"
   },
   {
     "index": 2837,
@@ -2721,7 +2721,7 @@
     },
     "eng": "Throwing Sickle",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Метальний серп"
   },
   {
     "index": 2838,
@@ -2733,7 +2733,7 @@
     },
     "eng": "Diamond Shot",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Діамантовий постріл"
   },
   {
     "index": 2839,
@@ -2745,7 +2745,7 @@
     },
     "eng": "Hold any direction",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте будь-який напрямок"
   },
   {
     "index": 2840,
@@ -2757,7 +2757,7 @@
     },
     "eng": "Anchor Launch",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Запуск якоря"
   },
   {
     "index": 2841,
@@ -2769,7 +2769,7 @@
     },
     "eng": "Aim up/left/right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ціліться вгору/вліво/вправо"
   },
   {
     "index": 2842,
@@ -2781,7 +2781,7 @@
     },
     "eng": "Anchor Zip",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Якірний ривок"
   },
   {
     "index": 2843,
@@ -2793,7 +2793,7 @@
     },
     "eng": "Hold during Anchor Shot",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте під час запуску якоря"
   },
   {
     "index": 2844,
@@ -2805,7 +2805,7 @@
     },
     "eng": "Swim Dash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Плавальний ривок"
   },
   {
     "index": 2845,
@@ -2817,7 +2817,7 @@
     },
     "eng": "Hold at end of Anchor Zip",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте наприкінці якірного ривка"
   },
   {
     "index": 2846,
@@ -2829,7 +2829,7 @@
     },
     "eng": "Scuttle Slam",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Крабовий гуп"
   },
   {
     "index": 2847,
@@ -2841,7 +2841,7 @@
     },
     "eng": "Bomb Toss",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кидок бомби"
   },
   {
     "index": 2848,
@@ -2853,7 +2853,7 @@
     },
     "eng": "Spin Burst",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Обертовий ривок"
   },
   {
     "index": 2849,
@@ -2865,7 +2865,7 @@
     },
     "eng": "Staff of Surging",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Палиця злету"
   },
   {
     "index": 2850,
@@ -2877,7 +2877,7 @@
     },
     "eng": "Jump",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибок"
   },
   {
     "index": 2851,
@@ -2889,7 +2889,7 @@
     },
     "eng": "Claw Swipe",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Удар кігтями"
   },
   {
     "index": 2852,
@@ -2901,7 +2901,7 @@
     },
     "eng": "Belly Slide",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ковзання на череві"
   },
   {
     "index": 2853,
@@ -2913,7 +2913,7 @@
     },
     "eng": "Burrow Dig",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підкоп"
   },
   {
     "index": 2854,
@@ -2925,7 +2925,7 @@
     },
     "eng": "Spiral Drill",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спіральний бур"
   },
   {
     "index": 2855,
@@ -2937,7 +2937,7 @@
     },
     "eng": "Diving Dig",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пірнальний підкоп"
   },
   {
     "index": 2856,
@@ -2949,7 +2949,7 @@
     },
     "eng": "While in ground.\nhold to jump higher",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Під землею. Утримуйте,\nщоб стрибнути вище"
   },
   {
     "index": 2857,
@@ -2961,7 +2961,7 @@
     },
     "eng": "Erupt",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виверження"
   },
   {
     "index": 2858,
@@ -2973,7 +2973,7 @@
     },
     "eng": "Wrench Toss",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кидок ключа"
   },
   {
     "index": 2859,
@@ -2985,7 +2985,7 @@
     },
     "eng": "Wrench Barrage",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шквал ключів"
   },
   {
     "index": 2860,
@@ -2997,7 +2997,7 @@
     },
     "eng": "Mobile Gear Wheel",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рухома шестерня: колесо"
   },
   {
     "index": 2861,
@@ -3009,7 +3009,7 @@
     },
     "eng": "While on foot",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стоячи на ногах"
   },
   {
     "index": 2862,
@@ -3021,7 +3021,7 @@
     },
     "eng": "Mobile Gear Flight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рухома шестерня: політ"
   },
   {
     "index": 2863,
@@ -3033,7 +3033,7 @@
     },
     "eng": "While on wheel",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На колесі"
   },
   {
     "index": 2864,
@@ -3045,7 +3045,7 @@
     },
     "eng": "Zap Drop",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розрядне падіння"
   },
   {
     "index": 2865,
@@ -3057,7 +3057,7 @@
     },
     "eng": "While on wheel and falling",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На колесі під час падіння"
   },
   {
     "index": 2866,
@@ -3069,7 +3069,7 @@
     },
     "eng": "Definitely Intentional Trip",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Цілком навмисне спотикання"
   },
   {
     "index": 2867,
@@ -3081,7 +3081,7 @@
     },
     "eng": "After trip, while on the ground",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Після спотикання, лежачи на землі"
   },
   {
     "index": 2868,
@@ -3093,7 +3093,7 @@
     },
     "eng": "Wrench Rain",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дощ із ключів"
   },
   {
     "index": 2869,
@@ -3105,7 +3105,7 @@
     },
     "eng": "After trip, while face down",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Після спотикання, лежачи обличчям униз"
   },
   {
     "index": 2870,
@@ -3117,7 +3117,7 @@
     },
     "eng": "Glide",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Планерування"
   },
   {
     "index": 2871,
@@ -3129,7 +3129,7 @@
     },
     "eng": "Hold while in air",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте в повітрі"
   },
   {
     "index": 2872,
@@ -3141,7 +3141,7 @@
     },
     "eng": "Saber Guard",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шабельний блок"
   },
   {
     "index": 2873,
@@ -3153,7 +3153,7 @@
     },
     "eng": "Saber Strike",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шабельний удар"
   },
   {
     "index": 2874,
@@ -3165,7 +3165,7 @@
     },
     "eng": "Release during Saber Guard",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відпустіть під час шабельного блоку"
   },
   {
     "index": 2875,
@@ -3177,7 +3177,7 @@
     },
     "eng": "Saber Lunge",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шабельний випад"
   },
   {
     "index": 2876,
@@ -3189,7 +3189,7 @@
     },
     "eng": "Release during Saber Guard,\nAfter gleam",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відпустіть під час блоку,\nпісля відблиску"
   },
   {
     "index": 2877,
@@ -3201,7 +3201,7 @@
     },
     "eng": "Corkscrew Kick",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Штопорний удар"
   },
   {
     "index": 2878,
@@ -3213,7 +3213,7 @@
     },
     "eng": "Headwind",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зустрічний вітер"
   },
   {
     "index": 2879,
@@ -3225,6 +3225,6 @@
     },
     "eng": "Hold left/right",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте вліво/вправо"
   }
 ]

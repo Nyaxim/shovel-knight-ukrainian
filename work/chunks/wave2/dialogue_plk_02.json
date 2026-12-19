@@ -11,7 +11,7 @@
     ],
     "eng": "Incredible! the penultimate essence! Quite the accomplishment for you!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Неймовірно! Передостання есенція! Ото тобі здобуток!"
   },
   {
     "index": 912,
@@ -25,7 +25,7 @@
     ],
     "eng": "I wasn't working alone ... at least, not in the beginning.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я працював не сам ... принаймні не на початку."
   },
   {
     "index": 913,
@@ -39,7 +39,7 @@
     ],
     "eng": "such humility! I realize I helped, but the credit largely goes to you!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Яка скромність! Я, звісно, допоміг, але головна заслуга - твоя!"
   },
   {
     "index": 914,
@@ -53,7 +53,7 @@
     ],
     "eng": "...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "..."
   },
   {
     "index": 915,
@@ -70,7 +70,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Хай там як, час настав! Я спакую для тебе есенції в декантер <f cn=mona>Мони</f>.\nБудь з ними неймовірно обережний!"
   },
   {
     "index": 916,
@@ -84,7 +84,7 @@
     ],
     "eng": "*sigh* .....",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "*зітх* ....."
   },
   {
     "index": 917,
@@ -101,7 +101,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "... дякую, <f cn=blue>Персі</f>. Не чекай на мене, хі-хі!"
   },
   {
     "index": 918,
@@ -122,7 +122,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "Ой-ой! <f cn=green>Бос</f> іде. Треба мерщій назад до лабораторії, <s>швидко!</s> Не хочу, щоб на мені <w>ставили досліди!</w>"
   },
   {
     "index": 919,
@@ -140,7 +140,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Просто тримай <b action=buttonB>, щоб зарядитися, і <f cn=green>вибуховим ривком</f> вилітай звідси! Ну ж бо! <s>Швидше!</s>"
   },
   {
     "index": 920,
@@ -156,7 +156,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Просто тримай <b action=buttonB>, щоб зарядитися, і <f cn=green>вибуховим ривком</f> вилітай звідси!\n\nО! І обов’язково слухай, коли хтось говорить! Можна пропустити щось важливе!"
   },
   {
     "index": 921,
@@ -173,7 +173,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Коли шкала алхімічної енергії <f cn=orange>помаранчева</f>, наступне закляття буде з перегрівом! А коли <f cn=red>червона</f> - ти вже перегорів!"
   },
   {
     "index": 922,
@@ -188,7 +188,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Як же класно скинути всю свою роботу-- тобто співпрацювати з <f cn=mona>Моною</f>! Вона справді тямить у своїй справі!"
   },
   {
     "index": 923,
@@ -200,7 +200,7 @@
     "next_ids": [],
     "eng": "i always carry a full stock of health tonics with me. i quaff a couple at the first sight of danger!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я завжди ношу з собою повний запас тоніків здоров’я. Хиляю парочку, щойно бачу небезпеку!"
   },
   {
     "index": 924,
@@ -212,7 +212,7 @@
     "next_ids": [],
     "eng": "I think i've got it! powders make explosions, fuses affect timing, and cases change the trajectory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здається, я зрозуміла! Порох дає вибух, запал впливає на час, а оболонка змінює траєкторію!"
   },
   {
     "index": 925,
@@ -224,7 +224,7 @@
     "next_ids": [],
     "eng": "don't worry, boss. I'll keep walking back and forth here, just like you asked!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Не хвилюйся, босе. Я й далі ходитиму тут туди-сюди, як ти й просив!"
   },
   {
     "index": 926,
@@ -239,7 +239,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=blue>Персі</f> дав мені чудову любовну пораду. Він майстер романтики!"
   },
   {
     "index": 927,
@@ -254,7 +254,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Я щойно дізнався, що мій <f cn=green>вибуховий ривок</f> ранить ворогів поруч. Тепер я безстрашно пробиватимусь крізь будь-що!"
   },
   {
     "index": 928,
@@ -271,7 +271,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Скільки разів ти можеш зробити <f cn=green>вибуховий</f> <f cn=green>ривок</f> у повітрі, перш ніж торкнешся землі? Аж дух захоплює, правда?"
   },
   {
     "index": 929,
@@ -290,7 +290,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Іноді я приберігаю другий стрибок на час <s>після</s> <f cn=green>вибухового</f> <f cn=green>ривка</f>. Так набагато легше точно приземлитися!"
   },
   {
     "index": 930,
@@ -305,7 +305,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Якщо падаєш, спробуй <f cn=yellow>аркану</f> \"Чан\", щоб урятуватися!"
   },
   {
     "index": 931,
@@ -317,7 +317,7 @@
     "next_ids": [],
     "eng": "A new bomb combination can make all the difference in a difficult situation.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нова комбінація бомби може все змінити у скрутному становищі."
   },
   {
     "index": 932,
@@ -329,7 +329,7 @@
     "next_ids": [],
     "eng": "Relocating underneath the village was a genius move, boss! But I miss the explodatorium...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Переїзд під село - геніальний хід, босе! Але я сумую за Вибухаторієм..."
   },
   {
     "index": 933,
@@ -344,7 +344,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ніхто не знає, що <f cn=blue>Магічка</f> нам допомагає! Вона ж ризикує власною шиєю!"
   },
   {
     "index": 934,
@@ -359,7 +359,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Я не забуду нашої позначки для таємних місць: <f cn=green>шифрові монети</f>, вмуровані в стіни!"
   },
   {
     "index": 935,
@@ -374,7 +374,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ти завжди так пітнієш і затинаєшся, коли працюєш із <f cn=mona>Моною</f>. Мабуть, це страшенний стрес!"
   },
   {
     "index": 936,
@@ -391,7 +391,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "От халепа! <f cn=plk>Чумний Лицарю</f>! Е-е, ми все зіпсували!"
   },
   {
     "index": 937,
@@ -408,7 +408,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Ти залишив нас за головних, а ми тебе підвели!! Усе йде шкереберть, а ще тут вештається чужинець... <s>бережися</s> <s>його</s>!"
   },
   {
     "index": 938,
@@ -423,7 +423,7 @@
     ],
     "eng": "I picked up your special delivery. wanna take a look and settle the bill?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я забрав твою особливу посилку. Хочеш глянути й розрахуватися?"
   },
   {
     "index": 940,
@@ -435,7 +435,7 @@
     "next_ids": [],
     "eng": "please master, pay for this delivery soon! I'd hate for our creditors to lose patience!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Прошу, господарю, оплати цю посилку скоріше! Не хотілося б, щоб наші кредитори втратили терпіння!"
   },
   {
     "index": 939,
@@ -450,7 +450,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Чекати, поки клюне, а тоді підсікати? <s>Нудота!</s> Обожнюю твій вибуховий стиль, господарю!"
   },
   {
     "index": 941,
@@ -464,7 +464,7 @@
     ],
     "eng": "Hello master, I have another letter for you! Let me read it... ahem!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вітаю, господарю, для тебе ще один лист! Дай-но прочитаю... кхм!"
   },
   {
     "index": 942,
@@ -481,7 +481,7 @@
       "@t",
       "@m"
     ],
-    "ukr": ""
+    "ukr": "\"Бачу кроки твої, хоч ховайся, хоч ні! Мандрів час: @t, а золота: @m - усе ясно мені!\""
   },
   {
     "index": 943,
@@ -499,7 +499,7 @@
       "@o",
       "@x"
     ],
-    "ukr": ""
+    "ukr": "\"Бомб кинуто: @n, ривків вибухових: @o - жахаєш усіх! Та поразок у бою: @x - стережися, бо сміх!\" "
   },
   {
     "index": 944,
@@ -515,7 +515,7 @@
     "tags_signature": [
       "@s"
     ],
-    "ukr": ""
+    "ukr": "\"І наостанок - тоніків випито: @s! Щиро твоя, Бабця Трясовина\""
   },
   {
     "index": 945,
@@ -527,7 +527,7 @@
     "next_ids": [],
     "eng": "what the ...?  do you know this person? She's got to be a witch!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Що за ...? Ти знаєш цю особу? Та вона точно відьма!"
   },
   {
     "index": 946,
@@ -544,7 +544,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "А, <f cn=plk>Чумний Лицарю</f>, мій добрий друже. Можна тебе на хвилинку?"
   },
   {
     "index": 947,
@@ -565,7 +565,7 @@
       "</f>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "<s>*зітх*</s> ..... \n<w>Чим можу допомогти, <f cn=blue>Персі</f>?</w>"
   },
   {
     "index": 948,
@@ -582,7 +582,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "У мене скінчився <f cn=yellow>папір</f>, а на копиті вже не вміщаються балістичні формули! Я в розпачі!"
   },
   {
     "index": 949,
@@ -596,7 +596,7 @@
     ],
     "eng": "Heh, do you need glue as well? I know how we can make some, hee hee.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хех, а клей тобі теж потрібен? Я знаю, з чого його можна зробити, хі-хі."
   },
   {
     "index": 950,
@@ -613,7 +613,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "О! Ну, дякую, але досить і самого <f cn=yellow>паперу</f>..."
   },
   {
     "index": 951,
@@ -628,7 +628,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "І до речі, ти останнім часом якийсь зажурений. Може, віддячу тобі за доброту <w>любовною порадою</w>!"
   },
   {
     "index": 952,
@@ -643,7 +643,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Друже мій! Маєш добрий вигляд. Мої дослідження просуваються, але мені все ще потрібно більше <f cn=yellow>паперу</f>!"
   },
   {
     "index": 953,
@@ -658,7 +658,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "Друже мій! Я довіку тобі вдячний, <w>мої дослідження завершено!</w> Тепер можу братися до інших наукових звершень!"
   },
   {
     "index": 954,
@@ -676,7 +676,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Блискуче! Ти приніс аркуш <f cn=yellow>паперу</f>! 500 золотих за клопіт!"
   },
   {
     "index": 955,
@@ -695,7 +695,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Соратнику мій, аркушів <f cn=yellow>паперу</f>, які ти приніс: @b! По 500 золотих за кожен!"
   },
   {
     "index": 956,
@@ -712,7 +712,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Щ.. що це за дурниці? Тут усюди нашкрябані якісь ...ноти, ще й <s>з обох боків!</s>"
   },
   {
     "index": 957,
@@ -724,7 +724,7 @@
     "next_ids": [],
     "eng": "There's nowhere for me to write! Useless! Into the trash bin it goes!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мені ніде писати! Непотріб! Геть у смітник!"
   },
   {
     "index": 974,
@@ -736,7 +736,7 @@
     "next_ids": [],
     "eng": "Well, whenever you're ready to trade, I will rush to your side!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Що ж, коли будеш готовий обмінятися, я примчу галопом!"
   },
   {
     "index": 958,
@@ -750,7 +750,7 @@
     ],
     "eng": "Sharps... flats... time signatures? what's all this? eh, I'll just write on the back...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дієзи... бемолі... розміри? Що це все таке? Ет, писатиму на звороті..."
   },
   {
     "index": 959,
@@ -765,7 +765,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "О, мало не забув! Як і обіцяв, гідна винагорода: любовна порада від <f cn=blue>сера Персиваля</f>!"
   },
   {
     "index": 960,
@@ -777,7 +777,7 @@
     "next_ids": [],
     "eng": "(... What a blockhead, heh...)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(... Ото бовдур, хех...)"
   },
   {
     "index": 961,
@@ -789,7 +789,7 @@
     "next_ids": [],
     "eng": "(Hee, was he talking? I must've blanked out...)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Хі, він щось говорив? Я, мабуть, задумався...)"
   },
   {
     "index": 962,
@@ -801,7 +801,7 @@
     "next_ids": [],
     "eng": "(Why do I even put up with this simpleton?)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(І чого я взагалі терплю цього простака?)"
   },
   {
     "index": 963,
@@ -813,7 +813,7 @@
     "next_ids": [],
     "eng": "(Heh, I think I just got a little dumber by listening to this...)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Хех, здається, я трохи потупішав, поки це слухав...)"
   },
   {
     "index": 964,
@@ -828,7 +828,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "(Як цьому <w>дубоголовому динькові</w> взагалі щастить у коханні?)"
   },
   {
     "index": 965,
@@ -840,7 +840,7 @@
     "next_ids": [],
     "eng": "(Is that really all there is to it? Hmm...)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Невже це справді все? Гм...)"
   },
   {
     "index": 966,
@@ -852,7 +852,7 @@
     "next_ids": [],
     "eng": "(Was this guy raised in a barn, or what?)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Його що, у стайні виховували?)"
   },
   {
     "index": 967,
@@ -864,7 +864,7 @@
     "next_ids": [],
     "eng": "(It's amazing that he can even dress himself, let alone dispense love advice!)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Дивно, що він хоч одягатися вміє, а не те що давати любовні поради!)"
   },
   {
     "index": 968,
@@ -878,7 +878,7 @@
     ],
     "eng": "Her heart will be like putty in your hands, if you merely recite this poem:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Її серце стане м’яким, мов віск у твоїх руках, щойно ти прочитаєш цей вірш:"
   },
   {
     "index": 969,
@@ -890,7 +890,7 @@
     "next_ids": [],
     "eng": "Thy Love is a summer's rain. Dewdrops\nupon thine face, shining in thy light.\nbe with me, lady.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кохання твоє - то літній дощ. Роса\nна личку твоїм сяє в світлі твоїм.\nбудь зі мною, пані."
   },
   {
     "index": 970,
@@ -902,7 +902,7 @@
     "next_ids": [],
     "eng": "Love can easily be distilled: It all comes down to having the proper chemistry.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кохання легко дистилювати: усе зводиться до правильної хімії."
   },
   {
     "index": 971,
@@ -914,7 +914,7 @@
     "next_ids": [],
     "eng": "gently stroke her hair as you tenderly feed her some oats. move slowly... don't spook her!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ніжно гладь її гриву, коли лагідно годуєш вівсом. Рухайся повільно... не сполохай!"
   },
   {
     "index": 972,
@@ -926,7 +926,7 @@
     "next_ids": [],
     "eng": "Everything you need to know about romance can be found in books. Read up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усе, що треба знати про романтику, є в книжках. Читай!"
   },
   {
     "index": 973,
@@ -938,7 +938,7 @@
     "next_ids": [],
     "eng": "The trajectory of a woman's heart is merely a matter of ballistic physics. Solve the equation!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Траєкторія жіночого серця - лише питання балістичної фізики. Розв’яжи рівняння!"
   },
   {
     "index": 975,
@@ -955,7 +955,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "А-а-ах, усі тут працюють <w>та-а-ак</w> важко."
   },
   {
     "index": 976,
@@ -976,7 +976,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Так! І <f cn=migreen>Улун</f> хоче допомогти...<s>може</s> допомогти! Може робити <s>музики</s>!"
   },
   {
     "index": 977,
@@ -993,7 +993,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Але...втомився. Заснув. Прокинувся... забув майже всі музики. Сумно. Бідний <f cn=migreen>Улун</f>."
   },
   {
     "index": 978,
@@ -1005,7 +1005,7 @@
     "next_ids": [],
     "eng": "Will think very hard. maybe remember more musics. Then, I help! I help science!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Думатиме дуже сильно. Може, згадає ще музик. Тоді допоможе! Допоможе науці!"
   },
   {
     "index": 979,
@@ -1023,7 +1023,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Отже, Лікарю-Лицарю. <f cn=migreen>Улун</f> готовий. Послухаєш музики?"
   },
   {
     "index": 980,
@@ -1038,7 +1038,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>Так!</s> Браво! Знає лише найкращі музики. Пам’ятає...."
   },
   {
     "index": 981,
@@ -1053,7 +1053,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "...Хоче допомогти. <f cn=migreen>Улун</f> поганий боєць. Отримає вм’ятину в трубках на голові."
   },
   {
     "index": 982,
@@ -1070,7 +1070,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "О! Довго згадував музики! <s>Може зіграти добру пісню.</s> Буде гарний подарунок."
   },
   {
     "index": 983,
@@ -1087,7 +1087,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Нарешті згадав <s>УСІ</s> музики! Більше не загубить. Радий! Але тепер <f cn=migreen>Улун</f> втомився."
   },
   {
     "index": 984,
@@ -1106,7 +1106,7 @@
       "<f cn=bk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "О... привіт, <f cn=plk>Чумний Лицарю</f>. <f cn=bk>Чорний Лицар</f> намагався мене допитати, але, здається, я збила його зі сліду..."
   },
   {
     "index": 985,
@@ -1123,7 +1123,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Хай то справи чи... щось особисте, не хвилюйся. Твої таємниці зі мною в безпеці, <f cn=plk>Чумний Лицарю</f>."
   },
   {
     "index": 986,
@@ -1137,7 +1137,7 @@
     ],
     "eng": "You know, I never noticed how polished your mask is... I could get used to that.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знаєш, я раніше й не помічала, яка в тебе начищена маска... До такого можна й звикнути."
   },
   {
     "index": 987,
@@ -1154,7 +1154,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=plk>Чумний Лицарю</f>! Я просто обожнюю високих, сильних чоловіків. Може, зваримо тобі, ем.. якесь зілля, щоб із цим допомогти?"
   },
   {
     "index": 988,
@@ -1168,7 +1168,7 @@
     ],
     "eng": "Y'know, one thing that really does it for me? Long hair. Maybe you could take down your hood, let it all hang out?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знаєш, що мене справді заводить? Довге волосся. Може, скинеш каптур і розпустиш його?"
   },
   {
     "index": 989,
@@ -1185,7 +1185,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Привіт, <f cn=plk>Чумний Лицарю</f>!... Б’юся об заклад, ти був би просто, ем, зірковим фізиком. Ти ж добре знаєш математику, так?"
   },
   {
     "index": 990,
@@ -1199,7 +1199,7 @@
     ],
     "eng": "You know, what you should do is, uh, you should try putting a feather in that cap of yours. Wait, uh, I mean hood. That hood of yours.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знаєш, що тобі варто зробити, е-е, тобі варто прикрасити свою шапочку пером. Стривай, е-е, тобто каптур. Твій каптур."
   },
   {
     "index": 991,
@@ -1214,7 +1214,7 @@
     ],
     "eng": "anyway, yes... of course, uh ...you'd like potions. would you?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хай там як, так... звісно, е-е ...тобі потрібні зілля. Так?"
   },
   {
     "index": 992,
@@ -1226,7 +1226,7 @@
     "next_ids": [],
     "eng": "oh...ok...sure, I'm always here for you.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ох...гаразд...звісно, я завжди тут для тебе."
   },
   {
     "index": 993,
@@ -1245,7 +1245,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Це <f cn=plk>Чумний Лицар</f>! Ось наш шанс! <s>УСІ НА НЬОГО!</s>"
   },
   {
     "index": 994,
@@ -1260,7 +1260,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Тьху, <f cn=blue>Персі</f> і в стіну стайні не влучив би!"
   },
   {
     "index": 995,
@@ -1274,7 +1274,7 @@
     ],
     "eng": "You're cornered! lay down your chemical weapons, and come quietly!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тебе загнано в кут! Склади свою хімічну зброю і йди з нами тихо!"
   },
   {
     "index": 996,
@@ -1291,7 +1291,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>Хі-хі-хі!</s> Тихо, каже! Цілковита тиша! <s>БУМ! А-А-А-А-ХА-ХА-ХА!!</s>"
   },
   {
     "index": 997,
@@ -1308,7 +1308,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Усі знають, що бомба сильніша за меч. <s>Ха-ха-ха!</s> Посіпаки, до мене! <f cn=red>Застава обладунків</f> наша!"
   },
   {
     "index": 998,
@@ -1320,7 +1320,7 @@
     "next_ids": [],
     "eng": "Whoa, hee hee! You hearing that rumble?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ого, хі-хі! Чуєте, як гуркотить?"
   },
   {
     "index": 999,
@@ -1335,7 +1335,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Це ж Повітряне Ковадло! Схоже, повне боягузів... <s>хі-хі-хі</s>! Заберімо їхні речі!"
   },
   {
     "index": 1000,
@@ -1349,7 +1349,7 @@
     ],
     "eng": "Hee hee hahaha, if they're not cowards, they're chickens!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хі-хі, ха-ха-ха, як не боягузи, то мокрі курки!"
   },
   {
     "index": 1001,
@@ -1364,7 +1364,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Я <s>півень</s>, пане, і вклав гроші в пів міста! Робіть що мусите, але мене з пір’я не виб’єш!"
   },
   {
     "index": 1002,
@@ -1376,7 +1376,7 @@
     "next_ids": [],
     "eng": "Wow, where'd everyone run off to?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ого, а куди всі поділися?"
   },
   {
     "index": 1003,
@@ -1388,7 +1388,7 @@
     "next_ids": [],
     "eng": "Check out these palatial homes. So this is how the other half lives?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гляньте на ці палаци. То от як живуть багатії?"
   },
   {
     "index": 1004,
@@ -1400,7 +1400,7 @@
     "next_ids": [],
     "eng": "You think that fancy shop does hoods? I've been thinkin' about having my blast-proofing taken off.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Думаєш, у тій модній крамниці шиють каптури? Я тут подумую зняти зі свого вибухозахисну підкладку."
   },
   {
     "index": 1005,
@@ -1414,7 +1414,7 @@
     ],
     "eng": "This is all getting too risky. I can't lose him. I'll reward you however you want. Just do this for me.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усе це стає надто ризикованим. Я не можу його втратити. Я винагороджу тебе, як забажаєш. Просто зроби це для мене."
   },
   {
     "index": 1006,
@@ -1433,7 +1433,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Навіщо тобі допомагати тому <s>жалюгідному божевільцю</s> захопити владу й причарувати <f cn=blue>Магічку</f>? Яка тобі з цього вигода?"
   },
   {
     "index": 1007,
@@ -1450,7 +1450,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=blue>Магічку</f>? Ти що, знущаєшся? Ти просто набиваєш собі ціну."
   },
   {
     "index": 1008,
@@ -1462,7 +1462,7 @@
     "next_ids": [],
     "eng": "Then, there's the other matter: I can't be bought at any price.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Крім того, є ще одна річ: мене не купиш ні за яку ціну."
   },
   {
     "index": 1009,
@@ -1479,7 +1479,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>!!!</s> Що ви двоє тут робите?!"
   },
   {
     "index": 1010,
@@ -1496,7 +1496,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Отже, <f cn=blue>Магічка</f>, так?"
   },
   {
     "index": 1011,
@@ -1510,7 +1510,7 @@
     ],
     "eng": "W-what about her? Is she okay?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Щ-що з нею? З нею все гаразд?"
   },
   {
     "index": 1012,
@@ -1529,7 +1529,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Дозволь спитати, <f cn=plk>Чумний Лицарю</f>. А де в твоїх великих планах місце для <s>*МЕНЕ*</s>? Ми партнери? Чи щось більше?"
   },
   {
     "index": 1013,
@@ -1546,7 +1546,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Стривай... я... я... <s>я...</s>"
   },
   {
     "index": 1014,
@@ -1563,7 +1563,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "Гляньте на нього, п-п-попався. Н-н-навіть відповісти не може. <w>Ха-ха-ха!</w> Ну й слабак!"
   },
   {
     "index": 1015,
@@ -1575,7 +1575,7 @@
     "next_ids": [],
     "eng": "This whole time, I thought we were in this together... Was I just a tool to you?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Весь цей час я думала, що ми в цьому разом... Я була для тебе лише інструментом?"
   },
   {
     "index": 1016,
@@ -1587,7 +1587,7 @@
     "next_ids": [],
     "eng": "I need some time to think about all this.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мені треба трохи часу, щоб усе це обдумати."
   },
   {
     "index": 1017,
@@ -1601,7 +1601,7 @@
     ],
     "eng": "wow, what was her problem?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ого, що це з нею?"
   },
   {
     "index": 1018,
@@ -1618,7 +1618,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "І не думай, що <s>ТВОЇ</s> проблеми на цьому скінчилися, бо ти й далі загрожуєш <f cn=en>Чаклунці</f>! Готуйся скуштувати сталі!"
   },
   {
     "index": 1019,
@@ -1635,7 +1635,7 @@
       "<f cn=bk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=bk>Чорний Лицарю</f>... невже я знову мушу тебе терпіти!?"
   },
   {
     "index": 1020,
@@ -1652,7 +1652,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Доки ти переслідуєш <f cn=en>Чаклунку</f>, я переслідуватиму тебе."
   },
   {
     "index": 1021,
@@ -1669,7 +1669,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Чудово! Ха-ха-ха! Мені якраз бракує розваг! Лише одне питання. Чого це ти розмовляв із <f cn=mona>Моною</f>?"
   },
   {
     "index": 1022,
@@ -1686,7 +1686,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Вона намагалася підкупити мене, щоб я віддав тобі есенцію <f cn=en>Чаклунки</f> без бою!"
   },
   {
     "index": 1023,
@@ -1703,7 +1703,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=mona>Мона</f>... дбала про мене?"
   },
   {
     "index": 1024,
@@ -1720,7 +1720,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "Та я, звісно, <w>непідкупний</w>, тож і слухати такого не став."
   },
   {
     "index": 1025,
@@ -1737,7 +1737,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=mona>М-Мона</f>... зробила все це... щоб мене захистити...."
   },
   {
     "index": 1026,
@@ -1752,7 +1752,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>Мені потрібне це зілля! Геть з дороги!!</s>"
   },
   {
     "index": 1027,
@@ -1766,7 +1766,7 @@
     ],
     "eng": "Clearly you care for her, but... why go to such lengths? Why a potion that makes you all-powerful?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Очевидно, що вона тобі небайдужа, але... навіщо заходити так далеко? Навіщо зілля, яке зробить тебе всемогутнім?"
   },
   {
     "index": 1028,
@@ -1780,7 +1780,7 @@
     ],
     "eng": "I-I'm not out to rule the world. Heh. I just want to become stronger, and maybe then, she'll love me.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я-я не прагну правити світом. Хех. Я лише хочу стати сильнішим, і, може, тоді вона мене покохає."
   },
   {
     "index": 1029,
@@ -1794,7 +1794,7 @@
     ],
     "eng": "Fool! Can't you see that she already does?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дурню! Хіба ти не бачиш, що вона вже кохає?"
   },
   {
     "index": 1030,
@@ -1806,7 +1806,7 @@
     "next_ids": [],
     "eng": "no... the potion is the only way! ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ні... зілля - це єдиний шлях! "
   },
   {
     "index": 1031,
@@ -1823,7 +1823,7 @@
       "<f cn=pok>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "О, <f cn=pok>Полярний Лицарю</f>! \nУ мене тут була одна справа, яку треба було...\n\nНі, стривай, нічого, це ... просто простолюдин!"
   },
   {
     "index": 1032,
@@ -1846,7 +1846,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Тьху! <s>Та ну його, той дурнуватий <f cn=onq>Орден без жалю</f>!</s>\n\nМоже, мені просто треба новий <s>підхід</s>... щось таке, де я зможу похизуватися своїм <s>великим здоровенним МОЗКОМ!</s>"
   },
   {
     "index": 1033,
@@ -1867,7 +1867,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>Гей, ти</s>, ти ж науковець, так? <s>Точно схожий на науковця.</s> Тож якщо я переможу тебе в бою, то <s>я</s> стану науковцем!"
   },
   {
     "index": 1034,
@@ -1881,7 +1881,7 @@
     ],
     "eng": "Heh, uh, I have absolutely no idea what you're going on about.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хех, е-е, гадки не маю, про що ти взагалі."
   },
   {
     "index": 1035,
@@ -1898,7 +1898,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>Ха-ха-ха!</s> Бачу, мій природний науковий хист уже паморочить тобі голову! \n<s>Заціни теорію струн!</s>"
   },
   {
     "index": 1036,
@@ -1912,7 +1912,7 @@
     ],
     "eng": "Hee hee...looks like the only thing you should be hitting is the books!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хі-хі...схоже, гризти тобі треба граніт науки, а не мене!"
   },
   {
     "index": 1037,
@@ -1931,7 +1931,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<s>*шморг*</s>...ще одна поразка для самого <f cn=tik>База</f>. Мабуть, я просто лишуся тут, бо ні до чого я не годний..."
   },
   {
     "index": 1038,
@@ -1945,7 +1945,7 @@
     ],
     "eng": "I didn't ever wanna hurt nobody... that much... I just wanted to fit in somewhere.\nBut you wouldn't know what that's like...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я ніколи не хотів нікому шкодити... ну, сильно... Я просто хотів десь стати своїм.\nАле ти ж не знаєш, як це..."
   },
   {
     "index": 1039,
@@ -1959,7 +1959,7 @@
     ],
     "eng": "...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "..."
   },
   {
     "index": 1040,
@@ -1974,7 +1974,7 @@
     ],
     "eng": "...would you?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "...чи знаєш?"
   },
   {
     "index": 1041,
@@ -1986,7 +1986,7 @@
     "next_ids": [],
     "eng": "Yeah, that's what I thought. Just lemme mope here.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ага, так я й думав. Дай мені тут посумувати."
   },
   {
     "index": 1042,
@@ -2003,7 +2003,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "Хі-хі! Я знаю місце, де ти будеш <w>якраз своїм</w>! Але доведеться дотримуватися протоколу! Там є уніформа!"
   },
   {
     "index": 1043,
@@ -2022,7 +2022,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>ТА НУ?!</s> Ти серйозно? Гаразд! <s>Погнали!</s> Обіцяю, я начищу кожну мензурку! Чи то колби? \nБайдуже, <s>ДРАЇМО ВСЕ!!!</s>"
   },
   {
     "index": 1044,
@@ -2037,7 +2037,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Ого, я виглядаю <s>КРУТЕЗНО!</s> Ти не пошкодуєш! Побачимось у лабораторії, вчителю!"
   },
   {
     "index": 1047,
@@ -2054,7 +2054,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "ГЕЙ, БОСЕ. Я ПОЦУПИВ ЦІ ЗІЛЛЯ В <f cn=blue>Магічки</f>, ПОКИ ВОНА НЕ БАЧИЛА. ТОБІ Ж НЕ ТРЕБА ЗА НИХ ПЛАТИТИ! ТАК?"
   },
   {
     "index": 1048,
@@ -2066,7 +2066,7 @@
     "next_ids": [],
     "eng": "here, Take 'em!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ось, бери!"
   },
   {
     "index": 1049,
@@ -2081,7 +2081,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Гляньте на всіх цих ботаників! <s>Ха-ха-ха-ха!</s>"
   },
   {
     "index": 1050,
@@ -2098,7 +2098,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Ох...ця наука - <s>страшенно складна</s>. А ці посіпаки... вони, типу, не найгостріші олівці в пеналі."
   },
   {
     "index": 1051,
@@ -2110,7 +2110,7 @@
     "next_ids": [],
     "eng": "(hee hee, I did say he would fit in perfectly!)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Хі-хі, я ж казав, що він сюди ідеально впишеться!)"
   },
   {
     "index": 1052,
@@ -2127,7 +2127,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Я переглянув кожну книжку тут... але досі не розумію, як я стріляю блискавками.\nМабуть, навіть наука не може пояснити <f cn=tik>База</f>!"
   },
   {
     "index": 1053,
@@ -2139,7 +2139,7 @@
     "next_ids": [],
     "eng": "(Hmm... learning requires that you read books, not just look at them.)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Гм... щоб вчитися, книжки треба читати, а не просто роздивлятися.)"
   },
   {
     "index": 1054,
@@ -2153,7 +2153,7 @@
     ],
     "eng": "The more I learn about physics, the more I realize how dangerous it was to swing around on that rope!\nI could have really gotten hurt!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Що більше я дізнаюся про фізику, то краще розумію, як небезпечно було гойдатися на тій мотузці!\nЯ ж міг серйозно забитися!"
   },
   {
     "index": 1055,
@@ -2170,7 +2170,7 @@
       "<f cn=tik>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Стережися того хлопця, <f cn=sk>Лицаря Лопати</f>! Я міг би добряче його відшмагати, але <f cn=tik>Баз</f> милосердний."
   },
   {
     "index": 1056,
@@ -2184,7 +2184,7 @@
     ],
     "eng": "Ah. the alchemist. Tales of your exploits have reached far and wide.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "А. Алхімік. Чутки про твої подвиги розійшлися далеко."
   },
   {
     "index": 1057,
@@ -2198,7 +2198,7 @@
     ],
     "eng": "Heh, haha, uh... really? And who are you?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хех, ха-ха, е-е... справді? А ти хто такий?"
   },
   {
     "index": 1058,
@@ -2212,7 +2212,7 @@
     ],
     "eng": "An ... interested party. I seek only to find the bravest fighters, and test them.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скажімо так ... зацікавлена сторона. Я лише шукаю найхоробріших бійців, щоб їх випробувати."
   },
   {
     "index": 1059,
@@ -2226,7 +2226,7 @@
     ],
     "eng": "What, by rubbing your shoes on the carpet and poking them? I've got places to be, haha! zap!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Як? Натираючи черевики об килим і тицяючи в них пальцем? Мені ніколи, ха-ха! Бзз!"
   },
   {
     "index": 1060,
@@ -2238,7 +2238,7 @@
     "next_ids": [],
     "eng": "Then prove your worth!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тоді доведи, чого вартий!"
   },
   {
     "index": 1061,
@@ -2252,7 +2252,7 @@
     ],
     "eng": "I misjudged your ability. Your skill in dodging so many of my attacks is uncanny!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я недооцінив твої здібності. Ти напрочуд спритно ухилявся від моїх атак!"
   },
   {
     "index": 1062,
@@ -2264,7 +2264,7 @@
     "next_ids": [],
     "eng": "You are surely capable of carrying out your quest! Take this reward, and farewell!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ти, безперечно, здатен довести свою справу до кінця! Прийми цю нагороду - і прощавай!"
   },
   {
     "index": 1063,
@@ -2278,7 +2278,7 @@
     ],
     "eng": "Ah... you see, book knowledge will never replace swordsmanship. ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "А... бачиш, книжкові знання ніколи не замінять володіння мечем. "
   },
   {
     "index": 1064,
@@ -2292,7 +2292,7 @@
     ],
     "eng": "Despite your sizable arsenal, I was still able to land many strikes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Попри твій чималий арсенал, я все одно завдав чимало ударів."
   },
   {
     "index": 1065,
@@ -2304,7 +2304,7 @@
     "next_ids": [],
     "eng": "But one should never underestimate even the lowliest enemy. I shall leave you with that thought!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Але ніколи не варто недооцінювати навіть найнікчемнішого ворога. Залишаю тебе з цією думкою!"
   },
   {
     "index": 1066,
@@ -2318,7 +2318,7 @@
     ],
     "eng": "Ah... you see, book knowledge will never replace swordsmanship.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "А... бачиш, книжкові знання ніколи не замінять володіння мечем."
   },
   {
     "index": 1067,
@@ -2332,7 +2332,7 @@
     ],
     "eng": "Despite your sizable arsenal, I was still able to land many strikes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Попри твій чималий арсенал, я все одно завдав чимало ударів."
   },
   {
     "index": 1068,
@@ -2346,7 +2346,7 @@
     ],
     "eng": "And your reliance on tonics has no place in a proper duel!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "А покладатися на тоніки в справжньому поєдинку - негідно!"
   },
   {
     "index": 1069,
@@ -2358,7 +2358,7 @@
     "next_ids": [],
     "eng": "(Hahaha, I wonder if people can tell when I roll my eyes under this mask...)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "(Ха-ха-ха, цікаво, чи помітно, коли я закочую очі під маскою...)"
   },
   {
     "index": 1086,
@@ -2372,7 +2372,7 @@
     ],
     "eng": "Ah! So you're the one who's scaring off all my customers! It's enough to make a haberdasher flip his lid!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "А! То це через вас розбігаються всі мої клієнти! Від такого в будь-якого капелюшника капелюх з голови злетить!"
   },
   {
     "index": 1087,
@@ -2386,7 +2386,7 @@
     ],
     "eng": "Hee hee, do you do hoods? I could use a blast-proof lining on mine!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хі-хі, а каптури шиєте? Мені б не завадила вибухозахисна підкладка!"
   },
   {
     "index": 1088,
@@ -2407,7 +2407,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "<s>!!!</s> Негіднику! <s>Каптури</s>! Це навіть не справжній капелюх! Ні форми, ні каркаса! Ні... <w>шарму!</w>"
   },
   {
     "index": 1089,
@@ -2421,7 +2421,7 @@
     ],
     "eng": "Hats are a waste of felt, old man! They fall off in the wind! Hoods are objectively more utilitarian!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Капелюхи - марнування фетру, діду! Їх вітром зносить! Каптури об’єктивно практичніші!"
   },
   {
     "index": 1090,
@@ -2440,7 +2440,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Як.. як ви <s>СМІЄТЕ</s>, пане!...... Я вимагаю сатисфакції! <s>ЗАХИЩАЙТЕСЯ!</s>"
   },
   {
     "index": 1091,
@@ -2454,7 +2454,7 @@
     ],
     "eng": "Hee, wow, for a geezer, you sure put up a fight! How'd you get all those moves?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хі, ого, як на старигана, ти добряче бився! Звідки в тебе такі прийоми?"
   },
   {
     "index": 1092,
@@ -2468,7 +2468,7 @@
     ],
     "eng": "Ah, well, my hats aren't mere fashion accessories. Each one bestows great powers upon me!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "А, бачите, мої капелюхи - не просто модний аксесуар. Кожен із них дарує мені велику силу!"
   },
   {
     "index": 1093,
@@ -2482,7 +2482,7 @@
     ],
     "eng": "... Whoa, powers? I'll take ten of your finest hats, then!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "... Ого, силу? Тоді беру десять найкращих капелюхів!"
   },
   {
     "index": 1094,
@@ -2499,7 +2499,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "На жаль, сила дається лише вашому покірному слузі. Вам вони лише додадуть <w>вигляду</w> могутності... і шику!"
   },
   {
     "index": 1095,
@@ -2513,7 +2513,7 @@
     ],
     "eng": "Oh, blast! Well, hee hee, uh, see you later, then!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ох, хай йому грець! Що ж, хі-хі, е-е, тоді бувай!"
   },
   {
     "index": 1096,
@@ -2527,7 +2527,7 @@
     ],
     "eng": "...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "..."
   },
   {
     "index": 1097,
@@ -2539,7 +2539,7 @@
     "next_ids": [],
     "eng": "Indeed!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Отож бо!!"
   },
   {
     "index": 1098,
@@ -2556,7 +2556,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=plk>Чумний Лицарю</f>. А, отже, твоя марна витівка добігає кінця."
   },
   {
     "index": 1099,
@@ -2573,7 +2573,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Хі-хі, ти знаєш, чого я прагну, <f cn=en>Чаклунко</f>... і як це важливо."
   },
   {
     "index": 1100,
@@ -2587,7 +2587,7 @@
     ],
     "eng": "Do not speak to me of importance. Your quest is folly! You'll never be anything more than you are.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Не говори мені про важливість. Твої пошуки - безумство! Ти ніколи не станеш чимось більшим, ніж є."
   },
   {
     "index": 1101,
@@ -2601,7 +2601,7 @@
     ],
     "eng": "...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "..."
   },
   {
     "index": 1102,
@@ -2613,7 +2613,7 @@
     "next_ids": [],
     "eng": "So, you've come to rob me of my essence? To shape the world to your whim?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Отже, ти прийшов відібрати в мене есенцію? Перекроїти світ на свій лад?"
   },
   {
     "index": 1103,
@@ -2627,7 +2627,7 @@
     ],
     "eng": "Essence is insignificant to me, but you, my servant, must be reminded of your place.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Есенція для мене нічого не важить, але тобі, мій слуго, слід нагадати твоє місце."
   },
   {
     "index": 1104,
@@ -2644,7 +2644,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Моє місце - поруч із <f cn=mona>Моною</f>. І ти мене не зупиниш."
   },
   {
     "index": 1105,
@@ -2658,7 +2658,7 @@
     ],
     "eng": "If you insist on dancing with death...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Якщо ти так прагнеш танцювати зі смертю..."
   },
   {
     "index": 1106,
@@ -2673,7 +2673,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "<w>ТО ВЕСТИ БУДУ Я!</w>"
   },
   {
     "index": 1107,
@@ -2687,7 +2687,7 @@
     ],
     "eng": "Killing you would be a waste of my energy... and of a powerful alchemist.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Убити тебе - марно витратити сили... і вправного алхіміка."
   },
   {
     "index": 1108,
@@ -2704,7 +2704,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ти мені ще знадобишся, <f cn=plk>Чумний Лицарю</f>..."
   },
   {
     "index": 1109,
@@ -2716,7 +2716,7 @@
     "next_ids": [],
     "eng": "Take what you will. Make your potion! But what you truly desire will always elude you.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бери що хочеш. Вари своє зілля! Але того, чого ти справді жадаєш, тобі не здобути ніколи."
   },
   {
     "index": 1110,
@@ -2731,7 +2731,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ні! Припини атаку! <f cn=plk>Чумний Лицарю</f>, дивись! Я когось привів!"
   },
   {
     "index": 1111,
@@ -2748,7 +2748,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=plk>Чумний Лицарю</f>! Схаменися... тобі не треба цього робити!"
   },
   {
     "index": 1112,
@@ -2765,7 +2765,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=mona>Моно</f>! Ти не розумієш! Раніше мені бракувало сміливості сказати це, але тепер я можу показати, що я тебе гідний!"
   },
   {
     "index": 1113,
@@ -2780,7 +2780,7 @@
       "<f cn=bk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=bk>Чорний Лицар</f> мені все розповів. Тобі не потрібне зілля, щоб мене завоювати. Ти вже завоював!"
   },
   {
     "index": 1114,
@@ -2797,7 +2797,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Щ-що? Я.... але вже пізно, я переміг <f cn=en>Чаклунку</f> й запустив останню дистиляцію!"
   },
   {
     "index": 1115,
@@ -2812,7 +2812,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>!!!</s> Я запізнився! Мушу йти за нею! Ви двоє - нічого не чіпайте, доки я не повернуся!"
   },
   {
     "index": 1116,
@@ -2826,7 +2826,7 @@
     ],
     "eng": "Where is all this ... power coming from? This wasn't in our notes!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Звідки вся ця ... сила? У наших нотатках такого не було!"
   },
   {
     "index": 1117,
@@ -2841,7 +2841,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Есенції реагують непередбачувано! <s>Обережно!!</s>"
   },
   {
     "index": 1118,
@@ -2855,7 +2855,7 @@
     ],
     "eng": "You did it! The reaction has stabilized!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ти зміг! Реакція стабілізувалася!"
   },
   {
     "index": 1119,
@@ -2872,7 +2872,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "... ого ... Ось воно ...<f cn=red>абсолютне зілля</f>..."
   },
   {
     "index": 1120,
@@ -2886,7 +2886,7 @@
     ],
     "eng": "well..... are you gonna drink it now?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ну..... вип’єш його зараз?"
   },
   {
     "index": 1121,
@@ -2900,7 +2900,7 @@
     ],
     "eng": "Heh. I......",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хех. Я......"
   },
   {
     "index": 1122,
@@ -2917,7 +2917,7 @@
       "<f cn=mona>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здається ... воно мені більше не потрібне, <f cn=mona>Моно</f>."
   },
   {
     "index": 1123,
@@ -2931,7 +2931,7 @@
     ],
     "eng": "But we must take it with us! It's all we've been working for... My future as an alchemist is riding on it!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Але ми мусимо забрати його з собою! Це все, заради чого ми працювали... Від нього залежить моє майбутнє як алхімікині!"
   },
   {
     "index": 1124,
@@ -2945,7 +2945,7 @@
     ],
     "eng": "Wait. I just got an idea. You know how much energy is contained in this potion, right? ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стривай. У мене ідея. Ти ж розумієш, скільки енергії в цьому зіллі, так? "
   },
   {
     "index": 1125,
@@ -2959,7 +2959,7 @@
     ],
     "eng": "Yeah, heh, this much boom could easily level the whole tower...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ага, хех, такий бабах легко зрівняє з землею всю вежу..."
   },
   {
     "index": 1126,
@@ -2973,7 +2973,7 @@
     ],
     "eng": "...and be seen for miles in all directions.... ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "...і його буде видно на милі довкола.... "
   },
   {
     "index": 1127,
@@ -2992,7 +2992,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=mona>Моно</f>, мені подобається, як ти мислиш! <s>ХА-ХА-ХА!!!</s> Що більший вибух..."
   },
   {
     "index": 1128,
@@ -3006,7 +3006,7 @@
     ],
     "eng": "the better the alchemist! Those bumbling townsfolk would throw us a parade! ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "то кращий алхімік! Ті недолугі містяни ще й парад на нашу честь влаштують! "
   },
   {
     "index": 1129,
@@ -3020,7 +3020,7 @@
     ],
     "eng": "We could practice alchemy anywhere we want!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ми зможемо займатися алхімією де завгодно!"
   },
   {
     "index": 1130,
@@ -3034,7 +3034,7 @@
     ],
     "eng": "We wouldn't have to hide away anymore!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нам більше не доведеться ховатися!"
   },
   {
     "index": 1131,
@@ -3048,7 +3048,7 @@
     ],
     "eng": "But... you're holding a potion that can give you anything you could ever want! Are you sure about this?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Але... у тебе в руках зілля, яке може дати все, чого ти забажаєш! Ти впевнений?"
   },
   {
     "index": 1132,
@@ -3062,7 +3062,7 @@
     ],
     "eng": "I .... I already have everything I could ever want.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я .... у мене вже є все, чого я міг забажати."
   },
   {
     "index": 1133,
@@ -3074,7 +3074,7 @@
     "next_ids": [],
     "eng": "................Let's blow this joint.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "................Ну все, рвемо звідси - в усіх сенсах."
   },
   {
     "index": 1134,
@@ -3086,7 +3086,7 @@
     "next_ids": [],
     "eng": "You are steadfast in your resolve... maybe there's hope for us yet...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ти непохитний у своїй рішучості... може, для нас ще є надія..."
   },
   {
     "index": 1143,
@@ -3103,7 +3103,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пс-с... гей, <f cn=green>зелений</f>. У мене такі угоди, що аж вибухнеш від захвату!"
   },
   {
     "index": 1144,
@@ -3117,7 +3117,7 @@
     ],
     "eng": "Why not have a look?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чом би не глянути?"
   },
   {
     "index": 1145,
@@ -3132,7 +3132,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Гей, <f cn=yellow>аркана</f> скінчилася, бо ти все скупив! Не хвилюйся, скоро завеземо. Маю знайомого."
   },
   {
     "index": 1146,
@@ -3147,7 +3147,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ого, ти просто ходячий <f cn=green>Вибухаторій</f>! Іди й нароби там галасу!"
   },
   {
     "index": 1147,
@@ -3164,7 +3164,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Хоч у колбі, хоч у мішку - <f cn=blue>Крамар</f> має крам до смаку!"
   },
   {
     "index": 1148,
@@ -3181,7 +3181,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Брати золото в алхіміка? Я не вчора народився, друзяко. Може, поміняємося, якщо в тебе є <f cn=yellow>реліквії</f>?"
   },
   {
     "index": 1149,
@@ -3199,7 +3199,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Якщо <f cn=yellow>реліквій</f> зовсім нема, можемо й за гроші. Але задешево не буде! Ти в ділі?"
   },
   {
     "index": 1150,
@@ -3216,7 +3216,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Задорого? Розумію. Повертайся, коли матимеш <f cn=yellow>реліквії</f> на обмін!"
   },
   {
     "index": 1151,
@@ -3231,7 +3231,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Або принось їх мені на <f cn=red>Заставу обладунків</f>, там і поторгуємо... Якщо ти взагалі туди проберешся.."
   },
   {
     "index": 1152,
@@ -3248,7 +3248,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Гей, <f cn=green>зелененький</f>! Я все ще шукаю <f cn=yellow>реліквії</f>! Шукачі пригод їх просто обожнюють."
   },
   {
     "index": 1153,
@@ -3265,7 +3265,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Хоч у колбі, хоч у мішку - <f cn=blue>Крамар</f> має крам до смаку!"
   },
   {
     "index": 1154,
@@ -3282,7 +3282,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Е-е-ей, гарна <f cn=yellow>реліквія</f>, приятелю! Знаєш, я міг би тебе від неї звільнити..."
   },
   {
     "index": 1155,
@@ -3297,7 +3297,7 @@
     ],
     "eng": "...and give you something a little more.... interesting.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "...і дати натомість щось трохи.... цікавіше."
   },
   {
     "index": 1156,
@@ -3309,7 +3309,7 @@
     "next_ids": [],
     "eng": "You sure? That thing's deadweight to an alchemist like you. you oughtta trade it to me!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Точно? Для такого алхіміка, як ти, ця штука - мертвий вантаж. Краще виміняй її в мене!"
   },
   {
     "index": 1157,
@@ -3324,7 +3324,7 @@
       "<f cn=yellow>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Гей, добрий вибір! Я подбаю, щоб ця <f cn=yellow>реліквія</f> знайшла гарний дім у шанованого колекціонера. Гих-гих."
   },
   {
     "index": 1158,
@@ -3336,7 +3336,7 @@
     "next_ids": [],
     "eng": "There's definitely nothing here, boss. I did my most thorough check! Should we move on?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тут точно нічого нема, босе. Я перевірив найретельніше! Ідемо далі?"
   },
   {
     "index": 1159,
@@ -3350,7 +3350,7 @@
     ],
     "eng": "Are you ok? I know you have a strict 'no touching' rule, but I had to jump in and save you!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З тобою все гаразд? Я знаю, що в тебе суворе правило \"не торкатися\", але мені довелося стрибнути й урятувати тебе!"
   },
   {
     "index": 1160,
@@ -3362,7 +3362,7 @@
     "next_ids": [],
     "eng": "please don't blow me up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тільки не підривай мене, благаю!"
   },
   {
     "index": 1179,
@@ -3377,7 +3377,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "<s>ЩО ТИ СОБІ ДОЗВОЛЯЄШ, СМЕРТНИЙ!?</s>"
   },
   {
     "index": 1180,
@@ -3389,7 +3389,7 @@
     "next_ids": [],
     "eng": "Do not sully our waters with thy filthy body! Next time, I won't be so merciful!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Не скверни наших вод своїм брудним тілом! Наступного разу я не буду таким милосердним!"
   },
   {
     "index": 1181,
@@ -3406,7 +3406,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<s>!!</s> <f cn=plk>Чумний Лиц</f>.. Я.... тобто ласкаво просимо, е-е, відвідувачу! Нічого підозрілого тут не відбувається! Хе-хе-хе..."
   },
   {
     "index": 1182,
@@ -3423,7 +3423,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Ось він! Алхімік <f cn=onq>Ордену</f>! Хапайте його! Він не зможе <f cn=red>здолати всіх</f>!"
   },
   {
     "index": 1183,
@@ -3438,7 +3438,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Гаразд! Гаразд! Досить! <s>Ми здаємося!</s>"
   },
   {
     "index": 1185,
@@ -3452,7 +3452,7 @@
     ],
     "eng": "Have mercy! You can keep everything you pilfered during your rampage. here, take this gold too!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Змилуйся! Можеш залишити собі все, що поцупив під час свого погрому. Ось, візьми ще й золото!"
   },
   {
     "index": 1186,
@@ -3464,7 +3464,7 @@
     "next_ids": [],
     "eng": "Actually... training against a villain like you is good for morale. Maybe we could work together somehow...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Взагалі-то... тренування проти такого лиходія, як ти, підіймає бойовий дух. Може, ми б якось співпрацювали..."
   },
   {
     "index": 1187,
@@ -3478,7 +3478,7 @@
     ],
     "eng": "Villain! Up for a challenge? My soldiers want a rematch!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лиходію! Готовий до випробування? Мої вояки хочуть реваншу!"
   },
   {
     "index": 1188,
@@ -3492,7 +3492,7 @@
     ],
     "eng": "We're remodeling, so we can use help, uh, handling the artwork! So, here are the rules:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У нас ремонт, тож нам не завадить допомога, е-е, з картинами! Отже, ось правила:"
   },
   {
     "index": 1189,
@@ -3508,7 +3508,7 @@
     "tags_signature": [
       "@f"
     ],
-    "ukr": ""
+    "ukr": "Здолай усіх вартових І зніми всі картини! Ліміт у секундах: @f!"
   },
   {
     "index": 1190,
@@ -3523,7 +3523,7 @@
     ],
     "eng": "I'll just need 500 gold to pay the cleanup crew and, uh, hire new curators.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мені потрібно лише 500 золотих, щоб заплатити прибиральникам і, е-е, найняти нових кураторів."
   },
   {
     "index": 1191,
@@ -3540,7 +3540,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Хай так! Мистецтво мене не надто обходить, але я <s>таки</s> маю роботу. <s>Забирайся!</s>"
   },
   {
     "index": 1192,
@@ -3552,7 +3552,7 @@
     "next_ids": [],
     "eng": "Very well, villain. You may enter, but you have your work cut out for you! Get to it!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гаразд, лиходію. Можеш заходити, але роботи в тебе буде по саму маківку! До справи!"
   },
   {
     "index": 1194,
@@ -3566,7 +3566,7 @@
     "tags_signature": [
       "@e"
     ],
-    "ukr": ""
+    "ukr": "!! Секунд: @e! Твоя слава таки не випадкова. Ось - за труди. Наступного разу ми будемо готові!"
   },
   {
     "index": 1196,
@@ -3578,7 +3578,7 @@
     "next_ids": [],
     "eng": "Ooh, too bad, it looks like even this simple task was too much for a bumbling criminal to handle.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ой, шкода, схоже, навіть таке просте завдання не по зубах незграбному злочинцеві."
   },
   {
     "index": 1197,
@@ -3590,7 +3590,7 @@
     "next_ids": [],
     "eng": "Are your pockets empty? Can't alchemists just make gold? Begone!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кишені порожні? Хіба алхіміки не вміють просто робити золото? Геть!"
   },
   {
     "index": 1198,
@@ -3602,7 +3602,7 @@
     "next_ids": [],
     "eng": "Well, don't just stand around! Get in there, already!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ну, не стій стовпом! Заходь уже!"
   },
   {
     "index": 1184,
@@ -3614,7 +3614,7 @@
     "next_ids": [],
     "eng": "We surrender! Please stop your attack!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ми здаємося! Будь ласка, припини атаку!"
   },
   {
     "index": 1193,
@@ -3628,7 +3628,7 @@
     "tags_signature": [
       "@j"
     ],
-    "ukr": ""
+    "ukr": "Гаразд, лиходію. Можеш заходити, але свій найкращий час ти точно не поб’єш (секунд: @j)! "
   },
   {
     "index": 1195,
@@ -3642,7 +3642,7 @@
     "tags_signature": [
       "@e"
     ],
-    "ukr": ""
+    "ukr": "!! Секунд: @e! Твоя слава таки не випадкова. Ось - за труди. Наступного разу ми будемо готові!"
   },
   {
     "index": 1199,
@@ -3654,7 +3654,7 @@
     "next_ids": [],
     "eng": "I hope they catch you, you brutish horrible thug!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сподіваюся, тебе спіймають, жахливий грубий бандите!"
   },
   {
     "index": 1200,
@@ -3666,7 +3666,7 @@
     "next_ids": [],
     "eng": "Do whatever you want, just don't destroy the paintings! they're so beautiful and valuable!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Роби що хочеш, тільки не нищ картини! Вони такі гарні й цінні!"
   },
   {
     "index": 1201,
@@ -3681,7 +3681,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Варто, знищте його негайно!! Ха-ха! Ось <s>за це</s> я й плачу податки!"
   },
   {
     "index": 1202,
@@ -3693,7 +3693,7 @@
     "next_ids": [],
     "eng": "fellow bird, is something afoul? I think this place may be haunted!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Друже-птаху, щось не так? Здається, тут водяться привиди!"
   },
   {
     "index": 1203,
@@ -3705,7 +3705,7 @@
     "next_ids": [],
     "eng": "thank you for destroying some of these paintings! honestly, It's cathartic for me, too.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дякую, що знищив кілька цих картин! Чесно, для мене це теж катарсис."
   },
   {
     "index": 1204,
@@ -3722,7 +3722,7 @@
       "<w>",
       "</w>"
     ],
-    "ukr": ""
+    "ukr": "Ти повернувся! Ти живий! <w>Чудово!</w> Гадаю, той вибух - твоїх рук справа?"
   },
   {
     "index": 1205,
@@ -3736,7 +3736,7 @@
     ],
     "eng": "Yep! That crusty old tower was an eyesore anyway.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ага! Та стара облізла вежа однаково тільки око муляла."
   },
   {
     "index": 1206,
@@ -3753,7 +3753,7 @@
       "<s>",
       "</s>"
     ],
-    "ukr": ""
+    "ukr": "Дивовижно! Сьогодні в мене жодного каменя не кинули, здається, містяни справді ...<s>вдячні!</s>"
   },
   {
     "index": 1207,
@@ -3770,7 +3770,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Слухай, <f cn=plk>Чумний Лицарю</f>... Я знаю, що ти зробив усі ці зілля й усе підірвав... щоб мене вразити."
   },
   {
     "index": 1208,
@@ -3782,6 +3782,6 @@
     "next_ids": [],
     "eng": "I'm so flattered, really I am. I have to make a confession, though. You're ... not my type. I'm so sorry.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мені так приємно, справді. Але мушу зізнатися. Ти ... не в моєму смаку. Мені дуже шкода."
   }
 ]

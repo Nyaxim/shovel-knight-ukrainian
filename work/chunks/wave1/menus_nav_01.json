@@ -425,7 +425,7 @@
     },
     "eng": "Cheat Code Discovered!\nActivating this code cannot be undone, and feats will not unlock for this profile!\n\nAre you absolutely sure?",
     "tags_signature": [],
-    "ukr": "Чит-код знайдено!\nАктивацію цього коду неможливо скасувати, а подвиги в цьому профілі не відкриватимуться!\n\nВи точно впевнені?"
+    "ukr": "Чит-код знайдено!\nАктивацію цього коду неможливо скасувати, а подвиги в цьому профілі не відкриватимуться!\n\nВи справді впевнені?"
   },
   {
     "index": 42,
@@ -437,7 +437,7 @@
     },
     "eng": "Cheat Code Discovered!\nActivating this code cannot be undone!\n\nAre you absolutely sure?",
     "tags_signature": [],
-    "ukr": "Чит-код знайдено!\nАктивацію цього коду неможливо скасувати!\n\nВи точно впевнені?"
+    "ukr": "Чит-код знайдено!\nАктивацію цього коду неможливо скасувати!\n\nВи справді впевнені?"
   },
   {
     "index": 43,
@@ -485,7 +485,7 @@
     },
     "eng": "Enter Body Swap Mode!\nBefore you begin, would you like to swap the bodies of any characters in the main cast? Note: you can perform this action at any time in the pause menu.",
     "tags_signature": [],
-    "ukr": "Увімкнути режим обміну тілами!\nПеред початком бажаєте поміняти місцями тіла персонажів основного складу? Примітка: це можна зробити будь-коли в меню паузи."
+    "ukr": "Режим обміну тілами!\nПеред початком бажаєте змінити тіла будь-яких персонажів основного складу? Примітка: це можна зробити будь-коли в меню паузи."
   },
   {
     "index": 47,
@@ -668,7 +668,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": "Цю дію неможливо скасувати! Створіть <f cn=green>копію</f> профілю збереження перед продовженням.\n\nВи точно впевнені?"
+    "ukr": "Цю дію неможливо скасувати! Створіть <f cn=green>копію</f> профілю збереження перед продовженням.\n\nВи справді впевнені?"
   },
   {
     "index": 62,
@@ -692,7 +692,7 @@
     },
     "eng": "This will delete all saved profiles. This cannot be undone!\n\nAre you absolutely sure?",
     "tags_signature": [],
-    "ukr": "Це видалить усі збережені профілі. Дію неможливо скасувати!\n\nВи точно впевнені?"
+    "ukr": "Це видалить усі збережені профілі. Дію неможливо скасувати!\n\nВи справді впевнені?"
   },
   {
     "index": 64,
@@ -872,7 +872,7 @@
     },
     "eng": "This will delete all saved profiles, feats, challenges, and options. This cannot be undone!\n\nAre you absolutely sure?",
     "tags_signature": [],
-    "ukr": "Це видалить усі збережені профілі, подвиги, випробування та налаштування. Дію неможливо скасувати!\n\nВи точно впевнені?"
+    "ukr": "Це видалить усі збережені профілі, подвиги, випробування та налаштування. Дію неможливо скасувати!\n\nВи справді впевнені?"
   },
   {
     "index": 78,
@@ -884,7 +884,7 @@
     },
     "eng": "This will delete all showdown progress, settings, unlockables, and records. This cannot be undone!\n\nAre you absolutely sure?",
     "tags_signature": [],
-    "ukr": "Це видалить увесь прогрес Сутички, налаштування, відкриття та рекорди. Дію неможливо скасувати!\n\nВи точно впевнені?"
+    "ukr": "Це видалить увесь прогрес Сутички, налаштування, відкриваний вміст та рекорди. Дію неможливо скасувати!\n\nВи справді впевнені?"
   },
   {
     "index": 79,
@@ -896,7 +896,7 @@
     },
     "eng": "This will delete all progress, settings, unlockables, and records. This cannot be undone!\n\nAre you absolutely sure?",
     "tags_signature": [],
-    "ukr": "Це видалить увесь прогрес, налаштування, відкриття та рекорди. Дію неможливо скасувати!\n\nВи точно впевнені?"
+    "ukr": "Це видалить увесь прогрес, налаштування, відкриваний вміст та рекорди. Дію неможливо скасувати!\n\nВи справді впевнені?"
   },
   {
     "index": 80,
@@ -1523,7 +1523,7 @@
     },
     "eng": "Pause on Lost Focus",
     "tags_signature": [],
-    "ukr": "Пауза при втраті фокусу"
+    "ukr": "Пауза поза фокусом"
   },
   {
     "index": 186,
@@ -1547,7 +1547,7 @@
     },
     "eng": "Subweapon Input Type",
     "tags_signature": [],
-    "ukr": "Кнопка спецзброї"
+    "ukr": "Кнопка доп. зброї"
   },
   {
     "index": 188,
@@ -1559,7 +1559,7 @@
     },
     "eng": "-Subweapon Input-",
     "tags_signature": [],
-    "ukr": "-Кнопка спецзброї-"
+    "ukr": "-Кнопка доп. зброї-"
   },
   {
     "index": 189,
@@ -1607,7 +1607,7 @@
     },
     "eng": "Heirloom",
     "tags_signature": [],
-    "ukr": "Цінності"
+    "ukr": "Родова цінність"
   },
   {
     "index": 193,
@@ -1643,7 +1643,7 @@
     },
     "eng": "Subweapon button also attacks",
     "tags_signature": [],
-    "ukr": "Кнопка спецзброї також атакує"
+    "ukr": "Кнопка доп. зброї також атакує"
   },
   {
     "index": 196,
@@ -1811,7 +1811,7 @@
     },
     "eng": "Changes will take effect during next Joustus action.",
     "tags_signature": [],
-    "ukr": "Зміни діятимуть із наступної дії Джаустусу."
+    "ukr": "Зміни діятимуть із наступного ходу Джаустусу."
   },
   {
     "index": 210,
@@ -2142,7 +2142,7 @@
       "<b key=+>",
       "</b>"
     ],
-    "ukr": "Спецзброя:\n<b key=1></b>...<b key=+></b>"
+    "ukr": "Доп. зброя:\n<b key=1></b>...<b key=+></b>"
   },
   {
     "index": 244,
@@ -2226,7 +2226,7 @@
     },
     "eng": "Edit Controls",
     "tags_signature": [],
-    "ukr": "Налашт. кноп."
+    "ukr": "Налаштувати"
   },
   {
     "index": 251,
@@ -2412,7 +2412,7 @@
     },
     "eng": "Subweapon",
     "tags_signature": [],
-    "ukr": "Спецзброя"
+    "ukr": "Доп. зброя"
   },
   {
     "index": 268,
@@ -2424,7 +2424,7 @@
     },
     "eng": "Subweapon Next",
     "tags_signature": [],
-    "ukr": "Спец. +1"
+    "ukr": "Доп. +1"
   },
   {
     "index": 269,
@@ -2436,7 +2436,7 @@
     },
     "eng": "Subweapon Prev",
     "tags_signature": [],
-    "ukr": "Спец. -1"
+    "ukr": "Доп. -1"
   },
   {
     "index": 270,
@@ -2553,7 +2553,7 @@
     "width_budget": null,
     "eng": "Unlockables",
     "tags_signature": [],
-    "ukr": "Відкриття"
+    "ukr": "Відкриваний вміст"
   },
   {
     "index": 304,
@@ -2707,7 +2707,7 @@
       "%i",
       "%%"
     ],
-    "ukr": "%i з %i (%i%%) всього "
+    "ukr": "%i з %i (%i%%) загалом "
   },
   {
     "index": 1126,

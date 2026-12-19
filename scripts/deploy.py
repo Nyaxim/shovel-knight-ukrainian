@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Safely deploy localized .pak files (deu slot + optional loctext_eng.pak) to Steam folder."""
+"""Safely deploy localized .pak files (deu slot + optional patches) to Steam folder."""
 
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ from deploy_common import (
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Deploy smoke/localized .pak files to Steam game folder.")
+    parser = argparse.ArgumentParser(description="Deploy localized .pak files to Steam game folder.")
     parser.add_argument("--src", default=DEFAULT_SRC_DIR, help="Source dir with built .pak files")
     parser.add_argument("--game-dir", default=DEFAULT_GAME_DIR, help="Steam game data/ directory")
     parser.add_argument("--backup-dir", default=DEFAULT_BACKUP_DIR, help="Original clean .pak backup dir")

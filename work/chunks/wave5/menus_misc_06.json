@@ -6,7 +6,7 @@
     "width_budget": null,
     "eng": "Short in stature, short in speech, short on patience!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Малий на зріст, скупий на слово, та ще й терпець короткий!"
   },
   {
     "index": 971,
@@ -15,7 +15,7 @@
     "width_budget": null,
     "eng": "The Destroyer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Руйнівник"
   },
   {
     "index": 972,
@@ -24,7 +24,7 @@
     "width_budget": null,
     "eng": "...But very large in ambition, and heavy in firepower.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "...Зате величезні амбіції й важка вогнева міць."
   },
   {
     "index": 973,
@@ -33,7 +33,7 @@
     "width_budget": null,
     "eng": "A Cool Reception",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Холодний прийом"
   },
   {
     "index": 974,
@@ -42,7 +42,7 @@
     "width_budget": null,
     "eng": "In the absence of solar heating, prepare to take a polar beating!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Де сонце не гріє - тепла не чекай; полярні стусани мерщій зустрічай!"
   },
   {
     "index": 975,
@@ -51,7 +51,7 @@
     "width_budget": null,
     "eng": "The Stalwart",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Непохитний"
   },
   {
     "index": 976,
@@ -63,7 +63,7 @@
       "<f cn=pok>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Хм! <f cn=pok>Полярному Лицарю</f> нема коли панькатися з вашими тепличними дурницями."
   },
   {
     "index": 977,
@@ -72,7 +72,7 @@
     "width_budget": null,
     "eng": "High Above the Land",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Високо над землею"
   },
   {
     "index": 978,
@@ -81,7 +81,7 @@
     "width_budget": null,
     "eng": "A grand airship, once the pinnacle of luxury transportation.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Величний дирижабль, колись вершина розкішних подорожей."
   },
   {
     "index": 979,
@@ -90,7 +90,7 @@
     "width_budget": null,
     "eng": "The Spin Controller",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Майстер обертів"
   },
   {
     "index": 980,
@@ -102,7 +102,7 @@
       "<f cn=prk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Не перегинайте, бо <f cn=prk>Пропелерний Лицар</f> пустить вас за борт!"
   },
   {
     "index": 981,
@@ -111,7 +111,7 @@
     "width_budget": null,
     "eng": "The Fateful Return",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Фатальне повернення"
   },
   {
     "index": 982,
@@ -123,7 +123,7 @@
       "<f cn=tof>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здійміться на <f cn=tof>Вежу Долі</f> й зустріньте свою долю!"
   },
   {
     "index": 983,
@@ -132,7 +132,7 @@
     "width_budget": null,
     "eng": "The Inner Struggle",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Внутрішня боротьба"
   },
   {
     "index": 984,
@@ -141,7 +141,7 @@
     "width_budget": null,
     "eng": "As the drama mounts, be ready for anything!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Драма наростає - будьте готові до всього!"
   },
   {
     "index": 985,
@@ -150,7 +150,7 @@
     "width_budget": null,
     "eng": "The Forlorn Sanctum",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Покинуте святилище"
   },
   {
     "index": 986,
@@ -159,7 +159,7 @@
     "width_budget": null,
     "eng": "The quiet is disquieting, but your mission must not fail!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ця тиша тривожить, але ви не смієте схибити!"
   },
   {
     "index": 987,
@@ -168,7 +168,7 @@
     "width_budget": null,
     "eng": "The Possessor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поневолювачка"
   },
   {
     "index": 988,
@@ -179,7 +179,7 @@
     "tags_signature": [
       "[E|him]"
     ],
-    "ukr": ""
+    "ukr": "Якби ж тільки переконати її дослухатися до голосу розуму! Та ні... доведеться битися."
   },
   {
     "index": 989,
@@ -188,7 +188,7 @@
     "width_budget": null,
     "eng": "The Betrayer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зрадник"
   },
   {
     "index": 990,
@@ -199,7 +199,7 @@
     "tags_signature": [
       "[!E]"
     ],
-    "ukr": ""
+    "ukr": "Амулет розбито, [!E] переможена, і справжнє зло вийшло на світло."
   },
   {
     "index": 991,
@@ -208,7 +208,7 @@
     "width_budget": null,
     "eng": "A Return to Order",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повернення до ладу"
   },
   {
     "index": 992,
@@ -217,7 +217,7 @@
     "width_budget": null,
     "eng": "The land is free, and the danger is over. So ends this adventure...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Край вільний, небезпека минула. Так закінчується ця пригода..."
   },
   {
     "index": 993,
@@ -226,7 +226,7 @@
     "width_budget": null,
     "eng": "Reprise",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Реприза"
   },
   {
     "index": 994,
@@ -235,7 +235,7 @@
     "width_budget": null,
     "eng": "One last celebration is in order! For shovelry!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Час для останнього свята! За лопатство!"
   },
   {
     "index": 995,
@@ -244,7 +244,7 @@
     "width_budget": null,
     "eng": "Meet the Toads",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайомтеся, Жаби"
   },
   {
     "index": 996,
@@ -253,7 +253,7 @@
     "width_budget": null,
     "eng": "Kick some amphibious beats with the Battletoads!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відривайтеся під земноводні біти з Бойовими Жабами!"
   },
   {
     "index": 997,
@@ -262,7 +262,7 @@
     "width_budget": null,
     "eng": "The Wookie Hole",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вукі-нора"
   },
   {
     "index": 998,
@@ -271,7 +271,7 @@
     "width_budget": null,
     "eng": "The perfect soundtrack for your descent into madness.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ідеальний саундтрек для спуску в безумство."
   },
   {
     "index": 999,
@@ -280,7 +280,7 @@
     "width_budget": null,
     "eng": "To the Turbo Tunnel",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "До Турботунелю"
   },
   {
     "index": 1000,
@@ -289,7 +289,7 @@
     "width_budget": null,
     "eng": "A song for a leisurely bike ride.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пісня для неквапливої велопрогулянки."
   },
   {
     "index": 1001,
@@ -298,7 +298,7 @@
     "width_budget": null,
     "eng": "Battle the Battletoads",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій з Бойовими Жабами"
   },
   {
     "index": 1002,
@@ -310,7 +310,7 @@
       "<f cn=green>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Усе вирішиться зараз! Покажіть <f cn=green>справжнє обличчя</f>!"
   },
   {
     "index": 1003,
@@ -319,7 +319,7 @@
     "width_budget": null,
     "eng": "Pause",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пауза"
   },
   {
     "index": 1004,
@@ -328,7 +328,7 @@
     "width_budget": null,
     "eng": "Stomp your feet! Clap your hands! Stomp your feet! Clap your hands!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тупніть ногою! Плесніть у долоні! Тупніть ногою! Плесніть у долоні!"
   },
   {
     "index": 1005,
@@ -337,7 +337,7 @@
     "width_budget": null,
     "eng": "The Blades of Chaos",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Клинки Хаосу"
   },
   {
     "index": 1006,
@@ -346,7 +346,7 @@
     "width_budget": null,
     "eng": "Take on the God of War and prove your mettle!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Киньте виклик Богу війни й покажіть свій гарт!"
   },
   {
     "index": 1007,
@@ -355,7 +355,7 @@
     "width_budget": null,
     "eng": "Steel Thy Shovel!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гартуй лопату!"
   },
   {
     "index": 1008,
@@ -364,7 +364,7 @@
     "width_budget": null,
     "eng": "Good song for thinking.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Добра пісня, щоб думати."
   },
   {
     "index": 1009,
@@ -373,7 +373,7 @@
     "width_budget": null,
     "eng": "A Decisive Blow",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вирішальний удар"
   },
   {
     "index": 1010,
@@ -382,7 +382,7 @@
     "width_budget": null,
     "eng": "Exciting song. Battle! Challenge!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Захоплива пісня. Бій! Виклик!"
   },
   {
     "index": 1011,
@@ -391,7 +391,7 @@
     "width_budget": null,
     "eng": "No Weapons Here",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тут без зброї"
   },
   {
     "index": 1012,
@@ -400,7 +400,7 @@
     "width_budget": null,
     "eng": "People above like this song. hear it from topside sometimes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Людям нагорі подобається. Улун інколи чує її згори."
   },
   {
     "index": 1013,
@@ -409,7 +409,7 @@
     "width_budget": null,
     "eng": "The Alchemist's Haven",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Прихисток алхіміків"
   },
   {
     "index": 1014,
@@ -418,7 +418,7 @@
     "width_budget": null,
     "eng": "everyone like this song, so play it always!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усім подобається, тож Улун грає завжди!"
   },
   {
     "index": 1015,
@@ -427,7 +427,7 @@
     "width_budget": null,
     "eng": "Prime Your Potions!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Готуй зілля!"
   },
   {
     "index": 1016,
@@ -436,7 +436,7 @@
     "width_budget": null,
     "eng": "Is scary song, but also adventure!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Страшна пісня, але й пригода теж!"
   },
   {
     "index": 1017,
@@ -445,7 +445,7 @@
     "width_budget": null,
     "eng": "Flowers of Antimony",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сурм’яні квіти"
   },
   {
     "index": 1018,
@@ -457,7 +457,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Лікар-Лицар любить цю. <f cn=migreen>Улун</f> вибачається, що забув."
   },
   {
     "index": 1019,
@@ -466,7 +466,7 @@
     "width_budget": null,
     "eng": "Waltz for One",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вальс для одного"
   },
   {
     "index": 1020,
@@ -475,7 +475,7 @@
     "width_budget": null,
     "eng": "Relaxing song, but so lonely...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спокійна пісня, але така самотня..."
   },
   {
     "index": 1021,
@@ -484,7 +484,7 @@
     "width_budget": null,
     "eng": "Disturbing the Peace",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Порушення спокою"
   },
   {
     "index": 1022,
@@ -493,7 +493,7 @@
     "width_budget": null,
     "eng": "big trouble make for exciting battle!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Велика халепа - захопливий бій!"
   },
   {
     "index": 1023,
@@ -502,7 +502,7 @@
     "width_budget": null,
     "eng": "Art Through Adversity",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мистецтво крізь негаразди"
   },
   {
     "index": 1024,
@@ -511,7 +511,7 @@
     "width_budget": null,
     "eng": "song for appreciating art. why so crazy?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пісня, щоб милуватися мистецтвом. Чого така шалена?"
   },
   {
     "index": 1025,
@@ -520,7 +520,7 @@
     "width_budget": null,
     "eng": "Tango of the Troupple King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Танго Короля Яблориба"
   },
   {
     "index": 1026,
@@ -534,7 +534,7 @@
       "<f cn=red>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=migreen>Улун</f> мріє зустріти <f cn=red>Короля Яблориба</f>. Зіграти йому музики."
   },
   {
     "index": 1027,
@@ -543,7 +543,7 @@
     "width_budget": null,
     "eng": "The Vital Vitriol",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Їдкий купорос"
   },
   {
     "index": 1028,
@@ -552,7 +552,7 @@
     "width_budget": null,
     "eng": "this song explode with excitement!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ця пісня аж вибухає від запалу!"
   },
   {
     "index": 1029,
@@ -561,7 +561,7 @@
     "width_budget": null,
     "eng": "Battling the Burrower",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій із Копачем"
   },
   {
     "index": 1030,
@@ -570,7 +570,7 @@
     "width_budget": null,
     "eng": "fighting with blue knight. Why does he have a shovel?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бій із блакитним лицарем. Навіщо йому лопата?"
   },
   {
     "index": 1031,
@@ -579,7 +579,7 @@
     "width_budget": null,
     "eng": "The Battle Within",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Битва всередині"
   },
   {
     "index": 1032,
@@ -588,7 +588,7 @@
     "width_budget": null,
     "eng": "Very scary. sometimes scariest thing is self!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дуже страшно. Іноді найстрашніше - ти сам!"
   },
   {
     "index": 1033,
@@ -597,7 +597,7 @@
     "width_budget": null,
     "eng": "Out of the Shadows",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З тіні"
   },
   {
     "index": 1034,
@@ -609,7 +609,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Усі радіють! <f cn=migreen>Улун</f> теж може гуляти?"
   },
   {
     "index": 1035,
@@ -618,7 +618,7 @@
     "width_budget": null,
     "eng": "The Final Note",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Остання нота"
   },
   {
     "index": 1036,
@@ -630,7 +630,7 @@
       "<f cn=migreen>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Пісня для танців! <f cn=migreen>Улун</f> не витримує стільки романтики!"
   },
   {
     "index": 1037,
@@ -639,7 +639,7 @@
     "width_budget": null,
     "eng": "Know Thy True Self",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пізнай себе справжнього"
   },
   {
     "index": 1038,
@@ -648,7 +648,7 @@
     "width_budget": null,
     "eng": "Embraced by Darkness",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "В обіймах темряви"
   },
   {
     "index": 1039,
@@ -657,7 +657,7 @@
     "width_budget": null,
     "eng": "The Final Slash",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Останній розмах"
   },
   {
     "index": 1040,
@@ -666,7 +666,7 @@
     "width_budget": null,
     "eng": "Fate Approaches",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Доля наближається"
   },
   {
     "index": 1041,
@@ -675,7 +675,7 @@
     "width_budget": null,
     "eng": "The Lonely Parapet",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Самотній парапет"
   },
   {
     "index": 1042,
@@ -684,7 +684,7 @@
     "width_budget": null,
     "eng": "Tools of War",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знаряддя війни"
   },
   {
     "index": 1043,
@@ -693,7 +693,7 @@
     "width_budget": null,
     "eng": "Incompleto Sin Ti",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Incompleto Sin Ti"
   },
   {
     "index": 1044,
@@ -702,7 +702,7 @@
     "width_budget": null,
     "eng": "Aqua Vitae",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Aqua Vitae"
   },
   {
     "index": 1045,
@@ -711,7 +711,7 @@
     "width_budget": null,
     "eng": "A Cargo of Fineries",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вантаж розкошів"
   },
   {
     "index": 1046,
@@ -720,7 +720,7 @@
     "width_budget": null,
     "eng": "The Price of Doing Business",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ціна бізнесу"
   },
   {
     "index": 1047,
@@ -729,7 +729,7 @@
     "width_budget": null,
     "eng": "Facing the Task",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Віч-на-віч із викликом"
   },
   {
     "index": 1048,
@@ -738,7 +738,7 @@
     "width_budget": null,
     "eng": "The Struggle Never Ends",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Боротьба не скінчиться"
   },
   {
     "index": 1049,
@@ -747,7 +747,7 @@
     "width_budget": null,
     "eng": "From the Shadows",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Із тіней"
   },
   {
     "index": 1050,
@@ -756,7 +756,7 @@
     "width_budget": null,
     "eng": "In the Halls of the King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У залах короля"
   },
   {
     "index": 1051,
@@ -765,7 +765,7 @@
     "width_budget": null,
     "eng": "A Wintry Paradise",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зимовий рай"
   },
   {
     "index": 1052,
@@ -774,7 +774,7 @@
     "width_budget": null,
     "eng": "Hidden by Night",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Під покровом ночі"
   },
   {
     "index": 1053,
@@ -783,7 +783,7 @@
     "width_budget": null,
     "eng": "Hitting Close to Home",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "За живе"
   },
   {
     "index": 1054,
@@ -792,7 +792,7 @@
     "width_budget": null,
     "eng": "The Magic Mirror",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чарівне дзеркало"
   },
   {
     "index": 1055,
@@ -801,7 +801,7 @@
     "width_budget": null,
     "eng": "A Fool's Wager",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дурне парі"
   },
   {
     "index": 1056,
@@ -810,7 +810,7 @@
     "width_budget": null,
     "eng": "Final Redemption",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Остаточна спокута"
   },
   {
     "index": 1057,
@@ -819,7 +819,7 @@
     "width_budget": null,
     "eng": "One Dark Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Один темний лицар"
   },
   {
     "index": 1058,
@@ -828,7 +828,7 @@
     "width_budget": null,
     "eng": "An Imposition of Order",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нав’язаний порядок"
   },
   {
     "index": 1059,
@@ -837,7 +837,7 @@
     "width_budget": null,
     "eng": "Both Eyes Open",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Обидва ока розплющені"
   },
   {
     "index": 1060,
@@ -846,7 +846,7 @@
     "width_budget": null,
     "eng": "Watch My Sweet Dance Routine!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дивись мій класний танець!"
   },
   {
     "index": 1061,
@@ -855,7 +855,7 @@
     "width_budget": null,
     "eng": "Go No Further!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ні кроку далі!"
   },
   {
     "index": 1062,
@@ -864,7 +864,7 @@
     "width_budget": null,
     "eng": "A Proclamation Most High",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Найвища прокламація"
   },
   {
     "index": 1063,
@@ -873,7 +873,7 @@
     "width_budget": null,
     "eng": "Visiting Mom",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У гостях у мами"
   },
   {
     "index": 1064,
@@ -882,7 +882,7 @@
     "width_budget": null,
     "eng": "Cruise Control",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Круїз-контроль"
   },
   {
     "index": 1065,
@@ -891,7 +891,7 @@
     "width_budget": null,
     "eng": "Crowd Control",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Контроль натовпу"
   },
   {
     "index": 1066,
@@ -900,7 +900,7 @@
     "width_budget": null,
     "eng": "These Noble Halls",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ці шляхетні зали"
   },
   {
     "index": 1067,
@@ -909,7 +909,7 @@
     "width_budget": null,
     "eng": "Earthen Waltz",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Земляний вальс"
   },
   {
     "index": 1068,
@@ -918,7 +918,7 @@
     "width_budget": null,
     "eng": "Overlook Interlude",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Інтерлюдія на узвишші"
   },
   {
     "index": 1069,
@@ -927,7 +927,7 @@
     "width_budget": null,
     "eng": "Étude de L'ordre",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Étude de L'ordre"
   },
   {
     "index": 1070,
@@ -936,7 +936,7 @@
     "width_budget": null,
     "eng": "Troops, Form Up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Війська, шикуйсь!"
   },
   {
     "index": 1071,
@@ -945,7 +945,7 @@
     "width_budget": null,
     "eng": "Canon in B-Flat Major",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Канон(ада) сі-бемоль мажор"
   },
   {
     "index": 1072,
@@ -954,7 +954,7 @@
     "width_budget": null,
     "eng": "Just A Minuet",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Хвилинний менует"
   },
   {
     "index": 1073,
@@ -963,7 +963,7 @@
     "width_budget": null,
     "eng": "The Royal Overture",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Королівська увертюра"
   },
   {
     "index": 1074,
@@ -972,7 +972,7 @@
     "width_budget": null,
     "eng": "Magmazurka in A Mine-r",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Магмазурка в шахт-мінорі"
   },
   {
     "index": 1075,
@@ -981,7 +981,7 @@
     "width_budget": null,
     "eng": "The Hatchling's Reflection",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Роздуми пташеняти"
   },
   {
     "index": 1076,
@@ -990,7 +990,7 @@
     "width_budget": null,
     "eng": "Sonatina Della Torre",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Sonatina Della Torre"
   },
   {
     "index": 1077,
@@ -999,7 +999,7 @@
     "width_budget": null,
     "eng": "Infinity's Prelude",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Прелюдія нескінченності"
   },
   {
     "index": 1078,
@@ -1008,7 +1008,7 @@
     "width_budget": null,
     "eng": "A Round on the Crown",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Раунд за корону"
   },
   {
     "index": 1079,
@@ -1017,7 +1017,7 @@
     "width_budget": null,
     "eng": "The Swift Kicker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Прудкий копняк"
   },
   {
     "index": 1080,
@@ -1026,7 +1026,7 @@
     "width_budget": null,
     "eng": "I Shall Be King For All Time",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я буду королем повік"
   },
   {
     "index": 1081,
@@ -1035,7 +1035,7 @@
     "width_budget": null,
     "eng": "Pride Before Order",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гордість понад порядок"
   },
   {
     "index": 1082,
@@ -1044,7 +1044,7 @@
     "width_budget": null,
     "eng": "A Silly Talking Fish",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дурна балакуча риба"
   },
   {
     "index": 1083,
@@ -1053,7 +1053,7 @@
     "width_budget": null,
     "eng": "Some Blasted Hill",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Якийсь клятий пагорб"
   },
   {
     "index": 1084,
@@ -1062,7 +1062,7 @@
     "width_budget": null,
     "eng": "My Ascent Looms",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мій злет близько"
   },
   {
     "index": 1085,
@@ -1071,7 +1071,7 @@
     "width_budget": null,
     "eng": "The Buzz in the Grotto",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гул у гроті"
   },
   {
     "index": 1086,
@@ -1080,7 +1080,7 @@
     "width_budget": null,
     "eng": "Ye Fruitly Benediction",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Плодове благословення"
   },
   {
     "index": 1087,
@@ -1089,7 +1089,7 @@
     "width_budget": null,
     "eng": "The Crosswise Crosswinds",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поперечні вітри"
   },
   {
     "index": 1088,
@@ -1098,7 +1098,7 @@
     "width_budget": null,
     "eng": "The Oblique Angel",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Косий ангел"
   },
   {
     "index": 1089,
@@ -1107,7 +1107,7 @@
     "width_budget": null,
     "eng": "The Twilight of Tomorrow",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сутінки завтрашнього дня"
   },
   {
     "index": 1090,
@@ -1116,7 +1116,7 @@
     "width_budget": null,
     "eng": "The Fairy Glade",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Феїна галявина"
   },
   {
     "index": 1091,
@@ -1125,7 +1125,7 @@
     "width_budget": null,
     "eng": "All Hail the Fairy King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Слава королю фей"
   },
   {
     "index": 1092,
@@ -1134,7 +1134,7 @@
     "width_budget": null,
     "eng": "Fit to Be Crowned",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гідний корони"
   },
   {
     "index": 1093,
@@ -1143,7 +1143,7 @@
     "width_budget": null,
     "eng": "Coup D'état",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Coup D'état"
   },
   {
     "index": 1094,
@@ -1152,7 +1152,7 @@
     "width_budget": null,
     "eng": "Fields of Fire",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поля вогню"
   },
   {
     "index": 1095,
@@ -1161,7 +1161,7 @@
     "width_budget": null,
     "eng": "Select A Character!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виберіть персонажа!"
   },
   {
     "index": 1096,
@@ -1170,7 +1170,7 @@
     "width_budget": null,
     "eng": "Showdown Results",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підсумки Сутички"
   },
   {
     "index": 1097,
@@ -1179,7 +1179,7 @@
     "width_budget": null,
     "eng": "Make Haste!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мерщій!"
   },
   {
     "index": 1098,
@@ -1188,7 +1188,7 @@
     "width_budget": null,
     "eng": "Some Kind of Colosseum",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Якийсь там Колізей"
   },
   {
     "index": 1099,
@@ -1197,7 +1197,7 @@
     "width_budget": null,
     "eng": "The War in the Mirror",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Війна в дзеркалі"
   },
   {
     "index": 1100,
@@ -1206,7 +1206,7 @@
     "width_budget": null,
     "eng": "Par-tay rap!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Паті-реп!"
   },
   {
     "index": 2481,
@@ -1220,7 +1220,7 @@
       "</f>",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "Зараз грає: <f cn=shk>%s</f>\nРежим: %s"
   },
   {
     "index": 2482,
@@ -1232,7 +1232,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Продовжити <b menuaction=buttonA></b>"
   },
   {
     "index": 2483,
@@ -1244,7 +1244,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Грати <b menuaction=buttonA></b>"
   },
   {
     "index": 2484,
@@ -1256,7 +1256,7 @@
       "<b menuaction=buttonA>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Пауза <b menuaction=buttonA></b>"
   },
   {
     "index": 2485,
@@ -1269,7 +1269,7 @@
       "</b>",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "Режим <b menuaction=select></b>: %s"
   },
   {
     "index": 2486,
@@ -1281,7 +1281,7 @@
       "<b action=start>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Далі <b action=start></b>"
   },
   {
     "index": 2487,
@@ -1293,7 +1293,7 @@
       "<b action=start>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Заново <b action=start></b>"
   },
   {
     "index": 2488,
@@ -1302,7 +1302,7 @@
     "width_budget": null,
     "eng": "Play Single",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Один трек"
   },
   {
     "index": 2489,
@@ -1311,7 +1311,7 @@
     "width_budget": null,
     "eng": "Repeat Single",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повтор треку"
   },
   {
     "index": 2490,
@@ -1320,7 +1320,7 @@
     "width_budget": null,
     "eng": "Play All",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі по черзі"
   },
   {
     "index": 2491,
@@ -1329,7 +1329,7 @@
     "width_budget": null,
     "eng": "Play All Shuffled",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі впереміш"
   },
   {
     "index": 2492,
@@ -1338,7 +1338,7 @@
     "width_budget": null,
     "eng": "Repeat All",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повтор усіх"
   },
   {
     "index": 2493,
@@ -1347,7 +1347,7 @@
     "width_budget": null,
     "eng": "Repeat All Shuffled",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повтор усіх упереміш"
   },
   {
     "index": 2494,
@@ -1356,7 +1356,7 @@
     "width_budget": null,
     "eng": "Showdown",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сутичка"
   },
   {
     "index": 2495,
@@ -1365,7 +1365,7 @@
     "width_budget": null,
     "eng": "All",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усі"
   },
   {
     "index": 2496,
@@ -1376,7 +1376,7 @@
     "tags_signature": [
       "%i"
     ],
-    "ukr": ""
+    "ukr": "Пісня #%i"
   },
   {
     "index": 2358,
@@ -1385,7 +1385,7 @@
     "width_budget": null,
     "eng": "New Special Challenges Unlocked!!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відкрито нові особливі випробування!!"
   },
   {
     "index": 2377,
@@ -1394,7 +1394,7 @@
     "width_budget": null,
     "eng": "Special",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Особливе"
   },
   {
     "index": 781,
@@ -1403,7 +1403,7 @@
     "width_budget": null,
     "eng": "Memory of Adventure",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спогад про пригоду"
   },
   {
     "index": 782,
@@ -1412,7 +1412,7 @@
     "width_budget": null,
     "eng": "Memory of Conflict",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Спогад про сутичку"
   },
   {
     "index": 783,
@@ -1421,7 +1421,7 @@
     "width_budget": null,
     "eng": "Tower of Fate",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вежа Долі"
   },
   {
     "index": 2622,
@@ -1433,7 +1433,7 @@
       "<f cn=spk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=spk>Примарний Лицар</f>"
   },
   {
     "index": 2462,
@@ -1442,7 +1442,7 @@
     "width_budget": null,
     "eng": "Enemies Defeated",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ворогів здолано"
   },
   {
     "index": 2463,
@@ -1451,7 +1451,7 @@
     "width_budget": null,
     "eng": "stock Remaining",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Залишок життів"
   },
   {
     "index": 2464,
@@ -1460,7 +1460,7 @@
     "width_budget": null,
     "eng": "Score",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Очки"
   },
   {
     "index": 2465,
@@ -1469,7 +1469,7 @@
     "width_budget": null,
     "eng": "K.O. earned",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Нокаутів"
   },
   {
     "index": 2466,
@@ -1478,7 +1478,7 @@
     "width_budget": null,
     "eng": "falls",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Падіння"
   },
   {
     "index": 2467,
@@ -1487,7 +1487,7 @@
     "width_budget": null,
     "eng": "Targets Score",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Очки за мішені"
   },
   {
     "index": 2468,
@@ -1496,7 +1496,7 @@
     "width_budget": null,
     "eng": "Gems Collected",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зібрано самоцвітів"
   },
   {
     "index": 2469,
@@ -1505,7 +1505,7 @@
     "width_budget": null,
     "eng": "Knight Rankings",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рейтинг лицарів"
   },
   {
     "index": 2472,
@@ -1514,7 +1514,7 @@
     "width_budget": null,
     "eng": "Winner:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Переможець:"
   },
   {
     "index": 2473,
@@ -1523,7 +1523,7 @@
     "width_budget": null,
     "eng": "New High Score:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Новий рекорд:"
   },
   {
     "index": 2474,
@@ -1532,7 +1532,7 @@
     "width_budget": null,
     "eng": "Score:",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Рахунок:"
   },
   {
     "index": 1339,
@@ -1544,7 +1544,7 @@
       "<b key=F4>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b key=F4></b> Синхронізація Steam"
   },
   {
     "index": 1340,
@@ -1553,7 +1553,7 @@
     "width_budget": null,
     "eng": "Syncing...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Синхронізація..."
   },
   {
     "index": 1341,
@@ -1562,7 +1562,7 @@
     "width_budget": null,
     "eng": "Complete!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Готово!"
   },
   {
     "index": 784,
@@ -1571,7 +1571,7 @@
     "width_budget": null,
     "eng": "Long ago, the lands were untamed,\nand roamed by legendary adventurers!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колись давно землі були дикі,\nі мандрували ними легендарні шукачі пригод!"
   },
   {
     "index": 785,
@@ -1585,7 +1585,7 @@
       "<f cn=shk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Найяскравіше з-поміж героїв сяяли\n<f cn=sk>Лицар Лопати</f> і <f cn=shk>Лицарка Щита</f>."
   },
   {
     "index": 786,
@@ -1597,7 +1597,7 @@
       "<f cn=tof>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Але їхні спільні мандри скінчилися\n біля <f cn=tof>Вежі Долі</f>,\nколи проклятий амулет\nнаслав жахливі чари."
   },
   {
     "index": 787,
@@ -1611,7 +1611,7 @@
       "<f cn=shk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Коли <f cn=sk>Лицар Лопати</f> опритомнів,\nВежу було запечатано,\nа <f cn=shk>Лицарка Щита</f> зникла."
   },
   {
     "index": 788,
@@ -1624,7 +1624,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Зломлений духом,\nзгорьований <f cn=sk>Лицар Лопати</f>\nпішов жити в самотині."
   },
   {
     "index": 789,
@@ -1638,7 +1638,7 @@
       "<f cn=onq>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Та без захисників край\nзахопила лиха сила:\n[!E] та її\n<f cn=onq>Орден без жалю</f>!"
   },
   {
     "index": 790,
@@ -1647,7 +1647,7 @@
     "width_budget": null,
     "eng": "Now, the Tower is unsealed,\nand devastation looms.\n A new adventure is about to begin...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тепер Вежу розпечатано,\nі насувається спустошення.\n Нова пригода от-от почнеться..."
   },
   {
     "index": 791,
@@ -1656,7 +1656,7 @@
     "width_budget": null,
     "eng": "Long ago, the lands were untamed,\nand roamed by legendary adventurers!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колись давно землі були дикі,\nі мандрували ними легендарні шукачі пригод!"
   },
   {
     "index": 792,
@@ -1665,7 +1665,7 @@
     "width_budget": null,
     "eng": "But villainy ran rampant, and in time,\neven the most stalwart heroes fell.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Але лиходійство буяло, і з часом\nполягли навіть найстійкіші герої."
   },
   {
     "index": 793,
@@ -1679,7 +1679,7 @@
       "<f cn=onq>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Поки не було захисників, <f cn=en>Чаклунка</f> та її <f cn=onq>Орден без жалю</f> захопили владу."
   },
   {
     "index": 794,
@@ -1691,7 +1691,7 @@
       "<f cn=plk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Та ніхто й не здогадувався,\nщо шалений алхімік <f cn=plk>Чумний Лицар</f>\nмав власні плани."
   },
   {
     "index": 795,
@@ -1700,7 +1700,7 @@
     "width_budget": null,
     "eng": "He sought nothing less than to \nconcoct a potion of unlimited power!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Він прагнув ні більше ні менше як \nзварити зілля безмежної сили!"
   },
   {
     "index": 796,
@@ -1709,7 +1709,7 @@
     "width_budget": null,
     "eng": "A draft so fiendishly potent that nothing he desired\nwould be out of his reach.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Настій такий диявольськи могутній, що все бажане\nопиниться в його руках."
   },
   {
     "index": 797,
@@ -1718,7 +1718,7 @@
     "width_budget": null,
     "eng": "Each Knight unknowingly guards a crucial ingredient.\nNow, the collection must begin...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кожен лицар, сам того не відаючи, стереже безцінний складник.\nТож час починати збір..."
   },
   {
     "index": 798,
@@ -1727,7 +1727,7 @@
     "width_budget": null,
     "eng": "Long ago, the lands were untamed, and roamed by legendary adventurers!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колись давно землі були дикі, і мандрували ними легендарні шукачі пригод!"
   },
   {
     "index": 799,
@@ -1736,7 +1736,7 @@
     "width_budget": null,
     "eng": "but although the land is peaceful... for some, freedom is a far gone memory.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Та хоч у краю панує мир... для декого свобода - лише далекий спогад."
   },
   {
     "index": 800,
@@ -1750,7 +1750,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=spk>Примарний Лицар</f>, слуга \n<f cn=en>Чаклунки</f>, отримав моторошне завдання."
   },
   {
     "index": 801,
@@ -1759,7 +1759,7 @@
     "width_budget": null,
     "eng": "he must recruit a group of knights and form an invincible order!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Він мусить завербувати лицарів і створити непереможний орден!"
   },
   {
     "index": 802,
@@ -1768,7 +1768,7 @@
     "width_budget": null,
     "eng": "with each member gathered, a treasured keepsake grows in power...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З кожним завербованим лицарем заповітна пам’ятка набирає сили..."
   },
   {
     "index": 803,
@@ -1777,7 +1777,7 @@
     "width_budget": null,
     "eng": "an artifact that can restore his humanity, but only when his task is complete.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Цей артефакт поверне йому людяність - але лише тоді, коли завдання буде виконано."
   },
   {
     "index": 804,
@@ -1789,7 +1789,7 @@
       "<f cn=tof>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "І ось він покидає мури <f cn=tof>Вежі Долі</f>. Час жнецеві вирушати по свою здобич."
   },
   {
     "index": 805,
@@ -1798,7 +1798,7 @@
     "width_budget": null,
     "eng": "Long ago, the lands were untamed, and roamed by legendary adventurers!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колись давно землі були дикі, і мандрували ними легендарні шукачі пригод!"
   },
   {
     "index": 806,
@@ -1807,7 +1807,7 @@
     "width_budget": null,
     "eng": "by all appearances, peace\nhas flourished, and carefree\nnew pastimes have taken hold.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "З усього видно, що мир\nрозквітнув, а безтурботні\nнові розваги захопили всіх."
   },
   {
     "index": 807,
@@ -1819,7 +1819,7 @@
       "<f cn=jst>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Карткова гра <f cn=jst>Джаустус</f>\nпідкорила край, а з нею\nприйшла звістка про великий турнір."
   },
   {
     "index": 808,
@@ -1831,7 +1831,7 @@
       "<f cn=jst>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Очолюють змагання\nтри <f cn=jst>судді Джаустусу</f>.\nЦих мудрих королів обрано,\nщоб нести радість і єдність."
   },
   {
     "index": 809,
@@ -1843,7 +1843,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Змагання дуже цікавить <f cn=kk>Короля-Лицаря</f>. Хоч дехто й зве його дурнем, що грається в короля,\nнавіть дурні знають:"
   },
   {
     "index": 810,
@@ -1857,7 +1857,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "хто здолає всіх трьох <f cn=jst>суддів Джаустусу</f>, той здобуде неймовірний скарб і буде увінчаний як\n<f cn=kk>король карт</f>!"
   },
   {
     "index": 811,
@@ -1871,7 +1871,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Здобути <f cn=jst>Корону Джаустусу</f>\nнепросто, але\n<f cn=kk>Король-Лицар</f> уперто плете інтриги,\nпрямуючи до власного королівства."
   },
   {
     "index": 812,
@@ -1883,7 +1883,7 @@
       "<f cn=tof>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "У <f cn=tof>Вежі Долі</f> було неспокійно. Відкрилася жахлива правда."
   },
   {
     "index": 813,
@@ -1897,7 +1897,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=spk>Примарний Лицар</f> вилетів геть,\nпалаючи люттю на <f cn=en>Чаклунку</f>.\nЇхня остання битва була неминуча!"
   },
   {
     "index": 814,
@@ -1906,7 +1906,7 @@
     "width_budget": null,
     "eng": "the residents of the tower gathered.\nthey boldly decided to rebel\nand help their friend.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мешканці вежі зібралися.\nВони сміливо вирішили повстати\nй допомогти своєму другові."
   },
   {
     "index": 815,
@@ -1918,7 +1918,7 @@
       "<f cn=en>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Поспіхом вони задумали переробити Чарівне дзеркало. Може, вдасться замкнути в ньому <f cn=en>Чаклунку</f>!"
   },
   {
     "index": 816,
@@ -1927,7 +1927,7 @@
     "width_budget": null,
     "eng": "with the preparations complete, the ramshackle contraption sprang to life.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Коли все було готово, хистка конструкція ожила."
   },
   {
     "index": 817,
@@ -1936,7 +1936,7 @@
     "width_budget": null,
     "eng": "but something went terribly wrong...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Але щось пішло геть не так..."
   },
   {
     "index": 818,
@@ -1945,7 +1945,7 @@
     "width_budget": null,
     "eng": "but something went terribly wrong...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Але щось пішло геть не так..."
   },
   {
     "index": 1111,
@@ -1956,7 +1956,7 @@
     "tags_signature": [
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s чекає на вас на Арені StreetPass!"
   },
   {
     "index": 1112,
@@ -1965,7 +1965,7 @@
     "width_budget": null,
     "eng": "S. Knight",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Л. Лопати"
   },
   {
     "index": 81,
@@ -1978,7 +1978,7 @@
       "<b menuaction=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b anim=menus/buttons_switch.anb seq=JOYCON> <b menuaction=select></b>"
   },
   {
     "index": 82,
@@ -1991,7 +1991,7 @@
       "<b menuaction=buttonR>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "<b anim=menus/buttons_switch.anb seq=JOYCON> <b menuaction=buttonR></b>"
   },
   {
     "index": 276,
@@ -2000,7 +2000,7 @@
     "width_budget": null,
     "eng": "RELICS",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "РЕЛІКВІЇ"
   },
   {
     "index": 277,
@@ -2009,7 +2009,7 @@
     "width_budget": null,
     "eng": "GEAR",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "СПОРЯДЖ."
   },
   {
     "index": 278,
@@ -2018,7 +2018,7 @@
     "width_budget": null,
     "eng": "DIARY",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "ЩОДЕННИК"
   },
   {
     "index": 279,
@@ -2027,7 +2027,7 @@
     "width_budget": null,
     "eng": "ALCHEMY",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "АЛХІМІЯ"
   },
   {
     "index": 280,
@@ -2036,7 +2036,7 @@
     "width_budget": null,
     "eng": "CURIOS",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "ДИВОВИЖІ"
   },
   {
     "index": 2716,
@@ -2045,7 +2045,7 @@
     "width_budget": null,
     "eng": "HEIRLOOMS",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "ЦІННОСТІ"
   },
   {
     "index": 325,
@@ -2054,7 +2054,7 @@
     "width_budget": null,
     "eng": "Healthy Meal",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ситна страва"
   },
   {
     "index": 326,
@@ -2063,7 +2063,7 @@
     "width_budget": null,
     "eng": "//",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "//"
   },
   {
     "index": 327,
@@ -2072,7 +2072,7 @@
     "width_budget": null,
     "eng": "Magic Drink",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Магічний напій"
   },
   {
     "index": 328,
@@ -2084,7 +2084,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Цей чудовий тонік збільшує <f cn=blue>макс. магію</f> на 10 одиниць!"
   },
   {
     "index": 351,
@@ -2093,7 +2093,7 @@
     "width_budget": null,
     "eng": "Charge Handle",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Руків’я заряду"
   },
   {
     "index": 352,
@@ -2102,7 +2102,7 @@
     "width_budget": null,
     "eng": "Hold your attack to unleash a powerful Charge Slash!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Утримуйте атаку, щоб завдати потужного Зарядженого удару!"
   },
   {
     "index": 353,
@@ -2111,7 +2111,7 @@
     "width_budget": null,
     "eng": "Trench Blade",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Окопне лезо"
   },
   {
     "index": 354,
@@ -2120,7 +2120,7 @@
     "width_budget": null,
     "eng": "Dig up a whole pile in one mighty motion.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розкопуйте цілу купу одним могутнім рухом."
   },
   {
     "index": 355,
@@ -2129,7 +2129,7 @@
     "width_budget": null,
     "eng": "Drop Spark",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Іскра падіння"
   },
   {
     "index": 356,
@@ -2138,7 +2138,7 @@
     "width_budget": null,
     "eng": "Slash to Spark the ground when you're at full health.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Коли здоров’я повне, ударте, щоб викресати іскру по землі."
   },
   {
     "index": 2587,
@@ -2147,7 +2147,7 @@
     "width_budget": null,
     "eng": "Darkness Wisp",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вогник темряви"
   },
   {
     "index": 2588,
@@ -2161,7 +2161,7 @@
       "<f cn=curioPurple>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Збільшує макс. <f cn=curioPurple>темряву</f>, щоб частіше застосовувати <f cn=curioPurple>дивовижі</f>!"
   },
   {
     "index": 2584,
@@ -2173,7 +2173,7 @@
       "%s",
       "%s"
     ],
-    "ukr": ""
+    "ukr": "%s\n%s"
   },
   {
     "index": 2585,
@@ -2182,7 +2182,7 @@
     "width_budget": null,
     "eng": "Willful Wisp",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вогник волі"
   },
   {
     "index": 2586,
@@ -2194,7 +2194,7 @@
       "<f cn=will>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Продовжує ваше не-життя, збільшуючи макс. <f cn=will>волю</f>!"
   },
   {
     "index": 2620,
@@ -2203,7 +2203,7 @@
     "width_budget": null,
     "eng": "An error occurred and the operation could not complete. Please try again!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Сталася помилка, і операцію не вдалося завершити. Спробуйте ще раз!"
   },
   {
     "index": 2621,
@@ -2212,6 +2212,6 @@
     "width_budget": null,
     "eng": "Please sign in to continue.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Щоб продовжити, увійдіть в обліковий запис."
   }
 ]

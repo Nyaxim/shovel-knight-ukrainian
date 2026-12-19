@@ -6,7 +6,7 @@
     "width_budget": null,
     "eng": "Forest of Fishing",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ліс рибалки"
   },
   {
     "index": 737,
@@ -15,7 +15,7 @@
     "width_budget": null,
     "eng": "Bottomless Quarry",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бездонний кар’єр"
   },
   {
     "index": 738,
@@ -24,7 +24,7 @@
     "width_budget": null,
     "eng": "Shivering Sprint",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тремтливий спринт"
   },
   {
     "index": 1952,
@@ -33,7 +33,7 @@
     "width_budget": null,
     "eng": "Achieve all Showdown Feats.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здійсніть усі подвиги Сутички."
   },
   {
     "index": 1953,
@@ -42,7 +42,7 @@
     "width_budget": null,
     "eng": "King Regnant",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король на троні"
   },
   {
     "index": 1954,
@@ -51,7 +51,7 @@
     "width_budget": null,
     "eng": "Achieve all King Knight Feats.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здійсніть усі подвиги Короля-Лицаря."
   },
   {
     "index": 1128,
@@ -63,7 +63,7 @@
     },
     "eng": "Feat Accomplished: ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Подвиг здійснено: "
   },
   {
     "index": 1129,
@@ -75,7 +75,7 @@
     },
     "eng": "Victory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемога!"
   },
   {
     "index": 1130,
@@ -87,7 +87,7 @@
     },
     "eng": "Finish the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру."
   },
   {
     "index": 1131,
@@ -99,7 +99,7 @@
     },
     "eng": "Music Lover",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Меломан"
   },
   {
     "index": 1132,
@@ -111,7 +111,7 @@
     },
     "eng": "Obtain and return all song scrolls.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайдіть і поверніть усі нотні аркуші."
   },
   {
     "index": 1133,
@@ -123,7 +123,7 @@
     },
     "eng": "Master Angler",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Майстер-рибалка"
   },
   {
     "index": 1134,
@@ -135,7 +135,7 @@
     },
     "eng": "Successfully fish 5 sparkling fishing spots.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Успішно порибальте в 5 блискучих рибних місцях."
   },
   {
     "index": 1135,
@@ -147,7 +147,7 @@
     },
     "eng": "Decked Out",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повний комплект"
   },
   {
     "index": 1136,
@@ -159,7 +159,7 @@
     },
     "eng": "Purchase or unlock all relics, equipment, and upgrades.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купіть або відкрийте всі реліквії, спорядження й удосконалення."
   },
   {
     "index": 1137,
@@ -171,7 +171,7 @@
     },
     "eng": "Relic Roundtable",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Круглий стіл реліквій"
   },
   {
     "index": 1138,
@@ -183,7 +183,7 @@
     },
     "eng": "Defeat an enemy by using each relic.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте ворога кожною реліквією."
   },
   {
     "index": 1139,
@@ -195,7 +195,7 @@
     },
     "eng": "I scream for Ichor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кричу за іхором!"
   },
   {
     "index": 1140,
@@ -207,7 +207,7 @@
     },
     "eng": "Sample each of the Troupple King's ichors.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скуштуйте кожен іхор Короля Яблориба."
   },
   {
     "index": 1141,
@@ -219,7 +219,7 @@
     },
     "eng": "Nice Hat...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гарний капелюх..."
   },
   {
     "index": 1142,
@@ -231,7 +231,7 @@
     },
     "eng": "Help out all the moochers in the fancy shop.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Допоможіть усім дармоїдам у модній крамниці."
   },
   {
     "index": 1143,
@@ -243,7 +243,7 @@
     },
     "eng": "Reflect Lord",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Володар відбиття"
   },
   {
     "index": 1144,
@@ -255,7 +255,7 @@
     },
     "eng": "Hit enemies with a reflected projectile 30 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Влучте у ворогів відбитим снарядом 30 разів."
   },
   {
     "index": 1145,
@@ -267,7 +267,7 @@
     },
     "eng": "Again!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ще раз!"
   },
   {
     "index": 1146,
@@ -279,7 +279,7 @@
     },
     "eng": "Finish New Game Plus.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Нову гру+."
   },
   {
     "index": 1147,
@@ -291,7 +291,7 @@
     },
     "eng": "Hall Champion",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чемпіон зали"
   },
   {
     "index": 1148,
@@ -303,7 +303,7 @@
     },
     "eng": "Solve the woes of the Hall of Champions.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дайте раду бідам Зали чемпіонів."
   },
   {
     "index": 1149,
@@ -315,7 +315,7 @@
     },
     "eng": "Well Met",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Радий зустрічі"
   },
   {
     "index": 1150,
@@ -327,7 +327,7 @@
     },
     "eng": "Defeat all of the wandering travelers.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте всіх мандрівників."
   },
   {
     "index": 1151,
@@ -339,7 +339,7 @@
     },
     "eng": "Halfway",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Півдороги"
   },
   {
     "index": 1152,
@@ -351,7 +351,7 @@
     },
     "eng": "Defeat 4 of the Order of No Quarter.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте 4 лицарів Ордену без жалю."
   },
   {
     "index": 1153,
@@ -363,7 +363,7 @@
     },
     "eng": "Hey Big Spender",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На широку ногу"
   },
   {
     "index": 1154,
@@ -375,7 +375,7 @@
     },
     "eng": "Spend a combined 25000 gold.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Витратьте загалом 25000 золота."
   },
   {
     "index": 1155,
@@ -387,7 +387,7 @@
     },
     "eng": "No Damage!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без ушкоджень!"
   },
   {
     "index": 1156,
@@ -399,7 +399,7 @@
     },
     "eng": "Finish any stage without taking damage.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть будь-який рівень, не отримавши шкоди."
   },
   {
     "index": 1157,
@@ -411,7 +411,7 @@
     },
     "eng": "Impossible!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Неможливо!"
   },
   {
     "index": 1158,
@@ -423,7 +423,7 @@
     },
     "eng": "Finish the game without dying.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, жодного разу не загинувши."
   },
   {
     "index": 1159,
@@ -435,7 +435,7 @@
     },
     "eng": "Penny Pincher",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скнара"
   },
   {
     "index": 1160,
@@ -447,7 +447,7 @@
     },
     "eng": "Finish the game without spending any money.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не витративши жодної монети."
   },
   {
     "index": 1161,
@@ -459,7 +459,7 @@
     },
     "eng": "Perfect Platformer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бездоганний платформер"
   },
   {
     "index": 1162,
@@ -471,7 +471,7 @@
     },
     "eng": "Finish the game without falling into a bottomless pit.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, жодного разу не впавши в бездонну прірву."
   },
   {
     "index": 1163,
@@ -483,7 +483,7 @@
     },
     "eng": "Checkpointless",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без контрольних точок"
   },
   {
     "index": 1164,
@@ -495,7 +495,7 @@
     },
     "eng": "Destroy every possible checkpoint in the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знищіть усі контрольні точки в грі."
   },
   {
     "index": 1165,
@@ -507,7 +507,7 @@
     },
     "eng": "First Purchase",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перша покупка"
   },
   {
     "index": 1166,
@@ -519,7 +519,7 @@
     },
     "eng": "Buy your first item.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купіть свій перший предмет."
   },
   {
     "index": 1167,
@@ -531,7 +531,7 @@
     },
     "eng": "Master Shoveler",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Майстер лопати"
   },
   {
     "index": 1168,
@@ -543,7 +543,7 @@
     },
     "eng": "Purchase all available Shovel Blade upgrades.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купіть усі доступні удосконалення Лопати-клинка."
   },
   {
     "index": 1169,
@@ -555,7 +555,7 @@
     },
     "eng": "Flare Wander",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вогняний мандрівник"
   },
   {
     "index": 1170,
@@ -567,7 +567,7 @@
     },
     "eng": "Defeat an enemy with the Flare Wand from more than 25 blocks away.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте ворога Вогняною паличкою з відстані понад 25 блоків."
   },
   {
     "index": 1171,
@@ -579,7 +579,7 @@
     },
     "eng": "Another Dimension",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Інший вимір"
   },
   {
     "index": 1172,
@@ -591,7 +591,7 @@
     },
     "eng": "Collect 2000 worth of gold lying on spikes, while using the Phase Locket.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зберіть 2000 золота на шипах за допомогою Фазового медальйона."
   },
   {
     "index": 1173,
@@ -603,7 +603,7 @@
     },
     "eng": "Super Sphere",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Суперсфера"
   },
   {
     "index": 1174,
@@ -615,7 +615,7 @@
     },
     "eng": "Destroy 5 enemies within 5 seconds using Chaos Spheres.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знищіть 5 ворогів за 5 секунд Сферами хаосу."
   },
   {
     "index": 1175,
@@ -627,7 +627,7 @@
     },
     "eng": "Knuckle Down",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Кастетом по повітрю"
   },
   {
     "index": 1176,
@@ -639,7 +639,7 @@
     },
     "eng": "Hang in the air for more than 4 seconds using the Dust Knuckles.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Протримайтеся в повітрі понад 4 секунди за допомогою Пилових кастетів."
   },
   {
     "index": 1177,
@@ -651,7 +651,7 @@
     },
     "eng": "Reflected Riches",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відбиті багатства"
   },
   {
     "index": 1178,
@@ -663,7 +663,7 @@
     },
     "eng": "Bounce the same Alchemy Coin 5 times in a row.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відбийте ту саму Алхімічну монету 5 разів поспіль."
   },
   {
     "index": 1179,
@@ -675,7 +675,7 @@
     },
     "eng": "Arc of Iron",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Залізна дуга"
   },
   {
     "index": 1180,
@@ -687,7 +687,7 @@
     },
     "eng": "Defeat 3 enemies with one Throwing Anchor.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте 3 ворогів одним Метальним якорем."
   },
   {
     "index": 1181,
@@ -699,7 +699,7 @@
     },
     "eng": "Flying Feat",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Крилатий подвиг"
   },
   {
     "index": 1182,
@@ -711,7 +711,7 @@
     },
     "eng": "Defeat 3 enemies using the Propeller Dagger without touching the ground.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте 3 ворогів Пропелерним кинджалом, не торкаючись землі."
   },
   {
     "index": 1183,
@@ -723,7 +723,7 @@
     },
     "eng": "Boom!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бум!"
   },
   {
     "index": 1184,
@@ -735,7 +735,7 @@
     },
     "eng": "Defeat 5 foes at once using the War Horn.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте 5 ворогів одночасно Бойовим рогом."
   },
   {
     "index": 1185,
@@ -747,7 +747,7 @@
     },
     "eng": "Clearing a Path",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розчищаючи шлях"
   },
   {
     "index": 1186,
@@ -759,7 +759,7 @@
     },
     "eng": "Run over 5 enemies using the same Mobile Gear.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Переїдьте 5 ворогів однією Рухомою шестернею."
   },
   {
     "index": 1187,
@@ -771,7 +771,7 @@
     },
     "eng": "I'm Alive!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я живий!"
   },
   {
     "index": 1188,
@@ -783,7 +783,7 @@
     },
     "eng": "Finish any stage without dying.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть будь-який рівень, жодного разу не загинувши."
   },
   {
     "index": 1189,
@@ -795,7 +795,7 @@
     },
     "eng": "True Shovelry",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Справжнє лопатство"
   },
   {
     "index": 1190,
@@ -807,7 +807,7 @@
     },
     "eng": "Beat the game without collecting any relics.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не зібравши жодної реліквії."
   },
   {
     "index": 1191,
@@ -819,7 +819,7 @@
     },
     "eng": "Hurry Up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мерщій!"
   },
   {
     "index": 1192,
@@ -831,7 +831,7 @@
     },
     "eng": "Finish the game within 1 hour and 30 minutes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру за 1 годину 30 хвилин."
   },
   {
     "index": 1193,
@@ -843,7 +843,7 @@
     },
     "eng": "Order of Hoarders",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Орден без міри"
   },
   {
     "index": 1194,
@@ -855,7 +855,7 @@
     },
     "eng": "Have 50000 gold on hand.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Майте при собі 50000 золота."
   },
   {
     "index": 1195,
@@ -867,7 +867,7 @@
     },
     "eng": "Get the Point",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У саму точку"
   },
   {
     "index": 1196,
@@ -879,7 +879,7 @@
     },
     "eng": "Destroy all checkpoints and finish a single stage.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знищіть усі контрольні точки й пройдіть один рівень."
   },
   {
     "index": 1197,
@@ -891,7 +891,7 @@
     },
     "eng": "Untouched",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Неушкоджений"
   },
   {
     "index": 1198,
@@ -903,7 +903,7 @@
     },
     "eng": "Emerge unscathed from a battle with any Knight of the Order of No Quarter.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вийдіть неушкодженим із бою з будь-яким лицарем Ордену без жалю."
   },
   {
     "index": 1199,
@@ -915,7 +915,7 @@
     },
     "eng": "Shovel Economy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ощадлива лопата"
   },
   {
     "index": 1200,
@@ -927,7 +927,7 @@
     },
     "eng": "Finish a level and swing the Shovel Blade fewer than 20 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть рівень, змахнувши Лопатою-клинком менше ніж 20 разів."
   },
   {
     "index": 1201,
@@ -939,7 +939,7 @@
     },
     "eng": "On a Diet",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На дієті"
   },
   {
     "index": 1202,
@@ -951,7 +951,7 @@
     },
     "eng": "Finish a level without eating any food.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть рівень, не з’ївши жодної страви."
   },
   {
     "index": 1203,
@@ -963,7 +963,7 @@
     },
     "eng": "Sparker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Іскрометник"
   },
   {
     "index": 1204,
@@ -975,7 +975,7 @@
     },
     "eng": "Finish off any boss using the Ground Spark technique.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Добийте будь-якого боса технікою Земна іскра."
   },
   {
     "index": 1205,
@@ -987,7 +987,7 @@
     },
     "eng": "You're Fired",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гаряче звільнення"
   },
   {
     "index": 1206,
@@ -999,7 +999,7 @@
     },
     "eng": "Finish off the Black Knight with a reflected shot.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Добийте Чорного Лицаря відбитим пострілом."
   },
   {
     "index": 1207,
@@ -1011,7 +1011,7 @@
     },
     "eng": "Pungent",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Гострий на язик"
   },
   {
     "index": 1208,
@@ -1023,7 +1023,7 @@
     },
     "eng": "Listen to all of Croaker's puns.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вислухайте всі каламбури Квакала."
   },
   {
     "index": 1209,
@@ -1035,7 +1035,7 @@
     },
     "eng": "Juggler",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Жонглер"
   },
   {
     "index": 1210,
@@ -1047,7 +1047,7 @@
     },
     "eng": "Impress Mona with your skills.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вразіть Мону своєю вправністю."
   },
   {
     "index": 1211,
@@ -1059,7 +1059,7 @@
     },
     "eng": "Dirt Poor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Голий як бубон"
   },
   {
     "index": 1212,
@@ -1071,7 +1071,7 @@
     },
     "eng": "Don't collect any gold for an entire Order of No Quarter stage.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Не збирайте золота протягом усього рівня Ордену без жалю."
   },
   {
     "index": 1213,
@@ -1083,7 +1083,7 @@
     },
     "eng": "Hooper",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Володар обруча"
   },
   {
     "index": 1214,
@@ -1095,7 +1095,7 @@
     },
     "eng": "Bounce on the Hoop Kid's hoop for 5 seconds.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Стрибайте на обручі Дівчинки з обручем 5 секунд."
   },
   {
     "index": 1215,
@@ -1107,7 +1107,7 @@
     },
     "eng": "Troupple Acolyte",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Аколіт Яблориба"
   },
   {
     "index": 1216,
@@ -1119,7 +1119,7 @@
     },
     "eng": "Discover the secrets of the Troupple King.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Розкрийте таємниці Короля Яблориба."
   },
   {
     "index": 1217,
@@ -1131,7 +1131,7 @@
     },
     "eng": "Only You",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Обережно з вогнем"
   },
   {
     "index": 1218,
@@ -1143,7 +1143,7 @@
     },
     "eng": "Use caution and common sense around campfires.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Будьте обережні й розсудливі біля вогнищ."
   },
   {
     "index": 1219,
@@ -1155,7 +1155,7 @@
     },
     "eng": "Victory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемога!"
   },
   {
     "index": 1220,
@@ -1167,7 +1167,7 @@
     },
     "eng": "Finish the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру."
   },
   {
     "index": 1221,
@@ -1179,7 +1179,7 @@
     },
     "eng": "Mint Condition",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Монетний двір"
   },
   {
     "index": 1222,
@@ -1191,7 +1191,7 @@
     },
     "eng": "Collect all Cipher Coins.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зберіть усі шифрові монети."
   },
   {
     "index": 1223,
@@ -1203,7 +1203,7 @@
     },
     "eng": "Maxed Out",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Усе на максимум"
   },
   {
     "index": 1224,
@@ -1215,7 +1215,7 @@
     },
     "eng": "Purchase or unlock all relics equipment and upgrades.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Купіть або відкрийте всі реліквії, спорядження й удосконалення."
   },
   {
     "index": 1225,
@@ -1227,7 +1227,7 @@
     },
     "eng": "Again!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ще раз!"
   },
   {
     "index": 1226,
@@ -1239,7 +1239,7 @@
     },
     "eng": "Finish New Game Plus.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Нову гру+."
   },
   {
     "index": 1227,
@@ -1251,7 +1251,7 @@
     },
     "eng": "Hall Villain",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лиходій зали"
   },
   {
     "index": 1228,
@@ -1263,7 +1263,7 @@
     },
     "eng": "Clear the the Hall of Champions in 3 minutes and 30 seconds or less.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Залу чемпіонів за 3 хвилини 30 секунд або швидше."
   },
   {
     "index": 1229,
@@ -1275,7 +1275,7 @@
     },
     "eng": "No Damage!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без ушкоджень!"
   },
   {
     "index": 1230,
@@ -1287,7 +1287,7 @@
     },
     "eng": "Finish any stage without taking damage.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть будь-який рівень, не отримавши шкоди."
   },
   {
     "index": 1231,
@@ -1299,7 +1299,7 @@
     },
     "eng": "Penny Pincher",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Скнара"
   },
   {
     "index": 1232,
@@ -1311,7 +1311,7 @@
     },
     "eng": "Finish the game without spending any money... including Cipher Coins!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не витративши жодної монети... навіть шифрової!"
   },
   {
     "index": 1233,
@@ -1323,7 +1323,7 @@
     },
     "eng": "Naked Plague",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Голий Чумний"
   },
   {
     "index": 1234,
@@ -1335,7 +1335,7 @@
     },
     "eng": "Finish the game without collecting any arcana, bomb parts, or armors.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не зібравши аркани, частин бомб чи обладунків."
   },
   {
     "index": 1235,
@@ -1347,7 +1347,7 @@
     },
     "eng": "Hurry Up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мерщій!"
   },
   {
     "index": 1236,
@@ -1359,7 +1359,7 @@
     },
     "eng": "Beat the game within 1 hour and 30 minutes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру за 1 годину 30 хвилин."
   },
   {
     "index": 1237,
@@ -1371,7 +1371,7 @@
     },
     "eng": "Checkpointless",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без контрольних точок"
   },
   {
     "index": 1238,
@@ -1383,7 +1383,7 @@
     },
     "eng": "Destroy every possible checkpoint in the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знищіть усі контрольні точки в грі."
   },
   {
     "index": 1239,
@@ -1395,7 +1395,7 @@
     },
     "eng": "Untouched",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Неушкоджений"
   },
   {
     "index": 1240,
@@ -1407,7 +1407,7 @@
     },
     "eng": "Emerge unscathed from a battle with any Knight of the Order of No Quarter... except for King Knight!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вийдіть неушкодженим із бою з будь-яким лицарем Ордену без жалю... крім Короля-Лицаря!"
   },
   {
     "index": 1241,
@@ -1419,7 +1419,7 @@
     },
     "eng": "Defend the Lab!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Захистіть лабораторію!"
   },
   {
     "index": 1242,
@@ -1431,7 +1431,7 @@
     },
     "eng": "Retake the Explodatorium without breaking any grey blocks during the boss fight.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відвоюйте Вибухаторій, не зламавши жодного сірого блока в бою з босом."
   },
   {
     "index": 1243,
@@ -1443,7 +1443,7 @@
     },
     "eng": "Trading Up",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вигідний обмін"
   },
   {
     "index": 1244,
@@ -1455,7 +1455,7 @@
     },
     "eng": "Trade each of the useless relics to Chester.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Обміняйте в Крамаря кожну непотрібну реліквію."
   },
   {
     "index": 1245,
@@ -1467,7 +1467,7 @@
     },
     "eng": "Hang Time",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Час у повітрі"
   },
   {
     "index": 1246,
@@ -1479,7 +1479,7 @@
     },
     "eng": "Stay in the air for 10 seconds without landing on anything.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Протримайтеся в повітрі 10 секунд, ні на що не приземляючись."
   },
   {
     "index": 1247,
@@ -1491,7 +1491,7 @@
     },
     "eng": "Bomb Jump Blitz",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бомбострибковий бліц"
   },
   {
     "index": 1248,
@@ -1503,7 +1503,7 @@
     },
     "eng": "Defeat an Order Knight using only bomb jump explosions.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте лицаря Ордену лише вибухами бомбострибків."
   },
   {
     "index": 1249,
@@ -1515,7 +1515,7 @@
     },
     "eng": "Poor Oolong",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Бідолашний Улун"
   },
   {
     "index": 1250,
@@ -1527,7 +1527,7 @@
     },
     "eng": "Give Oolong a sample of every explosion.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дайте Улуну скуштувати кожен вибух."
   },
   {
     "index": 1251,
@@ -1539,7 +1539,7 @@
     },
     "eng": "Creep",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Підглядач"
   },
   {
     "index": 1252,
@@ -1551,7 +1551,7 @@
     },
     "eng": "Watch all of Mona's dance.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Подивіться весь танець Мони."
   },
   {
     "index": 1253,
@@ -1563,7 +1563,7 @@
     },
     "eng": "Bomb Economy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ощадливі бомби"
   },
   {
     "index": 1254,
@@ -1575,7 +1575,7 @@
     },
     "eng": "Finish any order of no quarter stage using 15 bombs or fewer.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть будь-який рівень Ордену без жалю, використавши 15 бомб або менше."
   },
   {
     "index": 1255,
@@ -1587,7 +1587,7 @@
     },
     "eng": "Teetotaler",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тверезник"
   },
   {
     "index": 1256,
@@ -1599,7 +1599,7 @@
     },
     "eng": "Finish the game without drinking any tonics.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не випивши жодного тоніка."
   },
   {
     "index": 1257,
@@ -1611,7 +1611,7 @@
     },
     "eng": "Get out of my room!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Геть із моєї кімнати!"
   },
   {
     "index": 1258,
@@ -1623,7 +1623,7 @@
     },
     "eng": "Find Plague Knight's secret room.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайдіть таємну кімнату Чумного Лицаря."
   },
   {
     "index": 1259,
@@ -1635,7 +1635,7 @@
     },
     "eng": "Victory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемога!"
   },
   {
     "index": 1260,
@@ -1647,7 +1647,7 @@
     },
     "eng": "Finish the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру."
   },
   {
     "index": 1261,
@@ -1659,7 +1659,7 @@
     },
     "eng": "Skull Seeker",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Шукач черепів"
   },
   {
     "index": 1262,
@@ -1671,7 +1671,7 @@
     },
     "eng": "Find and return all Red Skulls.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайдіть і поверніть усі червоні черепи."
   },
   {
     "index": 1263,
@@ -1683,7 +1683,7 @@
     },
     "eng": "Spec'd Out",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повна екіпіровка"
   },
   {
     "index": 1264,
@@ -1695,7 +1695,7 @@
     },
     "eng": "Acquire all armor, curios, and upgrades.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здобудьте всі обладунки, дивовижі й удосконалення."
   },
   {
     "index": 1265,
@@ -1707,7 +1707,7 @@
     },
     "eng": "Again!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ще раз!"
   },
   {
     "index": 1266,
@@ -1719,7 +1719,7 @@
     },
     "eng": "Finish New Game Plus.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Нову гру+."
   },
   {
     "index": 1267,
@@ -1731,7 +1731,7 @@
     },
     "eng": "Naked Specter",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Голий Примарний"
   },
   {
     "index": 1268,
@@ -1743,7 +1743,7 @@
     },
     "eng": "Finish the game without acquiring any Will or Darkness upgrades.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не здобувши жодного удосконалення волі чи темряви."
   },
   {
     "index": 1269,
@@ -1755,7 +1755,7 @@
     },
     "eng": "No Damage!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без ушкоджень!"
   },
   {
     "index": 1270,
@@ -1767,7 +1767,7 @@
     },
     "eng": "Finish any main stage without taking damage.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть будь-який основний рівень, не отримавши шкоди."
   },
   {
     "index": 1271,
@@ -1779,7 +1779,7 @@
     },
     "eng": "Hurry Up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мерщій!"
   },
   {
     "index": 1272,
@@ -1791,7 +1791,7 @@
     },
     "eng": "Beat the game within 1 hour and 30 minutes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру за 1 годину 30 хвилин."
   },
   {
     "index": 1273,
@@ -1803,7 +1803,7 @@
     },
     "eng": "Checkpointless",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Без контрольних точок"
   },
   {
     "index": 1274,
@@ -1815,7 +1815,7 @@
     },
     "eng": "Destroy every possible checkpoint in the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знищіть усі контрольні точки в грі."
   },
   {
     "index": 1275,
@@ -1827,7 +1827,7 @@
     },
     "eng": "Untouched",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Неушкоджений"
   },
   {
     "index": 1276,
@@ -1839,7 +1839,7 @@
     },
     "eng": "Emerge unscathed from a battle with any boss besides Black Knight!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вийдіть неушкодженим із бою з будь-яким босом, крім Чорного Лицаря!"
   },
   {
     "index": 1277,
@@ -1851,7 +1851,7 @@
     },
     "eng": "Wisp Whisperer",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Заклинач вогників"
   },
   {
     "index": 1278,
@@ -1863,7 +1863,7 @@
     },
     "eng": "Obtain all Darkness and Will upgrades from within the stages.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здобудьте на рівнях усі удосконалення темряви й волі."
   },
   {
     "index": 1279,
@@ -1875,7 +1875,7 @@
     },
     "eng": "Vector Victor",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Вектор перемоги"
   },
   {
     "index": 1280,
@@ -1887,7 +1887,7 @@
     },
     "eng": "Reach the top of the climbing minigame.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дістаньтеся вершини в міні-грі зі сходження."
   },
   {
     "index": 1281,
@@ -1899,7 +1899,7 @@
     },
     "eng": "Make A Killing",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зірвати куш"
   },
   {
     "index": 1282,
@@ -1911,7 +1911,7 @@
     },
     "eng": "Without replaying any stage or minigame, finish the game while holding 60000 gold or more.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, маючи 60000 золота або більше, не переграючи жодного рівня чи міні-гри."
   },
   {
     "index": 1283,
@@ -1923,7 +1923,7 @@
     },
     "eng": "Inhuman Resources",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Відділ нелюдських кадрів"
   },
   {
     "index": 1284,
@@ -1935,7 +1935,7 @@
     },
     "eng": "Speak with every recruit within the tower.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Поговоріть із кожним новобранцем у вежі."
   },
   {
     "index": 1285,
@@ -1947,7 +1947,7 @@
     },
     "eng": "Harvest of Heights",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Жнива висоти"
   },
   {
     "index": 1286,
@@ -1959,7 +1959,7 @@
     },
     "eng": "Chain together multiple targets with dash slashes 500 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виконайте 500 серій ривкових ударів по кількох цілях."
   },
   {
     "index": 1287,
@@ -1971,7 +1971,7 @@
     },
     "eng": "Scythe Economy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ощадлива коса"
   },
   {
     "index": 1288,
@@ -1983,7 +1983,7 @@
     },
     "eng": "Complete any Order of No Quarter recruit stage using your standing slash 10 times or fewer. Dash Slashes are ok!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть рівень новобранця Ордену без жалю: до 10 ударів косою з місця. Ривкові можна!"
   },
   {
     "index": 1289,
@@ -1995,7 +1995,7 @@
     },
     "eng": "Get Out Of My Room!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Геть із моєї кімнати!"
   },
   {
     "index": 1290,
@@ -2007,7 +2007,7 @@
     },
     "eng": "Find Specter Knight's secret room!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайдіть таємну кімнату Примарного Лицаря!"
   },
   {
     "index": 1291,
@@ -2019,7 +2019,7 @@
     },
     "eng": "Spirit of Giving",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дух щедрості"
   },
   {
     "index": 1292,
@@ -2031,7 +2031,7 @@
     },
     "eng": "Fill both of the tower's mysterious jars.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Наповніть обидва таємничі глеки у вежі."
   },
   {
     "index": 1293,
@@ -2043,7 +2043,7 @@
     },
     "eng": "Darkslide",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Темне ковзання"
   },
   {
     "index": 1294,
@@ -2055,7 +2055,7 @@
     },
     "eng": "Land all 3 rail tricks in a single grind.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виконайте всі 3 трюки на рейці за одне ковзання."
   },
   {
     "index": 1295,
@@ -2067,7 +2067,7 @@
     },
     "eng": "Curio Conquest",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Тріумф дивовиж"
   },
   {
     "index": 1296,
@@ -2079,7 +2079,7 @@
     },
     "eng": "Use only curios to defeat any boss Specter Knight is trying to recruit!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте лише дивовижами будь-якого боса, якого вербує Примарний Лицар!"
   },
   {
     "index": 1297,
@@ -2091,7 +2091,7 @@
     },
     "eng": "Melancholy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Меланхолія"
   },
   {
     "index": 1298,
@@ -2103,7 +2103,7 @@
     },
     "eng": "Reminisce and remain still on the tower's rooftop for 30 seconds.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пориньте у спогади, стоячи нерухомо на даху вежі 30 секунд."
   },
   {
     "index": 1299,
@@ -2115,7 +2115,7 @@
     },
     "eng": "Victory!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Перемога!"
   },
   {
     "index": 1300,
@@ -2127,7 +2127,7 @@
     },
     "eng": "Finish the game.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру."
   },
   {
     "index": 1301,
@@ -2139,7 +2139,7 @@
     },
     "eng": "Merit Badge",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знак заслуг"
   },
   {
     "index": 1302,
@@ -2151,7 +2151,7 @@
     },
     "eng": "Collect all Merit Medals.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зберіть усі медалі за заслуги."
   },
   {
     "index": 1303,
@@ -2163,7 +2163,7 @@
     },
     "eng": "Decked Out",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Повний комплект"
   },
   {
     "index": 1304,
@@ -2175,7 +2175,7 @@
     },
     "eng": "Acquire all armor, heirlooms, fancy things, and upgrades.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здобудьте всі обладунки, родові цінності, розкішні речі й удосконалення."
   },
   {
     "index": 1305,
@@ -2187,7 +2187,7 @@
     },
     "eng": "Again!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ще раз!"
   },
   {
     "index": 1306,
@@ -2199,7 +2199,7 @@
     },
     "eng": "Finish New Game Plus.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть Нову гру+."
   },
   {
     "index": 1307,
@@ -2211,7 +2211,7 @@
     },
     "eng": "Cartography King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король картографії"
   },
   {
     "index": 1308,
@@ -2223,7 +2223,7 @@
     },
     "eng": "Find and complete all stages and stage paths, and defeat all wandering travelers.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайдіть і пройдіть усі рівні та шляхи, а також здолайте всіх мандрівників."
   },
   {
     "index": 1309,
@@ -2235,7 +2235,7 @@
     },
     "eng": "Card Completionist",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Колекціонер карт"
   },
   {
     "index": 1310,
@@ -2247,7 +2247,7 @@
     },
     "eng": "Obtain all Joustus cards.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зберіть усі карти Джаустусу."
   },
   {
     "index": 1311,
@@ -2259,7 +2259,7 @@
     },
     "eng": "House Champ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Чемпіон домів"
   },
   {
     "index": 1312,
@@ -2271,7 +2271,7 @@
     },
     "eng": "Clear all 4 houses of Joustus, and win the final battle...",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть усі 4 доми Джаустусу й виграйте фінальну битву..."
   },
   {
     "index": 1313,
@@ -2283,7 +2283,7 @@
     },
     "eng": "Beeline",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Навпростець"
   },
   {
     "index": 1314,
@@ -2295,7 +2295,7 @@
     },
     "eng": "Complete the game in fewer than 25 stages.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру менш ніж за 25 рівнів."
   },
   {
     "index": 1315,
@@ -2307,7 +2307,7 @@
     },
     "eng": "Naked King",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Голий Король"
   },
   {
     "index": 1316,
@@ -2319,7 +2319,7 @@
     },
     "eng": "Finish the game without acquiring any heirlooms, health upgrades, or vigor upgrades. Armors are ok!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру, не здобувши жодної родової цінності, удосконалення здоров’я чи снаги. Обладунки можна!"
   },
   {
     "index": 1317,
@@ -2331,7 +2331,7 @@
     },
     "eng": "Hurry Up!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Мерщій!"
   },
   {
     "index": 1318,
@@ -2343,7 +2343,7 @@
     },
     "eng": "Beat the game within 1 hour and 30 minutes.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть гру за 1 годину 30 хвилин."
   },
   {
     "index": 1319,
@@ -2355,7 +2355,7 @@
     },
     "eng": "Fearless Champ",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Безстрашний чемпіон"
   },
   {
     "index": 1320,
@@ -2367,7 +2367,7 @@
     },
     "eng": "Clear all 4 houses of Joustus without buying or reclaiming cards from Chester. (Not in New Game+)",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть усі 4 доми Джаустусу, не купуючи й не повертаючи карт у Крамаря. (Не в Новій грі+)"
   },
   {
     "index": 1321,
@@ -2379,7 +2379,7 @@
     },
     "eng": "King of Cards",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Король карт"
   },
   {
     "index": 1322,
@@ -2391,7 +2391,7 @@
     },
     "eng": "Defeat every possible Joustus opponent.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте кожного можливого суперника в Джаустусі."
   },
   {
     "index": 1323,
@@ -2403,7 +2403,7 @@
     },
     "eng": "Patron of the Arts",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Покровитель мистецтв"
   },
   {
     "index": 1324,
@@ -2415,7 +2415,7 @@
     },
     "eng": "Commission a finished portrait!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Замовте завершений портрет!"
   },
   {
     "index": 1325,
@@ -2427,7 +2427,7 @@
     },
     "eng": "Get Out Of My Room!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Геть із моєї кімнати!"
   },
   {
     "index": 1326,
@@ -2439,7 +2439,7 @@
     },
     "eng": "Find King Knight's secret room!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Знайдіть таємну кімнату Короля-Лицаря!"
   },
   {
     "index": 1327,
@@ -2451,7 +2451,7 @@
     },
     "eng": "That's Mine!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Це моє!"
   },
   {
     "index": 1328,
@@ -2463,7 +2463,7 @@
     },
     "eng": "Lose a unique card, then win it back!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Програйте унікальну карту, а тоді відвоюйте її!"
   },
   {
     "index": 1329,
@@ -2475,7 +2475,7 @@
     },
     "eng": "I'm a Cheater!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Я шахрай!"
   },
   {
     "index": 1330,
@@ -2487,7 +2487,7 @@
     },
     "eng": "Use each one of Chester's Cheat Cards.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Використайте кожну шахрайську карту Крамаря."
   },
   {
     "index": 1331,
@@ -2499,7 +2499,7 @@
     },
     "eng": "Heirlooms Only!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Лише родові цінності!"
   },
   {
     "index": 1332,
@@ -2511,7 +2511,7 @@
     },
     "eng": "Use only heirlooms to defeat any boss!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Здолайте будь-якого боса лише родовими цінностями!"
   },
   {
     "index": 1333,
@@ -2523,7 +2523,7 @@
     },
     "eng": "Jump Economy",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Ощадливі стрибки"
   },
   {
     "index": 1334,
@@ -2535,7 +2535,7 @@
     },
     "eng": "Finish a stage and jump fewer than 10 times.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть рівень, стрибнувши менше ніж 10 разів."
   },
   {
     "index": 1335,
@@ -2547,7 +2547,7 @@
     },
     "eng": "Heartless",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Безсердечний"
   },
   {
     "index": 1336,
@@ -2559,7 +2559,7 @@
     },
     "eng": "Finish a Joustus Judge stage without dying or collecting any food or health hearts.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Пройдіть рівень судді Джаустусу, не загинувши й не зібравши жодної їжі чи сердець здоров’я."
   },
   {
     "index": 1337,
@@ -2571,7 +2571,7 @@
     },
     "eng": "Gem Sweep",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Самоцвітна зачистка"
   },
   {
     "index": 1338,
@@ -2583,7 +2583,7 @@
     },
     "eng": "In a Joustus match with more than one gem, win by claiming every gem.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "У партії Джаустусу з кількома самоцвітами переможіть, захопивши всі самоцвіти."
   },
   {
     "index": 1127,
@@ -2595,7 +2595,7 @@
       "%i",
       "%i"
     ],
-    "ukr": ""
+    "ukr": "%i з %i"
   },
   {
     "index": 1520,
@@ -2604,7 +2604,7 @@
     "width_budget": null,
     "eng": "The active user has signed out, please sign back in to continue.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Активний користувач вийшов з облікового запису. Щоб продовжити, увійдіть знову."
   },
   {
     "index": 1521,
@@ -2613,7 +2613,7 @@
     "width_budget": null,
     "eng": "Saving and achievements will be disabled until the game is restarted.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Збереження й досягнення буде вимкнено до перезапуску гри."
   },
   {
     "index": 2273,
@@ -2628,7 +2628,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Прогрес amiibo <f cn=p%i>Гравця %i</f> не збережено. Зберегти <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f> зараз?"
   },
   {
     "index": 2274,
@@ -2640,7 +2640,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Прогрес amiibo не збережено! Зберегти <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f> зараз?"
   },
   {
     "index": 2275,
@@ -2652,7 +2652,7 @@
       "<b menuaction=buttonB>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Торкніться або натисніть <b menuaction=buttonB></b>"
   },
   {
     "index": 2276,
@@ -2664,7 +2664,7 @@
       "<b action=select>",
       "</b>"
     ],
-    "ukr": ""
+    "ukr": "Торкніться або натисніть <b action=select></b>"
   },
   {
     "index": 2277,
@@ -2675,7 +2675,7 @@
     "tags_signature": [
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "Прикладіть amiibo до <b anim=menus/touchPointIcon.anb>, щоб оживити його!"
   },
   {
     "index": 2278,
@@ -2686,7 +2686,7 @@
     "tags_signature": [
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "Прикладіть amiibo до <b anim=menus/touchPointIcon.anb> на GamePad, щоб оживити його!"
   },
   {
     "index": 2279,
@@ -2697,7 +2697,7 @@
     "tags_signature": [
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "Прикладіть amiibo до <b anim=menus/touchPointIcon.anb>, щоб оживити його!"
   },
   {
     "index": 2280,
@@ -2711,7 +2711,7 @@
       "</f>",
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "Прикладіть amiibo <f cn=p%i>Гравця %i</f> до <b anim=menus/touchPointIcon.anb>, щоб зберегти прогрес!"
   },
   {
     "index": 2281,
@@ -2722,7 +2722,7 @@
     "tags_signature": [
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "Прикладіть amiibo до <b anim=menus/touchPointIcon.anb>, щоб зберегти прогрес!"
   },
   {
     "index": 2282,
@@ -2735,7 +2735,7 @@
       "</w>",
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "<w>Збереження...</w>\nТримайте amiibo на <b anim=menus/touchPointIcon.anb>, доки збереження не завершиться!"
   },
   {
     "index": 2283,
@@ -2746,7 +2746,7 @@
     "tags_signature": [
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "Прикладіть amiibo до <b anim=menus/touchPointIcon.anb>, щоб відновити дані!"
   },
   {
     "index": 2284,
@@ -2759,7 +2759,7 @@
       "</w>",
       "<b anim=menus/touchPointIcon.anb>"
     ],
-    "ukr": ""
+    "ukr": "<w>Відновлення...</w>\nТримайте amiibo на <b anim=menus/touchPointIcon.anb>, доки операцію не буде завершено!"
   },
   {
     "index": 2285,
@@ -2768,7 +2768,7 @@
     "width_budget": null,
     "eng": "amiibo data was restored! You may remove the amiibo figure from the NFC touchpoint.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дані amiibo відновлено! Фігурку amiibo можна прибрати з NFC-зони."
   },
   {
     "index": 2286,
@@ -2777,7 +2777,7 @@
     "width_budget": null,
     "eng": "Scanned amiibo!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "amiibo зчитано!"
   },
   {
     "index": 2287,
@@ -2786,7 +2786,7 @@
     "width_budget": null,
     "eng": "Unfortunately, the data is corrupt! Would you like to restore it using the data saved on the system?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На жаль, дані пошкоджено! Відновити їх із даних, збережених на системі?"
   },
   {
     "index": 2288,
@@ -2795,7 +2795,7 @@
     "width_budget": null,
     "eng": "The amiibo data is corrupted. If you have used this amiibo on a Nintendo device before, then you can use that device to restore the data. If not, please reset the amiibo via System Settings → amiibo Settings.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дані amiibo пошкоджено. Якщо ви вже використовували цей amiibo на пристрої Nintendo, відновіть дані за допомогою того пристрою. Якщо ні, скиньте amiibo в Системних налаштуваннях -> Налаштування amiibo."
   },
   {
     "index": 2289,
@@ -2804,7 +2804,7 @@
     "width_budget": null,
     "eng": "The amiibo data is corrupted. If you have used this amiibo on a Nintendo device before, then you can use that device to restore the data. If not, please reset the amiibo via HOME Menu Settings → amiibo Settings.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дані amiibo пошкоджено. Якщо ви вже використовували цей amiibo на пристрої Nintendo, відновіть дані за допомогою того пристрою. Якщо ні, скиньте amiibo в Налаштуваннях меню HOME -> Налаштування amiibo."
   },
   {
     "index": 2290,
@@ -2813,7 +2813,7 @@
     "width_budget": null,
     "eng": "The amiibo data is corrupted. If you have used this amiibo on a Nintendo device before, then you can use that device to restore the data. If not, please reset the amiibo via System Settings → amiibo.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дані amiibo пошкоджено. Якщо ви вже використовували цей amiibo на пристрої Nintendo, відновіть дані за допомогою того пристрою. Якщо ні, скиньте amiibo в Системних налаштуваннях -> amiibo."
   },
   {
     "index": 2291,
@@ -2822,7 +2822,7 @@
     "width_budget": null,
     "eng": "Saving to the amiibo figure. Do not remove figure from the NFC touchpoint.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Збереження на фігурку amiibo. Не прибирайте фігурку з NFC-зони."
   },
   {
     "index": 2292,
@@ -2831,7 +2831,7 @@
     "width_budget": null,
     "eng": "Unfortunately, this is not an amiibo supported by Shovel Knight.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "На жаль, цей amiibo не підтримується в Shovel Knight."
   },
   {
     "index": 2293,
@@ -2842,7 +2842,7 @@
     "tags_signature": [
       "<b anim=menus/touchPointIcon.anb seq=swap>"
     ],
-    "ukr": ""
+    "ukr": "Під час збереження даних amiibo сталася помилка. Перевірте, чи це правильна фігурка amiibo, і знову прикладіть її до <b anim=menus/touchPointIcon.anb seq=swap>."
   },
   {
     "index": 2294,
@@ -2851,7 +2851,7 @@
     "width_budget": null,
     "eng": "amiibo data was saved! You may remove the amiibo figure from the NFC touchpoint.",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Дані amiibo збережено! Фігурку amiibo можна прибрати з NFC-зони."
   },
   {
     "index": 2295,
@@ -2865,7 +2865,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=kk>ВЛАСНИЙ ЛИЦАР</f> уже активний. Вийдіть із гри або вимкніть amiibo, щоб призначити нового <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>. "
   },
   {
     "index": 2296,
@@ -2874,7 +2874,7 @@
     "width_budget": null,
     "eng": "Before creating your own custom character with new abilities for Shovel Knight, you must register your amiibo with the game. Would you like to do that now?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Щоб створити власного персонажа з новими здібностями для Shovel Knight, спершу зареєструйте amiibo в грі. Зробити це зараз?"
   },
   {
     "index": 2297,
@@ -2883,7 +2883,7 @@
     "width_budget": null,
     "eng": "Choose your way to play!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Виберіть, як грати!"
   },
   {
     "index": 2300,
@@ -2892,7 +2892,7 @@
     "width_budget": null,
     "eng": "Scan amiibo!",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Зчитайте amiibo!"
   },
   {
     "index": 2303,
@@ -2901,7 +2901,7 @@
     "width_budget": null,
     "eng": "How would you like to play?",
     "tags_signature": [],
-    "ukr": ""
+    "ukr": "Як ви хочете грати?"
   },
   {
     "index": 2304,
@@ -2915,7 +2915,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=p1>Г1</f> - <f cn=kk>ВЛАСНИЙ ЛИЦАР</f>"
   },
   {
     "index": 2305,
@@ -2929,7 +2929,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=p2>Г2</f> - <f cn=kk>ВЛАСНИЙ ЛИЦАР</f>"
   },
   {
     "index": 2306,
@@ -2943,7 +2943,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=p2>Г2</f> - <f cn=sk>КЛАСИЧНИЙ ЛИЦАР</f>"
   },
   {
     "index": 2307,
@@ -2955,7 +2955,7 @@
       "<f cn=p1>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Шукайте скарби, щоб підвищувати рівень і відкривати нові здібності за <f cn=p1>Гравця 1</f>!"
   },
   {
     "index": 2308,
@@ -2969,7 +2969,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=p2>Гравець 2</f> грає за <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>. Шукайте скарби й відкривайте нові здібності!"
   },
   {
     "index": 2309,
@@ -2983,7 +2983,7 @@
       "<f cn=sk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "<f cn=p2>Гравець 2</f> грає за <f cn=sk>КЛАСИЧНОГО ЛИЦАРЯ</f>. Спорядження здобувається як звичайно."
   },
   {
     "index": 2310,
@@ -2997,7 +2997,7 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Вимкніть amiibo <f cn=p1>Гравця 1</f>, щоб призначити <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>."
   },
   {
     "index": 2311,
@@ -3011,6 +3011,6 @@
       "<f cn=kk>",
       "</f>"
     ],
-    "ukr": ""
+    "ukr": "Вийдіть із гри або вимкніть amiibo <f cn=p2>Гравця 2</f>, щоб призначити <f cn=kk>ВЛАСНОГО ЛИЦАРЯ</f>."
   }
 ]

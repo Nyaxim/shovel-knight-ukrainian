@@ -5,7 +5,7 @@
     "version": "sk",
     "localize": "y",
     "eng": "<f cn=sk>Shovel of Hope</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>Лопата надії</f>"
   },
   {
     "row": 3,
@@ -13,7 +13,7 @@
     "version": "pk",
     "localize": "y",
     "eng": "<f cn=plk>Plague of Shadows</f>",
-    "ukr": ""
+    "ukr": "<f cn=plk>Чума тіней</f>"
   },
   {
     "row": 5,
@@ -21,7 +21,7 @@
     "version": "spk",
     "localize": "y",
     "eng": "<f cn=spk>Specter of Torment</f>",
-    "ukr": ""
+    "ukr": "<f cn=spk>Примара мук</f>"
   },
   {
     "row": 7,
@@ -29,7 +29,7 @@
     "version": "kk",
     "localize": "y",
     "eng": "<f cn=kk>King of Cards</f>",
-    "ukr": ""
+    "ukr": "<f cn=kk>Король карт</f>"
   },
   {
     "row": 10,
@@ -37,7 +37,7 @@
     "version": "sd",
     "localize": "y",
     "eng": "Shovel Knight Showdown",
-    "ukr": ""
+    "ukr": "Shovel Knight Showdown"
   },
   {
     "row": 30,
@@ -45,7 +45,7 @@
     "version": "",
     "localize": "y",
     "eng": "Additional Development",
-    "ukr": ""
+    "ukr": "Додаткова розробка"
   },
   {
     "row": 57,
@@ -53,7 +53,7 @@
     "version": "",
     "localize": "y",
     "eng": "Contributors",
-    "ukr": ""
+    "ukr": "Учасники"
   },
   {
     "row": 85,
@@ -61,7 +61,7 @@
     "version": "",
     "localize": "y",
     "eng": "Directors For A Day",
-    "ukr": ""
+    "ukr": "Режисери на один день"
   },
   {
     "row": 93,
@@ -69,7 +69,7 @@
     "version": "",
     "localize": "y",
     "eng": "French",
-    "ukr": ""
+    "ukr": "Французька"
   },
   {
     "row": 95,
@@ -77,7 +77,7 @@
     "version": "",
     "localize": "y",
     "eng": "Italian",
-    "ukr": ""
+    "ukr": "Італійська"
   },
   {
     "row": 97,
@@ -85,7 +85,7 @@
     "version": "",
     "localize": "y",
     "eng": "German",
-    "ukr": ""
+    "ukr": "Німецька"
   },
   {
     "row": 99,
@@ -93,7 +93,7 @@
     "version": "",
     "localize": "y",
     "eng": "Spanish",
-    "ukr": ""
+    "ukr": "Іспанська"
   },
   {
     "row": 101,
@@ -101,7 +101,7 @@
     "version": "",
     "localize": "y",
     "eng": "Russian",
-    "ukr": ""
+    "ukr": "Російська"
   },
   {
     "row": 103,
@@ -109,7 +109,7 @@
     "version": "",
     "localize": "y",
     "eng": "Brazilian Portuguese",
-    "ukr": ""
+    "ukr": "Бразильська португальська"
   },
   {
     "row": 105,
@@ -117,7 +117,7 @@
     "version": "",
     "localize": "y",
     "eng": "Korean",
-    "ukr": ""
+    "ukr": "Корейська"
   },
   {
     "row": 106,
@@ -125,7 +125,7 @@
     "version": "",
     "localize": "y",
     "eng": "Cindy Kim",
-    "ukr": ""
+    "ukr": "Cindy Kim"
   },
   {
     "row": 107,
@@ -133,7 +133,7 @@
     "version": "",
     "localize": "y",
     "eng": "Chinese",
-    "ukr": ""
+    "ukr": "Китайська"
   },
   {
     "row": 108,
@@ -141,7 +141,7 @@
     "version": "",
     "localize": "y",
     "eng": "Shih-wei Pai",
-    "ukr": ""
+    "ukr": "Shih-wei Pai"
   },
   {
     "row": 140,
@@ -149,7 +149,7 @@
     "version": "pk",
     "localize": "",
     "eng": "President & CEO",
-    "ukr": ""
+    "ukr": "Президент і генеральний директор"
   },
   {
     "row": 142,
@@ -157,7 +157,7 @@
     "version": "pk",
     "localize": "",
     "eng": "QA Director",
-    "ukr": ""
+    "ukr": "Директор із контролю якості"
   },
   {
     "row": 145,
@@ -165,7 +165,7 @@
     "version": "pk",
     "localize": "",
     "eng": "QA Coordinator",
-    "ukr": ""
+    "ukr": "Координатор контролю якості"
   },
   {
     "row": 149,
@@ -173,7 +173,7 @@
     "version": "pk",
     "localize": "",
     "eng": "QA Project Lead",
-    "ukr": ""
+    "ukr": "Керівник проєкту з контролю якості"
   },
   {
     "row": 151,
@@ -181,7 +181,7 @@
     "version": "pk",
     "localize": "",
     "eng": "QA Testers",
-    "ukr": ""
+    "ukr": "Тестувальники"
   },
   {
     "row": 156,
@@ -189,7 +189,7 @@
     "version": "pk",
     "localize": "",
     "eng": "Administration",
-    "ukr": ""
+    "ukr": "Адміністрація"
   },
   {
     "row": 159,
@@ -197,7 +197,7 @@
     "version": "pk",
     "localize": "",
     "eng": "National Sales Manager",
-    "ukr": ""
+    "ukr": "Національний менеджер із продажів"
   },
   {
     "row": 162,
@@ -205,7 +205,7 @@
     "version": "",
     "localize": "y",
     "eng": "Production Babies",
-    "ukr": ""
+    "ukr": "Діти, що народилися під час розробки"
   },
   {
     "row": 171,
@@ -213,7 +213,7 @@
     "version": "",
     "localize": "y",
     "eng": "Special Thanks",
-    "ukr": ""
+    "ukr": "Особлива подяка"
   },
   {
     "row": 254,
@@ -221,7 +221,7 @@
     "version": "",
     "localize": "y",
     "eng": "NF Magazine",
-    "ukr": ""
+    "ukr": "NF Magazine"
   },
   {
     "row": 295,
@@ -229,7 +229,7 @@
     "version": "",
     "localize": "y",
     "eng": "All Nintendo Staff",
-    "ukr": ""
+    "ukr": "Усі працівники Nintendo"
   },
   {
     "row": 302,
@@ -237,7 +237,7 @@
     "version": "",
     "localize": "y",
     "eng": "...and all <f cn=plk>Kickstarter</f> Backers",
-    "ukr": ""
+    "ukr": "...і всі, хто підтримав нас на <f cn=plk>Kickstarter</f>:"
   },
   {
     "row": 303,
@@ -245,7 +245,7 @@
     "version": "",
     "localize": "y",
     "eng": "you made this happen!",
-    "ukr": ""
+    "ukr": "ви зробили це можливим!"
   },
   {
     "row": 310,
@@ -253,7 +253,7 @@
     "version": "sk,pk,spk",
     "localize": "y",
     "eng": "Current Any% Speedrun Record",
-    "ukr": ""
+    "ukr": "Чинний рекорд спідрану Any%"
   },
   {
     "row": 311,
@@ -261,7 +261,7 @@
     "version": "sk",
     "localize": "y",
     "eng": "<f cn=sk>Shovel Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=sk>Лицар Лопати</f>"
   },
   {
     "row": 314,
@@ -269,7 +269,7 @@
     "version": "pk",
     "localize": "y",
     "eng": "<f cn=plk>Plague Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=plk>Чумний Лицар</f>"
   },
   {
     "row": 317,
@@ -277,7 +277,7 @@
     "version": "spk",
     "localize": "y",
     "eng": "<f cn=sp>Specter Knight</f>",
-    "ukr": ""
+    "ukr": "<f cn=sp>Примарний Лицар</f>"
   },
   {
     "row": 325,
@@ -285,7 +285,7 @@
     "version": "",
     "localize": "y",
     "eng": "Physics",
-    "ukr": ""
+    "ukr": "Фізика"
   },
   {
     "row": 329,
@@ -293,7 +293,7 @@
     "version": "",
     "localize": "y",
     "eng": "Level Editor",
-    "ukr": ""
+    "ukr": "Редактор рівнів"
   },
   {
     "row": 333,
@@ -301,7 +301,7 @@
     "version": "",
     "localize": "y",
     "eng": "Pixel Editor",
-    "ukr": ""
+    "ukr": "Піксельний редактор"
   },
   {
     "row": 337,
@@ -309,7 +309,7 @@
     "version": "",
     "localize": "y",
     "eng": "Audio Engine",
-    "ukr": ""
+    "ukr": "Аудіорушій"
   },
   {
     "row": 341,
@@ -317,7 +317,7 @@
     "version": "",
     "localize": "y",
     "eng": "Rendering",
-    "ukr": ""
+    "ukr": "Рендеринг"
   },
   {
     "row": 343,
@@ -325,7 +325,7 @@
     "version": "",
     "localize": "y",
     "eng": "Copyright © 2002-2013 The ANGLE Project Authors",
-    "ukr": ""
+    "ukr": "Copyright © 2002-2013 The ANGLE Project Authors"
   },
   {
     "row": 345,
@@ -333,7 +333,7 @@
     "version": "",
     "localize": "y",
     "eng": "Rendering and Input",
-    "ukr": ""
+    "ukr": "Рендеринг і введення"
   },
   {
     "row": 347,
@@ -341,7 +341,7 @@
     "version": "",
     "localize": "",
     "eng": "Copyright © 1997-2013 Sam Lantinga",
-    "ukr": ""
+    "ukr": "Copyright © 1997-2013 Sam Lantinga"
   },
   {
     "row": 349,
@@ -349,7 +349,7 @@
     "version": "sk",
     "localize": "y",
     "eng": "The Battletoads characters appear courtesy of",
-    "ukr": ""
+    "ukr": "Персонажів Battletoads використано з дозволу"
   },
   {
     "row": 350,
@@ -357,7 +357,7 @@
     "version": "sk",
     "localize": "y",
     "eng": "Microsoft Corporation and Rare Ltd.",
-    "ukr": ""
+    "ukr": "Microsoft Corporation і Rare Ltd."
   },
   {
     "row": 351,
@@ -365,7 +365,7 @@
     "version": "sk",
     "localize": "",
     "eng": "All rights reserved.",
-    "ukr": ""
+    "ukr": "Усі права захищено."
   },
   {
     "row": 353,
@@ -373,7 +373,7 @@
     "version": "sk",
     "localize": "y",
     "eng": "God of War and Kratos provided courtesy of",
-    "ukr": ""
+    "ukr": "God of War і Кратоса використано з дозволу"
   },
   {
     "row": 358,
@@ -381,7 +381,7 @@
     "version": "",
     "localize": "y",
     "eng": "Thank you for Playing!",
-    "ukr": ""
+    "ukr": "Дякуємо за гру!"
   },
   {
     "row": 361,
@@ -389,6 +389,6 @@
     "version": "",
     "localize": "y",
     "eng": "Produced By <f cn=ycg>Yacht Club Games</f>",
-    "ukr": ""
+    "ukr": "Виробництво - <f cn=ycg>Yacht Club Games</f>"
   }
 ]
