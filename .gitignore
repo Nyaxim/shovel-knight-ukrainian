@@ -12,15 +12,10 @@ backup_pak/
 *.7z
 *.rar
 
-# Generated bundles and local working/build directories (all build artifacts)
+# Generated bundles and local working/report directories
 *.bundle.txt
 work/
-
-# Internal markdown reports (keep only README.md and glossary/)
-ANALYSIS.md
-ANALYSIS_PART2.md
-FINAL_VALIDATION_REPORT.md
-RELEASE_BUILD.md
+reports/
 
 # External third-party tools
 tools/
