@@ -70,7 +70,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Export Shovel Knight English texts to ./work/export/")
     parser.add_argument("--unpacked-dir", default="work/unpacked", help="Unpacked pak root")
     parser.add_argument("--out-dir", default="work/export", help="Output export directory")
-    parser.add_argument("--budget-csv", default="work/ui_width_budget.csv", help="UI width budget CSV")
+    parser.add_argument("--budget-csv", default="glossary/ui_width_budget.csv", help="UI width budget CSV")
     args = parser.parse_args(argv)
 
     unpacked = Path(args.unpacked_dir)

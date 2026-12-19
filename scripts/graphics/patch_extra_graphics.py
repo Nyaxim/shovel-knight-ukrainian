@@ -8,15 +8,17 @@ import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-SCRIPTS_DIR = Path(__file__).resolve().parent
-if str(SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS_DIR))
+GRAPHICS_DIR = Path(__file__).resolve().parent
+ROOT = GRAPHICS_DIR.parent.parent
+SCRIPTS_DIR = ROOT / "scripts"
+for _d in (SCRIPTS_DIR, GRAPHICS_DIR):
+    if str(_d) not in sys.path:
+        sys.path.insert(0, str(_d))
 
 import wflz  # noqa: E402
 from build_hud_deu import render_word  # noqa: E402
 
 FONT_SCRIPT = r"C:\Windows\Fonts\MTCORSVA.TTF"
-ROOT = Path(__file__).resolve().parent.parent
 OUT_ANB_DIR = ROOT / "work" / "patched_anbs"
 PREVIEW_DIR = ROOT / "work" / "preview" / "extra_patched"
 

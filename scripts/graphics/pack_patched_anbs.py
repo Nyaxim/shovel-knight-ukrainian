@@ -11,13 +11,12 @@ import struct
 import sys
 from pathlib import Path
 
-SCRIPTS_DIR = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent.parent
+SCRIPTS_DIR = ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from repack import pack_pak_dir  # noqa: E402
-
-ROOT = Path(__file__).resolve().parent.parent
 BACKUP_DIR = ROOT / "backup_pak"
 EXTRA_PAKS = ROOT / "work" / "extra_paks"
 PATCHED_ANBS = ROOT / "work" / "patched_anbs"

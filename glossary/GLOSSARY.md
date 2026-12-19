@@ -1,6 +1,6 @@
-# glossary_md.md — Shovel Knight: Treasure Trove (EN → UK)
+# GLOSSARY.md — Shovel Knight: Treasure Trove (EN → UK)
 
-Термінологічний глосарій української локалізації **Shovel Knight: Treasure Trove** (використовується разом зі `style_guide_md.md` та валідатором `scripts/validate.py`).
+Термінологічний глосарій української локалізації **Shovel Knight: Treasure Trove** (використовується разом зі `STYLE_GUIDE.md` та валідатором `scripts/validate.py`).
 
 ## 0. Як користуватися
 

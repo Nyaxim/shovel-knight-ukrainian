@@ -131,7 +131,7 @@ def load_all_chunks(chunks_root: Path) -> tuple[dict[int, str], dict[int, str], 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build full Ukrainian localization release in ./work/dist/.")
-    parser.add_argument("--chunks-dir", default="work/chunks", help="Chunks root directory")
+    parser.add_argument("--chunks-dir", default="translations", help="Translation chunks root directory")
     parser.add_argument("--unpacked-dir", default="work/unpacked", help="Clean unpacked root directory")
     parser.add_argument("--build-dir", default="work/release_build", help="Staging build directory")
     parser.add_argument("--dist-dir", default="work/dist", help="Output .pak directory")

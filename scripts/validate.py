@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Validator for Shovel Knight Ukrainian localization per glossary/style_guide_md.md & glossary/glossary_md.md."""
+"""Validator for Shovel Knight Ukrainian localization per glossary/STYLE_GUIDE.md & glossary/GLOSSARY.md."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 from loc_tables import read_stb
 
-# Reference regexes aligned with glossary/style_guide_md.md
+# Reference regexes aligned with glossary/STYLE_GUIDE.md
 PLACEHOLDER = re.compile(r"%%|%\d*(?:\.\d+)?(?:llu|[idsfl])|@[a-z]")
 TOKEN = re.compile(r"\[!([A-Za-z_]+)\]")
 TAG = re.compile(r"</?(?:f|s|w|b)\b[^>]*>")
@@ -76,7 +76,7 @@ def load_width_budgets(csv_path: Path) -> dict[str, int]:
 
 
 def load_stoplist_from_glossary(glossary_path: Path) -> list[tuple[str, re.Pattern[str]]]:
-    """Parse §15 'Відхилені варіанти' table from glossary_md.md into stem-aware regexes."""
+    """Parse §15 'Відхилені варіанти' table from GLOSSARY.md into stem-aware regexes."""
     text = glossary_path.read_text(encoding="utf-8")
     in_sec15 = False
     raw_terms: list[str] = []
@@ -223,10 +223,10 @@ def validate_entry(
     if miss_04b:
         errors.append(f"символи відсутні у 04b_03_10.fnt: {miss_04b}")
 
-    # 7. Stop-list from glossary/glossary_md.md §15
+    # 7. Stop-list from glossary/GLOSSARY.md §15
     for term, pat in stoplist:
         if pat.search(visible_no_tags):
-            # Exceptions synchronized with glossary/glossary_md.md §15:
+            # Exceptions synchronized with glossary/GLOSSARY.md §15:
             # - "Відьма" downgraded to WARNING (legitimately used for non-Enchantress NPCs,
             #   e.g. SKM_NPC_grandmaSwamp_07/08, SKM_NPC_barkeep_01, SKM_passersby_36)
             if term.lower() == "відьма":
@@ -277,12 +277,12 @@ def check_raw_table_counts(unpacked_dir: Path) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Validate Ukrainian translation JSON(s) per style_guide_md.md.")
+    parser = argparse.ArgumentParser(description="Validate Ukrainian translation JSON(s) per STYLE_GUIDE.md.")
     parser.add_argument("inputs", nargs="+", help="JSON file(s) or directory with chunks to validate")
     parser.add_argument("--kind", choices=("auto", "dialogue", "menus", "speakers", "credits"), default="auto")
     parser.add_argument("--fonts-dir", default="work/release_build/global_vram/fonts", help="Dir with patched .fnt files")
-    parser.add_argument("--glossary", default="glossary/glossary_md.md", help="Path to glossary_md.md")
-    parser.add_argument("--budget-csv", default="work/ui_width_budget.csv", help="UI width budget CSV")
+    parser.add_argument("--glossary", default="glossary/GLOSSARY.md", help="Path to GLOSSARY.md")
+    parser.add_argument("--budget-csv", default="glossary/ui_width_budget.csv", help="UI width budget CSV")
     parser.add_argument("--unpacked-dir", default="work/unpacked", help="Unpacked root for table count checks")
     parser.add_argument("--allow-empty-ukr", action="store_true", help="Skip rows where ukr is empty")
     args = parser.parse_args(argv)

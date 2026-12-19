@@ -33,12 +33,12 @@
 
 ## Структура репозиторію
 
-- `work/chunks/` — вихідні JSON-файли перекладу (`wave1`..`wave5`, `manifest.json`).
-- `work/ui_width_budget.csv` — ліміти ширини UI в пікселях для `scripts/validate.py`.
-- `glossary/` — глосарій термінів і стайлгайд перекладу.
-- `scripts/` — скрипти валідації, збірки шрифтів, роботи з `.stl`/`.stb`/`.pak`, чистої Python-реалізації WFLZ (`wflz.py`) та патчингу графіки (`.anb`).
+- `translations/` — вихідні JSON-файли перекладу (`wave1`..`wave5`, `manifest.json`).
+- `glossary/` — глосарій (`GLOSSARY.md`), стайлгайд (`STYLE_GUIDE.md`) і ліміти ширини UI (`ui_width_budget.csv`).
+- `scripts/` — скрипти валідації, збірки шрифтів, роботи з `.stl`/`.stb`/`.pak`, чистої Python-реалізації WFLZ (`wflz.py`) та деплою/відкату.
+- `scripts/graphics/` — скрипти локалізації логотипів, HUD, «Кінець гри» та фінальних заставок (`.anb`).
 
-> Оригінальні архіви гри (`backup_pak/`), зібрані `.pak` / `.zip`, внутрішні звіти (`*.md` окрім `README.md` і `glossary/`), тимчасові збірки та сторонні утиліти (`tools/`) виключено через `.gitignore`.
+> Оригінальні архіви гри (`backup_pak/`), зібрані `.pak` / `.zip`, внутрішні звіти (`*.md` окрім `README.md` і `glossary/`), робоча тека (`work/`) та сторонні утиліти (`tools/`) виключено через `.gitignore`.
 
 ---
 
@@ -46,23 +46,23 @@
 
 ```powershell
 # Валідація всіх 6 354 рядків перекладу (теги, змінні, шрифти, стоп-лист)
-python .\scripts\validate.py .\work\chunks
+python .\scripts\validate.py .\translations
 
 # Повна текстова та шрифтова збірка (loctext_deu, loctext_eng, global_free, credits_roll, global_vram)
 python .\scripts\build_release.py --patch-eng-label
 
 # Безпечне розгортання / відкат у Steam (потребує backup_pak/)
-python .\scripts\deploy.py --src .\work\dist --dry-run
-python .\scripts\deploy.py --src .\work\dist
+python .\scripts\deploy.py --dry-run
+python .\scripts\deploy.py
 python .\scripts\restore.py
 ```
 
 ### Графічні ресурси (чистий Python через `scripts/wflz.py`)
-- `scripts/patch_title_logo_all.py`, `scripts/patch_title_subtitles.py` — логотипи кампаній (`titleScreen.anb`).
-- `scripts/patch_title_battle.py` — логотип Showdown (`titleScreenBattle.anb`).
-- `scripts/build_hud_deu.py`, `scripts/build_all_campaign_huds.py` — написи HUD для кампаній.
-- `scripts/patch_extra_graphics.py` — `HUD_border_coop.anb`, `battleGameOver.anb`, `theEnd.anb`, `theEndSpecter.anb`, `theEndFrame.anb`.
-- `scripts/pack_patched_anbs.py` — ін’єкція пропатчених `.anb` у `work/dist/*.pak` з перевіркою SHA-256.
+- `scripts/graphics/patch_title_logo_all.py`, `scripts/graphics/patch_title_subtitles.py` — логотипи кампаній (`titleScreen.anb`).
+- `scripts/graphics/patch_title_battle.py` — логотип Showdown (`titleScreenBattle.anb`).
+- `scripts/graphics/build_hud_deu.py`, `scripts/graphics/build_all_campaign_huds.py` — написи HUD для кампаній.
+- `scripts/graphics/patch_extra_graphics.py` — `HUD_border_coop.anb`, `battleGameOver.anb`, `theEnd.anb`, `theEndSpecter.anb`, `theEndFrame.anb`.
+- `scripts/graphics/pack_patched_anbs.py` — ін’єкція пропатчених `.anb` у `work/dist/*.pak` з перевіркою SHA-256.
 
 ---
 

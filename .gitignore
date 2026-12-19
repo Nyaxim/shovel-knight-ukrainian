@@ -12,27 +12,9 @@ backup_pak/
 *.7z
 *.rar
 
-# Generated bundles and temporary working directories
+# Generated bundles and local working/build directories (all build artifacts)
 *.bundle.txt
-work/unpacked/
-work/extra_paks/
-work/patched_anbs/
-work/_anb_stage/
-work/test_repack/
-work/smoke_build/
-work/smoke_dist/
-work/smoke_verify/
-work/release_build/
-work/release_verify/
-work/release/
-work/dist/
-work/preview/
-work/export/
-work/audit/
-work/smoke_menu_draft.json
-work/tokens_audit.md
-work/pak_inventory.csv
-work/pak_contents_scan.json
+work/
 
 # Internal markdown reports (keep only README.md and glossary/)
 ANALYSIS.md

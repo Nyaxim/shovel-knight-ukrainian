@@ -9,13 +9,12 @@ import sys
 from pathlib import Path
 from PIL import Image
 
-SCRIPTS_DIR = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent.parent
+SCRIPTS_DIR = ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 import wflz  # noqa: E402
-
-ROOT = Path(__file__).resolve().parent.parent
 SRC_ANB = ROOT / "work/unpacked/global/menus/titleScreenBattle.anb"
 LOGO_TOP = ROOT / "work/preview/hud_all/titleScreen/1313162854/frame_0.png"
 SUTYCHKA_SRC = Path(

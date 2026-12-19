@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Split ./work/export/*.json into scene-coherent translation chunks ./work/chunks/wave1..wave5."""
+"""Split ./work/export/*.json into scene-coherent translation chunks ./translations/wave1..wave5."""
 
 from __future__ import annotations
 
@@ -125,10 +125,10 @@ def clean_menu_row(r: dict, pre_ukr: str = "") -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Chunk exported JSONs into ./work/chunks/wave1..wave5.")
+    parser = argparse.ArgumentParser(description="Chunk exported JSONs into ./translations/wave1..wave5.")
     parser.add_argument("--export-dir", default="work/export")
     parser.add_argument("--draft", default="work/smoke_menu_draft.json")
-    parser.add_argument("--out-dir", default="work/chunks")
+    parser.add_argument("--out-dir", default="translations")
     args = parser.parse_args(argv)
 
     exp = Path(args.export_dir)

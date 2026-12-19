@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Apply audited diff JSON entries to work/chunks/<wave>/*.json safely."""
+"""Apply audited diff JSON entries to translations/<wave>/*.json safely."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import validate as val  # noqa: E402
 
-CHUNKS_ROOT = Path("work/chunks")
+CHUNKS_ROOT = Path("translations")
 AUDIT_DIR = Path("work/audit")
 
 # Explicitly excluded patches (file, index, id) -> reason
@@ -102,14 +102,14 @@ def check_bad_proposed(entry: dict, proposed: str) -> str | None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Apply audited diffs to work/chunks/<wave>.")
+    parser = argparse.ArgumentParser(description="Apply audited diffs to translations/<wave>.")
     parser.add_argument("diffs", nargs="*", help="Audit JSON file(s); defaults to work/audit/*.json")
-    parser.add_argument("--wave", default="wave1", help="Target wave directory name under work/chunks (e.g. wave2)")
-    parser.add_argument("--all-waves", action="store_true", help="Resolve <wave>/<file> entries across all waves under work/chunks")
+    parser.add_argument("--wave", default="wave1", help="Target wave directory name under translations (e.g. wave2)")
+    parser.add_argument("--all-waves", action="store_true", help="Resolve <wave>/<file> entries across all waves under translations")
     parser.add_argument("--wave-dir", default=None, help="Explicit path to target wave dir (overrides --wave)")
-    parser.add_argument("--fonts-dir", default="work/smoke_build/global_vram/fonts", help="Dir with patched .fnt files")
-    parser.add_argument("--glossary", default="glossary/glossary_md.md", help="Path to GLOSSARY.md")
-    parser.add_argument("--budget-csv", default="work/ui_width_budget.csv", help="UI width budget CSV")
+    parser.add_argument("--fonts-dir", default="work/release_build/global_vram/fonts", help="Dir with patched .fnt files")
+    parser.add_argument("--glossary", default="glossary/GLOSSARY.md", help="Path to GLOSSARY.md")
+    parser.add_argument("--budget-csv", default="glossary/ui_width_budget.csv", help="UI width budget CSV")
     parser.add_argument("--unpacked-dir", default="work/unpacked", help="Unpacked root for speaker cn codes")
     parser.add_argument("--dry-run", action="store_true", help="Report changes without writing files")
     args = parser.parse_args(argv)
