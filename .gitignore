@@ -30,8 +30,15 @@ work/preview/
 work/export/
 work/audit/
 work/smoke_menu_draft.json
+work/tokens_audit.md
 work/pak_inventory.csv
 work/pak_contents_scan.json
+
+# Internal markdown reports (keep only README.md and glossary/)
+ANALYSIS.md
+ANALYSIS_PART2.md
+FINAL_VALIDATION_REPORT.md
+RELEASE_BUILD.md
 
 # External third-party tools
 tools/

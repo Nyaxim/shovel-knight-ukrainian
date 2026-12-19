@@ -34,11 +34,11 @@
 ## Структура репозиторію
 
 - `work/chunks/` — вихідні JSON-файли перекладу (`wave1`..`wave5`, `manifest.json`).
+- `work/ui_width_budget.csv` — ліміти ширини UI в пікселях для `scripts/validate.py`.
 - `glossary/` — глосарій термінів і стайлгайд перекладу.
 - `scripts/` — скрипти валідації, збірки шрифтів, роботи з `.stl`/`.stb`/`.pak`, чистої Python-реалізації WFLZ (`wflz.py`) та патчингу графіки (`.anb`).
-- `ANALYSIS.md`, `ANALYSIS_PART2.md`, `FINAL_VALIDATION_REPORT.md`, `RELEASE_BUILD.md` — технічна документація, аудит і звіти перевірок.
 
-> Оригінальні архіви гри (`backup_pak/`, `work/extra_paks/`), зібрані `.pak` (`work/dist/`), тимчасові збірки та сторонні утиліти (`tools/`) виключено через `.gitignore` — у git зберігаються лише текстові джерела перекладу, скрипти та документація.
+> Оригінальні архіви гри (`backup_pak/`), зібрані `.pak` / `.zip`, внутрішні звіти (`*.md` окрім `README.md` і `glossary/`), тимчасові збірки та сторонні утиліти (`tools/`) виключено через `.gitignore`.
 
 ---
 
