@@ -195,7 +195,7 @@
     },
     "eng": "I scream for Ichor",
     "tags_signature": [],
-    "ukr": "Кричу за іхором!"
+    "ukr": "Іхору - до крику!"
   },
   {
     "index": 1140,
@@ -483,7 +483,7 @@
     },
     "eng": "Checkpointless",
     "tags_signature": [],
-    "ukr": "Без контрольних точок"
+    "ukr": "Смерть усім чекпоїнтам"
   },
   {
     "index": 1164,
@@ -783,7 +783,7 @@
     },
     "eng": "Finish any stage without dying.",
     "tags_signature": [],
-    "ukr": "Пройдіть будь-який рівень, жодного разу не загинувши."
+    "ukr": "Пройдіть будь-який рівень без жодної смерті."
   },
   {
     "index": 1189,
@@ -1011,7 +1011,7 @@
     },
     "eng": "Pungent",
     "tags_signature": [],
-    "ukr": "Гострий на язик"
+    "ukr": "Стійкий до каламбурів"
   },
   {
     "index": 1208,
@@ -1179,7 +1179,7 @@
     },
     "eng": "Mint Condition",
     "tags_signature": [],
-    "ukr": "Монетний двір"
+    "ukr": "Чиста проба"
   },
   {
     "index": 1222,
@@ -1371,7 +1371,7 @@
     },
     "eng": "Checkpointless",
     "tags_signature": [],
-    "ukr": "Без контрольних точок"
+    "ukr": "Смерть усім чекпоїнтам"
   },
   {
     "index": 1238,
@@ -1455,7 +1455,7 @@
     },
     "eng": "Trade each of the useless relics to Chester.",
     "tags_signature": [],
-    "ukr": "Обміняйте в Крамаря кожну непотрібну реліквію."
+    "ukr": "Обміняйте в Гендляра кожну непотрібну реліквію."
   },
   {
     "index": 1245,
@@ -1539,7 +1539,7 @@
     },
     "eng": "Creep",
     "tags_signature": [],
-    "ukr": "Підглядач"
+    "ukr": "Бешкетник"
   },
   {
     "index": 1252,
@@ -1683,7 +1683,7 @@
     },
     "eng": "Spec'd Out",
     "tags_signature": [],
-    "ukr": "Повна екіпіровка"
+    "ukr": "Примарний арсенал"
   },
   {
     "index": 1264,
@@ -1803,7 +1803,7 @@
     },
     "eng": "Checkpointless",
     "tags_signature": [],
-    "ukr": "Без контрольних точок"
+    "ukr": "Смерть усім чекпоїнтам"
   },
   {
     "index": 1274,
@@ -1947,7 +1947,7 @@
     },
     "eng": "Harvest of Heights",
     "tags_signature": [],
-    "ukr": "Жнива висоти"
+    "ukr": "Висотні жнива"
   },
   {
     "index": 1286,
@@ -2367,7 +2367,7 @@
     },
     "eng": "Clear all 4 houses of Joustus without buying or reclaiming cards from Chester. (Not in New Game+)",
     "tags_signature": [],
-    "ukr": "Пройдіть усі 4 доми Джаустусу, не купуючи й не повертаючи карт у Крамаря. (Не в Новій грі+)"
+    "ukr": "Пройдіть усі 4 доми Джаустусу, не купуючи й не повертаючи карт у Гендляра. (Не в Новій грі+)"
   },
   {
     "index": 1321,
@@ -2487,7 +2487,7 @@
     },
     "eng": "Use each one of Chester's Cheat Cards.",
     "tags_signature": [],
-    "ukr": "Використайте кожну шахрайську карту Крамаря."
+    "ukr": "Використайте кожну шахрайську карту Гендляра."
   },
   {
     "index": 1331,

@@ -421,7 +421,7 @@
     "speaker": "NPC_yoppler",
     "gender": "M",
     "eng": "Yoppler",
-    "ukr": "Йоплер"
+    "ukr": "Йойлик"
   },
   {
     "row": 54,
@@ -493,7 +493,7 @@
     "speaker": "NPC_armorer",
     "gender": "M",
     "eng": "<f cn=red>Armorer</f>",
-    "ukr": "<f cn=red>Бронник</f>"
+    "ukr": "<f cn=red>Латний</f>"
   },
   {
     "row": 63,
@@ -509,7 +509,7 @@
     "speaker": "NPC_relicGuy",
     "gender": "M",
     "eng": "<f cn=blue>Chester</f>",
-    "ukr": "<f cn=blue>Крамар</f>"
+    "ukr": "<f cn=blue>Гендляр</f>"
   },
   {
     "row": 65,
@@ -573,7 +573,7 @@
     "speaker": "NPC_armorGoat",
     "gender": "M",
     "eng": "<f cn=orange>Goatarmorer</f>",
-    "ukr": "<f cn=orange>Козобронник</f>"
+    "ukr": "<f cn=orange>Козолатний</f>"
   },
   {
     "row": 73,
@@ -909,7 +909,7 @@
     "speaker": "Hoppicles",
     "gender": "M",
     "eng": "<f cn=red>Hoppicles</f>",
-    "ukr": "<f cn=red>Стрибуль</f>"
+    "ukr": "<f cn=red>Стрибокл</f>"
   },
   {
     "row": 116,
@@ -925,7 +925,7 @@
     "speaker": "Hoverhaft",
     "gender": "M",
     "eng": "<f cn=tik>Hoverhaft</f>",
-    "ukr": "<f cn=tik>Летодрюк</f>"
+    "ukr": "<f cn=tik>Гелібардник</f>"
   },
   {
     "row": 118,
@@ -1221,7 +1221,7 @@
     "speaker": "NPC_kk_yoppler",
     "gender": "M",
     "eng": "Yoppler",
-    "ukr": "Йоплер"
+    "ukr": "Йойлик"
   },
   {
     "row": 156,
@@ -1237,7 +1237,7 @@
     "speaker": "NPC_kk_cardRival",
     "gender": "F",
     "eng": "<f cn=purple>Cardia</f>",
-    "ukr": "<f cn=purple>Кардія</f>"
+    "ukr": "<f cn=purple>Картія</f>"
   },
   {
     "row": 158,
@@ -1245,7 +1245,7 @@
     "speaker": "NPC_kk_cardRivalEsper",
     "gender": "F",
     "eng": "<f cn=purple>Cardia</f>",
-    "ukr": "<f cn=purple>Кардія</f>"
+    "ukr": "<f cn=purple>Картія</f>"
   },
   {
     "row": 159,

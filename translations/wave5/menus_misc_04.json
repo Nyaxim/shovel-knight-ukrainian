@@ -284,7 +284,7 @@
       "<f cn=blue>",
       "</f>"
     ],
-    "ukr": "Непотрібний антикваріат. Обміняйте його в <f cn=blue>Крамаря</f>."
+    "ukr": "Непотрібний антикваріат. Обміняйте його в <f cn=blue>Гендляра</f>."
   },
   {
     "index": 1472,
@@ -1294,7 +1294,7 @@
     "width_budget": null,
     "eng": "The Lich Yard",
     "tags_signature": [],
-    "ukr": "Ліч-цвинтар"
+    "ukr": "Двір лічів"
   },
   {
     "index": 682,
@@ -1703,7 +1703,7 @@
     "width_budget": null,
     "eng": "lich yard-\nmausoleum",
     "tags_signature": [],
-    "ukr": "Ліч-цвинтар-\nмавзолей"
+    "ukr": "Двір лічів-\nмавзолей"
   },
   {
     "index": 727,
@@ -1847,7 +1847,7 @@
     "width_budget": null,
     "eng": "Encounter - The Lich Yard",
     "tags_signature": [],
-    "ukr": "Зустріч - Ліч-цвинтар"
+    "ukr": "Зустріч - Двір лічів"
   },
   {
     "index": 746,
