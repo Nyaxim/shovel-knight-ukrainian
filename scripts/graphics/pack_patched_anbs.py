@@ -93,10 +93,16 @@ def main() -> None:
             shutil.copy2(EXTRA_PAKS / name, bk)
             print(f"Backed up original {name} -> backup_pak/")
 
-    # 2. Patch existing work/dist/global.pak (preserving titleScreen.anb!)
+    # 2. Patch existing work/dist/global.pak (both titleScreen.anb and titleScreenBattle.anb!)
+    global_repls = {
+        "menus/titleScreenBattle.anb": PATCHED_ANBS / "global/menus/titleScreenBattle.anb",
+    }
+    ts_patched = PATCHED_ANBS / "global/menus/titleScreen.anb"
+    if ts_patched.is_file():
+        global_repls["menus/titleScreen.anb"] = ts_patched
     repack_with_replacements(
         DIST_DIR / "global.pak",
-        {"menus/titleScreenBattle.anb": PATCHED_ANBS / "global/menus/titleScreenBattle.anb"},
+        global_repls,
         DIST_DIR / "global.pak",
     )
 

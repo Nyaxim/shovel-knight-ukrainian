@@ -236,7 +236,7 @@
     "width_budget": null,
     "eng": "SOUND TEST",
     "tags_signature": [],
-    "ukr": "ТЕСТ ЗВУКУ"
+    "ukr": "ПЕРЕВІРКА ЗВУКУ"
   },
   {
     "index": 25,
@@ -254,7 +254,7 @@
     "width_budget": null,
     "eng": "OPTIONS",
     "tags_signature": [],
-    "ukr": "НАЛАШТУВАННЯ"
+    "ukr": "ПАРАМЕТРИ"
   },
   {
     "index": 27,
@@ -1667,7 +1667,7 @@
     },
     "eng": "Controller",
     "tags_signature": [],
-    "ukr": "Геймпад"
+    "ukr": "Контролер"
   },
   {
     "index": 198,
@@ -2304,7 +2304,7 @@
     },
     "eng": "Up",
     "tags_signature": [],
-    "ukr": "Вгору"
+    "ukr": "Угору"
   },
   {
     "index": 259,
@@ -2316,7 +2316,7 @@
     },
     "eng": "Down",
     "tags_signature": [],
-    "ukr": "Вниз"
+    "ukr": "Униз"
   },
   {
     "index": 260,
@@ -2328,7 +2328,7 @@
     },
     "eng": "Left",
     "tags_signature": [],
-    "ukr": "Ліворуч"
+    "ukr": "Уліво"
   },
   {
     "index": 261,
@@ -2340,7 +2340,7 @@
     },
     "eng": "Right",
     "tags_signature": [],
-    "ukr": "Праворуч"
+    "ukr": "Управо"
   },
   {
     "index": 262,

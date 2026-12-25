@@ -81,7 +81,7 @@
     },
     "eng": "Time Limit",
     "tags_signature": [],
-    "ukr": "Ліміт часу"
+    "ukr": "Часове обмеження"
   },
   {
     "index": 1547,
@@ -744,7 +744,7 @@
     },
     "eng": "Score",
     "tags_signature": [],
-    "ukr": "Очки"
+    "ukr": "Рахунок"
   },
   {
     "index": 1599,
@@ -2346,7 +2346,7 @@
     },
     "eng": "Score",
     "tags_signature": [],
-    "ukr": "Очки"
+    "ukr": "Рахунок"
   },
   {
     "index": 1724,
