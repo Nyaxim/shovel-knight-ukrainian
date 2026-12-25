@@ -231,10 +231,10 @@ def set_frame_image(
     if update_bounds:
         active = [p for p in vert["body"]["pieces"] if p["width"] > 1 or p["height"] > 1] or vert["body"]["pieces"]
         if active:
-            frame_node["body"]["minx"] = float(min(p["posX"] for p in active))
-            frame_node["body"]["maxx"] = float(max(p["posX"] + p["width"] for p in active))
-            frame_node["body"]["miny"] = float(min(p["posY"] for p in active))
-            frame_node["body"]["maxy"] = float(max(p["posY"] + p["height"] for p in active))
+            frame_node["body"]["minx"] = float(min(p["posX"] for p in active)) / 10.0
+            frame_node["body"]["maxx"] = float(max(p["posX"] + p["width"] for p in active)) / 10.0
+            frame_node["body"]["miny"] = float(min(p["posY"] for p in active)) / 10.0
+            frame_node["body"]["maxy"] = float(max(p["posY"] + p["height"] for p in active)) / 10.0
 
 
 def load_anb(path: Path | str) -> dict[str, Any]:

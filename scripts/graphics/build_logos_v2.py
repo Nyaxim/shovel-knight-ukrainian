@@ -245,10 +245,10 @@ def main() -> None:
     jobs = [
         (0, "00_shovel_knight", V2_DIR / "orig_00_shovel_knight.png", (268, 100), (0, 0, 0), True, 90.0),
         (13, "13_treasure_trove", V2_DIR / "orig_13_treasure_trove.jpeg", (268, 120), (0, 0, 0), False, 40.0),
-        (9, "09_shovel_of_hope", V2_DIR / "orig_09_shovel_of_hope.jpeg", (268, 122), (0, 0, 0), False, 34.0),
-        (4, "04_plague_of_shadows", V2_DIR / "orig_04_plague_of_shadows.jpeg", (268, 122), (34, 18, 59), False, 38.0),
-        (7, "07_specter_of_torment", V2_DIR / "orig_07_specter_of_torment.jpeg", (268, 122), (0, 0, 0), False, 42.0),
-        (11, "11_king_of_cards", V2_DIR / "orig_11_king_of_cards.jpeg", (268, 122), (0, 0, 0), False, 42.0),
+        (9, "09_shovel_of_hope", V2_DIR / "orig_09_shovel_of_hope.jpeg", (268, 124), (0, 0, 0), False, 34.0),
+        (4, "04_plague_of_shadows", V2_DIR / "orig_04_plague_of_shadows.jpeg", (268, 124), (34, 18, 59), False, 38.0),
+        (7, "07_specter_of_torment", V2_DIR / "orig_07_specter_of_torment.jpeg", (268, 124), (0, 0, 0), False, 42.0),
+        (11, "11_king_of_cards", V2_DIR / "orig_11_king_of_cards.jpeg", (268, 124), (0, 0, 0), False, 42.0),
     ]
 
     meta_path = TS_DIR / "metadata.json"
