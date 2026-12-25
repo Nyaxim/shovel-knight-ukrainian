@@ -341,7 +341,7 @@
     "speaker": "NPC_goatician",
     "gender": "M",
     "eng": "<f cn=tik>Goatician</f>",
-    "ukr": "<f cn=tik>Козотактик</f>"
+    "ukr": "<f cn=tik>Козомисл</f>"
   },
   {
     "row": 44,
@@ -349,7 +349,7 @@
     "speaker": "NPC_healthGuy",
     "gender": "M",
     "eng": "<f cn=red>Gastronomer</f>",
-    "ukr": "<f cn=red>Кухарчук</f>"
+    "ukr": "<f cn=red>Трапезник</f>"
   },
   {
     "row": 45,
@@ -373,7 +373,7 @@
     "speaker": "NPC_punGuy",
     "gender": "M",
     "eng": "Croaker",
-    "ukr": "Квакало"
+    "ukr": "Кваламбур"
   },
   {
     "row": 48,
@@ -509,7 +509,7 @@
     "speaker": "NPC_relicGuy",
     "gender": "M",
     "eng": "<f cn=blue>Chester</f>",
-    "ukr": "<f cn=blue>Гендляр</f>"
+    "ukr": "<f cn=blue>Скриньчук</f>"
   },
   {
     "row": 65,
